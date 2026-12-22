@@ -25605,4 +25605,39 @@ Latest published version: %2</source>
         <translation>Връзката прекъсна преди получаването на визитката (vCard).</translation>
     </message>
 </context>
+<context>
+    <name>SeasonalSnowPlugin</name>
+    <message>
+        <source>Snowflake size</source>
+        <translation>Размер на снежинките</translation>
+    </message>
+    <message>
+        <source>Snow intensity</source>
+        <translation>Сила на снеговалежа</translation>
+    </message>
+    <message>
+        <source>Frame rate</source>
+        <translation>Кадри в секунда</translation>
+    </message>
+    <message>
+        <source>Turn off snow (right-click for presets)</source>
+        <translation>Спиране на снега (десен бутон за готови настройки)</translation>
+    </message>
+    <message>
+        <source>Turn on snow (right-click for presets)</source>
+        <translation>Пускане на снега (десен бутон за готови настройки)</translation>
+    </message>
+    <message>
+        <source>Off</source>
+        <translation>Изключено</translation>
+    </message>
+    <message>
+        <source>Light snow</source>
+        <translation>Слаб сняг</translation>
+    </message>
+    <message>
+        <source>Heavy snow</source>
+        <translation>Силен сняг</translation>
+    </message>
+</context>
 </TS>

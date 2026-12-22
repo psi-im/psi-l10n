@@ -25685,4 +25685,39 @@ Poslednja objavljena verzija: %2</translation>
         <translation>Veza je prekinuta pre prijema vizitkarte (vCard).</translation>
     </message>
 </context>
+<context>
+    <name>SeasonalSnowPlugin</name>
+    <message>
+        <source>Snowflake size</source>
+        <translation>Veličina pahuljica</translation>
+    </message>
+    <message>
+        <source>Snow intensity</source>
+        <translation>Jačina snega</translation>
+    </message>
+    <message>
+        <source>Frame rate</source>
+        <translation>Broj kadrova u sekundi</translation>
+    </message>
+    <message>
+        <source>Turn off snow (right-click for presets)</source>
+        <translation>Isključi sneg (desni klik za gotova podešavanja)</translation>
+    </message>
+    <message>
+        <source>Turn on snow (right-click for presets)</source>
+        <translation>Uključi sneg (desni klik za gotova podešavanja)</translation>
+    </message>
+    <message>
+        <source>Off</source>
+        <translation>Isključeno</translation>
+    </message>
+    <message>
+        <source>Light snow</source>
+        <translation>Slab sneg</translation>
+    </message>
+    <message>
+        <source>Heavy snow</source>
+        <translation>Jak sneg</translation>
+    </message>
+</context>
 </TS>
