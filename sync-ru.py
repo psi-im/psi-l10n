@@ -139,77 +139,94 @@ def verify(before,after):
     print('PROOF translations',saved,'lost',lost,'changed',changed)
     assert not lost and not changed
 
-def multipart(raw,source):
+def multipart(raw,source,lang='ru'):
     bound=secrets.token_hex(24)
     fields={'resource':RESOURCE}
     if source:fields.update(keep_translations='true',replace_edited_strings='false')
-    else:fields.update(language='l:ru',file_type='default')
+    else:fields.update(language='l:'+lang,file_type='default')
     payload=b''
     for n,v in fields.items():
         payload+=(f'--{bound}\r\nContent-Disposition: form-data; name="{n}"\r\n\r\n{v}\r\n').encode()
     payload+=(f'--{bound}\r\nContent-Disposition: form-data; name="content"; filename="psi.ts"\r\nContent-Type: application/octet-stream\r\n\r\n').encode()
     payload+=raw+f'\r\n--{bound}--\r\n'.encode()
     return job('uploads',payload,'multipart/form-data; boundary='+bound,source=source)
-from xml.sax.saxutils import escape
-def extend(raw,keys):
-    old=index(raw)
-    assert set(keys).isdisjoint(old)
-    assert {k[:2] for k in old}.isdisjoint(k[:2] for k in keys)
-    grouped={}
-    for ctx,s,comment,num in keys:
-        assert not comment and s and num in ('yes','no')
-        msg=ET.Element('message',{'numerus':'yes'} if num=='yes' else {})
-        ET.SubElement(msg,'source').text=s
-        tr=ET.SubElement(msg,'translation')
-        if num=='yes':
-            tr.set('type','unfinished')
-            for _ in range(2): ET.SubElement(tr,'numerusform')
-        else:tr.text=s
-        grouped.setdefault(ctx,[]).append(ET.tostring(msg,encoding='unicode',short_empty_elements=False))
-    def patch(match):
-        c=match.group()
-        name=ET.fromstring(c).findtext('name')
-        return c[:-10]+''.join(grouped.pop(name,[]))+'</context>'
-    xml=re.sub(r'<context>.*?</context>',patch,raw.decode(),flags=re.S)
-    extra=''.join('<context><name>'+escape(name)+'</name>'+''.join(messages)+'</context>' for name,messages in grouped.items())
-    result=xml.replace('</TS>',extra+'</TS>').encode()
-    new=index(result)
-    assert new.keys()==old.keys()|set(keys)
-    for k,m in old.items():
-        assert ET.tostring(m)==ET.tostring(new[k]),k
+def fields(msg):
+    tr=msg.find('translation')
+    if tr is None:return ()
+    return tuple(n.text or '' for n in tr) if len(tr) else (tr.text or '',)
+
+def planned():
+    keys=list(map(tuple,json.loads(Path('active.json').read_text())))
+    assert len(keys)==205
+    ru=index(Path('translations/psi_ru.ts').read_bytes())
+    uk=Path('uk.txt').read_text().splitlines()
+    assert len(uk)==len(keys)
+    result={'ru':{},'uk':{}}
+    for k,line in zip(keys,uk):
+        rus=fields(ru[k])
+        result['ru'][k]=rus+(rus[-1],) if len(rus)==3 else rus
+        result['uk'][k]=tuple(line.replace('|','\n').split('~'))
+        for lng,translations in result.items():
+            assert len(translations[k])==(4 if k[3]=='yes' else 1)
+            for s in translations[k]:
+                ph=lambda z:sorted(re.findall('%[n0-9]+',z))
+                assert s and ph(s)==ph(k[1]) and s.count('\n')==k[1].count('\n'),(lng,k)
+    for ctx,source,ukrainian in [('ImageViewer','All files (*)','Усі файли (*)'),('ImageViewer','Error','Помилка'),('OptionsTabSecurity','Ready','Готово')]:
+        k=(ctx,source,'','no')
+        result['ru'][k]=fields(ru[k])
+        result['uk'][k]=(ukrainian,)
     return result
 
-def identities(data):
-    return {e['id']:(e['attributes']['key'],e['attributes']['context'],e['attributes']['strings']) for e in data}
+def sync(lang,proposals):
+    out=Path('after')
+    out.mkdir(exist_ok=True)
+    old=fetch(lang)
+    (out/(lang+'-before.ts')).write_bytes(old)
+    baseline=index(old)
+    delta=ET.Element('TS',version='2.1',language=lang)
+    groups={}
+    pending={}
+    assert not (proposals.keys()-baseline.keys())
+    for k,vals in proposals.items():
+        if any(fields(baseline[k])): continue
+        if k[0] not in groups:
+            groups[k[0]]=ET.SubElement(delta,'context')
+            ET.SubElement(groups[k[0]],'name').text=k[0]
+        msg=copy.deepcopy(baseline[k])
+        groups[k[0]].append(msg)
+        tr=msg.find('translation')
+        if tr is None:tr=ET.SubElement(msg,'translation')
+        tr.clear()
+        if len(vals)==1:tr.text=vals[0]
+        else:
+            for v in vals:ET.SubElement(tr,'numerusform').text=v
+        pending[k]=vals
+    print('AUDIT',lang,'to fill',len(pending))
+    if pending:
+        live=index(fetch(lang))
+        assert live.keys()==baseline.keys() and all(fields(live[k])==fields(m) for k,m in baseline.items())
+        raw=b'<?xml version="1.0" encoding="utf-8"?>\n<!DOCTYPE TS>\n'+ET.tostring(delta,encoding='utf-8')
+        (out/(lang+'-delta.ts')).write_bytes(raw)
+        try:result=multipart(raw,False,lang)
+        except urllib.error.HTTPError as e:
+            print('ERROR',lang,e.code)
+            raise
+        assert not result['translations_updated']
+    raw=fetch(lang)
+    (out/(lang+'.ts')).write_bytes(raw)
+    now=index(raw)
+    changed=[k for k,m in baseline.items() if any(fields(m)) and fields(now[k])!=fields(m)]
+    failed=[k for k,v in pending.items() if fields(now[k])!=v]
+    print('PROOF',lang,'previous changed',len(changed),'not verified',len(failed),failed[:3])
+    assert not changed and not failed
 
-def main():
-    keys=set(map(tuple,json.loads(Path('active.json').read_text())))
-    assert len(keys)==205
-    root=Path('before')
-    stats=snapshot(root)
-    raw=(root/'en.ts').read_bytes()
-    assert hashlib.sha256(raw).hexdigest()=='ed6763887547b9ff34ba3aee830034d6002575e93edd82ad65a6a03c8cdd24da'
-    candidate=extend(raw,sorted(keys))
-    Path('candidate.ts').write_bytes(candidate)
-    oldsrc=list(pages('resource_strings',{'filter[resource]':RESOURCE}))
-    (root/'keys.json').write_text(json.dumps(oldsrc))
-    old=identities(oldsrc)
-    assert len(old)==5106
-    assert fetch('en')==raw
-    print('PROOF candidate verified existing source',len(index(raw)),'additions',len(keys))
-    try:
-        result=multipart(candidate,True)
-    except urllib.error.HTTPError as exc:
-        print('ERROR source upload HTTP',exc.code)
-        raise
-    newstats=snapshot('after')
-    newdata=list(pages('resource_strings',{'filter[resource]':RESOURCE}))
-    Path('after/keys.json').write_text(json.dumps(newdata))
-    new=identities(newdata)
-    missing=[i for i in old if i not in new or new[i]!=old[i]]
-    print('PROOF ids',len(old),len(new),'missing or changed',len(missing))
-    print('PROOF counts',[(lang,s['translated_strings'],newstats[lang]['translated_strings']) for lang,s in stats.items() if lang!='en' and newstats[lang]['translated_strings']<s['translated_strings']])
-    verify(root,'after')
-    assert not missing and len(new)==len(old)+len(keys)
-    assert not result['strings_deleted']
-if __name__=='__main__':main()
+if __name__=='__main__':
+    todo=planned()
+    src=fetch('en')
+    assert hashlib.sha256(src).hexdigest()=='7593e8d7ae3b448cca2be63261a5fb85274e8528548aa8fa478a57fab0723a7a'
+    assert len(index(src))==5314
+    assert set(todo['ru'])<=index(src).keys()
+    for lang,proposals in todo.items():
+        sync(lang,proposals)
+    for lang,s in stat().items():
+        if lang in todo:print('PROOF',lang,s['translated_strings'],s['total_strings'])
