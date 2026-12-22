@@ -1,34 +1,31 @@
-name: Audit Transifex resource and language snapshots
+name: Verify Transifex snapshots and Russian and Ukrainian coverage
 on:
   push:
     branches: [i18n/transifex-ru-check]
-  workflow_dispatch:
-    inputs:
-      publish:
-        type: boolean
-        default: false
-        description: Fill empty Russian translations and verify by downloading again
 permissions:
   contents: read
-concurrency: transifex-ru
+  actions: read
 jobs:
-  sync:
+  verify:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
     environment: transifex
     steps:
       - uses: actions/checkout@v4
         with:
           persist-credentials: false
-      - name: Sync and verify
+      - uses: actions/download-artifact@v4
+        with:
+          name: language-snapshots
+          path: archive
+          run-id: 51164934866
+          github-token: ${{ github.token }}
+      - name: Verify old keys, translations and current coverage
         env:
           TX_TOKEN: ${{ secrets.TX_TOKEN }}
         run: python3 -u sync-ru.py
       - uses: actions/upload-artifact@v4
-        if: always()
         with:
-          name: language-snapshots
+          name: verified-catalogs
           path: |
-            before/
-            after/
-            candidate.ts
+            archive/
+            final/

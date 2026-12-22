@@ -150,83 +150,35 @@ def multipart(raw,source,lang='ru'):
     payload+=(f'--{bound}\r\nContent-Disposition: form-data; name="content"; filename="psi.ts"\r\nContent-Type: application/octet-stream\r\n\r\n').encode()
     payload+=raw+f'\r\n--{bound}--\r\n'.encode()
     return job('uploads',payload,'multipart/form-data; boundary='+bound,source=source)
-def fields(msg):
-    tr=msg.find('translation')
-    if tr is None:return ()
-    return tuple(n.text or '' for n in tr) if len(tr) else (tr.text or '',)
+def identities(data):
+    return {e['id']:(e['attributes']['key'],e['attributes']['context'],e['attributes']['strings']) for e in data}
 
-def planned():
-    keys=list(map(tuple,json.loads(Path('active.json').read_text())))
-    assert len(keys)==205
-    ru=index(Path('translations/psi_ru.ts').read_bytes())
-    uk=Path('uk.txt').read_text().splitlines()
-    assert len(uk)==len(keys)
-    result={'ru':{},'uk':{}}
-    for k,line in zip(keys,uk):
-        rus=fields(ru[k])
-        result['ru'][k]=rus+(rus[-1],) if len(rus)==3 else rus
-        result['uk'][k]=tuple(line.replace('|','\n').split('~'))
-        for lng,translations in result.items():
-            assert len(translations[k])==(4 if k[3]=='yes' else 1)
-            for s in translations[k]:
-                ph=lambda z:sorted(re.findall('%[n0-9]+',z))
-                assert s and ph(s)==ph(k[1]) and s.count('\n')==k[1].count('\n'),(lng,k)
-    for ctx,source,ukrainian in [('ImageViewer','All files (*)','Усі файли (*)'),('ImageViewer','Error','Помилка'),('OptionsTabSecurity','Ready','Готово')]:
-        k=(ctx,source,'','no')
-        result['ru'][k]=({'Error':'Ошибка','All files (*)':'Все файлы (*)','Ready':'Готов'}[source],)
-        result['uk'][k]=(ukrainian,)
-    return result
-
-def sync(lang,proposals):
-    out=Path('after')
-    out.mkdir(exist_ok=True)
-    old=fetch(lang)
-    (out/(lang+'-before.ts')).write_bytes(old)
-    baseline=index(old)
-    delta=ET.Element('TS',version='2.1',language=lang)
-    groups={}
-    pending={}
-    assert not (proposals.keys()-baseline.keys())
-    for k,vals in proposals.items():
-        if any(fields(baseline[k])): continue
-        if k[0] not in groups:
-            groups[k[0]]=ET.SubElement(delta,'context')
-            ET.SubElement(groups[k[0]],'name').text=k[0]
-        msg=copy.deepcopy(baseline[k])
-        groups[k[0]].append(msg)
-        tr=msg.find('translation')
-        if tr is None:tr=ET.SubElement(msg,'translation')
-        tr.clear()
-        if len(vals)==1:tr.text=vals[0]
-        else:
-            for v in vals:ET.SubElement(tr,'numerusform').text=v
-        pending[k]=vals
-    print('AUDIT',lang,'to fill',len(pending))
-    if pending:
-        live=index(fetch(lang))
-        assert live.keys()==baseline.keys() and all(fields(live[k])==fields(m) for k,m in baseline.items())
-        raw=b'<?xml version="1.0" encoding="utf-8"?>\n<!DOCTYPE TS>\n'+ET.tostring(delta,encoding='utf-8')
-        (out/(lang+'-delta.ts')).write_bytes(raw)
-        try:result=multipart(raw,False,lang)
-        except urllib.error.HTTPError as e:
-            print('ERROR',lang,e.code)
-            raise
-        assert not result['translations_updated']
-    raw=fetch(lang)
-    (out/(lang+'.ts')).write_bytes(raw)
-    now=index(raw)
-    changed=[k for k,m in baseline.items() if any(fields(m)) and fields(now[k])!=fields(m)]
-    failed=[k for k,v in pending.items() if fields(now[k])!=v]
-    print('PROOF',lang,'previous changed',len(changed),'not verified',len(failed),failed[:3])
-    assert not changed and not failed
-
-if __name__=='__main__':
-    todo=planned()
-    src=fetch('en')
-    assert hashlib.sha256(src).hexdigest()=='7593e8d7ae3b448cca2be63261a5fb85274e8528548aa8fa478a57fab0723a7a'
-    assert len(index(src))==5314
-    assert set(todo['ru'])<=index(src).keys()
-    for lang,proposals in todo.items():
-        sync(lang,proposals)
-    for lang,s in stat().items():
-        if lang in todo:print('PROOF',lang,s['translated_strings'],s['total_strings'])
+def final():
+    root=Path('archive')
+    old=identities(json.loads((root/'before/keys.json').read_text()))
+    new=identities(json.loads((root/'after/keys.json').read_text()))
+    assert len(old)==5106 and len(new)==5314
+    assert all(new.get(i)==v for i,v in old.items())
+    keys={tuple(k) for k in json.loads(Path('active.json').read_text())}
+    extra={('ImageViewer','All files (*)','','no'),('ImageViewer','Error','','no'),('OptionsTabSecurity','Ready','','no')}
+    def tx(k):
+        return (k[0].replace(':',r'\:'), k[1])
+    created={(new[i][1],new[i][0]) for i in new.keys()-old.keys()}
+    expected={tx(k) for k in keys|extra}
+    print('PROOF preserved',len(old),'new',len(created),'unexpected',len(created-expected),list(created-expected)[:3])
+    assert created==expected
+    verify(root/'before',root/'after')
+    stats=stat()
+    assert all(x['total_strings']==5314 for x in stats.values())
+    for lang in ['ru','uk']:
+        raw=fetch(lang)
+        path=Path('final')/(lang+'.ts')
+        path.parent.mkdir(exist_ok=True)
+        path.write_bytes(raw)
+        current=values(path)
+        previous=values(root/'before'/(lang+'.ts'))
+        assert all(current.get(k)==v for k,v in previous.items())
+        print('PROOF final',lang,stats[lang]['translated_strings'],len(current),'added keys present',len((keys|extra)&current.keys()))
+        assert (keys|extra)<=current.keys()
+    print('PROOF language count',len(stats)-1)
+final()
