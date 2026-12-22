@@ -1939,7 +1939,9 @@ Questo è un gioco da tavolo di carta in cui devi affondare le navi dell&apos;av
         <source>Play Battleship with your friends.
 This is a paper board game where you try to sink the opponent&apos;s ships.
 To invite a friend for a game, you can use contact menu item or the button on the toolbar in a chat window.</source>
-        <translation type="unfinished"></translation>
+        <translation>Gioca a Battaglia Navale con i tuoi amici.
+Questo è un gioco da tavolo di carta in cui devi affondare le navi dell&apos;avversario.
+Per invitare un amico a una partita, puoi usare la voce del menu del contatto o il pulsante sulla barra degli strumenti nella finestra di chat.</translation>
     </message>
 </context>
 <context>
@@ -1987,6 +1989,14 @@ To invite a friend for a game, you can use contact menu item or the button on th
     <message>
         <source>Name:</source>
         <translation>Nome:</translation>
+    </message>
+    <message>
+        <source>Keep local message history</source>
+        <translation>Conserva la cronologia locale dei messaggi</translation>
+    </message>
+    <message>
+        <source>Store this room\&apos;s messages on this device when account history logging is enabled.</source>
+        <translation>Salva i messaggi di questa stanza sul dispositivo se la cronologia è attiva per l&apos;account.</translation>
     </message>
 </context>
 <context>
@@ -2678,6 +2688,10 @@ Vuoi ancora chiudere la finestra?</translation>
         <source>%1 encryption is enabled</source>
         <translation>La cifratura %1 è abilitata</translation>
     </message>
+    <message>
+        <source>Message NOT sent: %1</source>
+        <translation>Messaggio NON inviato: %1</translation>
+    </message>
 </context>
 <context>
     <name>ChatEdit</name>
@@ -2717,61 +2731,61 @@ Vuoi ancora chiudere la finestra?</translation>
     <name>ChatTimestamp</name>
     <message>
         <source>just now</source>
-        <translation type="unfinished">adesso</translation>
+        <translation>adesso</translation>
     </message>
     <message>
         <source>1 minute ago</source>
-        <translation type="unfinished">1 minuto fa</translation>
+        <translation>1 minuto fa</translation>
     </message>
     <message numerus="yes">
         <source>%n minutes ago</source>
-        <translation type="unfinished">
+        <translation>
             <numerusform>%n minuto fa</numerusform>
             <numerusform>%n minuti fa</numerusform>
         </translation>
     </message>
     <message>
         <source>1 hour ago</source>
-        <translation type="unfinished">1 ora fa</translation>
+        <translation>1 ora fa</translation>
     </message>
     <message numerus="yes">
         <source>%n hours ago</source>
-        <translation type="unfinished">
+        <translation>
             <numerusform>%n ora fa</numerusform>
             <numerusform>%n ore fa</numerusform>
         </translation>
     </message>
     <message>
         <source>1 day ago</source>
-        <translation type="unfinished"></translation>
+        <translation>1 giorno fa</translation>
     </message>
     <message numerus="yes">
         <source>%n days ago</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>%n giorno fa</numerusform>
+            <numerusform>%n giorni fa</numerusform>
         </translation>
     </message>
     <message>
         <source>1 month ago</source>
-        <translation type="unfinished"></translation>
+        <translation>1 mese fa</translation>
     </message>
     <message numerus="yes">
         <source>%n months ago</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>%n mese fa</numerusform>
+            <numerusform>%n mesi fa</numerusform>
         </translation>
     </message>
     <message>
         <source>1 year ago</source>
-        <translation type="unfinished"></translation>
+        <translation>1 anno fa</translation>
     </message>
     <message numerus="yes">
         <source>%n years ago</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>%n anno fa</numerusform>
+            <numerusform>%n anni fa</numerusform>
         </translation>
     </message>
 </context>
@@ -4199,6 +4213,10 @@ Procedere?</translation>
         <source>Unable to decrypt archived message</source>
         <translation>Impossibile decifrare il messaggio archiviato</translation>
     </message>
+    <message>
+        <source>This message was not encrypted for your device</source>
+        <translation>Questo messaggio non è stato cifrato per il tuo dispositivo</translation>
+    </message>
 </context>
 <context>
     <name>EditItemDlg</name>
@@ -5349,12 +5367,28 @@ siano consentite.</translation>
         <source>requires compliant client</source>
         <translation>richiede un client compatibile</translation>
     </message>
+    <message>
+        <source>Require encrypted file transfer</source>
+        <translation>Richiedi la cifratura dei trasferimenti di file</translation>
+    </message>
+    <message>
+        <source>Require an encrypted file source. In an encrypted chat, HTTP uploads remain encrypted even when this option is unchecked.</source>
+        <translation>Richiede un&apos;origine cifrata per il file. Nelle chat cifrate i file caricati via HTTP restano cifrati anche se si disattiva questa opzione.</translation>
+    </message>
+    <message>
+        <source>The file is unavailable for sharing</source>
+        <translation>Il file non è disponibile per la condivisione</translation>
+    </message>
 </context>
 <context>
     <name>FileShareDownloader</name>
     <message>
         <source>The file is larger than the automatic download limit</source>
         <translation>Il file supera il limite di download automatico</translation>
+    </message>
+    <message>
+        <source>Media exceeds the requested size limit</source>
+        <translation>Il contenuto multimediale supera il limite di dimensione richiesto</translation>
     </message>
 </context>
 <context>
@@ -5373,6 +5407,22 @@ siano consentite.</translation>
     <message>
         <source>Failed to publish on HttpUpload service</source>
         <translation type="vanished">Pubblicazione sul servizio HttpUpload fallita</translation>
+    </message>
+    <message>
+        <source>The file is unavailable for sharing</source>
+        <translation>Il file non è disponibile per la condivisione</translation>
+    </message>
+    <message>
+        <source>The file is already being published</source>
+        <translation>Pubblicazione del file già in corso</translation>
+    </message>
+    <message>
+        <source>The file has no usable content metadata</source>
+        <translation>Il file non contiene metadati utilizzabili sul contenuto</translation>
+    </message>
+    <message>
+        <source>No usable file source</source>
+        <translation>Nessuna origine utilizzabile per il file</translation>
     </message>
 </context>
 <context>
@@ -5405,6 +5455,10 @@ siano consentite.</translation>
         <source>Incomplete media download</source>
         <translation>Download del contenuto incompleto</translation>
     </message>
+    <message>
+        <source>Cannot start file download</source>
+        <translation>Impossibile avviare il download del file</translation>
+    </message>
 </context>
 <context>
     <name>FileSharingPublication</name>
@@ -5431,6 +5485,42 @@ siano consentite.</translation>
     <message>
         <source>Failed to publish on HttpUpload service: %1</source>
         <translation>Pubblicazione sul servizio HttpUpload non riuscita: %1</translation>
+    </message>
+    <message>
+        <source>The account is unavailable</source>
+        <translation>L&apos;account non è disponibile</translation>
+    </message>
+    <message>
+        <source>HTTP upload service is unavailable</source>
+        <translation>Servizio di caricamento HTTP non disponibile</translation>
+    </message>
+    <message>
+        <source>Encrypted file publication is unavailable</source>
+        <translation>Pubblicazione di file cifrati non disponibile</translation>
+    </message>
+    <message>
+        <source>The file is too large for encrypted HTTP upload</source>
+        <translation>Il file è troppo grande per il caricamento cifrato via HTTP</translation>
+    </message>
+    <message>
+        <source>Cannot read the file for encrypted upload</source>
+        <translation>Impossibile leggere il file per il caricamento cifrato</translation>
+    </message>
+    <message>
+        <source>HTTP upload did not finish</source>
+        <translation>Caricamento HTTP incompleto</translation>
+    </message>
+    <message>
+        <source>HTTP upload failed: %1</source>
+        <translation>Caricamento HTTP non riuscito: %1</translation>
+    </message>
+    <message>
+        <source>Encrypted file sharing requires an HTTPS download URL</source>
+        <translation>Per condividere file cifrati è necessario un URL di download HTTPS</translation>
+    </message>
+    <message>
+        <source>The encrypted HTTP URL is invalid</source>
+        <translation>L&apos;URL HTTP cifrato non è valido</translation>
     </message>
 </context>
 <context>
@@ -5690,6 +5780,14 @@ Motivo: %3</translation>
     <message>
         <source>&lt;a href=&quot;https://psi-im.org/wiki/doku.php?id=en:plugins#content_downloader_plugin&quot;&gt;Wiki (Online)&lt;/a&gt;</source>
         <translation>&lt;a href=&quot;https://psi-im.org/wiki/doku.php?id=en:plugins#content_downloader_plugin&quot;&gt;Wiki (Online)&lt;/a&gt;</translation>
+    </message>
+    <message>
+        <source>Install Skin</source>
+        <translation>Installa skin</translation>
+    </message>
+    <message>
+        <source>Invalid content preview.</source>
+        <translation>Anteprima del contenuto non valida.</translation>
     </message>
 </context>
 <context>
@@ -6101,6 +6199,94 @@ Motivo: %1</translation>
         <source>Archive response omitted the requested index</source>
         <translation>La risposta dell&apos;archivio ha omesso l&apos;indice richiesto</translation>
     </message>
+    <message>
+        <source>Could not retract a message as moderator: %1</source>
+        <translation>Impossibile ritirare il messaggio come moderatore: %1</translation>
+    </message>
+    <message>
+        <source>Could not decrypt %1 message from %2: %3</source>
+        <translation>Impossibile decifrare il messaggio %1 di %2: %3</translation>
+    </message>
+    <message>
+        <source>Encryption</source>
+        <translation>Cifratura</translation>
+    </message>
+    <message>
+        <source>The room topic was not sent: no active XMPP stream.</source>
+        <translation>Argomento della stanza non inviato. Nessun flusso XMPP attivo.</translation>
+    </message>
+    <message>
+        <source>Keep local message history</source>
+        <translation>Conserva la cronologia locale dei messaggi</translation>
+    </message>
+    <message>
+        <source>Store this room&apos;s messages on this device when account history logging is enabled.</source>
+        <translation>Salva i messaggi di questa stanza sul dispositivo se la cronologia è attiva per l&apos;account.</translation>
+    </message>
+    <message>
+        <source>Cannot share files: the selected room encryption method is unavailable.</source>
+        <translation>Impossibile condividere file. Il metodo di cifratura scelto per la stanza non è disponibile.</translation>
+    </message>
+    <message>
+        <source>Encryption changed while uploading the file. Its key was not sent.</source>
+        <translation>La cifratura è cambiata durante il caricamento del file. La chiave del file non è stata inviata.</translation>
+    </message>
+    <message>
+        <source>Select encryption method</source>
+        <translation>Scegli il metodo di cifratura</translation>
+    </message>
+    <message>
+        <source>Encrypted file was uploaded, but the room is not ready for secure delivery. Its key was not sent.</source>
+        <translation>Il file cifrato è stato caricato, ma la stanza non è pronta per la consegna sicura. La chiave non è stata inviata.</translation>
+    </message>
+    <message>
+        <source>Room membership or encryption policy changed</source>
+        <translation>Sono cambiati i membri o i criteri di cifratura della stanza</translation>
+    </message>
+    <message>
+        <source>The room is not connected</source>
+        <translation>Nessuna connessione alla stanza</translation>
+    </message>
+    <message>
+        <source>Encryption: %1</source>
+        <translation>Cifratura: %1</translation>
+    </message>
+    <message>
+        <source>Encryption: %1 (%2)</source>
+        <translation>Cifratura: %1 (%2)</translation>
+    </message>
+    <message>
+        <source>Encrypted message was NOT sent: %1</source>
+        <translation>Messaggio cifrato NON inviato: %1</translation>
+    </message>
+    <message>
+        <source>The room encryption selection changed</source>
+        <translation>Il metodo di cifratura scelto per la stanza è cambiato</translation>
+    </message>
+    <message>
+        <source>The room has no known member JIDs</source>
+        <translation>Nessun JID noto per i membri della stanza</translation>
+    </message>
+    <message>
+        <source>Encrypted message was NOT sent: the room encryption policy changed</source>
+        <translation>Messaggio cifrato NON inviato. I criteri di cifratura della stanza sono cambiati</translation>
+    </message>
+    <message>
+        <source>Encrypted message was NOT sent: no active XMPP stream</source>
+        <translation>Messaggio cifrato NON inviato. Nessun flusso XMPP attivo</translation>
+    </message>
+    <message>
+        <source>Encrypted message was NOT sent: the room encryption session is unavailable</source>
+        <translation>Messaggio cifrato NON inviato. La sessione di cifratura della stanza non è disponibile</translation>
+    </message>
+    <message>
+        <source>Encrypted messages cannot be read by the following absent members because they have no published encryption devices: %1</source>
+        <translation>I seguenti membri assenti non potranno leggere i messaggi cifrati perché non hanno pubblicato alcun dispositivo di cifratura: %1</translation>
+    </message>
+    <message>
+        <source>Plugins</source>
+        <translation>Plugins</translation>
+    </message>
 </context>
 <context>
     <name>GCMainDlg::Private</name>
@@ -6115,6 +6301,14 @@ Motivo: %1</translation>
     <message>
         <source>Room membership lost; attempting to rejoin.</source>
         <translation>Appartenenza alla stanza persa; tentativo di rientro.</translation>
+    </message>
+    <message>
+        <source>Room Topic</source>
+        <translation>Argomento della stanza</translation>
+    </message>
+    <message>
+        <source>The room topic is not end-to-end encrypted. Send it anyway?</source>
+        <translation>L&apos;argomento della stanza non è cifrato da un capo all&apos;altro. Inviarlo comunque?</translation>
     </message>
 </context>
 <context>
@@ -6965,6 +7159,10 @@ Per invitare un amico a una partita, puoi usare la voce del menu del contatto o 
         <source>Any Script</source>
         <translation>Ogni Script</translation>
     </message>
+    <message>
+        <source>The room topic is not end-to-end encrypted.</source>
+        <translation>L&apos;argomento della stanza non è cifrato da un capo all&apos;altro.</translation>
+    </message>
 </context>
 <context>
     <name>HTMLTextMenu</name>
@@ -7146,6 +7344,106 @@ Per invitare un amico a una partita, puoi usare la voce del menu del contatto o 
         <source>No matches were found</source>
         <translation>Nessun riscontro ritrovato</translation>
     </message>
+    <message>
+        <source>Back to results</source>
+        <translation>Torna ai risultati</translation>
+    </message>
+    <message>
+        <source>Continue scanning</source>
+        <translation>Continua la scansione</translation>
+    </message>
+    <message>
+        <source>Cancel request</source>
+        <translation>Annulla richiesta</translation>
+    </message>
+    <message>
+        <source>Local history</source>
+        <translation>Cronologia locale</translation>
+    </message>
+    <message>
+        <source>Server archive</source>
+        <translation>Archivio del server</translation>
+    </message>
+    <message>
+        <source>Scan server archive</source>
+        <translation>Scansiona l&apos;archivio del server</translation>
+    </message>
+    <message>
+        <source>Server archive uses advertised full-text search when available. Scan reads bounded MAM pages and matches readable messages locally.</source>
+        <translation>La ricerca nell&apos;archivio usa la ricerca a testo intero se il server la dichiara disponibile. La scansione legge pagine MAM di dimensioni limitate e cerca localmente nei messaggi leggibili.</translation>
+    </message>
+    <message>
+        <source>Request cancelled</source>
+        <translation>Richiesta annullata</translation>
+    </message>
+    <message>
+        <source>Local history changed. Refresh to search again.</source>
+        <translation>La cronologia locale è cambiata. Aggiorna per ripetere la ricerca.</translation>
+    </message>
+    <message>
+        <source>Account is offline. Local history is still available.</source>
+        <translation>Account non in linea. La cronologia locale è ancora disponibile.</translation>
+    </message>
+    <message>
+        <source>Server archive is unavailable while offline or for this selection.</source>
+        <translation>L&apos;archivio del server non è disponibile fuori linea o per questa selezione.</translation>
+    </message>
+    <message>
+        <source>Could not discover archive capabilities: %1</source>
+        <translation>Impossibile rilevare le funzionalità dell&apos;archivio: %1</translation>
+    </message>
+    <message>
+        <source>This archive does not advertise MAM.</source>
+        <translation>Questo archivio non dichiara il supporto per MAM.</translation>
+    </message>
+    <message>
+        <source>Archive pagination did not advance</source>
+        <translation>Impossibile passare alla pagina successiva dell&apos;archivio</translation>
+    </message>
+    <message>
+        <source>Loading server archive…</source>
+        <translation>Caricamento dell&apos;archivio del server…</translation>
+    </message>
+    <message>
+        <source>Message context</source>
+        <translation>Contesto del messaggio</translation>
+    </message>
+    <message>
+        <source>%1 results loaded</source>
+        <translation>Risultati caricati: %1</translation>
+    </message>
+    <message>
+        <source>%1 messages loaded</source>
+        <translation>Messaggi caricati: %1</translation>
+    </message>
+    <message>
+        <source>Around %1.</source>
+        <translation>Intorno al %1.</translation>
+    </message>
+    <message>
+        <source>Server full-text search cannot search encrypted message bodies.</source>
+        <translation>La ricerca a testo intero sul server non può esaminare il contenuto dei messaggi cifrati.</translation>
+    </message>
+    <message>
+        <source>Matching readable messages locally, one bounded archive page at a time.</source>
+        <translation>Ricerca locale nei messaggi leggibili, una pagina dell&apos;archivio alla volta.</translation>
+    </message>
+    <message>
+        <source>Some encrypted messages have no available plaintext and were not searched.</source>
+        <translation>Alcuni messaggi cifrati sono stati esclusi dalla ricerca perché il testo in chiaro non era disponibile.</translation>
+    </message>
+    <message>
+        <source>No new visible messages in this batch. Scroll or continue scanning.</source>
+        <translation>Nessun nuovo messaggio visibile in questo gruppo. Scorri o continua la scansione.</translation>
+    </message>
+    <message>
+        <source>Scroll to load more.</source>
+        <translation>Scorri per caricare altri risultati.</translation>
+    </message>
+    <message>
+        <source>End of this search.</source>
+        <translation>Fine della ricerca.</translation>
+    </message>
 </context>
 <context>
     <name>HistoryImport</name>
@@ -7274,6 +7572,42 @@ Puoi selezionare o deselezionare un contatto dalla rimozione cronologia dal menu
     <message>
         <source>Could not persist archive page</source>
         <translation>Impossibile salvare in modo persistente la pagina di archivio</translation>
+    </message>
+    <message>
+        <source>Could not read cached archive page</source>
+        <translation>Impossibile leggere la pagina di archivio in cache</translation>
+    </message>
+    <message>
+        <source>Could not read cached archive message</source>
+        <translation>Impossibile leggere il messaggio di archivio in cache</translation>
+    </message>
+    <message>
+        <source>Invalid archive message</source>
+        <translation>Messaggio di archivio non valido</translation>
+    </message>
+    <message>
+        <source>Invalid archive conversation</source>
+        <translation>Conversazione di archivio non valida</translation>
+    </message>
+    <message>
+        <source>Could not check locally deleted messages</source>
+        <translation>Impossibile controllare i messaggi eliminati localmente</translation>
+    </message>
+    <message>
+        <source>Cached archive positions changed</source>
+        <translation>Le posizioni dell&apos;archivio in cache sono cambiate</translation>
+    </message>
+    <message>
+        <source>Server archive is unavailable while offline</source>
+        <translation>L&apos;archivio del server non è disponibile fuori linea</translation>
+    </message>
+    <message>
+        <source>Could not read local message plaintext</source>
+        <translation>Impossibile leggere il testo in chiaro del messaggio locale</translation>
+    </message>
+    <message>
+        <source>Could not persist archive search results</source>
+        <translation>Impossibile salvare i risultati della ricerca nell&apos;archivio</translation>
     </message>
 </context>
 <context>
@@ -7996,6 +8330,18 @@ Nota: Per funzionare correttamente, l&apos;opzione options.ui.chat.central-toolb
         <source>Status</source>
         <translation>Stato</translation>
     </message>
+    <message>
+        <source>Female</source>
+        <translation>Femminile</translation>
+    </message>
+    <message>
+        <source>Gender:</source>
+        <translation>Genere:</translation>
+    </message>
+    <message>
+        <source>Male</source>
+        <translation>Maschile</translation>
+    </message>
 </context>
 <context>
     <name>InfoDlg</name>
@@ -8169,6 +8515,70 @@ Motivo: %1</translation>
     <message>
         <source>Details</source>
         <translation>Dettagli</translation>
+    </message>
+    <message>
+        <source>Device</source>
+        <translation>Dispositivo</translation>
+    </message>
+    <message>
+        <source>ID</source>
+        <translation>ID</translation>
+    </message>
+    <message>
+        <source>Profile</source>
+        <translation>Profilo</translation>
+    </message>
+    <message>
+        <source>Trust</source>
+        <translation>Fidati</translation>
+    </message>
+    <message>
+        <source>Fingerprint</source>
+        <translation>Impronta Digitale</translation>
+    </message>
+    <message>
+        <source>Do not trust</source>
+        <translation>Non fidarti</translation>
+    </message>
+    <message>
+        <source>Copy fingerprint</source>
+        <translation>Copia impronta digitale</translation>
+    </message>
+    <message>
+        <source>Copy legacy fingerprint</source>
+        <translation>Copia impronta precedente</translation>
+    </message>
+    <message>
+        <source>OMEMO</source>
+        <translation>OMEMO</translation>
+    </message>
+    <message>
+        <source>Could not save the trust decision.</source>
+        <translation>Impossibile salvare la decisione di fiducia.</translation>
+    </message>
+    <message>
+        <source>This device</source>
+        <translation>Questo dispositivo</translation>
+    </message>
+    <message>
+        <source>Local</source>
+        <translation>Locale</translation>
+    </message>
+    <message>
+        <source>Own key</source>
+        <translation>Chiave personale</translation>
+    </message>
+    <message>
+        <source>Unnamed device</source>
+        <translation>Dispositivo senza nome</translation>
+    </message>
+    <message>
+        <source> (inactive)</source>
+        <translation> (inattivo)</translation>
+    </message>
+    <message>
+        <source>Legacy OMEMO</source>
+        <translation>OMEMO legacy</translation>
     </message>
 </context>
 <context>
@@ -8411,6 +8821,10 @@ a giocare a Battaglia Navale. Lui vuole giocare %2.</translation>
     <message>
         <source>Jingle file transfer is disabled</source>
         <translation>Il trasferimento file Jingle è disabilitato</translation>
+    </message>
+    <message>
+        <source>Jingle download failed: %1</source>
+        <translation>Download tramite Jingle non riuscito: %1</translation>
     </message>
 </context>
 <context>
@@ -8870,6 +9284,26 @@ Motivo: %1</translation>
         <source>Failed to perform operation: </source>
         <translation>Esecuzione dell&apos;operazione fallita: </translation>
     </message>
+    <message>
+        <source>Room membership discovery is unavailable</source>
+        <translation>Impossibile consultare i membri della stanza</translation>
+    </message>
+    <message>
+        <source>Could not retrieve the MUC membership list</source>
+        <translation>Impossibile ottenere l&apos;elenco dei membri della stanza</translation>
+    </message>
+    <message>
+        <source>A MUC affiliation entry has no real JID</source>
+        <translation>Una voce di affiliazione MUC non ha un JID reale</translation>
+    </message>
+    <message>
+        <source>Conflicting MUC affiliations for %1</source>
+        <translation>Affiliazioni MUC in conflitto per %1</translation>
+    </message>
+    <message>
+        <source>The MUC membership snapshot is no longer valid</source>
+        <translation>L&apos;elenco dei membri della stanza non è più valido</translation>
+    </message>
 </context>
 <context>
     <name>MUCReasonsEditor</name>
@@ -9035,6 +9469,164 @@ Evento/i in arrivo da:</translation>
     <message>
         <source>Enable Sounds</source>
         <translation>Abilita suoni</translation>
+    </message>
+    <message>
+        <source>CMS Signer</source>
+        <translation>Firma CMS</translation>
+    </message>
+    <message>
+        <source>Keyring</source>
+        <translation>Portachiavi</translation>
+    </message>
+    <message>
+        <source>Authorities</source>
+        <translation>Autorità di certificazione</translation>
+    </message>
+    <message>
+        <source>Text:</source>
+        <translation>Testo:</translation>
+    </message>
+    <message>
+        <source>Signature:</source>
+        <translation>Firma:</translation>
+    </message>
+    <message>
+        <source>&amp;Sign</source>
+        <translation>&amp;Firma</translation>
+    </message>
+    <message>
+        <source>&amp;Verify</source>
+        <translation>&amp;Verifica</translation>
+    </message>
+    <message>
+        <source>&amp;File</source>
+        <translation>&amp;File</translation>
+    </message>
+    <message>
+        <source>Load Identity From &amp;File...</source>
+        <translation>Carica identità da &amp;file…</translation>
+    </message>
+    <message>
+        <source>Load Identity From &amp;Storage Device...</source>
+        <translation>Carica identità da un &amp;dispositivo di archiviazione…</translation>
+    </message>
+    <message>
+        <source>&amp;Quit</source>
+        <translation>&amp;Esci</translation>
+    </message>
+    <message>
+        <source>About CMS Signer</source>
+        <translation>Informazioni su Firma CMS</translation>
+    </message>
+    <message>
+        <source>Configure &amp;PKCS#11 Modules...</source>
+        <translation>Configura moduli &amp;PKCS#11…</translation>
+    </message>
+    <message>
+        <source>Load &amp;Authority...</source>
+        <translation>Carica &amp;autorità di certificazione…</translation>
+    </message>
+    <message>
+        <source>&amp;View</source>
+        <translation>&amp;Visualizza</translation>
+    </message>
+    <message>
+        <source>Re&amp;name</source>
+        <translation>Ri&amp;nomina</translation>
+    </message>
+    <message>
+        <source>Rem&amp;ove</source>
+        <translation>Rimu&amp;ovi</translation>
+    </message>
+    <message>
+        <source>Open File</source>
+        <translation>Apri file</translation>
+    </message>
+    <message>
+        <source>X.509 Identities (*.p12 *.pfx)</source>
+        <translation>Identità X.509 (*.p12 *.pfx)</translation>
+    </message>
+    <message>
+        <source>X.509 Certificates (*.pem *.crt)</source>
+        <translation>Certificati X.509 (*.pem *.crt)</translation>
+    </message>
+    <message>
+        <source>Error</source>
+        <translation>Errore</translation>
+    </message>
+    <message>
+        <source>Error opening certificate file.</source>
+        <translation>Errore durante l&apos;apertura del file del certificato.</translation>
+    </message>
+    <message>
+        <source>User added</source>
+        <translation>Utente aggiunto</translation>
+    </message>
+    <message>
+        <source>This signature was made by a previously unknown user, and so the user has now been added to the keyring as &quot;%1&quot;.</source>
+        <translation>L&apos;autore della firma era sconosciuto ed è stato aggiunto al portachiavi come «%1».</translation>
+    </message>
+    <message>
+        <source>No provider available supporting standard PKCS#11 configuration.</source>
+        <translation>Nessun fornitore disponibile supporta la configurazione standard PKCS#11.</translation>
+    </message>
+    <message>
+        <source>CMS Signer version %1 by Justin Karneges</source>
+        <translation>Firma CMS versione %1 di Justin Karneges</translation>
+    </message>
+    <message>
+        <source>A simple tool for creating and verifying digital signatures.</source>
+        <translation>Un semplice strumento per creare e verificare firme digitali.</translation>
+    </message>
+    <message>
+        <source>Using QCA version %1</source>
+        <translation>In uso QCA versione %1</translation>
+    </message>
+    <message>
+        <source>Icons by Jason Kim</source>
+        <translation>Icone di Jason Kim</translation>
+    </message>
+    <message>
+        <source>Verify</source>
+        <translation>Verifica</translation>
+    </message>
+    <message>
+        <source>Signature verified successfully.</source>
+        <translation>Firma verificata correttamente.</translation>
+    </message>
+    <message>
+        <source>Self-signed certificate</source>
+        <translation>Certificato autofirmato</translation>
+    </message>
+    <message>
+        <source>&lt;qt&gt;The signature is made by an unknown user, and the certificate is self-signed.&lt;br&gt;
+&lt;br&gt;
+&lt;nobr&gt;Common Name: %1&lt;/nobr&gt;&lt;br&gt;
+&lt;nobr&gt;SHA1 Fingerprint: %2&lt;/nobr&gt;&lt;br&gt;
+&lt;br&gt;
+Trust the certificate?&lt;/qt&gt;</source>
+        <translation>&lt;qt&gt;La firma è di un utente sconosciuto e il certificato è autofirmato.&lt;br&gt;
+&lt;br&gt;
+&lt;nobr&gt;Nome comune: %1&lt;/nobr&gt;&lt;br&gt;
+&lt;nobr&gt;Impronta SHA1: %2&lt;/nobr&gt;&lt;br&gt;
+&lt;br&gt;
+Considerare attendibile il certificato?&lt;/qt&gt;</translation>
+    </message>
+    <message>
+        <source>No support for CMS is available.  Please install an appropriate QCA plugin, such as qca-ossl.</source>
+        <translation>Supporto CMS non disponibile. Installa un plugin QCA adatto, ad esempio qca-ossl.</translation>
+    </message>
+    <message>
+        <source>About PsiMedia</source>
+        <translation>Informazioni su PsiMedia</translation>
+    </message>
+    <message>
+        <source>Check for updates</source>
+        <translation>Controlla aggiornamenti</translation>
+    </message>
+    <message>
+        <source>Update Psi</source>
+        <translation>Aggiorna Psi</translation>
     </message>
 </context>
 <context>
@@ -9275,6 +9867,66 @@ Dimensione: %2</translation>
     <message>
         <source>%1 selected</source>
         <translation>%1 selezionati</translation>
+    </message>
+    <message>
+        <source>Delete locally</source>
+        <translation>Elimina localmente</translation>
+    </message>
+    <message>
+        <source>Remove this message from this device. Cached files are kept.</source>
+        <translation>Rimuovi questo messaggio da questo dispositivo. I file in cache vengono conservati.</translation>
+    </message>
+    <message>
+        <source>Remove selected messages from this device. Cached files are kept.</source>
+        <translation>Elimina i messaggi selezionati da questo dispositivo. I file nella cache verranno conservati.</translation>
+    </message>
+    <message>
+        <source>Retract</source>
+        <translation>Ritira</translation>
+    </message>
+    <message>
+        <source>Request retraction for eligible selected messages.</source>
+        <translation>Richiedi il ritiro dei messaggi selezionati per cui è consentito.</translation>
+    </message>
+    <message>
+        <source>Typing</source>
+        <translation>Sta scrivendo</translation>
+    </message>
+    <message>
+        <source>Waiting for refresh</source>
+        <translation>In attesa di aggiornamento</translation>
+    </message>
+    <message>
+        <source>Preview image</source>
+        <translation>Anteprima immagine</translation>
+    </message>
+    <message>
+        <source>Copy file link</source>
+        <translation>Copia collegamento al file</translation>
+    </message>
+    <message>
+        <source>Copy selected messages</source>
+        <translation>Copia messaggi selezionati</translation>
+    </message>
+    <message>
+        <source>Retract messages</source>
+        <translation>Ritira messaggi</translation>
+    </message>
+    <message>
+        <source>Only eligible messages will be retracted. Other selected messages are left unchanged.</source>
+        <translation>Verranno ritirati solo i messaggi per cui è consentito. Gli altri messaggi selezionati resteranno invariati.</translation>
+    </message>
+    <message>
+        <source>Clear selection</source>
+        <translation>Deseleziona tutto</translation>
+    </message>
+    <message>
+        <source>Show surrounding messages</source>
+        <translation>Mostra i messaggi precedenti e successivi</translation>
+    </message>
+    <message>
+        <source>Some messages could not be loaded from local history.</source>
+        <translation>Impossibile caricare alcuni messaggi dalla cronologia locale.</translation>
     </message>
 </context>
 <context>
@@ -9587,6 +10239,18 @@ Dettagli: %1</translation>
     <message>
         <source>Unexpected HTTP status</source>
         <translation>Stato HTTP inaspettato</translation>
+    </message>
+    <message>
+        <source>Media exceeds the requested size limit</source>
+        <translation>Il contenuto multimediale supera il limite di dimensione richiesto</translation>
+    </message>
+    <message>
+        <source>Cannot store encrypted media</source>
+        <translation>Impossibile salvare il contenuto multimediale cifrato</translation>
+    </message>
+    <message>
+        <source>Cannot retain authenticated media</source>
+        <translation>Impossibile conservare il contenuto multimediale autenticato</translation>
     </message>
 </context>
 <context>
@@ -10346,7 +11010,7 @@ Argomento MUC per esempio.</translation>
     </message>
     <message>
         <source>Message time format (all themes)</source>
-        <translation type="unfinished"></translation>
+        <translation>Formato dell&apos;ora dei messaggi (tutti i temi)</translation>
     </message>
 </context>
 <context>
@@ -10540,6 +11204,34 @@ Argomento MUC per esempio.</translation>
     <message>
         <source>Send messages in deprecated XHTML-IM formatting (XEP-0071)</source>
         <translation>Invia i messaggi con la formattazione XHTML-IM obsoleta (XEP-0071)</translation>
+    </message>
+    <message>
+        <source>Show media previews in chats</source>
+        <translation>Mostra anteprime multimediali nelle chat</translation>
+    </message>
+    <message>
+        <source>Show media previews in group chats</source>
+        <translation>Mostra anteprime multimediali nelle conferenze</translation>
+    </message>
+    <message>
+        <source>Incomplete shared files</source>
+        <translation>File condivisi incompleti</translation>
+    </message>
+    <message>
+        <source>Delete after inactivity:</source>
+        <translation>Elimina dopo un periodo di inattività di:</translation>
+    </message>
+    <message>
+        <source> days</source>
+        <translation> g</translation>
+    </message>
+    <message>
+        <source>Delete now</source>
+        <translation>Elimina ora</translation>
+    </message>
+    <message>
+        <source>Delete inactive incomplete files. Files being played or downloaded are kept.</source>
+        <translation>Elimina i file incompleti inattivi. I file in riproduzione o in fase di download verranno conservati.</translation>
     </message>
 </context>
 <context>
@@ -12331,15 +13023,15 @@ Abilita l&apos;opzione &quot;Archiviazione Messaggio&quot; per l&apos;uso!</tran
     </message>
     <message>
         <source>Time (HH:mm)</source>
-        <translation type="unfinished"></translation>
+        <translation>Ora (HH:mm)</translation>
     </message>
     <message>
         <source>Relative (5 minutes ago)</source>
-        <translation type="unfinished"></translation>
+        <translation>Relativo (5 minuti fa)</translation>
     </message>
     <message>
         <source>Use one timestamp format in chats, group chats and reply previews, regardless of the message theme.</source>
-        <translation type="unfinished"></translation>
+        <translation>Usa un unico formato dell&apos;ora nelle chat, nelle chat di gruppo e nelle anteprime delle risposte, indipendentemente dal tema dei messaggi.</translation>
     </message>
 </context>
 <context>
@@ -12587,6 +13279,50 @@ Abilita l&apos;opzione &quot;Archiviazione Messaggio&quot; per l&apos;uso!</tran
     <message>
         <source>If enabled, Psi will send outcoming formatted messages with additional XHTML-IM (XEP-0071). Note: it&apos;s deprecated badly supported.</source>
         <translation>Se abilitato, Psi invierà i messaggi formattati in uscita con XHTML-IM aggiuntivo (XEP-0071). Nota: è obsoleto e scarsamente supportato.</translation>
+    </message>
+    <message>
+        <source>Deleting incomplete files…</source>
+        <translation>Eliminazione dei file incompleti…</translation>
+    </message>
+    <message>
+        <source>Freed %1. Files in use were kept.</source>
+        <translation>Spazio liberato: %1. I file in uso sono stati conservati.</translation>
+    </message>
+    <message>
+        <source>Show images and inline audio and video players. When disabled, media is shown as file cards and downloaded only on request.</source>
+        <translation>Mostra immagini e lettori audio e video integrati. Se l’opzione è disattivata, i contenuti multimediali vengono mostrati come schede di file e scaricati solo su richiesta.</translation>
+    </message>
+    <message>
+        <source>Pictures, voice messages and other media from contacts in your roster, and from your other devices, are downloaded and shown right away up to this size. Larger files and files from anyone else are downloaded only when you ask.</source>
+        <translation>Le immagini, i messaggi vocali e gli altri contenuti multimediali provenienti dalla tua lista contatti e dagli altri tuoi dispositivi vengono scaricati e mostrati subito fino a questa dimensione. I file più grandi e quelli di altri mittenti vengono scaricati solo su richiesta.</translation>
+    </message>
+    <message>
+        <source>Show the number of characters in your message. This can be useful when using an SMS transport.</source>
+        <translation>Mostra il numero di caratteri del messaggio. Può essere utile se si usa un trasporto SMS.</translation>
+    </message>
+    <message>
+        <source>If enabled, Psi will display incoming messages using the contact&apos;s formatting, provided through the deprecated XHTML-IM extension (XEP-0071).</source>
+        <translation>Se l’opzione è attiva, Psi mostra i messaggi ricevuti con la formattazione del contatto, fornita tramite l’estensione obsoleta XHTML-IM (XEP-0071).</translation>
+    </message>
+    <message>
+        <source>If enabled, Psi will include formatting in outgoing messages using XHTML-IM (XEP-0071). This extension is deprecated and poorly supported.</source>
+        <translation>Se l’opzione è attiva, Psi include la formattazione nei messaggi inviati tramite XHTML-IM (XEP-0071). Questa estensione è obsoleta e poco supportata.</translation>
+    </message>
+    <message>
+        <source>Close tab</source>
+        <translation>Chiudi scheda</translation>
+    </message>
+    <message>
+        <source>Detach tab</source>
+        <translation>Stacca scheda</translation>
+    </message>
+    <message>
+        <source>Do nothing</source>
+        <translation>Non fare nulla</translation>
+    </message>
+    <message>
+        <source>Hide tab</source>
+        <translation>Nascondi scheda</translation>
     </message>
 </context>
 <context>
@@ -12898,6 +13634,26 @@ Abilita l&apos;opzione &quot;Archiviazione Messaggio&quot; per l&apos;uso!</tran
     <message>
         <source>The encryption keys of a call or whiteboard are confirmed with a trusted OMEMO device of the contact, and files are encrypted end to end (JET-OMEMO). Sessions that cannot be protected are refused instead of running unprotected. Contacts whose chat is not encrypted with OMEMO are not affected. Files to OMEMO contacts are encrypted whenever the contact supports it, also without this option.</source>
         <translation>Le chiavi di cifratura di una chiamata o di una lavagna vengono confermate con un dispositivo OMEMO fidato del contatto, e i file sono cifrati end-to-end (JET-OMEMO). Le sessioni che non possono essere protette vengono rifiutate invece di essere eseguite senza protezione. I contatti la cui chat non è cifrata con OMEMO non sono interessati. I file inviati ai contatti OMEMO vengono cifrati ogni volta che il contatto lo supporta, anche senza questa opzione.</translation>
+    </message>
+    <message>
+        <source>Published profiles:</source>
+        <translation>Profili pubblicati:</translation>
+    </message>
+    <message>
+        <source>Psi will verify this account&apos;s OMEMO 2 device list and bundles. A broken bundle for this device will be republished. Devices with no published bundle in either profile will be removed from the device lists and will stop receiving new encrypted messages.</source>
+        <translation>Psi verificherà l’elenco dei dispositivi e i pacchetti di chiavi OMEMO 2 di questo account. Se il pacchetto di questo dispositivo è danneggiato, verrà ripubblicato. I dispositivi senza un pacchetto pubblicato in nessuno dei due profili verranno rimossi dagli elenchi e non riceveranno più nuovi messaggi cifrati.</translation>
+    </message>
+    <message>
+        <source>Manage OMEMO devices and publication</source>
+        <translation>Gestisci dispositivi e pubblicazione delle chiavi OMEMO</translation>
+    </message>
+    <message>
+        <source>%1 — %2</source>
+        <translation>%1 — %2</translation>
+    </message>
+    <message>
+        <source>No encryption settings are available for this account.</source>
+        <translation>Non sono disponibili impostazioni di cifratura per questo account.</translation>
     </message>
 </context>
 <context>
@@ -13698,6 +14454,10 @@ Inserisci la tua password qui sotto:</translation>
     <message>
         <source>This plugin has no user configurable options</source>
         <translation>Questo plugin non ha opzioni configurabili dall&apos;utente</translation>
+    </message>
+    <message>
+        <source>The plugin message was not sent without encryption.</source>
+        <translation>Il messaggio del plugin non è stato inviato perché non è stato possibile cifrarlo.</translation>
     </message>
 </context>
 <context>
@@ -15030,6 +15790,26 @@ Motivo: %1.</translation>
         <source>Group chat whiteboards are not supported yet.</source>
         <translation>Le lavagne nelle chat di gruppo non sono ancora supportate.</translation>
     </message>
+    <message>
+        <source>No authenticated real JID for historical MUC sender %1</source>
+        <translation>Nessun JID reale autenticato per il mittente %1 nella cronologia della conferenza</translation>
+    </message>
+    <message>
+        <source>Could not read cached room message</source>
+        <translation>Impossibile leggere il messaggio della stanza nella cache</translation>
+    </message>
+    <message>
+        <source>Cannot create a room history decryption session</source>
+        <translation>Impossibile creare una sessione per decifrare la cronologia della stanza</translation>
+    </message>
+    <message>
+        <source>The encrypted file key was not sent without encryption.</source>
+        <translation>La chiave del file cifrato non è stata inviata perché non è stato possibile cifrarla.</translation>
+    </message>
+    <message>
+        <source>Message NOT sent: %1</source>
+        <translation>Messaggio NON inviato: %1</translation>
+    </message>
 </context>
 <context>
     <name>PsiActionList::Private</name>
@@ -15581,6 +16361,14 @@ Motivo: %1.</translation>
         <source>Encryption</source>
         <translation>Cifratura</translation>
     </message>
+    <message>
+        <source>About PsiMedia</source>
+        <translation>Informazioni su PsiMedia</translation>
+    </message>
+    <message>
+        <source>About Psi&amp;Media</source>
+        <translation>Informazioni su Psi&amp;Media</translation>
+    </message>
 </context>
 <context>
     <name>PsiChatDlg</name>
@@ -15773,6 +16561,46 @@ Motivo: %1.</translation>
     <message>
         <source>Whiteboard only</source>
         <translation>Solo lavagna</translation>
+    </message>
+    <message>
+        <source>Delete locally</source>
+        <translation>Elimina localmente</translation>
+    </message>
+    <message>
+        <source>Could not delete this message locally. Refresh history and try again.</source>
+        <translation>Impossibile eliminare questo messaggio localmente. Aggiorna la cronologia e riprova.</translation>
+    </message>
+    <message>
+        <source>Cannot share files: the selected encryption method is unavailable.</source>
+        <translation>Impossibile condividere file perché il metodo di cifratura selezionato non è disponibile.</translation>
+    </message>
+    <message>
+        <source>Encryption changed while uploading the file. Its key was not sent.</source>
+        <translation>La cifratura è cambiata durante il caricamento del file. La chiave del file non è stata inviata.</translation>
+    </message>
+    <message>
+        <source>Select encryption method</source>
+        <translation>Scegli il metodo di cifratura</translation>
+    </message>
+    <message>
+        <source>The encrypted file was uploaded, but secure delivery is unavailable. Its key was not sent.</source>
+        <translation>Il file cifrato è stato caricato, ma l’invio sicuro non è disponibile. La chiave non è stata inviata.</translation>
+    </message>
+    <message>
+        <source>The chat changed while sending the file. Remaining messages were not sent.</source>
+        <translation>La chat è cambiata durante l’invio del file. I messaggi rimanenti non sono stati inviati.</translation>
+    </message>
+    <message>
+        <source>Devices and fingerprints…</source>
+        <translation>Dispositivi e impronte…</translation>
+    </message>
+    <message>
+        <source>OMEMO</source>
+        <translation>OMEMO</translation>
+    </message>
+    <message>
+        <source>OpenPGP</source>
+        <translation>OpenPGP</translation>
     </message>
 </context>
 <context>
@@ -16381,6 +17209,74 @@ This device&apos;s identity key is already trusted. Only its encryption session 
         <translation>
 
 La chiave di identità di questo dispositivo è già considerata fidata. È necessario riparare solo la sua sessione di cifratura.</translation>
+    </message>
+    <message>
+        <source>Review OMEMO devices — %1</source>
+        <translation>Esamina dispositivi OMEMO — %1</translation>
+    </message>
+    <message>
+        <source>Review new identity keys and session repair requests. Newly discovered devices are added to this list while it is open.</source>
+        <translation>Esamina le nuove chiavi di identità e le richieste di riparazione delle sessioni. I dispositivi rilevati mentre l’elenco è aperto vengono aggiunti all’elenco.</translation>
+    </message>
+    <message>
+        <source>Action</source>
+        <translation>Azione</translation>
+    </message>
+    <message>
+        <source>Trust / approve selected verifies the checked identities and authorizes session repair only for rows marked for repair. Repair cannot recover the missed message. Not now leaves unresolved identities unchanged.</source>
+        <translation>«Considera attendibili / approva selezione» verifica le identità selezionate e autorizza la riparazione della sessione solo per le righe contrassegnate a tale scopo. La riparazione non consente di recuperare il messaggio perso. «Non ora» lascia invariate le identità in sospeso.</translation>
+    </message>
+    <message>
+        <source>Trust / approve selected</source>
+        <translation>Considera attendibili / approva selezione</translation>
+    </message>
+    <message>
+        <source>Verify identity</source>
+        <translation>Verifica identità</translation>
+    </message>
+    <message>
+        <source>Could not decrypt a message: the encryption session with this device may need repair (%1)</source>
+        <translation>Impossibile decifrare un messaggio. Potrebbe essere necessario riparare la sessione di cifratura con questo dispositivo (%1)</translation>
+    </message>
+    <message>
+        <source>The selected encryption method does not support groupchat</source>
+        <translation>Il metodo di cifratura selezionato non supporta le conferenze</translation>
+    </message>
+    <message>
+        <source>Checking room encryption requirements</source>
+        <translation>Verifica dei requisiti di cifratura della stanza</translation>
+    </message>
+    <message>
+        <source>This encryption method requires a members-only room</source>
+        <translation>Questo metodo di cifratura richiede una stanza riservata ai membri</translation>
+    </message>
+    <message>
+        <source>This encryption method requires a non-anonymous room</source>
+        <translation>Questo metodo di cifratura richiede una stanza non anonima</translation>
+    </message>
+    <message>
+        <source>This account&apos;s server cannot publish OMEMO 2 keys for groupchat</source>
+        <translation>Il server di questo account non può pubblicare chiavi OMEMO 2 per le conferenze</translation>
+    </message>
+    <message>
+        <source>The OMEMO 2 profile is not ready for groupchat</source>
+        <translation>Il profilo OMEMO 2 non è pronto per le conferenze</translation>
+    </message>
+    <message>
+        <source>No encryption</source>
+        <translation>Nessuna cifratura</translation>
+    </message>
+    <message>
+        <source>%1 (unavailable)</source>
+        <translation>%1 (non disponibile)</translation>
+    </message>
+    <message>
+        <source>The selected encryption method is unavailable.</source>
+        <translation>Il metodo di cifratura selezionato non è disponibile.</translation>
+    </message>
+    <message>
+        <source>Extra</source>
+        <translation>Altre opzioni</translation>
     </message>
 </context>
 <context>
@@ -18495,6 +19391,106 @@ Grazie per la tua pazienza.</translation>
         <source>Downloading…</source>
         <translation>Download in corso…</translation>
     </message>
+    <message>
+        <source>Local image is missing or too large</source>
+        <translation>L’immagine locale manca o è troppo grande</translation>
+    </message>
+    <message>
+        <source>Cannot decode image</source>
+        <translation>Impossibile decodificare l’immagine</translation>
+    </message>
+    <message>
+        <source>Unsupported image dimensions</source>
+        <translation>Dimensioni dell’immagine non supportate</translation>
+    </message>
+    <message>
+        <source>Image file unavailable</source>
+        <translation>File immagine non disponibile</translation>
+    </message>
+    <message>
+        <source>Cannot open encrypted media</source>
+        <translation>Impossibile aprire il contenuto multimediale cifrato</translation>
+    </message>
+    <message>
+        <source>Media authentication failed</source>
+        <translation>Autenticazione del contenuto multimediale non riuscita</translation>
+    </message>
+    <message>
+        <source>Cannot verify media checksum</source>
+        <translation>Impossibile verificare la somma di controllo del file multimediale</translation>
+    </message>
+    <message>
+        <source>Media checksum mismatch</source>
+        <translation>La somma di controllo del file multimediale non corrisponde</translation>
+    </message>
+    <message>
+        <source>Legacy fingerprint (Curve25519): %1</source>
+        <translation>Impronta precedente (Curve25519): %1</translation>
+    </message>
+    <message>
+        <source>Server capabilities unknown</source>
+        <translation>Funzionalità del server sconosciute</translation>
+    </message>
+    <message>
+        <source>Unavailable locally</source>
+        <translation>Non disponibile in locale</translation>
+    </message>
+    <message>
+        <source>Unavailable on this server</source>
+        <translation>Non disponibile su questo server</translation>
+    </message>
+    <message>
+        <source>Awaiting publication</source>
+        <translation>In attesa di pubblicazione</translation>
+    </message>
+    <message>
+        <source>Publishing keys…</source>
+        <translation>Pubblicazione delle chiavi…</translation>
+    </message>
+    <message>
+        <source>Ready</source>
+        <translation>Pronto</translation>
+    </message>
+    <message>
+        <source>Publication failed</source>
+        <translation>Pubblicazione non riuscita</translation>
+    </message>
+    <message>
+        <source>Could not publish the exported skin directory.</source>
+        <translation>Impossibile pubblicare la cartella della skin esportata.</translation>
+    </message>
+    <message>
+        <source>Could not read skin image: %1</source>
+        <translation>Impossibile leggere l’immagine della skin: %1</translation>
+    </message>
+    <message>
+        <source>Could not resolve skin image: %1</source>
+        <translation>Impossibile determinare il percorso dell’immagine della skin: %1</translation>
+    </message>
+    <message>
+        <source>Could not write %1.</source>
+        <translation>Impossibile scrivere %1.</translation>
+    </message>
+    <message>
+        <source>Missing or unsupported skin image: %1</source>
+        <translation>Immagine della skin mancante o non supportata: %1</translation>
+    </message>
+    <message>
+        <source>The export directory already exists: %1</source>
+        <translation>La cartella di esportazione esiste già: %1</translation>
+    </message>
+    <message>
+        <source>The selected skin is not valid.</source>
+        <translation>La skin selezionata non è valida.</translation>
+    </message>
+    <message>
+        <source>The skin contains an unsupported path reference: %1</source>
+        <translation>La skin contiene un riferimento a un percorso non supportato: %1</translation>
+    </message>
+    <message>
+        <source>The skin package exceeds its size or file count limit.</source>
+        <translation>Il pacchetto della skin supera il limite di dimensioni o di numero di file.</translation>
+    </message>
 </context>
 <context>
     <name>QipXStatuses</name>
@@ -19593,6 +20589,14 @@ Motivo: %1</translation>
         <source>Set chat topic</source>
         <translation>Imposta argomento della chat</translation>
     </message>
+    <message>
+        <source>Cancel message correction</source>
+        <translation>Annulla correzione del messaggio</translation>
+    </message>
+    <message>
+        <source>Edit last sent message</source>
+        <translation>Modifica l’ultimo messaggio inviato</translation>
+    </message>
 </context>
 <context>
     <name>ShowChangeLogForm</name>
@@ -19792,6 +20796,90 @@ Questo permesse a tutte le impostazioni (icone, disposizione barre dei strumenti
     <message>
         <source>&lt;a href=&quot;https://psi-im.org/wiki/doku.php?id=en:plugins#skins_plugin&quot;&gt;Wiki (Online)&lt;/a&gt;</source>
         <translation>&lt;a href=&quot;https://psi-im.org/wiki/doku.php?id=en:plugins#skins_plugin&quot;&gt;Wiki (Online)&lt;/a&gt;</translation>
+    </message>
+    <message>
+        <source>Name</source>
+        <translation>Nome</translation>
+    </message>
+    <message>
+        <source>Author</source>
+        <translation>Autore</translation>
+    </message>
+    <message>
+        <source>Version</source>
+        <translation>Versione</translation>
+    </message>
+    <message>
+        <source>Actions</source>
+        <translation>Azioni</translation>
+    </message>
+    <message>
+        <source>Overwrite selected skin with the current settings</source>
+        <translation>Sovrascrivi la skin selezionata con le impostazioni correnti</translation>
+    </message>
+    <message>
+        <source>Reset CSS-related settings to default skin values</source>
+        <translation>Ripristina le impostazioni CSS della skin predefinita</translation>
+    </message>
+    <message>
+        <source>Reset CSS Style</source>
+        <translation>Ripristina stile CSS</translation>
+    </message>
+    <message>
+        <source>Show skin information</source>
+        <translation>Mostra informazioni sulla skin</translation>
+    </message>
+    <message>
+        <source>Apply skin</source>
+        <translation>Applica skin</translation>
+    </message>
+    <message>
+        <source>Remove skin</source>
+        <translation>Rimuovi skin</translation>
+    </message>
+    <message>
+        <source>Are you sure you want to delete the skin &quot;%1&quot;? This will permanently remove the skin file.</source>
+        <translation>Vuoi eliminare la skin «%1»? Il file della skin verrà eliminato definitivamente.</translation>
+    </message>
+    <message>
+        <source>Are you sure you want to reset all CSS-related options to their default values?</source>
+        <translation>Vuoi ripristinare i valori predefiniti di tutte le opzioni CSS?</translation>
+    </message>
+    <message>
+        <source>Default skin is invalid!</source>
+        <translation>La skin predefinita non è valida!</translation>
+    </message>
+    <message>
+        <source>Reset %1 CSS-related option(s) to default values.</source>
+        <translation>Opzioni CSS ripristinate ai valori predefiniti: %1.</translation>
+    </message>
+    <message>
+        <source>Do you want to apply %1 skin?</source>
+        <translation>Vuoi applicare la skin %1?</translation>
+    </message>
+    <message>
+        <source>Could not encode the skin preview.</source>
+        <translation>Impossibile codificare l’anteprima della skin.</translation>
+    </message>
+    <message>
+        <source>Export</source>
+        <translation>Esporta</translation>
+    </message>
+    <message>
+        <source>Export Skin</source>
+        <translation>Esporta skin</translation>
+    </message>
+    <message>
+        <source>Export Skin to Folder</source>
+        <translation>Esporta skin in una cartella</translation>
+    </message>
+    <message>
+        <source>Export the selected skin and its images for distribution</source>
+        <translation>Esporta la skin selezionata e le sue immagini per la distribuzione</translation>
+    </message>
+    <message>
+        <source>Skin exported to %1. Publish that directory to distribute it.</source>
+        <translation>Skin esportata in %1. Pubblica la cartella per distribuirla.</translation>
     </message>
 </context>
 <context>
@@ -22783,6 +23871,10 @@ Dovresti autenticare anche %1 ponendo la tua domanda.</translation>
         <source>OTR encryption policy</source>
         <translation>Criterio di cifratura OTR</translation>
     </message>
+    <message>
+        <source>OTR policy for all accounts</source>
+        <translation>Criteri OTR per tutti gli account</translation>
+    </message>
 </context>
 <context>
     <name>psiotr::FingerprintWidget</name>
@@ -22912,6 +24004,22 @@ Dovresti autenticare anche %1 ponendo la tua domanda.</translation>
     <message>
         <source>Confirm action</source>
         <translation>Conferma azione</translation>
+    </message>
+    <message>
+        <source>Delete the OTR key for %1?
+
+Fingerprint: %2</source>
+        <translation>Eliminare la chiave OTR di %1?
+
+Impronta: %2</translation>
+    </message>
+    <message>
+        <source>Replace the OTR key for %1?
+
+Fingerprint: %2</source>
+        <translation>Sostituire la chiave OTR di %1?
+
+Impronta: %2</translation>
     </message>
 </context>
 <context>
@@ -23563,6 +24671,1597 @@ p, li { white-space: pre-wrap; }
     <message>
         <source>&lt;a href=&quot;https://psi-im.org/wiki/doku.php?id=en:plugins#yandex_narod_plugin&quot;&gt;wiki (online)&lt;/a&gt;</source>
         <translation>&lt;a href=&quot;https://psi-im.org/wiki/doku.php?id=en:plugins#yandex_narod_plugin&quot;&gt;wiki (online)&lt;/a&gt;</translation>
+    </message>
+</context>
+<context>
+    <name>CertItemPrivateLoaderPrivate</name>
+    <message>
+        <source>Error</source>
+        <translation>Errore</translation>
+    </message>
+    <message>
+        <source>Error accessing private key.
+Reason: %1</source>
+        <translation>Errore di accesso alla chiave privata.
+Motivo: %1</translation>
+    </message>
+</context>
+<context>
+    <name>CertItemStore</name>
+    <message>
+        <source>(not usable)</source>
+        <translation>(inutilizzabile)</translation>
+    </message>
+</context>
+<context>
+    <name>CertItemStorePrivate</name>
+    <message>
+        <source>Incorrect passphrase.</source>
+        <translation>Frase segreta errata.</translation>
+    </message>
+    <message>
+        <source>Unable to open or read file.</source>
+        <translation>Impossibile aprire o leggere il file.</translation>
+    </message>
+    <message>
+        <source>Unable to decode format.</source>
+        <translation>Impossibile decodificare il formato.</translation>
+    </message>
+    <message>
+        <source>Error</source>
+        <translation>Errore</translation>
+    </message>
+    <message>
+        <source>Error importing certificate and private key.
+Reason: %1</source>
+        <translation>Errore durante l&apos;importazione del certificato e della chiave privata.
+Motivo: %1</translation>
+    </message>
+</context>
+<context>
+    <name>CertView</name>
+    <message>
+        <source>View Certificate</source>
+        <translation>Visualizza certificato</translation>
+    </message>
+</context>
+<context>
+    <name>CertViewDlg</name>
+    <message>
+        <source>Common Name (CN)</source>
+        <translation>Nome comune (CN)</translation>
+    </message>
+    <message>
+        <source>Email Address</source>
+        <translation>Indirizzo email</translation>
+    </message>
+    <message>
+        <source>PKCS#9 Email Address</source>
+        <translation>Indirizzo email PKCS#9</translation>
+    </message>
+    <message>
+        <source>Organization (O)</source>
+        <translation>Organizzazione (O)</translation>
+    </message>
+    <message>
+        <source>Organizational Unit (OU)</source>
+        <translation>Unità organizzativa (OU)</translation>
+    </message>
+    <message>
+        <source>Locality (L)</source>
+        <translation>Località (L)</translation>
+    </message>
+    <message>
+        <source>State (ST)</source>
+        <translation>Stato o provincia (ST)</translation>
+    </message>
+    <message>
+        <source>Country Code (C)</source>
+        <translation>Codice paese (C)</translation>
+    </message>
+    <message>
+        <source>Incorporation Locality</source>
+        <translation>Località di costituzione</translation>
+    </message>
+    <message>
+        <source>Incorporation State</source>
+        <translation>Stato di costituzione</translation>
+    </message>
+    <message>
+        <source>Incorporation Country</source>
+        <translation>Paese di costituzione</translation>
+    </message>
+    <message>
+        <source>URI</source>
+        <translation>URI</translation>
+    </message>
+    <message>
+        <source>Domain Name</source>
+        <translation>Nome di dominio</translation>
+    </message>
+    <message>
+        <source>IP Adddress</source>
+        <translation>Indirizzo IP</translation>
+    </message>
+    <message>
+        <source>XMPP Address (JID)</source>
+        <translation>Indirizzo XMPP (JID)</translation>
+    </message>
+    <message>
+        <source>%1: %2</source>
+        <translation>%1: %2</translation>
+    </message>
+    <message>
+        <source>Serial Number: %1</source>
+        <translation>Numero di serie: %1</translation>
+    </message>
+    <message>
+        <source>Subject</source>
+        <translation>Titolare</translation>
+    </message>
+    <message>
+        <source>Issuer</source>
+        <translation>Emittente</translation>
+    </message>
+    <message>
+        <source>Validity</source>
+        <translation>Validità</translation>
+    </message>
+    <message>
+        <source>Not before: %1</source>
+        <translation>Valido dal: %1</translation>
+    </message>
+    <message>
+        <source>Not after:  %1</source>
+        <translation>Valido fino al: %1</translation>
+    </message>
+</context>
+<context>
+    <name>ChatMediaViewerSource</name>
+    <message>
+        <source>Account closed</source>
+        <translation>Account chiuso</translation>
+    </message>
+    <message>
+        <source>Chat media history unavailable</source>
+        <translation>Cronologia multimediale della chat non disponibile</translation>
+    </message>
+    <message>
+        <source>Cannot read chat media</source>
+        <translation>Impossibile leggere i contenuti multimediali della chat</translation>
+    </message>
+    <message>
+        <source>This media is not in locally indexed chat history</source>
+        <translation>Questo contenuto non è indicizzato nella cronologia locale della chat</translation>
+    </message>
+    <message>
+        <source>This file is no longer in the loaded chat messages</source>
+        <translation>Questo file non è più tra i messaggi caricati nella chat</translation>
+    </message>
+    <message>
+        <source>Media source unavailable</source>
+        <translation>Origine del contenuto multimediale non disponibile</translation>
+    </message>
+    <message>
+        <source>Image exceeds the requested size limit</source>
+        <translation>L&apos;immagine supera il limite di dimensione richiesto</translation>
+    </message>
+</context>
+<context>
+    <name>FileSharingDeviceOpener</name>
+    <message>
+        <source>Copy link</source>
+        <translation>Copia collegamento</translation>
+    </message>
+    <message>
+        <source>Copy video link</source>
+        <translation>Copia collegamento al video</translation>
+    </message>
+    <message>
+        <source>Download the complete file before playing it.</source>
+        <translation>Scarica tutto il file prima di riprodurlo.</translation>
+    </message>
+</context>
+<context>
+    <name>ImageViewer</name>
+    <message>
+        <source>All files (*)</source>
+        <translation>Tutti i file (*)</translation>
+    </message>
+    <message>
+        <source>Error</source>
+        <translation>Errore</translation>
+    </message>
+</context>
+<context>
+    <name>KeySelect</name>
+    <message>
+        <source>Storage Device Browser</source>
+        <translation>Esplora dispositivi di archiviazione</translation>
+    </message>
+    <message>
+        <source>Select an identity from a storage device below:</source>
+        <translation>Seleziona un&apos;identità da uno dei dispositivi di archiviazione elencati:</translation>
+    </message>
+</context>
+<context>
+    <name>KeySelectDlg::Private</name>
+    <message>
+        <source>&amp;View</source>
+        <translation>&amp;Visualizza</translation>
+    </message>
+    <message>
+        <source>Looking for devices...</source>
+        <translation>Ricerca dispositivi…</translation>
+    </message>
+</context>
+<context>
+    <name>KeyStoreModel</name>
+    <message>
+        <source>(not available)</source>
+        <translation>(non disponibile)</translation>
+    </message>
+</context>
+<context>
+    <name>MUCItemsTask</name>
+    <message>
+        <source>Invalid MUC affiliation response</source>
+        <translation>Risposta di affiliazione MUC non valida</translation>
+    </message>
+    <message>
+        <source>Unexpected affiliation in MUC response</source>
+        <translation>Affiliazione inattesa nella risposta MUC</translation>
+    </message>
+</context>
+<context>
+    <name>MediaViewer</name>
+    <message>
+        <source>Image</source>
+        <translation>Immagine</translation>
+    </message>
+    <message>
+        <source>Images</source>
+        <translation>Immagini</translation>
+    </message>
+    <message>
+        <source>Audio and video</source>
+        <translation>Audio e video</translation>
+    </message>
+    <message>
+        <source>Other files</source>
+        <translation>Altri file</translation>
+    </message>
+    <message>
+        <source>Downloaded</source>
+        <translation>Scaricato</translation>
+    </message>
+    <message>
+        <source>Partially downloaded</source>
+        <translation>Scaricato in parte</translation>
+    </message>
+    <message>
+        <source>Remote</source>
+        <translation>Remoto</translation>
+    </message>
+    <message>
+        <source>Previous</source>
+        <translation>Precedente</translation>
+    </message>
+    <message>
+        <source>Next</source>
+        <translation>Avanti</translation>
+    </message>
+    <message>
+        <source>Retry loading this item (including download if needed)</source>
+        <translation>Riprova a caricare questo elemento, scaricandolo se necessario</translation>
+    </message>
+    <message>
+        <source>Rotate clockwise</source>
+        <translation>Ruota in senso orario</translation>
+    </message>
+    <message>
+        <source>Copy image</source>
+        <translation>Copia immagine</translation>
+    </message>
+    <message>
+        <source>Save as…</source>
+        <translation>Salva con nome…</translation>
+    </message>
+    <message>
+        <source>Full screen</source>
+        <translation>Schermo intero</translation>
+    </message>
+    <message>
+        <source>Exit full screen</source>
+        <translation>Esci da schermo intero</translation>
+    </message>
+    <message>
+        <source>Media</source>
+        <translation>Contenuti multimediali</translation>
+    </message>
+    <message>
+        <source>Loading… %1%</source>
+        <translation>Caricamento… %1%</translation>
+    </message>
+    <message>
+        <source>Loading…</source>
+        <translation>Caricamento…</translation>
+    </message>
+    <message>
+        <source>All files (*)</source>
+        <translation>Tutti i file (*)</translation>
+    </message>
+    <message>
+        <source>Images (%1);;All files (*)</source>
+        <translation>Immagini (%1);;Tutti i file (*)</translation>
+    </message>
+    <message>
+        <source>Save image</source>
+        <translation>Salva immagine</translation>
+    </message>
+    <message>
+        <source>Error</source>
+        <translation>Errore</translation>
+    </message>
+    <message>
+        <source>Could not save the image.</source>
+        <translation>Impossibile salvare l&apos;immagine.</translation>
+    </message>
+    <message>
+        <source>Show in folder</source>
+        <translation>Mostra nella cartella</translation>
+    </message>
+    <message>
+        <source>Save as...</source>
+        <translation>Salva con nome…</translation>
+    </message>
+</context>
+<context>
+    <name>ModuleListModel</name>
+    <message>
+        <source>Module name cannot be blank.</source>
+        <translation>Il nome del modulo non può essere vuoto.</translation>
+    </message>
+    <message>
+        <source>There is already a module with this name.</source>
+        <translation>Esiste già un modulo con questo nome.</translation>
+    </message>
+</context>
+<context>
+    <name>OpenPgpEncryptionProvider</name>
+    <message>
+        <source>OpenPGP (OX)</source>
+        <translation>OpenPGP (OX)</translation>
+    </message>
+    <message>
+        <source>OpenPGP</source>
+        <translation>OpenPGP</translation>
+    </message>
+</context>
+<context>
+    <name>OpenPgpSession</name>
+    <message>
+        <source>Legacy OpenPGP protects only the body</source>
+        <translation>OpenPGP tradizionale protegge solo il corpo del messaggio</translation>
+    </message>
+    <message>
+        <source>OpenPGP requires a single direct message body</source>
+        <translation>OpenPGP richiede un messaggio diretto con un solo corpo</translation>
+    </message>
+    <message>
+        <source>Assign an OpenPGP key to this contact first</source>
+        <translation>Assegna prima una chiave OpenPGP a questo contatto</translation>
+    </message>
+    <message>
+        <source>OpenPGP encryption failed</source>
+        <translation>Cifratura OpenPGP non riuscita</translation>
+    </message>
+    <message>
+        <source>This message is encrypted with OpenPGP.</source>
+        <translation>Questo messaggio è cifrato con OpenPGP.</translation>
+    </message>
+    <message>
+        <source>Invalid OpenPGP message</source>
+        <translation>Messaggio OpenPGP non valido</translation>
+    </message>
+    <message>
+        <source>OpenPGP decryption failed</source>
+        <translation>Decifratura OpenPGP non riuscita</translation>
+    </message>
+    <message>
+        <source>The peer does not support full-content OpenPGP</source>
+        <translation>L&apos;interlocutore non supporta la cifratura dell&apos;intero contenuto con OpenPGP</translation>
+    </message>
+    <message>
+        <source>Assign OpenPGP keys before sharing encrypted content</source>
+        <translation>Assegna le chiavi OpenPGP prima di condividere contenuti cifrati</translation>
+    </message>
+    <message>
+        <source>OpenPGP signing and encryption failed</source>
+        <translation>Firma e cifratura OpenPGP non riuscite</translation>
+    </message>
+    <message>
+        <source>Invalid signed OpenPGP message</source>
+        <translation>Messaggio firmato con OpenPGP non valido</translation>
+    </message>
+    <message>
+        <source>OpenPGP signature verification failed</source>
+        <translation>Verifica della firma OpenPGP non riuscita</translation>
+    </message>
+    <message>
+        <source>Invalid OpenPGP signcrypt payload or recipient</source>
+        <translation>Contenuto firmato e cifrato con OpenPGP o destinatario non valido</translation>
+    </message>
+    <message>
+        <source>The signing key does not match the assigned OpenPGP key and XMPP user ID</source>
+        <translation>La chiave di firma non corrisponde alla chiave OpenPGP assegnata e all&apos;ID utente XMPP</translation>
+    </message>
+</context>
+<context>
+    <name>Operation</name>
+    <message>
+        <source>Validated</source>
+        <translation>Convalidato</translation>
+    </message>
+    <message>
+        <source>Root CA is marked to reject the specified purpose</source>
+        <translation>L&apos;autorità radice non consente l&apos;uso indicato</translation>
+    </message>
+    <message>
+        <source>Certificate not trusted for the required purpose</source>
+        <translation>Certificato non attendibile per l&apos;uso richiesto</translation>
+    </message>
+    <message>
+        <source>Invalid signature</source>
+        <translation>Firma non valida</translation>
+    </message>
+    <message>
+        <source>Invalid CA certificate</source>
+        <translation>Certificato dell&apos;autorità non valido</translation>
+    </message>
+    <message>
+        <source>Invalid certificate purpose</source>
+        <translation>Uso del certificato non valido</translation>
+    </message>
+    <message>
+        <source>Certificate is self-signed</source>
+        <translation>Il certificato è autofirmato</translation>
+    </message>
+    <message>
+        <source>Certificate has been revoked</source>
+        <translation>Il certificato è stato revocato</translation>
+    </message>
+    <message>
+        <source>Maximum certificate chain length exceeded</source>
+        <translation>Superata la lunghezza massima della catena di certificati</translation>
+    </message>
+    <message>
+        <source>Certificate has expired</source>
+        <translation>Il certificato è scaduto</translation>
+    </message>
+    <message>
+        <source>CA has expired</source>
+        <translation>Il certificato dell&apos;autorità è scaduto</translation>
+    </message>
+    <message>
+        <source>General certificate validation error</source>
+        <translation>Errore generale di convalida del certificato</translation>
+    </message>
+    <message>
+        <source>Invalid passphrase.</source>
+        <translation>Frase segreta non valida.</translation>
+    </message>
+    <message>
+        <source>Bad input format.</source>
+        <translation>Formato di input errato.</translation>
+    </message>
+    <message>
+        <source>Signer key is expired.</source>
+        <translation>La chiave di firma è scaduta.</translation>
+    </message>
+    <message>
+        <source>Signer key is invalid.</source>
+        <translation>La chiave di firma non è valida.</translation>
+    </message>
+    <message>
+        <source>Encrypting key is expired.</source>
+        <translation>La chiave di cifratura è scaduta.</translation>
+    </message>
+    <message>
+        <source>Encrypting key is untrusted.</source>
+        <translation>La chiave di cifratura non è attendibile.</translation>
+    </message>
+    <message>
+        <source>Encrypting key is invalid.</source>
+        <translation>La chiave di cifratura non è valida.</translation>
+    </message>
+    <message>
+        <source>Card was needed but not found.</source>
+        <translation>Scheda richiesta non trovata.</translation>
+    </message>
+    <message>
+        <source>Certificate and private key don&apos;t match.</source>
+        <translation>Il certificato e la chiave privata non corrispondono.</translation>
+    </message>
+    <message>
+        <source>General error.</source>
+        <translation>Errore generale.</translation>
+    </message>
+    <message>
+        <source>Invalid key: %1</source>
+        <translation>Chiave non valida: %1</translation>
+    </message>
+    <message>
+        <source>Key not found</source>
+        <translation>Chiave non trovata</translation>
+    </message>
+    <message>
+        <source>Unknown</source>
+        <translation>Sconosciuto</translation>
+    </message>
+</context>
+<context>
+    <name>Pkcs11Config</name>
+    <message>
+        <source>PKCS#11 Module Configuration</source>
+        <translation>Configurazione del modulo PKCS#11</translation>
+    </message>
+    <message>
+        <source>General</source>
+        <translation>Generale</translation>
+    </message>
+    <message>
+        <source>Allow Loading of Root CAs</source>
+        <translation>Consenti il caricamento delle CA radice</translation>
+    </message>
+    <message>
+        <source>Allow Protected Authentication</source>
+        <translation>Consenti autenticazione protetta</translation>
+    </message>
+    <message>
+        <source>Log Level:</source>
+        <translation>Livello di registrazione:</translation>
+    </message>
+    <message>
+        <source>Remember PIN</source>
+        <translation>Ricorda PIN</translation>
+    </message>
+    <message>
+        <source>Until Session Ends</source>
+        <translation>Fino al termine della sessione</translation>
+    </message>
+    <message>
+        <source>For a Time (in Seconds):</source>
+        <translation>Per un periodo di tempo (in secondi):</translation>
+    </message>
+    <message>
+        <source>PKCS#11 Modules</source>
+        <translation>Moduli PKCS#11</translation>
+    </message>
+    <message>
+        <source>&amp;New</source>
+        <translation>&amp;Nuovo</translation>
+    </message>
+    <message>
+        <source>Rem&amp;ove</source>
+        <translation>Rimu&amp;ovi</translation>
+    </message>
+    <message>
+        <source>File</source>
+        <translation>File</translation>
+    </message>
+    <message>
+        <source>Module File:</source>
+        <translation>File del modulo:</translation>
+    </message>
+    <message>
+        <source>Browse For Module File...</source>
+        <translation>Cerca file del modulo...</translation>
+    </message>
+    <message>
+        <source>Slot Events</source>
+        <translation>Eventi dello slot</translation>
+    </message>
+    <message>
+        <source>Method:</source>
+        <translation>Metodo:</translation>
+    </message>
+    <message>
+        <source>Determine Automatically</source>
+        <translation>Determina automaticamente</translation>
+    </message>
+    <message>
+        <source>Trigger</source>
+        <translation>Su evento</translation>
+    </message>
+    <message>
+        <source>Polling</source>
+        <translation>Interrogazione periodica</translation>
+    </message>
+    <message>
+        <source>Polling Interval</source>
+        <translation>Intervallo di interrogazione</translation>
+    </message>
+    <message>
+        <source>No Preference, Use Internal Default</source>
+        <translation>Nessuna preferenza, usa il valore predefinito interno</translation>
+    </message>
+    <message>
+        <source>Custom (in Seconds):</source>
+        <translation>Personalizzato (in secondi):</translation>
+    </message>
+    <message>
+        <source>Advanced</source>
+        <translation>Avanzato</translation>
+    </message>
+    <message>
+        <source>Certificates Stored As Private Objects</source>
+        <translation>Certificati memorizzati come oggetti privati</translation>
+    </message>
+    <message>
+        <source>Private Key Modes</source>
+        <translation>Modalità della chiave privata</translation>
+    </message>
+    <message>
+        <source>Sign</source>
+        <translation>Firma</translation>
+    </message>
+    <message>
+        <source>Unwrap</source>
+        <translation>Decapsula chiave</translation>
+    </message>
+    <message>
+        <source>Decrypt</source>
+        <translation>Decifra</translation>
+    </message>
+    <message>
+        <source>Sign Recover</source>
+        <translation>Firma con recupero del messaggio</translation>
+    </message>
+</context>
+<context>
+    <name>Pkcs11ConfigDlg::Private</name>
+    <message>
+        <source>Module Configuration</source>
+        <translation>Configurazione del modulo</translation>
+    </message>
+    <message>
+        <source>New Module</source>
+        <translation>Nuovo modulo</translation>
+    </message>
+    <message>
+        <source>New Module (%1)</source>
+        <translation>Nuovo modulo (%1)</translation>
+    </message>
+    <message>
+        <source>Select PKCS#11 Module</source>
+        <translation>Seleziona modulo PKCS#11</translation>
+    </message>
+    <message>
+        <source>PKCS#11 Modules (*.*)</source>
+        <translation>Moduli PKCS#11 (*.*)</translation>
+    </message>
+</context>
+<context>
+    <name>Prompter</name>
+    <message>
+        <source>password</source>
+        <translation>password</translation>
+    </message>
+    <message>
+        <source>passphrase</source>
+        <translation>frase segreta</translation>
+    </message>
+    <message>
+        <source>PIN</source>
+        <translation>PIN</translation>
+    </message>
+    <message>
+        <source>the &apos;%1&apos; token</source>
+        <translation>il token «%1»</translation>
+    </message>
+    <message>
+        <source>Enter %1 for %2</source>
+        <translation>Inserisci %1 per %2</translation>
+    </message>
+    <message>
+        <source>Enter %1 for %2:</source>
+        <translation>Inserisci %1 per %2:</translation>
+    </message>
+    <message>
+        <source>Enter %1:</source>
+        <translation>Inserisci %1:</translation>
+    </message>
+    <message>
+        <source>Please make %1 (of %2) available</source>
+        <translation>Rendi disponibile %1 (di %2)</translation>
+    </message>
+    <message>
+        <source>Please insert the &apos;%1&apos; token</source>
+        <translation>Inserisci il token «%1»</translation>
+    </message>
+    <message>
+        <source>%1 and click OK.</source>
+        <translation>%1 e fai clic su OK.</translation>
+    </message>
+</context>
+<context>
+    <name>Prompter::Private</name>
+    <message>
+        <source>Prompt</source>
+        <translation>Richiesta</translation>
+    </message>
+</context>
+<context>
+    <name>PsiRtt::Controller</name>
+    <message>
+        <source>Share text while typing (RTT)</source>
+        <translation>Condividi il testo durante la digitazione (RTT)</translation>
+    </message>
+    <message>
+        <source>Live text sharing is off. You can enable it at any time.</source>
+        <translation>La condivisione del testo in tempo reale è disattivata. Puoi attivarla in qualsiasi momento.</translation>
+    </message>
+    <message>
+        <source>Sharing live text. The contact chooses separately whether to share back.</source>
+        <translation>Stai condividendo il testo in tempo reale. Il contatto decide autonomamente se condividere il proprio.</translation>
+    </message>
+    <message>
+        <source>Sharing enabled; waiting for the account to connect.</source>
+        <translation>Condivisione attiva. In attesa della connessione dell’account.</translation>
+    </message>
+    <message>
+        <source>Sharing enabled; the selected encryption method must protect extension content.</source>
+        <translation>Condivisione attiva. Il metodo di cifratura selezionato deve proteggere il contenuto delle estensioni.</translation>
+    </message>
+    <message>
+        <source>Live text delivery paused. Check encryption and trust, then switch sharing off and on to retry.</source>
+        <translation>Invio del testo in tempo reale sospeso. Controlla la cifratura e l’attendibilità dei dispositivi, poi disattiva e riattiva la condivisione per riprovare.</translation>
+    </message>
+    <message>
+        <source>Sharing enabled; sending paused in this conversation mode.</source>
+        <translation>Condivisione attiva. Invio sospeso in questa modalità di chat.</translation>
+    </message>
+    <message>
+        <source>Sharing enabled; waiting for the contact&apos;s active device.</source>
+        <translation>Condivisione attiva. In attesa del dispositivo attivo del contatto.</translation>
+    </message>
+    <message>
+        <source>Sharing enabled; waiting for the contact&apos;s live text support.</source>
+        <translation>Condivisione attiva. In attesa che il contatto supporti il testo in tempo reale.</translation>
+    </message>
+    <message>
+        <source>When enabled, the other participant can read unfinished text.</source>
+        <translation>Se attivi questa opzione, l’altra persona potrà leggere il testo prima che tu finisca di scriverlo.</translation>
+    </message>
+    <message>
+        <source> (waiting for refresh)</source>
+        <translation> (in attesa di aggiornamento)</translation>
+    </message>
+</context>
+<context>
+    <name>SignOperation</name>
+    <message>
+        <source>Error during sign operation.
+Reason: %1</source>
+        <translation>Errore durante la firma.
+Motivo: %1</translation>
+    </message>
+</context>
+<context>
+    <name>VerifyOperation</name>
+    <message>
+        <source>Error during verify operation.
+Reason: %1</source>
+        <translation>Errore durante la verifica.
+Motivo: %1</translation>
+    </message>
+    <message>
+        <source>Verification failed!
+Reason: %1</source>
+        <translation>Verifica non riuscita!
+Motivo: %1</translation>
+    </message>
+</context>
+<context>
+    <name>XMPP::EncryptionManager</name>
+    <message>
+        <source>The selected encryption method is unavailable.</source>
+        <translation>Il metodo di cifratura selezionato non è disponibile.</translation>
+    </message>
+</context>
+<context>
+    <name>XMPP::OmemoEncryption</name>
+    <message>
+        <source>No OMEMO profile is ready. Check the account&apos;s OMEMO setup.</source>
+        <translation>Nessun profilo OMEMO è pronto. Controlla la configurazione OMEMO dell’account.</translation>
+    </message>
+    <message>
+        <source>No ready OMEMO profile is shared with the recipient.</source>
+        <translation>Non ci sono profili OMEMO pronti in comune con il destinatario.</translation>
+    </message>
+</context>
+<context>
+    <name>psiotr::OtrEncryptionProvider</name>
+    <message>
+        <source>The OTR session ended</source>
+        <translation>La sessione OTR è terminata</translation>
+    </message>
+    <message>
+        <source>OTR negotiation was cancelled</source>
+        <translation>La negoziazione OTR è stata annullata</translation>
+    </message>
+    <message>
+        <source>Could not encrypt the message with OTR</source>
+        <translation>Impossibile cifrare il messaggio con OTR</translation>
+    </message>
+    <message>
+        <source>OTR is disabled</source>
+        <translation>OTR è disattivato</translation>
+    </message>
+    <message>
+        <source>The OTR account is unavailable</source>
+        <translation>L’account OTR non è disponibile</translation>
+    </message>
+    <message>
+        <source>The peer did not establish an OTR session</source>
+        <translation>L’interlocutore non ha stabilito una sessione OTR</translation>
+    </message>
+    <message>
+        <source>Could not start the OTR session</source>
+        <translation>Impossibile avviare la sessione OTR</translation>
+    </message>
+    <message>
+        <source>Authenticate contact</source>
+        <translation>Autentica contatto</translation>
+    </message>
+    <message>
+        <source>Could not encrypt the RTT packet with OTR</source>
+        <translation>Impossibile cifrare il pacchetto RTT con OTR</translation>
+    </message>
+    <message>
+        <source>Missing encrypted body fallback</source>
+        <translation>Manca il testo alternativo per il corpo cifrato</translation>
+    </message>
+    <message>
+        <source>OTR can encrypt only a single direct message text body</source>
+        <translation>OTR può cifrare un solo corpo di testo di un messaggio diretto</translation>
+    </message>
+    <message>
+        <source>OTR full-content delivery requires a compatible secure RTT peer</source>
+        <translation>Per inviare tutto il contenuto con OTR, l’interlocutore deve supportare RTT sicuro</translation>
+    </message>
+    <message>
+        <source>OTR requires a direct message for the selected endpoint</source>
+        <translation>OTR richiede un messaggio diretto per la destinazione selezionata</translation>
+    </message>
+    <message>
+        <source>OTR requires the session&apos;s selected recipient</source>
+        <translation>OTR richiede il destinatario selezionato per la sessione</translation>
+    </message>
+    <message>
+        <source>Show own fingerprint</source>
+        <translation>Mostra la mia impronta</translation>
+    </message>
+    <message>
+        <source>Show secure session ID</source>
+        <translation>Mostra ID della sessione sicura</translation>
+    </message>
+    <message>
+        <source>The message sender does not match the OTR session</source>
+        <translation>Il mittente del messaggio non corrisponde all’interlocutore della sessione OTR</translation>
+    </message>
+    <message>
+        <source>The stanza was not a valid OTR message</source>
+        <translation>L&apos;elemento non era un messaggio OTR valido</translation>
+    </message>
+</context>
+<context>
+    <name>psiotr::OtrEncryptionProvider::Session</name>
+    <message>
+        <source>OTR requires the session&apos;s selected recipient</source>
+        <translation>OTR richiede il destinatario selezionato per la sessione</translation>
+    </message>
+    <message>
+        <source>OTR requires a direct message for the selected endpoint</source>
+        <translation>OTR richiede un messaggio diretto per la destinazione selezionata</translation>
+    </message>
+    <message>
+        <source>OTR full-content delivery requires a compatible secure RTT peer</source>
+        <translation>Per inviare tutto il contenuto con OTR, l’interlocutore deve supportare RTT sicuro</translation>
+    </message>
+    <message>
+        <source>Could not encrypt the RTT packet with OTR</source>
+        <translation>Impossibile cifrare il pacchetto RTT con OTR</translation>
+    </message>
+    <message>
+        <source>Missing encrypted body fallback</source>
+        <translation>Manca il testo alternativo per il corpo cifrato</translation>
+    </message>
+    <message>
+        <source>OTR can encrypt only a single direct message text body</source>
+        <translation>OTR può cifrare un solo corpo di testo di un messaggio diretto</translation>
+    </message>
+    <message>
+        <source>OTR is disabled</source>
+        <translation>OTR è disattivato</translation>
+    </message>
+    <message>
+        <source>The message sender does not match the OTR session</source>
+        <translation>Il mittente del messaggio non corrisponde all’interlocutore della sessione OTR</translation>
+    </message>
+    <message>
+        <source>The stanza was not a valid OTR message</source>
+        <translation>L&apos;elemento non era un messaggio OTR valido</translation>
+    </message>
+</context>
+<context>
+    <name>CapabilitiesDialog</name>
+    <message>
+        <source>%1 (%2)</source>
+        <translation>%1 (%2)</translation>
+    </message>
+    <message>
+        <source>%1 (notifications)</source>
+        <translation>%1 (notifiche)</translation>
+    </message>
+    <message numerus="yes">
+        <source>%n advertised feature(s)</source>
+        <translation>
+            <numerusform>%n funzionalità dichiarata</numerusform>
+            <numerusform>%n funzionalità dichiarate</numerusform>
+        </translation>
+    </message>
+    <message>
+        <source>Abuse reporting</source>
+        <translation>Segnalazione di abusi</translation>
+    </message>
+    <message>
+        <source>Account: %1</source>
+        <translation>Account: %1</translation>
+    </message>
+    <message>
+        <source>Ad-hoc commands</source>
+        <translation>Comandi ad hoc</translation>
+    </message>
+    <message>
+        <source>Attention requests</source>
+        <translation>Richieste di attenzione</translation>
+    </message>
+    <message>
+        <source>Avatar conversion</source>
+        <translation>Conversione degli avatar</translation>
+    </message>
+    <message>
+        <source>Avatar data</source>
+        <translation>Dati dell’avatar</translation>
+    </message>
+    <message>
+        <source>Avatar metadata</source>
+        <translation>Metadati dell’avatar</translation>
+    </message>
+    <message>
+        <source>Bits of binary</source>
+        <translation>Dati binari (BoB)</translation>
+    </message>
+    <message>
+        <source>Bookmarks</source>
+        <translation>Segnalibri</translation>
+    </message>
+    <message>
+        <source>Client capabilities</source>
+        <translation>Funzionalità del client</translation>
+    </message>
+    <message>
+        <source>Client resource</source>
+        <translation>Risorsa del client</translation>
+    </message>
+    <message>
+        <source>Contact blocking</source>
+        <translation>Blocco dei contatti</translation>
+    </message>
+    <message>
+        <source>Copy namespaces</source>
+        <translation>Copia spazi dei nomi</translation>
+    </message>
+    <message>
+        <source>Cryptographic hashes</source>
+        <translation>Hash crittografici</translation>
+    </message>
+    <message>
+        <source>Data forms</source>
+        <translation>Moduli dati</translation>
+    </message>
+    <message>
+        <source>Delayed delivery</source>
+        <translation>Consegna differita</translation>
+    </message>
+    <message>
+        <source>Delivery receipts</source>
+        <translation>Conferme di consegna</translation>
+    </message>
+    <message>
+        <source>Direct room invitations</source>
+        <translation>Inviti diretti alle stanze</translation>
+    </message>
+    <message>
+        <source>Displayed markers</source>
+        <translation>Indicatori di lettura</translation>
+    </message>
+    <message>
+        <source>Displayed-state synchronization</source>
+        <translation>Sincronizzazione dello stato di lettura</translation>
+    </message>
+    <message>
+        <source>Encrypted Jingle transport</source>
+        <translation>Trasporto Jingle cifrato</translation>
+    </message>
+    <message>
+        <source>Entity capabilities</source>
+        <translation>Funzionalità dell’entità</translation>
+    </message>
+    <message>
+        <source>Entity capabilities 2</source>
+        <translation>Funzionalità dell’entità 2</translation>
+    </message>
+    <message>
+        <source>Entity time</source>
+        <translation>Ora dell’entità</translation>
+    </message>
+    <message>
+        <source>Explicit encryption indication</source>
+        <translation>Indicazione esplicita della cifratura</translation>
+    </message>
+    <message>
+        <source>External service discovery</source>
+        <translation>Individuazione di servizi esterni</translation>
+    </message>
+    <message>
+        <source>Feature</source>
+        <translation>Funzionalità</translation>
+    </message>
+    <message>
+        <source>Filter by name, XEP or namespace</source>
+        <translation>Filtra per nome, XEP o spazio dei nomi</translation>
+    </message>
+    <message>
+        <source>Formatted XHTML messages</source>
+        <translation>Messaggi formattati in XHTML</translation>
+    </message>
+    <message>
+        <source>Geolocation</source>
+        <translation>Geolocalizzazione</translation>
+    </message>
+    <message>
+        <source>HTTP file upload</source>
+        <translation>Caricamento di file via HTTP</translation>
+    </message>
+    <message>
+        <source>Idle indication</source>
+        <translation>Indicazione di inattività</translation>
+    </message>
+    <message>
+        <source>In-band bytestreams</source>
+        <translation>Flussi di byte in banda</translation>
+    </message>
+    <message>
+        <source>In-band registration</source>
+        <translation>Registrazione in banda</translation>
+    </message>
+    <message>
+        <source>Jingle DTLS security</source>
+        <translation>Sicurezza DTLS per Jingle</translation>
+    </message>
+    <message>
+        <source>Jingle ICE-UDP transport</source>
+        <translation>Trasporto ICE-UDP per Jingle</translation>
+    </message>
+    <message>
+        <source>Jingle RTP media</source>
+        <translation>Contenuti multimediali RTP per Jingle</translation>
+    </message>
+    <message>
+        <source>Jingle SOCKS5 transport</source>
+        <translation>Trasporto SOCKS5 per Jingle</translation>
+    </message>
+    <message>
+        <source>Jingle audio calls</source>
+        <translation>Chiamate vocali con Jingle</translation>
+    </message>
+    <message>
+        <source>Jingle call setup</source>
+        <translation>Instaurazione di chiamate Jingle</translation>
+    </message>
+    <message>
+        <source>Jingle file transfer</source>
+        <translation>Trasferimento di file con Jingle</translation>
+    </message>
+    <message>
+        <source>Jingle in-band transport</source>
+        <translation>Trasporto in banda per Jingle</translation>
+    </message>
+    <message>
+        <source>Jingle sessions</source>
+        <translation>Sessioni Jingle</translation>
+    </message>
+    <message>
+        <source>Jingle video calls</source>
+        <translation>Videochiamate con Jingle</translation>
+    </message>
+    <message>
+        <source>Last activity</source>
+        <translation>Ultima attività</translation>
+    </message>
+    <message>
+        <source>Legacy OMEMO</source>
+        <translation>OMEMO legacy</translation>
+    </message>
+    <message>
+        <source>Legacy OMEMO device list</source>
+        <translation>Elenco dei dispositivi OMEMO tradizionale</translation>
+    </message>
+    <message>
+        <source>Legacy OpenPGP encryption</source>
+        <translation>Cifratura OpenPGP tradizionale</translation>
+    </message>
+    <message>
+        <source>Legacy bookmarks</source>
+        <translation>Segnalibri tradizionali</translation>
+    </message>
+    <message>
+        <source>Message archive</source>
+        <translation>Archivio dei messaggi</translation>
+    </message>
+    <message>
+        <source>Message carbons</source>
+        <translation>Copie dei messaggi tra dispositivi</translation>
+    </message>
+    <message>
+        <source>Message corrections</source>
+        <translation>Correzione dei messaggi</translation>
+    </message>
+    <message>
+        <source>Message fallback indication</source>
+        <translation>Indicazione del contenuto alternativo nei messaggi</translation>
+    </message>
+    <message>
+        <source>Message reactions</source>
+        <translation>Reazioni ai messaggi</translation>
+    </message>
+    <message>
+        <source>Message references</source>
+        <translation>Riferimenti nei messaggi</translation>
+    </message>
+    <message>
+        <source>Message replies</source>
+        <translation>Risposte ai messaggi</translation>
+    </message>
+    <message>
+        <source>Message retraction</source>
+        <translation>Ritiro dei messaggi</translation>
+    </message>
+    <message>
+        <source>Message retraction (earlier version)</source>
+        <translation>Ritiro dei messaggi (versione precedente)</translation>
+    </message>
+    <message>
+        <source>Message styling</source>
+        <translation>Formattazione dei messaggi</translation>
+    </message>
+    <message>
+        <source>Microblogging</source>
+        <translation>Microblogging</translation>
+    </message>
+    <message>
+        <source>Multi-user Jingle</source>
+        <translation>Jingle multiutente</translation>
+    </message>
+    <message>
+        <source>Multi-user chat</source>
+        <translation>Conferenza</translation>
+    </message>
+    <message>
+        <source>Namespace</source>
+        <translation>Spazio dei nomi</translation>
+    </message>
+    <message>
+        <source>No features advertised.</source>
+        <translation>Nessuna funzionalità dichiarata.</translation>
+    </message>
+    <message>
+        <source>No verified capabilities available in the cache.</source>
+        <translation>Nessuna funzionalità verificata nella cache.</translation>
+    </message>
+    <message>
+        <source>No verified response yet. Use Refresh to try again.</source>
+        <translation>Nessuna risposta verificata finora. Premi Aggiorna per riprovare.</translation>
+    </message>
+    <message>
+        <source>OMEMO 2</source>
+        <translation>OMEMO 2</translation>
+    </message>
+    <message>
+        <source>OMEMO device list</source>
+        <translation>Elenco dei dispositivi OMEMO</translation>
+    </message>
+    <message>
+        <source>OMEMO-encrypted Jingle transport</source>
+        <translation>Trasporto Jingle cifrato con OMEMO</translation>
+    </message>
+    <message>
+        <source>Off-the-record encryption</source>
+        <translation>Cifratura Off-the-Record (OTR)</translation>
+    </message>
+    <message>
+        <source>Open XEP</source>
+        <translation>Apri XEP</translation>
+    </message>
+    <message>
+        <source>OpenPGP for XMPP</source>
+        <translation>OpenPGP per XMPP</translation>
+    </message>
+    <message>
+        <source>OpenPGP instant messaging</source>
+        <translation>Messaggistica istantanea con OpenPGP</translation>
+    </message>
+    <message>
+        <source>Out-of-band links</source>
+        <translation>Collegamenti fuori banda</translation>
+    </message>
+    <message>
+        <source>Out-of-band transfer</source>
+        <translation>Trasferimento fuori banda</translation>
+    </message>
+    <message>
+        <source>Ping</source>
+        <translation>Ping</translation>
+    </message>
+    <message>
+        <source>Publish options</source>
+        <translation>Opzioni di pubblicazione</translation>
+    </message>
+    <message>
+        <source>Publish-subscribe</source>
+        <translation>Pubblicazione e sottoscrizione</translation>
+    </message>
+    <message>
+        <source>Real-time text</source>
+        <translation>Testo in tempo reale</translation>
+    </message>
+    <message>
+        <source>Refresh</source>
+        <translation>Aggiorna</translation>
+    </message>
+    <message>
+        <source>Requesting capabilities...</source>
+        <translation>Richiesta delle funzionalità...</translation>
+    </message>
+    <message>
+        <source>Result set management</source>
+        <translation>Gestione degli insiemi di risultati</translation>
+    </message>
+    <message>
+        <source>Roster exchange</source>
+        <translation>Scambio di liste contatti</translation>
+    </message>
+    <message>
+        <source>SOCKS5 bytestreams</source>
+        <translation>Flussi di byte SOCKS5</translation>
+    </message>
+    <message>
+        <source>Security labels</source>
+        <translation>Etichette di sicurezza</translation>
+    </message>
+    <message>
+        <source>Service information</source>
+        <translation>Informazioni sul servizio</translation>
+    </message>
+    <message>
+        <source>Service items</source>
+        <translation>Elementi del servizio</translation>
+    </message>
+    <message>
+        <source>Software version</source>
+        <translation>Versione del software</translation>
+    </message>
+    <message>
+        <source>Specification</source>
+        <translation>Specifica</translation>
+    </message>
+    <message>
+        <source>Stable stanza IDs</source>
+        <translation>Identificatori stabili delle stanza XMPP</translation>
+    </message>
+    <message>
+        <source>Stanza forwarding</source>
+        <translation>Inoltro delle stanza XMPP</translation>
+    </message>
+    <message>
+        <source>Stanza headers</source>
+        <translation>Intestazioni delle stanza XMPP</translation>
+    </message>
+    <message>
+        <source>Stateless file sharing</source>
+        <translation>Condivisione di file senza stato</translation>
+    </message>
+    <message>
+        <source>Stateless media sharing</source>
+        <translation>Condivisione di contenuti multimediali senza stato</translation>
+    </message>
+    <message>
+        <source>Stream management</source>
+        <translation>Gestione del flusso</translation>
+    </message>
+    <message>
+        <source>Subscription ID header</source>
+        <translation>Intestazione dell’ID di sottoscrizione</translation>
+    </message>
+    <message>
+        <source>The account is no longer available.</source>
+        <translation>L’account non è più disponibile.</translation>
+    </message>
+    <message>
+        <source>The capabilities announcement changed. Use Refresh to try again.</source>
+        <translation>Le funzionalità dichiarate sono cambiate. Premi Aggiorna per riprovare.</translation>
+    </message>
+    <message>
+        <source>Typing and chat states</source>
+        <translation>Indicatore di digitazione e stati della chat</translation>
+    </message>
+    <message>
+        <source>Unknown feature</source>
+        <translation>Funzionalità sconosciuta</translation>
+    </message>
+    <message>
+        <source>User activity</source>
+        <translation>Attività dell’utente</translation>
+    </message>
+    <message>
+        <source>User mood</source>
+        <translation>Umore dell’utente</translation>
+    </message>
+    <message>
+        <source>User nickname</source>
+        <translation>Soprannome dell’utente</translation>
+    </message>
+    <message>
+        <source>User search</source>
+        <translation>Ricerca utenti</translation>
+    </message>
+    <message>
+        <source>User tune</source>
+        <translation>Brano ascoltato dall’utente</translation>
+    </message>
+    <message>
+        <source>Verified capabilities. Advertised features do not prove protocol compliance.</source>
+        <translation>Funzionalità verificate. Le funzionalità dichiarate non garantiscono la conformità al protocollo.</translation>
+    </message>
+    <message>
+        <source>vCard 4 profile</source>
+        <translation>Profilo vCard 4</translation>
+    </message>
+    <message>
+        <source>vCard profile</source>
+        <translation>Profilo vCard</translation>
+    </message>
+</context>
+<context>
+    <name>ClientCapabilitiesPlugin</name>
+    <message>
+        <source>Client capabilities...</source>
+        <translation>Funzionalità del client...</translation>
+    </message>
+</context>
+<context>
+    <name>PsiUpdater::SidebarUpdateBanner</name>
+    <message>
+        <source>
+Downloading %1%</source>
+        <translation>
+Download al %1%</translation>
+    </message>
+    <message>
+        <source>
+Downloading...</source>
+        <translation>
+Download in corso...</translation>
+    </message>
+    <message>
+        <source>
+Preparing update...</source>
+        <translation>
+Preparazione dell’aggiornamento...</translation>
+    </message>
+    <message>
+        <source>Install Psi update</source>
+        <translation>Installa aggiornamento di Psi</translation>
+    </message>
+    <message>
+        <source>Psi update %1</source>
+        <translation>Aggiornamento di Psi %1</translation>
+    </message>
+    <message>
+        <source>Psi update %1
+%2</source>
+        <translation>Aggiornamento di Psi %1
+%2</translation>
+    </message>
+    <message>
+        <source>Restart after download</source>
+        <translation>Riavvia dopo il download</translation>
+    </message>
+    <message>
+        <source>Restart when ready</source>
+        <translation>Riavvia quando è pronto</translation>
+    </message>
+    <message>
+        <source>Update Psi
+Restart to install</source>
+        <translation>Aggiorna Psi
+Riavvia per installare</translation>
+    </message>
+    <message>
+        <source>Update available</source>
+        <translation>Aggiornamento disponibile</translation>
+    </message>
+    <message>
+        <source>Update available
+Retry download</source>
+        <translation>Aggiornamento disponibile
+Riprova il download</translation>
+    </message>
+</context>
+<context>
+    <name>PsiUpdater::WindowsUpdateController</name>
+    <message>
+        <source>An update check or download is already in progress.</source>
+        <translation>È già in corso la ricerca o il download di aggiornamenti.</translation>
+    </message>
+    <message>
+        <source>An update is currently being installed.</source>
+        <translation>È in corso l’installazione di un aggiornamento.</translation>
+    </message>
+    <message>
+        <source>Cannot create update staging directory</source>
+        <translation>Impossibile creare la cartella di preparazione dell’aggiornamento</translation>
+    </message>
+    <message>
+        <source>Cannot finalize verified update ZIP: %1</source>
+        <translation>Impossibile finalizzare il file ZIP verificato dell’aggiornamento: %1</translation>
+    </message>
+    <message>
+        <source>Cannot preserve prepared update state</source>
+        <translation>Impossibile salvare lo stato dell’aggiornamento preparato</translation>
+    </message>
+    <message>
+        <source>Cannot remove interrupted package download</source>
+        <translation>Impossibile eliminare il pacchetto scaricato parzialmente</translation>
+    </message>
+    <message>
+        <source>Cannot replace previously downloaded ZIP: %1</source>
+        <translation>Impossibile sostituire il file ZIP scaricato in precedenza: %1</translation>
+    </message>
+    <message>
+        <source>Cannot write downloaded update ZIP: %1</source>
+        <translation>Impossibile salvare il file ZIP dell’aggiornamento scaricato: %1</translation>
+    </message>
+    <message>
+        <source>Cannot write downloaded update package</source>
+        <translation>Impossibile salvare il pacchetto di aggiornamento scaricato</translation>
+    </message>
+    <message>
+        <source>Could not fetch update metadata from %1 (HTTP %2): %3</source>
+        <translation>Impossibile recuperare i metadati dell’aggiornamento da %1 (HTTP %2): %3</translation>
+    </message>
+    <message>
+        <source>Could not launch version switcher</source>
+        <translation>Impossibile avviare il selettore di versione</translation>
+    </message>
+    <message>
+        <source>Downloaded ZIP SHA-256 mismatch: expected %1, received %2.</source>
+        <translation>L’hash SHA-256 del file ZIP scaricato non corrisponde. Valore previsto: %1, ricevuto: %2.</translation>
+    </message>
+    <message>
+        <source>Empty update manifest</source>
+        <translation>Manifesto di aggiornamento vuoto</translation>
+    </message>
+    <message>
+        <source>Incomplete update download: received %1 of %2 bytes.</source>
+        <translation>Download dell’aggiornamento incompleto. Ricevuti %1 di %2 byte.</translation>
+    </message>
+    <message>
+        <source>Invalid update manifest JSON</source>
+        <translation>JSON del manifesto di aggiornamento non valido</translation>
+    </message>
+    <message>
+        <source>Missing installed version pointer</source>
+        <translation>Manca il riferimento alla versione installata</translation>
+    </message>
+    <message>
+        <source>No safe update URL is configured</source>
+        <translation>Nessun URL sicuro configurato per gli aggiornamenti</translation>
+    </message>
+    <message>
+        <source>No updates available.
+Installed version: %1
+Latest published version: %2</source>
+        <translation>Nessun aggiornamento disponibile.
+Versione installata: %1
+Ultima versione pubblicata: %2</translation>
+    </message>
+    <message>
+        <source>Prepared update helper has disappeared</source>
+        <translation>L’utilità predisposta per l’aggiornamento non è più disponibile</translation>
+    </message>
+    <message>
+        <source>Public updates must use the trusted GitHub release namespace</source>
+        <translation>Gli aggiornamenti pubblici devono usare lo spazio dei nomi attendibile di GitHub Releases</translation>
+    </message>
+    <message>
+        <source>Unsupported or unsafe update manifest</source>
+        <translation>Manifesto di aggiornamento non supportato o non sicuro</translation>
+    </message>
+    <message>
+        <source>Update download failed (HTTP %1): %2</source>
+        <translation>Download dell’aggiornamento non riuscito (HTTP %1): %2</translation>
+    </message>
+    <message>
+        <source>Update manifest signature verification failed</source>
+        <translation>Verifica della firma del manifesto di aggiornamento non riuscita</translation>
+    </message>
+    <message>
+        <source>Update metadata exceeds the size limit.</source>
+        <translation>I metadati dell’aggiornamento superano il limite di dimensioni.</translation>
+    </message>
+    <message>
+        <source>Update server %1 did not respond within %2 seconds. Check your connection, proxy or firewall.</source>
+        <translation>Il server degli aggiornamenti %1 non ha risposto entro %2 secondi. Controlla la connessione, il proxy o il firewall.</translation>
+    </message>
+    <message>
+        <source>Updates are unavailable for this installation. Launch Psi via PsiLauncher.exe from a versioned installation. Windows Store builds and legacy installations cannot self-update.</source>
+        <translation>Gli aggiornamenti non sono disponibili per questa installazione. Avvia Psi tramite PsiLauncher.exe da un’installazione con cartelle separate per versione. Le versioni di Windows Store e le vecchie installazioni non possono aggiornarsi automaticamente.</translation>
+    </message>
+</context>
+<context>
+    <name>SkinDownload</name>
+    <message>
+        <source>A skin package file exceeds its declared size.</source>
+        <translation>Un file del pacchetto della skin supera la dimensione dichiarata.</translation>
+    </message>
+    <message>
+        <source>Could not install the skin in %1.</source>
+        <translation>Impossibile installare la skin in %1.</translation>
+    </message>
+    <message>
+        <source>Could not prepare the skin installation.</source>
+        <translation>Impossibile preparare l’installazione della skin.</translation>
+    </message>
+    <message>
+        <source>Could not write skin package file: %1</source>
+        <translation>Impossibile scrivere il file del pacchetto della skin: %1</translation>
+    </message>
+    <message>
+        <source>Skin package file failed its integrity check: %1</source>
+        <translation>Il file del pacchetto della skin non ha superato il controllo di integrità: %1</translation>
+    </message>
+    <message>
+        <source>The destination skin directory already exists: %1</source>
+        <translation>La cartella di destinazione della skin esiste già: %1</translation>
+    </message>
+    <message>
+        <source>The downloaded skin is not valid.</source>
+        <translation>La skin scaricata non è valida.</translation>
+    </message>
+    <message>
+        <source>The skin package manifest is invalid.</source>
+        <translation>Il manifesto del pacchetto della skin non è valido.</translation>
+    </message>
+</context>
+<context>
+    <name>XMPP::JT_Roster</name>
+    <message>
+        <source>Invalid roster delimiter result</source>
+        <translation>Risultato non valido per il delimitatore della lista contatti</translation>
     </message>
 </context>
 </TS>
