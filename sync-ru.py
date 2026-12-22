@@ -163,6 +163,21 @@ def run(args):
         print('AUDIT source',entry['id'][-32:],str({k:attrs.get(k) for k in ['key','context','strings']})[:146])
     for entry in data['data'][:10]:
         print('AUDIT target',entry['id'][-42:], entry['attributes'].get('strings'))
+    stats = json.loads(request('resource_language_stats?' + urlencode({'filter[project]':'o:tehnick:p:psi-plus','filter[language]':LANGUAGE})))
+    for row in stats['data']:
+        print('AUDIT stats',row['id'],{k:v for k,v in row['attributes'].items() if k in ('total_strings','translated_strings','untranslated_strings')})
+    for key in ('Ready','Error','All files (*)'):
+        res = json.loads(request('resource_translations?' + urlencode({'filter[resource]':RESOURCE, 'filter[language]':LANGUAGE,'include':'resource_string','filter[resource_string][key]':key})))
+        print('AUDIT key', key, len(res['data']))
+        for row in res.get('included',[])[:2]:
+            print('AUDIT string sample',str({k:row['attributes'].get(k) for k in ['key','context','strings']})[:140])
+        for row in res.get('included',[]):
+            if any(t in str(row['attributes']) for t in ('ImageViewer','OptionsTabSecurity')):
+                tr = next(a for a in res['data'] if a['relationships']['resource_string']['data']['id']==row['id'])
+                print('AUDIT found',key,row['attributes'].get('context'),tr['attributes']['strings'])
+    for k,m in remote.items():
+        if not any(forms(m)):
+            print('AUDIT xml', ET.tostring(m, encoding='unicode').strip().replace('\\n',' ')[:130])
     if args.publish and updates:
         if digest(updates) != 'e270cbb47cbf9d4a54481a38dd45bb61fd02c7835f0211be03e40073e1047944':
             raise SystemExit('Candidates changed since review')
