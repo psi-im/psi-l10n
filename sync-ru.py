@@ -91,21 +91,12 @@ def fields(msg):
     if tr is None:return ()
     return tuple(n.text or '' for n in tr) if len(tr) else (tr.text or '',)
 
-import base64,zlib
-out=Path('after')
-out.mkdir(exist_ok=True)
-stats=stat()
-for lang in ['ja','sl']:
-    raw=fetch(lang)
-    server=index(raw)
-    base=index(Path('translations/psi_'+lang+'.ts').read_bytes())
-    delta=[]
-    for k,m in server.items():
-        if k in base and fields(base[k])==fields(m) and base[k].find('translation').get('type') is None:continue
-        delta.append((k,fields(m),m.find('translation').get('type')))
-    print('PROOF',lang,len(server),stats[lang]['translated_strings'],len(delta),Counter(k[2] for k in delta))
-    (out/(lang+'.ts')).write_bytes(raw)
-    blob=base64.b64encode(zlib.compress(json.dumps(delta,ensure_ascii=False).encode())).decode()
-    print('AUDIT',lang,len(blob),hashlib.sha256(blob.encode()).hexdigest())
-    for i in range(0,len(blob),3000):
-        print('CAT64',lang,blob[i:i+3000])
+raw=fetch('en')
+print('AUDIT',hashlib.sha256(raw).hexdigest(),raw[:280],raw[-95:])
+keys=set(map(tuple,json.loads(Path('todo.json').read_text())))
+for l in ['el','eo','sq']:
+ a=index(fetch(l))
+ missing={k for k,v in a.items() if not any(fields(v))}
+ print('AUDIT',l,len(missing),missing-keys,len(keys-missing),Counter(len(fields(v)) for k,v in a.items() if k[3]=='yes'))
+ for k,v in a.items():
+    if k[1] in ('Skin','Refresh','File','Download','Room','Groupchat','Not now','Fingerprint','Account','Close Tab','Roster','Device','Encryption','Message','Password','Avatar','Contact','History','Chat','Server','Trust','Delete','Settings','Nickname','Plugin','Search'):print('TERM',l,k[1],fields(v))
