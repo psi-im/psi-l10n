@@ -202,7 +202,15 @@
 Join the translation team today! Go to 
 &lt;a href=&quot;https://github.com/psi-plus/psi-plus-l10n&quot;&gt;
 https://github.com/psi-plus/psi-plus-l10n&lt;/a&gt; for further details!</source>
-        <translation type="unfinished"></translation>
+        <translation>I. M. Anonymous &lt;note text=&quot;あなたの本名に置き換えてください&quot;&gt;&lt;br&gt;
+&amp;nbsp;&amp;nbsp;&lt;a href=&quot;http://me.com&quot;&gt;http://me.com&lt;/a&gt;&lt;br&gt;
+&amp;nbsp;&amp;nbsp;XMPP: &lt;a href=&quot;xmpp:me@me.com&quot;&gt;me@me.com&lt;/a&gt;&lt;br&gt;
+&amp;nbsp;&amp;nbsp;&lt;a href=&quot;mailto:me@me.com&quot;&gt;me@me.com&lt;/a&gt;&lt;br&gt;
+&amp;nbsp;&amp;nbsp;翻訳者&lt;br&gt;
+&lt;br&gt;
+今すぐ翻訳チームに参加しましょう!詳細については
+&lt;a href=&quot;https://github.com/psi-plus/psi-plus-l10n&quot;&gt;
+https://github.com/psi-plus/psi-plus-l10n&lt;/a&gt; をご覧ください!</translation>
     </message>
     <message>
         <source>Original Author</source>
@@ -270,59 +278,59 @@ https://github.com/psi-plus/psi-plus-l10n&lt;/a&gt; for further details!</source
     </message>
     <message>
         <source>psi-im.org</source>
-        <translation type="unfinished"></translation>
+        <translation>psi-im.org</translation>
     </message>
     <message>
         <source>xmpp:psi-dev@conference.jabber.ru?join</source>
-        <translation type="unfinished"></translation>
+        <translation>xmpp:psi-dev@conference.jabber.ru?join</translation>
     </message>
     <message>
         <source>psi-dev@conference.jabber.ru</source>
-        <translation type="unfinished"></translation>
+        <translation>psi-dev@conference.jabber.ru</translation>
     </message>
     <message>
         <source>Developer and Plugins Author</source>
-        <translation type="unfinished"></translation>
+        <translation>開発者兼プラグイン作者</translation>
     </message>
     <message>
         <source>Developer and Language Coordinator</source>
-        <translation type="unfinished"></translation>
+        <translation>開発者兼言語コーディネーター</translation>
     </message>
     <message>
         <source>Past Developer and Plugins Author</source>
-        <translation type="unfinished"></translation>
+        <translation>過去の開発者兼プラグイン作者</translation>
     </message>
     <message>
         <source>Past Psi+ Developer</source>
-        <translation type="unfinished"></translation>
+        <translation>過去のPsi+開発者</translation>
     </message>
     <message>
         <source>Past Psi+ Developer and Designer</source>
-        <translation type="unfinished"></translation>
+        <translation>過去のPsi+開発者兼デザイナー</translation>
     </message>
     <message>
         <source>Past Psi+ Developer and Ubuntu Packager</source>
-        <translation type="unfinished"></translation>
+        <translation>過去のPsi+開発者兼Ubuntuパッケージ担当</translation>
     </message>
     <message>
         <source>Russian Translator</source>
-        <translation type="unfinished"></translation>
+        <translation>ロシア語翻訳者</translation>
     </message>
     <message>
         <source>Past Psi+ Ubuntu Packager</source>
-        <translation type="unfinished"></translation>
+        <translation>過去のPsi+ Ubuntuパッケージ担当</translation>
     </message>
     <message>
         <source>Past Psi+ Mandriva Linux Packager</source>
-        <translation type="unfinished"></translation>
+        <translation>過去のPsi+ Mandriva Linuxパッケージ担当</translation>
     </message>
     <message>
         <source>Past Psi+ Designer</source>
-        <translation type="unfinished"></translation>
+        <translation>過去のPsi+デザイナー</translation>
     </message>
     <message>
         <source>Psimedia Developer</source>
-        <translation type="unfinished"></translation>
+        <translation>Psimedia開発者</translation>
     </message>
 </context>
 <context>
@@ -420,7 +428,7 @@ Click the &lt;b&gt;Register New Account&lt;/b&gt; checkbox if you want Psi to tr
     </message>
     <message>
         <source>psi/options</source>
-        <translation type="unfinished"></translation>
+        <translation>psi/options</translation>
     </message>
 </context>
 <context>
@@ -676,17 +684,19 @@ When you enable this option you will not be able to find your password in config
     <message>
         <source>yourname@server.test</source>
         <extracomment>Like email</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>yourname@server.test</translation>
     </message>
     <message>
         <source>&lt;b&gt;Attention!&lt;/b&gt;
                 &lt;br/&gt;
                 When you enable this option you will not be able to find your password in config files. Only hash text will be there. So if you forget your password, it will be lost if you have not make a backup somewhere else.</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;b&gt;注意!&lt;/b&gt;
+                &lt;br/&gt;
+                このオプションを有効にすると、設定ファイルからパスワードを見つけることはできなくなります。そこにはハッシュ化されたテキストのみが保存されます。そのため、パスワードを忘れた場合、どこか別の場所にバックアップしていなければ失われます。</translation>
     </message>
     <message>
         <source>SRV lookup:</source>
-        <translation type="unfinished"></translation>
+        <translation>SRV検索:</translation>
     </message>
 </context>
 <context>
@@ -885,35 +895,35 @@ When you enable this option you will not be able to find your password in config
     </message>
     <message>
         <source>Direct TLS</source>
-        <translation type="unfinished"></translation>
+        <translation>Direct TLS</translation>
     </message>
     <message>
         <source>Direct TLS is only available in combination with manual host/port.</source>
-        <translation type="unfinished"></translation>
+        <translation>Direct TLSは手動でのホスト/ポート指定と組み合わせた場合にのみ利用できます。</translation>
     </message>
     <message>
         <source>TLS error</source>
-        <translation type="unfinished"></translation>
+        <translation>TLSエラー</translation>
     </message>
     <message>
         <source>Cannot enable TLS.  Plugin not found.</source>
-        <translation type="unfinished"></translation>
+        <translation>TLSを有効にできません。プラグインが見つかりません。</translation>
     </message>
     <message>
         <source>Check this option to use an encrypted SSL connection to the XMPP server.  You may use this option if your server supports it and a QCA provider with TLS support is installed. For more information, check the Psi homepage.</source>
-        <translation type="unfinished"></translation>
+        <translation>XMPPサーバーへの暗号化されたSSL接続を使用するには、このオプションをチェックしてください。サーバーが対応しており、TLSをサポートするQCAプロバイダーがインストールされている場合に使用できます。詳しくはPsiのホームページをご覧ください。</translation>
     </message>
     <message>
         <source>Where the SRV records of the server are looked up when connecting through the proxy: locally, or with the DNS server set in the proxy settings, so that no DNS query leaves this computer.</source>
-        <translation type="unfinished"></translation>
+        <translation>プロキシ経由で接続する際にサーバーのSRVレコードを参照する場所を指定します。ローカル、またはプロキシ設定で指定したDNSサーバーを使用します。後者の場合、DNSクエリがこのコンピューターから外部に送信されることはありません。</translation>
     </message>
     <message>
         <source>Local</source>
-        <translation type="unfinished"></translation>
+        <translation>ローカル</translation>
     </message>
     <message>
         <source>Remote, with the DNS server of the proxy</source>
-        <translation type="unfinished"></translation>
+        <translation>リモート(プロキシのDNSサーバーを使用)</translation>
     </message>
 </context>
 <context>
@@ -1053,11 +1063,11 @@ Reason: %1</source>
     </message>
     <message>
         <source>Direct TLS</source>
-        <translation type="unfinished"></translation>
+        <translation>Direct TLS</translation>
     </message>
     <message>
         <source>Direct TLS is only available in combination with manual host/port.</source>
-        <translation type="unfinished"></translation>
+        <translation>Direct TLSは手動でのホスト/ポート指定と組み合わせた場合にのみ利用できます。</translation>
     </message>
 </context>
 <context>
@@ -1170,7 +1180,7 @@ save the history for this contact.</source>
     </message>
     <message>
         <source>This Psi profile is already running...&lt;br&gt;Please wait...</source>
-        <translation type="unfinished"></translation>
+        <translation>このPsiプロファイルは既に実行中です...&lt;br&gt;しばらくお待ちください...</translation>
     </message>
 </context>
 <context>
@@ -1309,7 +1319,11 @@ save the history for this contact.</source>
 p, li { white-space: pre-wrap; }
 &lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;Bitstream Vera Sans&apos;; font-size:10pt; font-weight:400; font-style:normal;&quot;&gt;
 &lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;To add a &lt;span style=&quot; font-weight:600;&quot;&gt;XMPP&lt;/span&gt; user, simply fill out the XMPP address (and optional nickname and group) at the bottom and press &lt;span style=&quot; font-style:italic;&quot;&gt;Add&lt;/span&gt;.&lt;br /&gt;&lt;br /&gt;To add a contact from a &lt;span style=&quot; font-weight:600;&quot;&gt;non-XMPP&lt;/span&gt; service, make sure you are registered with the service first (see Service Discovery from the main menu), and then select the service from the box at the top. Follow the instructions in the &lt;span style=&quot; font-style:italic;&quot;&gt;Service ID Translation&lt;/span&gt; box and press the &lt;span style=&quot; font-style:italic;&quot;&gt;Get XMPP Address&lt;/span&gt; button to generate an XMPP address for the contact.&lt;br /&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
+&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
+p, li { white-space: pre-wrap; }
+&lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;Bitstream Vera Sans&apos;; font-size:10pt; font-weight:400; font-style:normal;&quot;&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;XMPP&lt;/span&gt;ユーザーを追加するには、下部でXMPPアドレス(任意でニックネームとグループも)を入力し、&lt;span style=&quot; font-style:italic;&quot;&gt;追加&lt;/span&gt;を押してください。&lt;br /&gt;&lt;br /&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;XMPP以外&lt;/span&gt;のサービスのコンタクトを追加するには、まずそのサービスに登録済みであることを確認し(メインメニューの「サービスディスカバリ」を参照)、上部のボックスからサービスを選択してください。&lt;span style=&quot; font-style:italic;&quot;&gt;サービスID変換&lt;/span&gt;ボックスの指示に従い、&lt;span style=&quot; font-style:italic;&quot;&gt;XMPPアドレスを取得&lt;/span&gt;ボタンを押してコンタクトのXMPPアドレスを生成します。&lt;br /&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <source>Service:</source>
@@ -1415,18 +1429,19 @@ Make sure you enter a fully qualified XMPP address.</source>
     <message>
         <source>&lt;qt&gt;
 There was an error getting the Service ID translation information from &quot;%1&quot;.&lt;br&gt;Reason: %2&lt;br&gt;&lt;br&gt;The service may not support this feature.  In this case you will need to enter the XMPP address manually for the contact you wish to add.  Examples:&lt;br&gt;&lt;br&gt;&amp;nbsp;&amp;nbsp;xmppUser@somehost.com&lt;br&gt;&amp;nbsp;&amp;nbsp;1234567@[XMPP address of Transport]&lt;br&gt;&amp;nbsp;&amp;nbsp;joe%gmail.com@[XMPP address of Transport]&lt;br&gt;&lt;/qt&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;qt&gt;
+&quot;%1&quot;からサービスID変換情報を取得する際にエラーが発生しました。&lt;br&gt;理由: %2&lt;br&gt;&lt;br&gt;このサービスはこの機能をサポートしていない可能性があります。その場合は、追加するコンタクトのXMPPアドレスを手動で入力する必要があります。例:&lt;br&gt;&lt;br&gt;&amp;nbsp;&amp;nbsp;xmppUser@somehost.com&lt;br&gt;&amp;nbsp;&amp;nbsp;1234567@[トランスポートのXMPPアドレス]&lt;br&gt;&amp;nbsp;&amp;nbsp;joe%gmail.com@[トランスポートのXMPPアドレス]&lt;br&gt;&lt;/qt&gt;</translation>
     </message>
 </context>
 <context>
     <name>AddressTypeDlg</name>
     <message>
         <source>Preferred</source>
-        <translation type="unfinished"></translation>
+        <translation>優先</translation>
     </message>
     <message>
         <source>Home</source>
-        <translation type="unfinished"></translation>
+        <translation>自宅</translation>
     </message>
     <message>
         <source>Work</source>
@@ -1438,43 +1453,43 @@ There was an error getting the Service ID translation information from &quot;%1&
     </message>
     <message>
         <source>Parcel</source>
-        <translation type="unfinished"></translation>
+        <translation>荷物</translation>
     </message>
     <message>
         <source>Domestic</source>
-        <translation type="unfinished"></translation>
+        <translation>国内</translation>
     </message>
     <message>
         <source>International</source>
-        <translation type="unfinished"></translation>
+        <translation>国際</translation>
     </message>
     <message>
         <source>Voice</source>
-        <translation type="unfinished"></translation>
+        <translation>音声</translation>
     </message>
     <message>
         <source>Fax</source>
-        <translation type="unfinished"></translation>
+        <translation>FAX</translation>
     </message>
     <message>
         <source>Pager</source>
-        <translation type="unfinished"></translation>
+        <translation>ポケットベル</translation>
     </message>
     <message>
         <source>Voice Message</source>
-        <translation type="unfinished"></translation>
+        <translation>ボイスメッセージ</translation>
     </message>
     <message>
         <source>Cell</source>
-        <translation type="unfinished"></translation>
+        <translation>携帯</translation>
     </message>
     <message>
         <source>Video</source>
-        <translation type="unfinished"></translation>
+        <translation>ビデオ</translation>
     </message>
     <message>
         <source>Modem</source>
-        <translation type="unfinished"></translation>
+        <translation>モデム</translation>
     </message>
 </context>
 <context>
@@ -1500,11 +1515,11 @@ There was an error getting the Service ID translation information from &quot;%1&
     <name>AttentionPlugin</name>
     <message>
         <source> sends Attention message to you!</source>
-        <translation type="unfinished"></translation>
+        <translation> があなたにAttentionメッセージを送信しました!</translation>
     </message>
     <message>
         <source>Send Attention</source>
-        <translation type="unfinished"></translation>
+        <translation>Attentionを送信</translation>
     </message>
     <message>
         <source>Choose a sound file</source>
@@ -1516,11 +1531,11 @@ There was an error getting the Service ID translation information from &quot;%1&
     </message>
     <message>
         <source>Attention Plugin</source>
-        <translation type="unfinished"></translation>
+        <translation>Attentionプラグイン</translation>
     </message>
     <message>
         <source>You sent Attention message to %1</source>
-        <translation type="unfinished"></translation>
+        <translation>%1にAttentionメッセージを送信しました</translation>
     </message>
     <message>
         <source>Author: </source>
@@ -1533,7 +1548,8 @@ There was an error getting the Service ID translation information from &quot;%1&
     <message>
         <source>This plugin is designed to send and receive special messages such as Attentions.
 To work correctly, the plugin requires that the client of the other part supports XEP-0224 (for example: Pidgin, Miranda IM with Nudge plugin).</source>
-        <translation type="unfinished"></translation>
+        <translation>このプラグインは、Attentionなどの特別なメッセージを送受信するためのものです。
+正しく動作するには、相手のクライアントがXEP-0224をサポートしている必要があります(例: Pidgin、Nudgeプラグインを導入したMiranda IM)。</translation>
     </message>
 </context>
 <context>
@@ -1563,11 +1579,11 @@ To work correctly, the plugin requires that the client of the other part support
     </message>
     <message>
         <source>Disable if chat window is active</source>
-        <translation type="unfinished"></translation>
+        <translation>チャットウィンドウがアクティブな場合は無効にする</translation>
     </message>
     <message>
         <source>Disable if contact isn&apos;t from your roster</source>
-        <translation type="unfinished"></translation>
+        <translation>名簿にないコンタクトの場合は無効にする</translation>
     </message>
     <message>
         <source>Online</source>
@@ -1595,40 +1611,41 @@ To work correctly, the plugin requires that the client of the other part support
     </message>
     <message>
         <source>Enable if status is:</source>
-        <translation type="unfinished"></translation>
+        <translation>次のステータスの場合に有効にする:</translation>
     </message>
     <message>
         <source>Auto Reply Message:</source>
-        <translation type="unfinished"></translation>
+        <translation>自動返信メッセージ:</translation>
     </message>
     <message>
         <source>for JIDs and conferences:</source>
-        <translation type="unfinished"></translation>
+        <translation>JIDとグループチャットの場合:</translation>
     </message>
     <message>
         <source>You can also specify a part of JID
 (without any additional symbols)</source>
-        <translation type="unfinished"></translation>
+        <translation>JIDの一部を指定することもできます
+(追加の記号は不要です)</translation>
     </message>
     <message>
         <source>Disable for your accounts (specify your JIDs):</source>
-        <translation type="unfinished"></translation>
+        <translation>自分のアカウントでは無効にする(JIDを指定):</translation>
     </message>
     <message>
         <source>Timeout to reset counter:</source>
-        <translation type="unfinished"></translation>
+        <translation>カウンターをリセットするタイムアウト:</translation>
     </message>
     <message>
         <source>min.</source>
-        <translation type="unfinished"></translation>
+        <translation>分</translation>
     </message>
     <message>
         <source>Send maximum</source>
-        <translation type="unfinished"></translation>
+        <translation>最大送信回数</translation>
     </message>
     <message>
         <source>times (-1=infinite)</source>
-        <translation type="unfinished"></translation>
+        <translation>回(-1=無制限)</translation>
     </message>
     <message>
         <source>Author: </source>
@@ -1650,11 +1667,21 @@ To work correctly, the plugin requires that the client of the other part support
 The list of exceptions for jids has two operating modes:
 * auto-responder is switched off for the list of exceptions, for the others is switched on (Disable mode)
 * auto-responder is switched on for the list of exceptions, for the others is switched off (Enable mode) </source>
-        <translation type="unfinished"></translation>
+        <translation>このプラグインは自動応答マシンとして機能します。次のようなシンプルな設定オプションがあります:
+* 自動応答用のテキストメッセージを設定する
+* グループチャットを含む指定したJIDを自動応答の対象から除外する(JIDグループチャットを指定した場合、例外にはすべてのプライベートメッセージが含まれます)
+* 一部のアカウントで自動応答を無効にする
+* 送信する自動メッセージの回数を設定する
+* 自動メッセージのカウンターがリセットされるまでの時間間隔を設定する
+* アクティブなタブでは自動応答を無効にする
+* 名簿にないコンタクトでは自動応答を無効にする
+JIDの例外リストには2つの動作モードがあります:
+* 例外リストでは自動応答をオフにし、それ以外ではオンにする(無効モード)
+* 例外リストでは自動応答をオンにし、それ以外ではオフにする(有効モード) </translation>
     </message>
     <message>
         <source>&lt;a href=&quot;https://psi-im.org/wiki/doku.php?id=en:plugins#autoreply_plugin&quot;&gt;Wiki (Online)&lt;/a&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;a href=&quot;https://psi-im.org/wiki/doku.php?id=en:plugins#autoreply_plugin&quot;&gt;Wiki (オンライン)&lt;/a&gt;</translation>
     </message>
 </context>
 <context>
@@ -1668,27 +1695,27 @@ The list of exceptions for jids has two operating modes:
     <name>AvCallManagerPrivate</name>
     <message>
         <source>The Jingle offer did not match the incoming call proposal.</source>
-        <translation type="unfinished"></translation>
+        <translation>Jingleのオファーが着信通話の提案と一致しませんでした。</translation>
     </message>
     <message>
         <source>Call answered on another device.</source>
-        <translation type="unfinished"></translation>
+        <translation>通話は別のデバイスで応答されました。</translation>
     </message>
     <message>
         <source>Call declined on another device.</source>
-        <translation type="unfinished"></translation>
+        <translation>通話は別のデバイスで拒否されました。</translation>
     </message>
     <message>
         <source>Call was declined.</source>
-        <translation type="unfinished"></translation>
+        <translation>通話は拒否されました。</translation>
     </message>
     <message>
         <source>Call was cancelled.</source>
-        <translation type="unfinished"></translation>
+        <translation>通話はキャンセルされました。</translation>
     </message>
     <message>
         <source>Call was finished.</source>
-        <translation type="unfinished"></translation>
+        <translation>通話は終了しました。</translation>
     </message>
 </context>
 <context>
@@ -1733,83 +1760,83 @@ The list of exceptions for jids has two operating modes:
     </message>
     <message>
         <source>The requested media type is not supported by the current media backend.</source>
-        <translation type="unfinished"></translation>
+        <translation>要求されたメディアタイプは現在のメディアバックエンドでサポートされていません。</translation>
     </message>
     <message>
         <source>The contact has no device to call.</source>
-        <translation type="unfinished"></translation>
+        <translation>このコンタクトには通話できるデバイスがありません。</translation>
     </message>
     <message>
         <source>Unable to send the call proposal.</source>
-        <translation type="unfinished"></translation>
+        <translation>通話の提案を送信できませんでした。</translation>
     </message>
     <message>
         <source>Unable to create a Jingle call session.</source>
-        <translation type="unfinished"></translation>
+        <translation>Jingle通話セッションを作成できませんでした。</translation>
     </message>
     <message>
         <source>Unable to create the requested RTP media.</source>
-        <translation type="unfinished"></translation>
+        <translation>要求されたRTPメディアを作成できませんでした。</translation>
     </message>
     <message>
         <source>Unable to initialize the media backend.</source>
-        <translation type="unfinished"></translation>
+        <translation>メディアバックエンドを初期化できませんでした。</translation>
     </message>
     <message>
         <source>No offered RTP media type was accepted.</source>
-        <translation type="unfinished"></translation>
+        <translation>提示されたRTPメディアタイプは受け入れられませんでした。</translation>
     </message>
     <message>
         <source>Unable to accept the incoming call proposal.</source>
-        <translation type="unfinished"></translation>
+        <translation>着信通話の提案を受け入れられませんでした。</translation>
     </message>
     <message>
         <source>A media file was selected as call input but no file is configured.</source>
-        <translation type="unfinished"></translation>
+        <translation>通話の入力としてメディアファイルが選択されていますが、ファイルが設定されていません。</translation>
     </message>
     <message>
         <source>No microphone is available.</source>
-        <translation type="unfinished"></translation>
+        <translation>利用可能なマイクがありません。</translation>
     </message>
     <message>
         <source>Unable to add a microphone to this session.</source>
-        <translation type="unfinished"></translation>
+        <translation>このセッションにマイクを追加できませんでした。</translation>
     </message>
     <message>
         <source>No camera is available.</source>
-        <translation type="unfinished"></translation>
+        <translation>利用可能なカメラがありません。</translation>
     </message>
     <message>
         <source>Wait for screen sharing to connect before enabling the camera.</source>
-        <translation type="unfinished"></translation>
+        <translation>カメラを有効にする前に、画面共有が接続されるまでお待ちください。</translation>
     </message>
     <message>
         <source>Unable to add a camera to this call.</source>
-        <translation type="unfinished"></translation>
+        <translation>この通話にカメラを追加できませんでした。</translation>
     </message>
     <message>
         <source>Wait for the camera to connect before sharing your screen.</source>
-        <translation type="unfinished"></translation>
+        <translation>画面を共有する前に、カメラが接続されるまでお待ちください。</translation>
     </message>
     <message>
         <source>The media backend cannot add screen sharing to this call.</source>
-        <translation type="unfinished"></translation>
+        <translation>メディアバックエンドはこの通話に画面共有を追加できません。</translation>
     </message>
     <message>
         <source>The peer did not accept any usable RTP media.</source>
-        <translation type="unfinished"></translation>
+        <translation>相手は利用可能なRTPメディアを受け入れませんでした。</translation>
     </message>
     <message>
         <source>Screen sharing was declined or could not connect.</source>
-        <translation type="unfinished"></translation>
+        <translation>画面共有が拒否されたか、接続できませんでした。</translation>
     </message>
     <message>
         <source>Call was terminated.</source>
-        <translation type="unfinished"></translation>
+        <translation>通話は終了されました。</translation>
     </message>
     <message>
         <source>Call was rejected or negotiation failed.</source>
-        <translation type="unfinished"></translation>
+        <translation>通話が拒否されたか、ネゴシエーションに失敗しました。</translation>
     </message>
 </context>
 <context>
@@ -1842,11 +1869,11 @@ The list of exceptions for jids has two operating modes:
     <name>BOBFileShareDownloader</name>
     <message>
         <source>&quot;Bits Of Binary&quot; data source is offline</source>
-        <translation type="unfinished"></translation>
+        <translation>「Bits Of Binary」データソースはオフラインです</translation>
     </message>
     <message>
         <source>Download using &quot;Bits Of Binary&quot; failed</source>
-        <translation type="unfinished"></translation>
+        <translation>「Bits Of Binary」を使用したダウンロードに失敗しました</translation>
     </message>
 </context>
 <context>
@@ -1879,7 +1906,9 @@ The list of exceptions for jids has two operating modes:
         <source>Play Battleship with your friends.
 This is a paper board game where you try to sink the opponent&apos;s ships.
 To invite a friend for a game, you can use contact menu item or the button on the toolbar in a chat window.</source>
-        <translation type="unfinished"></translation>
+        <translation>友達と海戦ゲームをプレイしましょう。
+相手の船を沈める紙ボードゲームです。
+友達をゲームに招待するには、コンタクトのメニュー項目またはチャットウィンドウのツールバーのボタンを使用できます。</translation>
     </message>
 </context>
 <context>
@@ -1928,6 +1957,14 @@ To invite a friend for a game, you can use contact menu item or the button on th
         <source>Name:</source>
         <translation>名前:</translation>
     </message>
+    <message>
+        <source>Keep local message history</source>
+        <translation>メッセージ履歴をこのデバイスに保存する</translation>
+    </message>
+    <message>
+        <source>Store this room\&apos;s messages on this device when account history logging is enabled.</source>
+        <translation>アカウントで履歴の記録が有効な場合、このルームのメッセージをこのデバイスに保存します。</translation>
+    </message>
 </context>
 <context>
     <name>BookmarkManageDlg</name>
@@ -1961,11 +1998,11 @@ To invite a friend for a game, you can use contact menu item or the button on th
     </message>
     <message>
         <source>Bookmark error</source>
-        <translation type="unfinished"></translation>
+        <translation>ブックマークエラー</translation>
     </message>
     <message>
         <source>The bookmark changes could not be submitted.</source>
-        <translation type="unfinished"></translation>
+        <translation>ブックマークの変更を送信できませんでした。</translation>
     </message>
 </context>
 <context>
@@ -2003,79 +2040,79 @@ To invite a friend for a game, you can use contact menu item or the button on th
     <name>CallDlg</name>
     <message>
         <source>Call</source>
-        <translation type="unfinished"></translation>
+        <translation>通話</translation>
     </message>
     <message>
         <source>Whiteboard</source>
-        <translation type="unfinished"></translation>
+        <translation>ホワイトボード</translation>
     </message>
     <message>
         <source>%1 — %2</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 — %2</translation>
     </message>
     <message>
         <source>Call failed</source>
-        <translation type="unfinished"></translation>
+        <translation>通話に失敗しました</translation>
     </message>
     <message>
         <source>The contact cannot be called.</source>
-        <translation type="unfinished"></translation>
+        <translation>このコンタクトには発信できません。</translation>
     </message>
     <message>
         <source>Unable to accept the whiteboard invitation.</source>
-        <translation type="unfinished"></translation>
+        <translation>ホワイトボードの招待を受け入れられませんでした。</translation>
     </message>
     <message>
         <source>The contact does not support whiteboards.</source>
-        <translation type="unfinished"></translation>
+        <translation>このコンタクトはホワイトボードをサポートしていません。</translation>
     </message>
     <message>
         <source>Unable to send the whiteboard invitation.</source>
-        <translation type="unfinished"></translation>
+        <translation>ホワイトボードの招待を送信できませんでした。</translation>
     </message>
     <message>
         <source>Unable to create a whiteboard.</source>
-        <translation type="unfinished"></translation>
+        <translation>ホワイトボードを作成できませんでした。</translation>
     </message>
     <message>
         <source>The invitation was declined or failed</source>
-        <translation type="unfinished"></translation>
+        <translation>招待が拒否されたか、失敗しました</translation>
     </message>
     <message>
         <source>Audio and video are not available.</source>
-        <translation type="unfinished"></translation>
+        <translation>オーディオとビデオを利用できません。</translation>
     </message>
     <message>
         <source>Call error</source>
-        <translation type="unfinished"></translation>
+        <translation>通話エラー</translation>
     </message>
     <message>
         <source>Unable to add a whiteboard to this call.</source>
-        <translation type="unfinished"></translation>
+        <translation>この通話にホワイトボードを追加できませんでした。</translation>
     </message>
     <message>
         <source>End-to-end encrypted with OMEMO; the whiteboard goes through the server</source>
-        <translation type="unfinished"></translation>
+        <translation>OMEMOによるエンドツーエンド暗号化。ホワイトボードはサーバーを経由します</translation>
     </message>
     <message>
         <source>End-to-end encrypted, verified with OMEMO</source>
-        <translation type="unfinished"></translation>
+        <translation>エンドツーエンド暗号化済み、OMEMOで検証済み</translation>
     </message>
     <message>
         <source>Encrypted, but the contact&apos;s OMEMO device is not trusted</source>
-        <translation type="unfinished"></translation>
+        <translation>暗号化済みですが、コンタクトのOMEMOデバイスは信頼されていません</translation>
     </message>
     <message>
         <source>Not end-to-end encrypted: the whiteboard goes through the server</source>
-        <translation type="unfinished"></translation>
+        <translation>エンドツーエンド暗号化なし: ホワイトボードはサーバーを経由します</translation>
     </message>
     <message>
         <source>Encrypted, not verified end-to-end</source>
-        <translation type="unfinished"></translation>
+        <translation>暗号化済みですが、エンドツーエンドで検証されていません</translation>
     </message>
     <message>
         <source>Refused: the encryption could not be verified with a trusted OMEMO device of the contact. See Options &gt; Security.</source>
-        <translation type="unfinished"></translation>
+        <translation>拒否: コンタクトの信頼されたOMEMOデバイスで暗号化を検証できませんでした。オプション &gt; セキュリティを参照してください。</translation>
     </message>
 </context>
 <context>
@@ -2149,7 +2186,7 @@ To invite a friend for a game, you can use contact menu item or the button on th
     <name>CallStage</name>
     <message>
         <source>Show %1 on the main stage</source>
-        <translation type="unfinished"></translation>
+        <translation>%1をメインステージに表示</translation>
     </message>
 </context>
 <context>
@@ -2157,43 +2194,44 @@ To invite a friend for a game, you can use contact menu item or the button on th
     <message>
         <source>Audio call
 Turn on your camera or share your screen</source>
-        <translation type="unfinished"></translation>
+        <translation>音声通話
+カメラをオンにするか、画面を共有してください</translation>
     </message>
     <message>
         <source>Shared screen</source>
-        <translation type="unfinished"></translation>
+        <translation>共有画面</translation>
     </message>
     <message>
         <source>Camera</source>
-        <translation type="unfinished"></translation>
+        <translation>カメラ</translation>
     </message>
     <message>
         <source>Choose microphone</source>
-        <translation type="unfinished"></translation>
+        <translation>マイクを選択</translation>
     </message>
     <message>
         <source>Choose camera</source>
-        <translation type="unfinished"></translation>
+        <translation>カメラを選択</translation>
     </message>
     <message>
         <source>HD · 2 Mbps</source>
-        <translation type="unfinished"></translation>
+        <translation>HD · 2 Mbps</translation>
     </message>
     <message>
         <source>Balanced · 1 Mbps</source>
-        <translation type="unfinished"></translation>
+        <translation>バランス · 1 Mbps</translation>
     </message>
     <message>
         <source>Low bandwidth · 400 kbps</source>
-        <translation type="unfinished"></translation>
+        <translation>低帯域 · 400 kbps</translation>
     </message>
     <message>
         <source>Video quality</source>
-        <translation type="unfinished"></translation>
+        <translation>映像品質</translation>
     </message>
     <message>
         <source>Call</source>
-        <translation type="unfinished"></translation>
+        <translation>通話</translation>
     </message>
     <message>
         <source>Close</source>
@@ -2201,51 +2239,51 @@ Turn on your camera or share your screen</source>
     </message>
     <message>
         <source>Close call window</source>
-        <translation type="unfinished"></translation>
+        <translation>通話ウィンドウを閉じる</translation>
     </message>
     <message>
         <source>Mute microphone</source>
-        <translation type="unfinished"></translation>
+        <translation>マイクをミュート</translation>
     </message>
     <message>
         <source>Unmute microphone</source>
-        <translation type="unfinished"></translation>
+        <translation>マイクのミュートを解除</translation>
     </message>
     <message>
         <source>Turn camera off</source>
-        <translation type="unfinished"></translation>
+        <translation>カメラをオフにする</translation>
     </message>
     <message>
         <source>Turn camera on</source>
-        <translation type="unfinished"></translation>
+        <translation>カメラをオンにする</translation>
     </message>
     <message>
         <source>Cancel screen selection</source>
-        <translation type="unfinished"></translation>
+        <translation>画面の選択をキャンセル</translation>
     </message>
     <message>
         <source>Cancel selected screen: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>選択した画面をキャンセル: %1</translation>
     </message>
     <message>
         <source>Stop sharing: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>共有を停止: %1</translation>
     </message>
     <message>
         <source>Share a display or window</source>
-        <translation type="unfinished"></translation>
+        <translation>ディスプレイまたはウィンドウを共有</translation>
     </message>
     <message>
         <source>Hide whiteboard</source>
-        <translation type="unfinished"></translation>
+        <translation>ホワイトボードを非表示</translation>
     </message>
     <message>
         <source>Show whiteboard</source>
-        <translation type="unfinished"></translation>
+        <translation>ホワイトボードを表示</translation>
     </message>
     <message>
         <source>End call (%1 elapsed)</source>
-        <translation type="unfinished"></translation>
+        <translation>通話を終了 (%1 経過)</translation>
     </message>
     <message>
         <source>Cancel</source>
@@ -2253,47 +2291,47 @@ Turn on your camera or share your screen</source>
     </message>
     <message>
         <source>Cancel call</source>
-        <translation type="unfinished"></translation>
+        <translation>通話をキャンセル</translation>
     </message>
     <message>
         <source>Selecting screen…</source>
-        <translation type="unfinished"></translation>
+        <translation>画面を選択中…</translation>
     </message>
     <message>
         <source>Screen selected: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>画面を選択しました: %1</translation>
     </message>
     <message>
         <source>Connecting screen…</source>
-        <translation type="unfinished"></translation>
+        <translation>画面に接続中…</translation>
     </message>
     <message>
         <source>Sharing: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>共有中: %1</translation>
     </message>
     <message>
         <source>Connected</source>
-        <translation type="unfinished"></translation>
+        <translation>接続済み</translation>
     </message>
     <message>
         <source>Connected · waiting for video</source>
-        <translation type="unfinished"></translation>
+        <translation>接続済み · 映像を待機中</translation>
     </message>
     <message>
         <source>Join whiteboard</source>
-        <translation type="unfinished"></translation>
+        <translation>ホワイトボードに参加</translation>
     </message>
     <message>
         <source>Invite</source>
-        <translation type="unfinished"></translation>
+        <translation>招待</translation>
     </message>
     <message>
         <source>Accept call</source>
-        <translation type="unfinished"></translation>
+        <translation>通話を応答</translation>
     </message>
     <message>
         <source>Session ended</source>
-        <translation type="unfinished"></translation>
+        <translation>セッション終了</translation>
     </message>
     <message>
         <source>Call ended</source>
@@ -2301,23 +2339,23 @@ Turn on your camera or share your screen</source>
     </message>
     <message>
         <source>Whiteboard</source>
-        <translation type="unfinished"></translation>
+        <translation>ホワイトボード</translation>
     </message>
     <message>
         <source>Calls are not available with this contact</source>
-        <translation type="unfinished"></translation>
+        <translation>このコンタクトとは通話できません</translation>
     </message>
     <message>
         <source>No devices available</source>
-        <translation type="unfinished"></translation>
+        <translation>利用可能なデバイスがありません</translation>
     </message>
     <message>
         <source>System default (%1)</source>
-        <translation type="unfinished"></translation>
+        <translation>システム既定 (%1)</translation>
     </message>
     <message>
         <source>Device unavailable; using %1</source>
-        <translation type="unfinished"></translation>
+        <translation>デバイスを利用できないため、%1 を使用します</translation>
     </message>
 </context>
 <context>
@@ -2339,7 +2377,7 @@ Turn on your camera or share your screen</source>
     </message>
     <message>
         <source>You need to pass verification</source>
-        <translation type="unfinished"></translation>
+        <translation>認証を完了する必要があります</translation>
     </message>
     <message>
         <source>AccountLabel</source>
@@ -2603,22 +2641,26 @@ Do you still want to close the window?</source>
     </message>
     <message>
         <source>Encryption is enabled</source>
-        <translation type="unfinished"></translation>
+        <translation>暗号化は有効です</translation>
     </message>
     <message>
         <source>Encryption is disabled</source>
-        <translation type="unfinished"></translation>
+        <translation>暗号化は無効です</translation>
     </message>
     <message>
         <source>%1 encryption is enabled</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 暗号化は有効です</translation>
+    </message>
+    <message>
+        <source>Message NOT sent: %1</source>
+        <translation>メッセージは送信されませんでした: %1</translation>
     </message>
 </context>
 <context>
     <name>ChatEdit</name>
     <message>
         <source>Paste as Quotation</source>
-        <translation type="unfinished"></translation>
+        <translation>引用として貼り付け</translation>
     </message>
     <message>
         <source>Add to dictionary</source>
@@ -2626,82 +2668,82 @@ Do you still want to close the window?</source>
     </message>
     <message>
         <source>Recording (%1 sec left)</source>
-        <translation type="unfinished"></translation>
+        <translation>録音中 (%1 秒残り)</translation>
     </message>
     <message>
         <source>Record and share audio note while pressed</source>
-        <translation type="unfinished"></translation>
+        <translation>押している間、音声メモを録音して共有</translation>
     </message>
     <message>
         <source>Audio recording failed</source>
-        <translation type="unfinished"></translation>
+        <translation>音声の録音に失敗しました</translation>
     </message>
 </context>
 <context>
     <name>ChatEditProxy</name>
     <message>
         <source>Reply</source>
-        <translation type="unfinished"></translation>
+        <translation>返信</translation>
     </message>
     <message>
         <source>Reply to %1</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 に返信</translation>
     </message>
 </context>
 <context>
     <name>ChatTimestamp</name>
     <message>
         <source>just now</source>
-        <translation type="unfinished"></translation>
+        <translation>たった今</translation>
     </message>
     <message>
         <source>1 minute ago</source>
-        <translation type="unfinished"></translation>
+        <translation>1 分前</translation>
     </message>
     <message numerus="yes">
         <source>%n minutes ago</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>%n 分前</numerusform>
         </translation>
     </message>
     <message>
         <source>1 hour ago</source>
-        <translation type="unfinished"></translation>
+        <translation>1 時間前</translation>
     </message>
     <message numerus="yes">
         <source>%n hours ago</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>%n 時間前</numerusform>
         </translation>
     </message>
     <message>
         <source>1 day ago</source>
-        <translation type="unfinished"></translation>
+        <translation>1 日前</translation>
     </message>
     <message numerus="yes">
         <source>%n days ago</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>%n 日前</numerusform>
         </translation>
     </message>
     <message>
         <source>1 month ago</source>
-        <translation type="unfinished"></translation>
+        <translation>1 か月前</translation>
     </message>
     <message numerus="yes">
         <source>%n months ago</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>%n か月前</numerusform>
         </translation>
     </message>
     <message>
         <source>1 year ago</source>
-        <translation type="unfinished"></translation>
+        <translation>1 年前</translation>
     </message>
     <message numerus="yes">
         <source>%n years ago</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>%n 年前</numerusform>
         </translation>
     </message>
 </context>
@@ -2744,7 +2786,8 @@ Do you still want to close the window?</source>
     <message>
         <source>Player %1 invites you 
 to play chess. He wants to play %2.</source>
-        <translation type="unfinished"></translation>
+        <translation>プレイヤー %1 があなたをチェスに招待しています 
+%2 での対局を希望しています。</translation>
     </message>
 </context>
 <context>
@@ -2817,13 +2860,15 @@ For sending commands, normal messages are used, so this plugin will always work 
     </message>
     <message>
         <source>&lt;a href=&quot;https://psi-im.org/wiki/doku.php?id=en:plugins#chess_plugin&quot;&gt;Wiki (Online)&lt;/a&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;a href=&quot;https://psi-im.org/wiki/doku.php?id=en:plugins#chess_plugin&quot;&gt;Wiki (オンライン)&lt;/a&gt;</translation>
     </message>
     <message>
         <source>Play chess with your friends.
 The plugin is compatible with a similar plugin for Tkabber.
 To invite a friend for a game, you can use contact menu item or the button on the toolbar in a chat window.</source>
-        <translation type="unfinished"></translation>
+        <translation>友達とチェスを楽しめます。
+このプラグインは Tkabber の類似プラグインと互換性があります。
+対局に友達を招待するには、コンタクトメニューの項目またはチャットウィンドウのツールバーのボタンを使用できます。</translation>
     </message>
 </context>
 <context>
@@ -2834,12 +2879,13 @@ To invite a friend for a game, you can use contact menu item or the button on th
     </message>
     <message>
         <source>Moves:</source>
-        <translation type="unfinished"></translation>
+        <translation>手:</translation>
     </message>
     <message>
         <source>    White    Black
 </source>
-        <translation type="unfinished"></translation>
+        <translation>    白    黒
+</translation>
     </message>
     <message>
         <source>Load game</source>
@@ -2859,7 +2905,7 @@ To invite a friend for a game, you can use contact menu item or the button on th
     </message>
     <message>
         <source>Enable sound</source>
-        <translation type="unfinished"></translation>
+        <translation>サウンドを有効にする</translation>
     </message>
     <message>
         <source>File</source>
@@ -2948,11 +2994,11 @@ To invite a friend for a game, you can use contact menu item or the button on th
     </message>
     <message>
         <source>Clear &amp;Juick Cache</source>
-        <translation type="unfinished"></translation>
+        <translation>Juick キャッシュをクリア(&amp;J)</translation>
     </message>
     <message>
         <source>Clear &amp;Birthdays Cache</source>
-        <translation type="unfinished"></translation>
+        <translation>誕生日キャッシュをクリア(&amp;B)</translation>
     </message>
     <message>
         <source>&amp;File</source>
@@ -2960,7 +3006,7 @@ To invite a friend for a game, you can use contact menu item or the button on th
     </message>
     <message>
         <source>&amp;Actions</source>
-        <translation type="unfinished"></translation>
+        <translation>アクション(&amp;A)</translation>
     </message>
     <message>
         <source>History files: </source>
@@ -2980,7 +3026,7 @@ To invite a friend for a game, you can use contact menu item or the button on th
     </message>
     <message>
         <source>Are You Sure?</source>
-        <translation type="unfinished"></translation>
+        <translation>本当によろしいですか?</translation>
     </message>
     <message>
         <source>Clear vCards</source>
@@ -2992,7 +3038,7 @@ To invite a friend for a game, you can use contact menu item or the button on th
     </message>
     <message>
         <source>Clear Options</source>
-        <translation type="unfinished"></translation>
+        <translation>オプションをクリア</translation>
     </message>
     <message>
         <source>Not supported yet!</source>
@@ -3008,11 +3054,11 @@ To invite a friend for a game, you can use contact menu item or the button on th
     </message>
     <message>
         <source>Clear Juick Cache</source>
-        <translation type="unfinished"></translation>
+        <translation>Juick キャッシュをクリア</translation>
     </message>
     <message>
         <source>Juick Cache Successfully Cleared</source>
-        <translation type="unfinished"></translation>
+        <translation>Juick キャッシュは正常にクリアされました。</translation>
     </message>
     <message>
         <source>Something wrong!</source>
@@ -3035,7 +3081,7 @@ To invite a friend for a game, you can use contact menu item or the button on th
     <name>CleanerPlugin</name>
     <message>
         <source>Launch Cleaner</source>
-        <translation type="unfinished"></translation>
+        <translation>クリーナーを起動</translation>
     </message>
     <message>
         <source>Author: </source>
@@ -3048,11 +3094,12 @@ To invite a friend for a game, you can use contact menu item or the button on th
     <message>
         <source>This plugin is designed to clear the avatar cache, saved local copies of vCards and history logs.
 You can preview items before deleting them from your hard drive.</source>
-        <translation type="unfinished"></translation>
+        <translation>このプラグインは、アバターキャッシュ、保存された vCards のローカルコピー、履歴ログをクリアするためのものです。
+ハードディスクから削除する前に項目をプレビューできます。</translation>
     </message>
     <message>
         <source>&lt;a href=&quot;https://psi-im.org/wiki/doku.php?id=en:plugins#cleaner_plugin&quot;&gt;Wiki (Online)&lt;/a&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;a href=&quot;https://psi-im.org/wiki/doku.php?id=en:plugins#cleaner_plugin&quot;&gt;Wiki (オンライン)&lt;/a&gt;</translation>
     </message>
 </context>
 <context>
@@ -3111,15 +3158,15 @@ You can preview items before deleting them from your hard drive.</source>
     <name>ClearingViewer</name>
     <message>
         <source>Check</source>
-        <translation type="unfinished"></translation>
+        <translation>チェック</translation>
     </message>
     <message>
         <source>Uncheck</source>
-        <translation type="unfinished"></translation>
+        <translation>チェックを外す</translation>
     </message>
     <message>
         <source>Invert</source>
-        <translation type="unfinished"></translation>
+        <translation>反転</translation>
     </message>
 </context>
 <context>
@@ -3154,7 +3201,9 @@ You can preview items before deleting them from your hard drive.</source>
         <source>The plugin is intended for substitution of the client version, his name and operating system type.
 You can specify the version of the client and OS or to select them from the preset list.
 </source>
-        <translation type="unfinished"></translation>
+        <translation>このプラグインは、クライアントのバージョン、名前、オペレーティングシステムの種類を置き換えるためのものです。
+クライアントと OS のバージョンを指定するか、プリセットリストから選択できます。
+</translation>
     </message>
 </context>
 <context>
@@ -3168,83 +3217,83 @@ You can specify the version of the client and OS or to select them from the pres
     <name>CodeBlockWidget</name>
     <message>
         <source>Choose syntax highlighting language</source>
-        <translation type="unfinished"></translation>
+        <translation>シンタックスハイライトの言語を選択</translation>
     </message>
     <message>
         <source>Code language</source>
-        <translation type="unfinished"></translation>
+        <translation>コード言語</translation>
     </message>
     <message>
         <source>Copy code</source>
-        <translation type="unfinished"></translation>
+        <translation>コードをコピー</translation>
     </message>
     <message>
         <source>Word wrap</source>
-        <translation type="unfinished"></translation>
+        <translation>折り返し</translation>
     </message>
     <message>
         <source>Wrap long lines</source>
-        <translation type="unfinished"></translation>
+        <translation>長い行を折り返す</translation>
     </message>
     <message>
         <source>Disable word wrap</source>
-        <translation type="unfinished"></translation>
+        <translation>折り返しを無効にする</translation>
     </message>
     <message>
         <source>Open code in window</source>
-        <translation type="unfinished"></translation>
+        <translation>コードをウィンドウで開く</translation>
     </message>
     <message>
         <source>Open code in a separate window</source>
-        <translation type="unfinished"></translation>
+        <translation>コードを別ウィンドウで開く</translation>
     </message>
     <message>
         <source>Format</source>
-        <translation type="unfinished"></translation>
+        <translation>整形</translation>
     </message>
     <message>
         <source>Format JSON or XML for reading</source>
-        <translation type="unfinished"></translation>
+        <translation>JSON または XML を読みやすく整形</translation>
     </message>
     <message>
         <source>Run</source>
-        <translation type="unfinished"></translation>
+        <translation>実行</translation>
     </message>
     <message>
         <source>Run received code?</source>
-        <translation type="unfinished"></translation>
+        <translation>受信したコードを実行しますか?</translation>
     </message>
     <message>
         <source>Executing code from a message can read, modify or delete local data. Only continue if you have reviewed the code and trust its source.</source>
-        <translation type="unfinished"></translation>
+        <translation>メッセージ内のコードを実行すると、ローカルデータの読み取り、変更、削除が行われる可能性があります。コードを確認し、その出所を信頼できる場合にのみ続行してください。</translation>
     </message>
     <message>
         <source>I understand and accept the risk of running code from an unverified source.</source>
-        <translation type="unfinished"></translation>
+        <translation>未検証のソースからのコードを実行するリスクを理解し、受け入れます。</translation>
     </message>
     <message>
         <source>Plain text</source>
-        <translation type="unfinished"></translation>
+        <translation>プレーンテキスト</translation>
     </message>
     <message>
         <source>Syntax highlighting: %1. Click to choose another language.</source>
-        <translation type="unfinished"></translation>
+        <translation>シンタックスハイライト: %1。クリックして別の言語を選択してください。</translation>
     </message>
     <message>
         <source>Format for reading (toggle original)</source>
-        <translation type="unfinished"></translation>
+        <translation>読みやすく整形 (元の表示に切り替え)</translation>
     </message>
     <message>
         <source>Format available for valid JSON or XML, up to 2 MiB</source>
-        <translation type="unfinished"></translation>
+        <translation>整形は有効な JSON または XML (最大 2 MiB) で利用できます</translation>
     </message>
     <message>
         <source>Original</source>
-        <translation type="unfinished"></translation>
+        <translation>元の表示</translation>
     </message>
     <message>
         <source>Code</source>
-        <translation type="unfinished"></translation>
+        <translation>コード</translation>
     </message>
 </context>
 <context>
@@ -3255,11 +3304,11 @@ You can specify the version of the client and OS or to select them from the pres
     </message>
     <message>
         <source>&amp;Case sensitive</source>
-        <translation type="unfinished"></translation>
+        <translation>大文字と小文字を区別(&amp;C)</translation>
     </message>
     <message>
         <source>First page</source>
-        <translation type="unfinished"></translation>
+        <translation>最初のページ</translation>
     </message>
     <message>
         <source>Previous page</source>
@@ -3271,14 +3320,14 @@ You can specify the version of the client and OS or to select them from the pres
     </message>
     <message>
         <source>Last page</source>
-        <translation type="unfinished"></translation>
+        <translation>最後のページ</translation>
     </message>
 </context>
 <context>
     <name>ConferenceLogger</name>
     <message>
         <source>You can find your logs here:</source>
-        <translation type="unfinished"></translation>
+        <translation>ログはこちらにあります:</translation>
     </message>
     <message>
         <source>Logs:</source>
@@ -3297,7 +3346,10 @@ You can specify the version of the client and OS or to select them from the pres
 Groupchats logs can be viewed from the plugin settings or by clicking on the appropriate button on the toolbar in the active window/tab with groupchat.
 
 Note: To work correctly, the the Groupchat Toolbar must be enabled.</source>
-        <translation type="unfinished"></translation>
+        <translation>このプラグインは、Psi ユーザーが参加しているグループチャットのログを保存するためのものです。
+グループチャットのログは、プラグイン設定から、またはグループチャットのアクティブなウィンドウ/タブのツールバーにある該当ボタンをクリックして表示できます。
+
+注: 正しく動作するには、グループチャットツールバーを有効にする必要があります。</translation>
     </message>
     <message>
         <source>Author: </source>
@@ -3309,7 +3361,7 @@ Note: To work correctly, the the Groupchat Toolbar must be enabled.</source>
     </message>
     <message>
         <source>&lt;a href=&quot;https://psi-im.org/wiki/doku.php?id=en:plugins#conference_logger_plugin&quot;&gt;Wiki (Online)&lt;/a&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;a href=&quot;https://psi-im.org/wiki/doku.php?id=en:plugins#conference_logger_plugin&quot;&gt;Wiki (オンライン)&lt;/a&gt;</translation>
     </message>
 </context>
 <context>
@@ -3324,11 +3376,11 @@ Note: To work correctly, the the Groupchat Toolbar must be enabled.</source>
     </message>
     <message>
         <source>Activity</source>
-        <translation type="unfinished"></translation>
+        <translation>アクティビティ</translation>
     </message>
     <message>
         <source>GeoLocation</source>
-        <translation type="unfinished"></translation>
+        <translation>位置情報</translation>
     </message>
     <message>
         <source>Set Avatar</source>
@@ -3340,7 +3392,7 @@ Note: To work correctly, the the Groupchat Toolbar must be enabled.</source>
     </message>
     <message>
         <source>&amp;Contacts Manager</source>
-        <translation type="unfinished"></translation>
+        <translation>コンタクトマネージャー(&amp;C)</translation>
     </message>
     <message>
         <source>Manage Bookmarks</source>
@@ -3420,11 +3472,11 @@ Note: To work correctly, the the Groupchat Toolbar must be enabled.</source>
     </message>
     <message>
         <source>&amp;XMPP Console</source>
-        <translation type="unfinished"></translation>
+        <translation>XMPP コンソール(&amp;X)</translation>
     </message>
     <message>
         <source>Blocked Contacts...</source>
-        <translation type="unfinished"></translation>
+        <translation>ブロックしているコンタクト...</translation>
     </message>
     <message>
         <source>Blocked Contacts</source>
@@ -3432,11 +3484,11 @@ Note: To work correctly, the the Groupchat Toolbar must be enabled.</source>
     </message>
     <message>
         <source>Server blocklist (XEP-0191)</source>
-        <translation type="unfinished"></translation>
+        <translation>サーバーブロックリスト (XEP-0191)</translation>
     </message>
     <message>
         <source>Block JID...</source>
-        <translation type="unfinished"></translation>
+        <translation>JID をブロック...</translation>
     </message>
     <message>
         <source>Unblock</source>
@@ -3444,11 +3496,11 @@ Note: To work correctly, the the Groupchat Toolbar must be enabled.</source>
     </message>
     <message>
         <source>Block JID</source>
-        <translation type="unfinished"></translation>
+        <translation>JID をブロック</translation>
     </message>
     <message>
         <source>XMPP address:</source>
-        <translation type="unfinished"></translation>
+        <translation>XMPP アドレス:</translation>
     </message>
 </context>
 <context>
@@ -3478,15 +3530,15 @@ Note: To work correctly, the the Groupchat Toolbar must be enabled.</source>
     </message>
     <message>
         <source>Resend Authorization to Group</source>
-        <translation type="unfinished"></translation>
+        <translation>グループに承認を再送信</translation>
     </message>
     <message>
         <source>Request Authorization from Group</source>
-        <translation type="unfinished"></translation>
+        <translation>グループに承認を要求</translation>
     </message>
     <message>
         <source>Remove Authorization from Group</source>
-        <translation type="unfinished"></translation>
+        <translation>グループから承認を削除</translation>
     </message>
     <message>
         <source>Send Status to Group</source>
@@ -3506,15 +3558,15 @@ Note: To work correctly, the the Groupchat Toolbar must be enabled.</source>
     </message>
     <message>
         <source>Hide All</source>
-        <translation type="unfinished"></translation>
+        <translation>すべて非表示</translation>
     </message>
     <message>
         <source>Show All</source>
-        <translation type="unfinished"></translation>
+        <translation>すべて表示</translation>
     </message>
     <message>
         <source>Leave All</source>
-        <translation type="unfinished"></translation>
+        <translation>すべて退出</translation>
     </message>
     <message>
         <source>Hidden</source>
@@ -3545,7 +3597,7 @@ Proceed?</source>
     </message>
     <message>
         <source>Conferences</source>
-        <translation type="unfinished"></translation>
+        <translation>カンファレンス</translation>
     </message>
 </context>
 <context>
@@ -3559,15 +3611,15 @@ Proceed?</source>
     <name>ContactManagerDlg</name>
     <message>
         <source>Contacts Manager</source>
-        <translation type="unfinished"></translation>
+        <translation>コンタクトマネージャー</translation>
     </message>
     <message>
         <source>Field</source>
-        <translation type="unfinished"></translation>
+        <translation>フィールド</translation>
     </message>
     <message>
         <source>Action</source>
-        <translation type="unfinished"></translation>
+        <translation>アクション</translation>
     </message>
     <message>
         <source>Execute</source>
@@ -3583,19 +3635,19 @@ Proceed?</source>
     </message>
     <message>
         <source>Auth request</source>
-        <translation type="unfinished"></translation>
+        <translation>承認リクエスト</translation>
     </message>
     <message>
         <source>Auth grant</source>
-        <translation type="unfinished"></translation>
+        <translation>承認許可</translation>
     </message>
     <message>
         <source>Change domain</source>
-        <translation type="unfinished"></translation>
+        <translation>ドメインを変更</translation>
     </message>
     <message>
         <source>Resolve nicks</source>
-        <translation type="unfinished"></translation>
+        <translation>ニックネームを解決</translation>
     </message>
     <message>
         <source>Move to group</source>
@@ -3603,15 +3655,15 @@ Proceed?</source>
     </message>
     <message>
         <source>Export</source>
-        <translation type="unfinished"></translation>
+        <translation>エクスポート</translation>
     </message>
     <message>
         <source>Import</source>
-        <translation type="unfinished"></translation>
+        <translation>インポート</translation>
     </message>
     <message>
         <source>Simple</source>
-        <translation type="unfinished"></translation>
+        <translation>シンプル</translation>
     </message>
     <message>
         <source>RegExp</source>
@@ -3619,23 +3671,23 @@ Proceed?</source>
     </message>
     <message>
         <source>Removal confirmation</source>
-        <translation type="unfinished"></translation>
+        <translation>削除の確認</translation>
     </message>
     <message>
         <source>Are you sure want to delete selected contacts?</source>
-        <translation type="unfinished"></translation>
+        <translation>選択したコンタクトを削除してもよろしいですか?</translation>
     </message>
     <message>
         <source>Invalid</source>
-        <translation type="unfinished"></translation>
+        <translation>無効</translation>
     </message>
     <message>
         <source>This action is not supported atm</source>
-        <translation type="unfinished"></translation>
+        <translation>この操作は現在サポートされていません</translation>
     </message>
     <message>
         <source>Please fill parameter field with new domain name</source>
-        <translation type="unfinished"></translation>
+        <translation>パラメータフィールドに新しいドメイン名を入力してください</translation>
     </message>
     <message>
         <source>Roster file</source>
@@ -3643,39 +3695,39 @@ Proceed?</source>
     </message>
     <message>
         <source>Save error!</source>
-        <translation type="unfinished"></translation>
+        <translation>保存エラー!</translation>
     </message>
     <message>
         <source>Can&apos;t open file %1 for writing</source>
-        <translation type="unfinished"></translation>
+        <translation>ファイル %1 を書き込み用に開けません</translation>
     </message>
     <message>
         <source>Open error!</source>
-        <translation type="unfinished"></translation>
+        <translation>オープンエラー!</translation>
     </message>
     <message>
         <source>Can&apos;t open file %1 for reading</source>
-        <translation type="unfinished"></translation>
+        <translation>ファイル %1 を読み取り用に開けません</translation>
     </message>
     <message>
         <source>File %1 is not xml file</source>
-        <translation type="unfinished"></translation>
+        <translation>ファイル %1 は XML ファイルではありません</translation>
     </message>
     <message>
         <source>Nothing to do..</source>
-        <translation type="unfinished"></translation>
+        <translation>何もすることがありません..</translation>
     </message>
     <message>
         <source>No contacts found in file %1</source>
-        <translation type="unfinished"></translation>
+        <translation>ファイル %1 にコンタクトが見つかりません</translation>
     </message>
     <message>
         <source>Confirm contacts importing</source>
-        <translation type="unfinished"></translation>
+        <translation>コンタクトのインポートの確認</translation>
     </message>
     <message>
         <source>Do you really want to import these contacts?</source>
-        <translation type="unfinished"></translation>
+        <translation>これらのコンタクトを本当にインポートしますか?</translation>
     </message>
 </context>
 <context>
@@ -3705,15 +3757,15 @@ Proceed?</source>
     <name>ContactManagerView</name>
     <message>
         <source>Check</source>
-        <translation type="unfinished"></translation>
+        <translation>チェック</translation>
     </message>
     <message>
         <source>Uncheck</source>
-        <translation type="unfinished"></translation>
+        <translation>チェックを外す</translation>
     </message>
     <message>
         <source>Invert</source>
-        <translation type="unfinished"></translation>
+        <translation>反転</translation>
     </message>
 </context>
 <context>
@@ -3739,7 +3791,7 @@ Proceed?</source>
     </message>
     <message>
         <source>This plugin is designed to make it easy to download and install iconsets and other resources for Psi.</source>
-        <translation type="unfinished"></translation>
+        <translation>このプラグインは、Psi 用のアイコンセットやその他のリソースを簡単にダウンロードしてインストールするためのものです。</translation>
     </message>
 </context>
 <context>
@@ -3769,18 +3821,18 @@ Proceed?</source>
     <name>DateWidget</name>
     <message>
         <source>never</source>
-        <translation type="unfinished"></translation>
+        <translation>なし</translation>
     </message>
 </context>
 <context>
     <name>DesktopUtil</name>
     <message>
         <source>Choose another player…</source>
-        <translation type="unfinished"></translation>
+        <translation>別のプレイヤーを選択…</translation>
     </message>
     <message>
         <source>External media player</source>
-        <translation type="unfinished"></translation>
+        <translation>外部メディアプレイヤー</translation>
     </message>
     <message>
         <source>Player:</source>
@@ -3788,11 +3840,11 @@ Proceed?</source>
     </message>
     <message>
         <source>Choose media player executable</source>
-        <translation type="unfinished"></translation>
+        <translation>メディアプレイヤーの実行ファイルを選択</translation>
     </message>
     <message>
         <source>Could not start the media player. Choose another player and try again.</source>
-        <translation type="unfinished"></translation>
+        <translation>メディアプレイヤーを起動できませんでした。別のプレイヤーを選択して、もう一度お試しください。</translation>
     </message>
 </context>
 <context>
@@ -3820,7 +3872,7 @@ Proceed?</source>
     </message>
     <message>
         <source>Filter by JID:</source>
-        <translation type="unfinished"></translation>
+        <translation>JIDでフィルター:</translation>
     </message>
     <message>
         <source>Auto-browse into objects</source>
@@ -3887,11 +3939,11 @@ Proceed?</source>
     </message>
     <message>
         <source>Unregister</source>
-        <translation type="unfinished"></translation>
+        <translation>登録解除</translation>
     </message>
     <message>
         <source>&amp;Unregister</source>
-        <translation type="unfinished"></translation>
+        <translation>登録解除(&amp;U)</translation>
     </message>
     <message>
         <source>Search</source>
@@ -3935,11 +3987,11 @@ Proceed?</source>
     </message>
     <message>
         <source>Query version</source>
-        <translation type="unfinished"></translation>
+        <translation>バージョンを問い合わせる</translation>
     </message>
     <message>
         <source>&amp;Query version</source>
-        <translation type="unfinished"></translation>
+        <translation>バージョンを問い合わせる(&amp;Q)</translation>
     </message>
     <message>
         <source>Service Discovery toolbar</source>
@@ -3967,7 +4019,7 @@ Proceed?</source>
     <message>
         <source>more items</source>
         <comment>Getting more disco items in order page by page</comment>
-        <translation type="unfinished"></translation>
+        <translation>さらに項目を読み込む</translation>
     </message>
 </context>
 <context>
@@ -4009,7 +4061,7 @@ Proceed?</source>
     <name>DisplayProxy</name>
     <message>
         <source>deleted</source>
-        <translation type="unfinished"></translation>
+        <translation>削除済み</translation>
     </message>
 </context>
 <context>
@@ -4054,35 +4106,40 @@ Proceed?</source>
     <name>EDBSqLite</name>
     <message>
         <source>Unable to decrypt archived message</source>
-        <translation type="unfinished"></translation>
+        <translation>アーカイブされたメッセージを復号できません</translation>
+    </message>
+    <message>
+        <source>This message was not encrypted for your device</source>
+        <translation>このメッセージはこのデバイス向けに暗号化されていません</translation>
     </message>
 </context>
 <context>
     <name>EditItemDlg</name>
     <message>
         <source>Watch For...</source>
-        <translation type="unfinished"></translation>
+        <translation>監視対象...</translation>
     </message>
     <message>
         <source>JID*</source>
-        <translation type="unfinished"></translation>
+        <translation>JID*</translation>
     </message>
     <message>
         <source>Text**</source>
-        <translation type="unfinished"></translation>
+        <translation>テキスト**</translation>
     </message>
     <message>
         <source>*Regular expressions can be used</source>
-        <translation type="unfinished"></translation>
+        <translation>*正規表現を使用できます</translation>
     </message>
     <message>
         <source>**List of words can be used.
   Each word can use regular expression</source>
-        <translation type="unfinished"></translation>
+        <translation>**単語のリストを使用できます。
+  各単語には正規表現を使用できます</translation>
     </message>
     <message>
         <source>Use for</source>
-        <translation type="unfinished"></translation>
+        <translation>適用先</translation>
     </message>
     <message>
         <source>Chats</source>
@@ -4094,11 +4151,11 @@ Proceed?</source>
     </message>
     <message>
         <source>Always play sound</source>
-        <translation type="unfinished"></translation>
+        <translation>常にサウンドを再生</translation>
     </message>
     <message>
         <source>Sound:</source>
-        <translation type="unfinished"></translation>
+        <translation>サウンド:</translation>
     </message>
     <message>
         <source>Choose a sound file</source>
@@ -4113,15 +4170,15 @@ Proceed?</source>
     <name>EditNote</name>
     <message>
         <source>Edit Note</source>
-        <translation type="unfinished"></translation>
+        <translation>ノートを編集</translation>
     </message>
     <message>
         <source>Title:</source>
-        <translation type="unfinished"></translation>
+        <translation>タイトル:</translation>
     </message>
     <message>
         <source>Tags:</source>
-        <translation type="unfinished"></translation>
+        <translation>タグ:</translation>
     </message>
 </context>
 <context>
@@ -4136,11 +4193,11 @@ Proceed?</source>
     </message>
     <message>
         <source>Url:</source>
-        <translation type="unfinished"></translation>
+        <translation>URL:</translation>
     </message>
     <message>
         <source>User Name*:</source>
-        <translation type="unfinished"></translation>
+        <translation>ユーザー名*:</translation>
     </message>
     <message>
         <source>Password*:</source>
@@ -4148,23 +4205,23 @@ Proceed?</source>
     </message>
     <message>
         <source>PostData**:</source>
-        <translation type="unfinished"></translation>
+        <translation>POSTデータ**:</translation>
     </message>
     <message>
         <source>File Input**:</source>
-        <translation type="unfinished"></translation>
+        <translation>ファイル入力**:</translation>
     </message>
     <message>
         <source>RegExp**:</source>
-        <translation type="unfinished"></translation>
+        <translation>正規表現**:</translation>
     </message>
     <message>
         <source>*for FTP servers only</source>
-        <translation type="unfinished"></translation>
+        <translation>*FTPサーバー専用</translation>
     </message>
     <message>
         <source>**for HTTP servers only</source>
-        <translation type="unfinished"></translation>
+        <translation>**HTTPサーバー専用</translation>
     </message>
     <message>
         <source>Use proxy server</source>
@@ -4175,39 +4232,39 @@ Proceed?</source>
     <name>EmojiRegistry</name>
     <message>
         <source>Smileys &amp; Emotion</source>
-        <translation type="unfinished"></translation>
+        <translation>スマイリーと感情</translation>
     </message>
     <message>
         <source>People &amp; Body</source>
-        <translation type="unfinished"></translation>
+        <translation>人と体</translation>
     </message>
     <message>
         <source>Animals &amp; Nature</source>
-        <translation type="unfinished"></translation>
+        <translation>動物と自然</translation>
     </message>
     <message>
         <source>Food &amp; Drink</source>
-        <translation type="unfinished"></translation>
+        <translation>食べ物と飲み物</translation>
     </message>
     <message>
         <source>Travel &amp; Places</source>
-        <translation type="unfinished"></translation>
+        <translation>旅行と場所</translation>
     </message>
     <message>
         <source>Activities</source>
-        <translation type="unfinished"></translation>
+        <translation>アクティビティ</translation>
     </message>
     <message>
         <source>Objects</source>
-        <translation type="unfinished"></translation>
+        <translation>オブジェクト</translation>
     </message>
     <message>
         <source>Symbols</source>
-        <translation type="unfinished"></translation>
+        <translation>記号</translation>
     </message>
     <message>
         <source>Flags</source>
-        <translation type="unfinished"></translation>
+        <translation>旗</translation>
     </message>
 </context>
 <context>
@@ -4218,16 +4275,17 @@ Proceed?</source>
     </message>
     <message>
         <source>Missed messages: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>未読メッセージ: %1</translation>
     </message>
     <message>
         <source>Enum Messages</source>
-        <translation type="unfinished"></translation>
+        <translation>メッセージの列挙</translation>
     </message>
     <message>
         <source>The plugin is designed to enumerate messages, adding the messages numbers in chat logs and notification of missed messages. 
 Supports per contact on / off message enumeration via the buttons on the chats toolbar.</source>
-        <translation type="unfinished"></translation>
+        <translation>このプラグインはメッセージを列挙し、チャットログにメッセージ番号を追加するとともに、未読メッセージを通知します。 
+チャットツールバーのボタンで、連絡先ごとにメッセージの列挙をオン/オフできます。</translation>
     </message>
 </context>
 <context>
@@ -4426,18 +4484,18 @@ If you wish to confirm this request, please press Confirm button. Otherwise pres
     </message>
     <message>
         <source>For all</source>
-        <translation type="unfinished"></translation>
+        <translation>すべてに適用</translation>
     </message>
 </context>
 <context>
     <name>EventNotifier</name>
     <message>
         <source>Clear all events</source>
-        <translation type="unfinished"></translation>
+        <translation>すべてのイベントをクリア</translation>
     </message>
     <message>
         <source>Read next event</source>
-        <translation type="unfinished"></translation>
+        <translation>次のイベントを読む</translation>
     </message>
 </context>
 <context>
@@ -4451,11 +4509,11 @@ If you wish to confirm this request, please press Confirm button. Otherwise pres
     <name>ExtendedMenuPlugin</name>
     <message>
         <source>Ping %1</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 への Ping</translation>
     </message>
     <message>
         <source>Pong from %1 after %2 secs</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 から %2 秒後に Pong を受信しました</translation>
     </message>
     <message>
         <source>Feature not implemented</source>
@@ -4463,23 +4521,23 @@ If you wish to confirm this request, please press Confirm button. Otherwise pres
     </message>
     <message>
         <source>%1 Last Activity</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 の最終アクティビティ</translation>
     </message>
     <message>
         <source>%1 Last Activity was %2 ago</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 の最終アクティビティは %2 前です</translation>
     </message>
     <message>
         <source>%1 went offline %2 ago</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 は %2 前にオフラインになりました</translation>
     </message>
     <message>
         <source>%1 uptime is %2</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 の稼働時間は %2 です</translation>
     </message>
     <message>
         <source>%1 is online!</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 はオンラインです!</translation>
     </message>
     <message>
         <source>Unknown error!</source>
@@ -4491,43 +4549,43 @@ If you wish to confirm this request, please press Confirm button. Otherwise pres
     </message>
     <message>
         <source>You are not authorized to retrieve Last Activity information</source>
-        <translation type="unfinished"></translation>
+        <translation>最終アクティビティ情報を取得する権限がありません</translation>
     </message>
     <message>
         <source>%1 Time</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 の時刻</translation>
     </message>
     <message>
         <source>%1 time is %2</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 の時刻は %2 です</translation>
     </message>
     <message>
         <source>Extended Actions</source>
-        <translation type="unfinished"></translation>
+        <translation>拡張アクション</translation>
     </message>
     <message>
         <source>Copy JID</source>
-        <translation type="unfinished"></translation>
+        <translation>JIDをコピー</translation>
     </message>
     <message>
         <source>Copy Nick</source>
-        <translation type="unfinished"></translation>
+        <translation>ニックネームをコピー</translation>
     </message>
     <message>
         <source>Copy Status Message</source>
-        <translation type="unfinished"></translation>
+        <translation>ステータスメッセージをコピー</translation>
     </message>
     <message>
         <source>Ping</source>
-        <translation type="unfinished"></translation>
+        <translation>Pingを送信</translation>
     </message>
     <message>
         <source>Last Activity</source>
-        <translation type="unfinished"></translation>
+        <translation>最終アクティビティ</translation>
     </message>
     <message>
         <source>Entity Time</source>
-        <translation type="unfinished"></translation>
+        <translation>エンティティ時刻</translation>
     </message>
     <message>
         <source>Author: </source>
@@ -4539,7 +4597,7 @@ If you wish to confirm this request, please press Confirm button. Otherwise pres
     </message>
     <message>
         <source>This plugin adds several additional commands into contacts context menu.</source>
-        <translation type="unfinished"></translation>
+        <translation>このプラグインは、連絡先のコンテキストメニューにいくつかの追加コマンドを加えます。</translation>
     </message>
 </context>
 <context>
@@ -4550,11 +4608,11 @@ If you wish to confirm this request, please press Confirm button. Otherwise pres
     </message>
     <message>
         <source>Tabs</source>
-        <translation type="unfinished"></translation>
+        <translation>タブ</translation>
     </message>
     <message>
         <source>Roster</source>
-        <translation type="unfinished"></translation>
+        <translation>名簿</translation>
     </message>
     <message>
         <source>Menu</source>
@@ -4562,11 +4620,11 @@ If you wish to confirm this request, please press Confirm button. Otherwise pres
     </message>
     <message>
         <source>Look</source>
-        <translation type="unfinished"></translation>
+        <translation>外観</translation>
     </message>
     <message>
         <source>CSS</source>
-        <translation type="unfinished"></translation>
+        <translation>CSS</translation>
     </message>
     <message>
         <source>Misc</source>
@@ -4574,59 +4632,59 @@ If you wish to confirm this request, please press Confirm button. Otherwise pres
     </message>
     <message>
         <source>Ask for confirmation before clearing chat window</source>
-        <translation type="unfinished"></translation>
+        <translation>チャットウィンドウを消去する前に確認を求める</translation>
     </message>
     <message>
         <source>Enable icons in chat</source>
-        <translation type="unfinished"></translation>
+        <translation>チャットでアイコンを有効にする</translation>
     </message>
     <message>
         <source>Scaled message icons</source>
-        <translation type="unfinished"></translation>
+        <translation>メッセージアイコンを拡大縮小する</translation>
     </message>
     <message>
         <source>Show Avatar</source>
-        <translation type="unfinished"></translation>
+        <translation>アバターを表示</translation>
     </message>
     <message>
         <source>Enable &quot;Says style&quot;</source>
-        <translation type="unfinished"></translation>
+        <translation>「Says」スタイルを有効にする</translation>
     </message>
     <message>
         <source>Hide &quot;Send&quot; button</source>
-        <translation type="unfinished"></translation>
+        <translation>「送信」ボタンを隠す</translation>
     </message>
     <message>
         <source>Avatar size:</source>
-        <translation type="unfinished"></translation>
+        <translation>アバターサイズ:</translation>
     </message>
     <message>
         <source>Default JID mode:</source>
-        <translation type="unfinished"></translation>
+        <translation>既定のJIDモード:</translation>
     </message>
     <message>
         <source>Automatically capitalize the first letter in a sentence</source>
-        <translation type="unfinished"></translation>
+        <translation>文の最初の文字を自動的に大文字にする</translation>
     </message>
     <message>
         <source>Automatically scroll down the log when a message was sent</source>
-        <translation type="unfinished"></translation>
+        <translation>メッセージ送信時にログを自動的に下へスクロールする</translation>
     </message>
     <message>
         <source>Show status changes</source>
-        <translation type="unfinished"></translation>
+        <translation>ステータスの変更を表示</translation>
     </message>
     <message>
         <source>Show status priority</source>
-        <translation type="unfinished"></translation>
+        <translation>ステータスの優先度を表示</translation>
     </message>
     <message>
         <source>Chat window caption:</source>
-        <translation type="unfinished"></translation>
+        <translation>チャットウィンドウのキャプション:</translation>
     </message>
     <message>
         <source>Default JID mode ignore list:</source>
-        <translation type="unfinished"></translation>
+        <translation>既定のJIDモードの除外リスト:</translation>
     </message>
     <message>
         <source>General</source>
@@ -4634,36 +4692,37 @@ If you wish to confirm this request, please press Confirm button. Otherwise pres
     </message>
     <message>
         <source>Show joins</source>
-        <translation type="unfinished"></translation>
+        <translation>参加を表示</translation>
     </message>
     <message>
         <source>Show initial joins</source>
-        <translation type="unfinished"></translation>
+        <translation>初期参加を表示</translation>
     </message>
     <message>
         <source>Show status with priority</source>
-        <translation type="unfinished"></translation>
+        <translation>ステータスを優先度付きで表示</translation>
     </message>
     <message>
         <source>Show roles and affiliations changes</source>
-        <translation type="unfinished"></translation>
+        <translation>役割と提携の変更を表示</translation>
     </message>
     <message>
         <source>Automatically accept the default room configuration</source>
-        <translation type="unfinished"></translation>
+        <translation>既定のルーム設定を自動的に承認する</translation>
     </message>
     <message>
         <source>Automatically accept the default room configuration when a new room is created</source>
-        <translation type="unfinished"></translation>
+        <translation>新しいルームが作成されたときに既定のルーム設定を自動的に承認する</translation>
     </message>
     <message>
         <source>Automatically open the configuration dialog when a new room is created</source>
-        <translation type="unfinished"></translation>
+        <translation>新しいルームが作成されたときに設定ダイアログを自動的に開く</translation>
     </message>
     <message>
         <source>Automatically open the configuration dialog when a new room is created.
 This option only has effect if accept-defaults is false.</source>
-        <translation type="unfinished"></translation>
+        <translation>新しいルームが作成されたときに設定ダイアログを自動的に開きます。
+このオプションは accept-defaults が false の場合にのみ有効です。</translation>
     </message>
     <message>
         <source>Groupchat</source>
@@ -4671,28 +4730,29 @@ This option only has effect if accept-defaults is false.</source>
     </message>
     <message>
         <source>Enable autojoin for bookmarked groupchats</source>
-        <translation type="unfinished"></translation>
+        <translation>ブックマークしたグループチャットの自動参加を有効にする</translation>
     </message>
     <message>
         <source>Hide groupchat on auto-join</source>
-        <translation type="unfinished"></translation>
+        <translation>自動参加時にグループチャットを隠す</translation>
     </message>
     <message>
         <source>Enable HTML rendering in groupchat chat window</source>
-        <translation type="unfinished"></translation>
+        <translation>グループチャットのチャットウィンドウでHTMLのレンダリングを有効にする</translation>
     </message>
     <message>
         <source>Disable autojoin to following groupchats:
 (specify JIDs)</source>
-        <translation type="unfinished"></translation>
+        <translation>次のグループチャットへの自動参加を無効にする:
+(JIDを指定)</translation>
     </message>
     <message>
         <source>Groupchat leave status message:</source>
-        <translation type="unfinished"></translation>
+        <translation>グループチャット退出時のステータスメッセージ:</translation>
     </message>
     <message>
         <source>Place groupchat roster at left</source>
-        <translation type="unfinished"></translation>
+        <translation>グループチャットの名簿を左に配置</translation>
     </message>
     <message>
         <source>Show groups</source>
@@ -4700,7 +4760,7 @@ This option only has effect if accept-defaults is false.</source>
     </message>
     <message>
         <source>Use slim group heading</source>
-        <translation type="unfinished"></translation>
+        <translation>簡易グループ見出しを使用する</translation>
     </message>
     <message>
         <source>Show status icons</source>
@@ -4708,51 +4768,51 @@ This option only has effect if accept-defaults is false.</source>
     </message>
     <message>
         <source>Show affiliation icons</source>
-        <translation type="unfinished"></translation>
+        <translation>提携アイコンを表示</translation>
     </message>
     <message>
         <source>Show client icons</source>
-        <translation type="unfinished"></translation>
+        <translation>クライアントアイコンを表示</translation>
     </message>
     <message>
         <source>Show avatars</source>
-        <translation type="unfinished"></translation>
+        <translation>アバターを表示</translation>
     </message>
     <message>
         <source>Place avatars at left</source>
-        <translation type="unfinished"></translation>
+        <translation>アバターを左に配置</translation>
     </message>
     <message>
         <source>Sort style for contacts:</source>
-        <translation type="unfinished"></translation>
+        <translation>コンタクトの並べ替えスタイル:</translation>
     </message>
     <message>
         <source>Avatars size:</source>
-        <translation type="unfinished"></translation>
+        <translation>アバターサイズ:</translation>
     </message>
     <message>
         <source>Avatars radius:</source>
-        <translation type="unfinished"></translation>
+        <translation>アバターの角丸:</translation>
     </message>
     <message>
         <source>Resolve nicks on contact add</source>
-        <translation type="unfinished"></translation>
+        <translation>コンタクト追加時にニックネームを解決する</translation>
     </message>
     <message>
         <source>Lockdown roster</source>
-        <translation type="unfinished"></translation>
+        <translation>名簿をロック</translation>
     </message>
     <message>
         <source>Place roster at left in &quot;all-in-one-window&quot; mode</source>
-        <translation type="unfinished"></translation>
+        <translation>「オールインワンウィンドウ」モードで名簿を左に配置</translation>
     </message>
     <message>
         <source>Contact name and status message in a row</source>
-        <translation type="unfinished"></translation>
+        <translation>コンタクト名とステータスメッセージを同じ行に表示</translation>
     </message>
     <message>
         <source>If contact does not have avatar, use default avatar</source>
-        <translation type="unfinished"></translation>
+        <translation>コンタクトにアバターがない場合は既定のアバターを使用する</translation>
     </message>
     <message>
         <source>Place status icon over avatar</source>
@@ -4760,119 +4820,119 @@ This option only has effect if accept-defaults is false.</source>
     </message>
     <message>
         <source>Automatically remove temporary contacts</source>
-        <translation type="unfinished"></translation>
+        <translation>一時的なコンタクトを自動的に削除する</translation>
     </message>
     <message>
         <source>Tooltips:</source>
-        <translation type="unfinished"></translation>
+        <translation>ツールチップ:</translation>
     </message>
     <message>
         <source>Show avatar</source>
-        <translation type="unfinished"></translation>
+        <translation>アバターを表示</translation>
     </message>
     <message>
         <source>Show last status</source>
-        <translation type="unfinished"></translation>
+        <translation>最後のステータスを表示</translation>
     </message>
     <message>
         <source>Show client version</source>
-        <translation type="unfinished"></translation>
+        <translation>クライアントのバージョンを表示</translation>
     </message>
     <message>
         <source>Show geolocation</source>
-        <translation type="unfinished"></translation>
+        <translation>位置情報を表示</translation>
     </message>
     <message>
         <source>Show &quot;Admin&quot; option in account menu</source>
-        <translation type="unfinished"></translation>
+        <translation>アカウントメニューに「管理」オプションを表示</translation>
     </message>
     <message>
         <source>Show &quot;Active Chats&quot; option in contact menu</source>
-        <translation type="unfinished"></translation>
+        <translation>コンタクトメニューに「アクティブなチャット」オプションを表示</translation>
     </message>
     <message>
         <source>Show &quot;Picture&quot; option in contact menu</source>
-        <translation type="unfinished"></translation>
+        <translation>コンタクトメニューに「画像」オプションを表示</translation>
     </message>
     <message>
         <source>Show &quot;Change Profile&quot; option in main menu</source>
-        <translation type="unfinished"></translation>
+        <translation>メインメニューに「プロファイルの変更」オプションを表示</translation>
     </message>
     <message>
         <source>Show &quot;Chat&quot; option in status menu</source>
-        <translation type="unfinished"></translation>
+        <translation>ステータスメニューに「チャット」オプションを表示</translation>
     </message>
     <message>
         <source>Show &quot;Invisible&quot; option in status menu</source>
-        <translation type="unfinished"></translation>
+        <translation>ステータスメニューに「不可視」オプションを表示</translation>
     </message>
     <message>
         <source>Show &quot;XA&quot; option in status menu</source>
-        <translation type="unfinished"></translation>
+        <translation>ステータスメニューに「応答不能」オプションを表示</translation>
     </message>
     <message>
         <source>Enable single messages</source>
-        <translation type="unfinished"></translation>
+        <translation>シングルメッセージを有効にする</translation>
     </message>
     <message>
         <source>Popup border color:</source>
-        <translation type="unfinished"></translation>
+        <translation>ポップアップの枠線の色:</translation>
     </message>
     <message>
         <source>Link color:</source>
-        <translation type="unfinished"></translation>
+        <translation>リンクの色:</translation>
     </message>
     <message>
         <source>Mailto color:</source>
-        <translation type="unfinished"></translation>
+        <translation>Mailtoの色:</translation>
     </message>
     <message>
         <source>Moderators color:</source>
-        <translation type="unfinished"></translation>
+        <translation>モデレーターの色:</translation>
     </message>
     <message>
         <source>Participants color:</source>
-        <translation type="unfinished"></translation>
+        <translation>参加者の色:</translation>
     </message>
     <message>
         <source>Visitors color:</source>
-        <translation type="unfinished"></translation>
+        <translation>ビジターの色:</translation>
     </message>
     <message>
         <source>No Role color:</source>
-        <translation type="unfinished"></translation>
+        <translation>役割なしの色:</translation>
     </message>
     <message>
         <source>Groupchat roster coloring:</source>
-        <translation type="unfinished"></translation>
+        <translation>グループチャットの名簿の色分け:</translation>
     </message>
     <message>
         <source>Enable sound notifications for every groupchat message</source>
-        <translation type="unfinished"></translation>
+        <translation>グループチャットのメッセージごとに音声通知を有効にする</translation>
     </message>
     <message>
         <source>ToolTip text color:</source>
-        <translation type="unfinished"></translation>
+        <translation>ツールチップの文字色:</translation>
     </message>
     <message>
         <source>ToolTip background color:</source>
-        <translation type="unfinished"></translation>
+        <translation>ツールチップの背景色:</translation>
     </message>
     <message>
         <source>ToolTip coloring:</source>
-        <translation type="unfinished"></translation>
+        <translation>ツールチップの色分け:</translation>
     </message>
     <message>
         <source>Text color for &quot;composing&quot; events on tabs:</source>
-        <translation type="unfinished"></translation>
+        <translation>タブの「入力中」イベントの文字色:</translation>
     </message>
     <message>
         <source>Text color for &quot;unread&quot; events on tabs:</source>
-        <translation type="unfinished"></translation>
+        <translation>タブの「未読」イベントの文字色:</translation>
     </message>
     <message>
         <source>Colors:</source>
-        <translation type="unfinished"></translation>
+        <translation>色:</translation>
     </message>
     <message>
         <source>Popup</source>
@@ -4880,19 +4940,19 @@ This option only has effect if accept-defaults is false.</source>
     </message>
     <message>
         <source>Tooltip</source>
-        <translation type="unfinished"></translation>
+        <translation>ツールチップ</translation>
     </message>
     <message>
         <source>Disable wheel scroll</source>
-        <translation type="unfinished"></translation>
+        <translation>ホイールスクロールを無効にする</translation>
     </message>
     <message>
         <source>Put tabs at bottom of chat window</source>
-        <translation type="unfinished"></translation>
+        <translation>タブをチャットウィンドウの下部に配置</translation>
     </message>
     <message>
         <source>Show Close Button on tabs</source>
-        <translation type="unfinished"></translation>
+        <translation>タブに閉じるボタンを表示</translation>
     </message>
     <message>
         <source>Show status icons on tabs</source>
@@ -4900,43 +4960,43 @@ This option only has effect if accept-defaults is false.</source>
     </message>
     <message>
         <source>Allow closing inactive tabs</source>
-        <translation type="unfinished"></translation>
+        <translation>非アクティブなタブを閉じることを許可する</translation>
     </message>
     <message>
         <source>Action for mouse middle click on tabs:</source>
-        <translation type="unfinished"></translation>
+        <translation>タブをマウスの中ボタンでクリックしたときの動作:</translation>
     </message>
     <message>
         <source>Action for mouse double click on tabs:</source>
-        <translation type="unfinished"></translation>
+        <translation>タブをマウスでダブルクリックしたときの動作:</translation>
     </message>
     <message>
         <source>Enable windows flashing</source>
-        <translation type="unfinished"></translation>
+        <translation>ウィンドウの点滅を有効にする</translation>
     </message>
     <message>
         <source>Enable &quot;Single Account&quot; mode</source>
-        <translation type="unfinished"></translation>
+        <translation>「単一アカウント」モードを有効にする</translation>
     </message>
     <message>
         <source>Enable XML-console on login</source>
-        <translation type="unfinished"></translation>
+        <translation>ログイン時にXMLコンソールを有効にする</translation>
     </message>
     <message>
         <source>Enable last activity server</source>
-        <translation type="unfinished"></translation>
+        <translation>最終アクティビティサーバーを有効にする</translation>
     </message>
     <message>
         <source>Disable popup notifications if status is DND</source>
-        <translation type="unfinished"></translation>
+        <translation>ステータスが妨害禁止の場合にポップアップ通知を無効にする</translation>
     </message>
     <message>
         <source>Disable popup notifications if status is Away</source>
-        <translation type="unfinished"></translation>
+        <translation>ステータスが離席中の場合にポップアップ通知を無効にする</translation>
     </message>
     <message>
         <source>Notifications</source>
-        <translation type="unfinished"></translation>
+        <translation>通知</translation>
     </message>
     <message>
         <source>Author: </source>
@@ -4951,39 +5011,42 @@ This option only has effect if accept-defaults is false.</source>
 This plugin gives you access to advanced application options, which do not have a graphical user interface.
 
 Importantly: a large part of the options are important system settings. These require extra attention and properunderstanding of the results when changing the option.</source>
-        <translation type="unfinished"></translation>
+        <translation>このプラグインは、Psiのいくつかの詳細オプションを簡単に設定できるようにするためのものです。
+このプラグインでは、グラフィカルユーザーインターフェースを持たない高度なアプリケーションオプションにアクセスできます。
+
+重要: オプションの多くは重要なシステム設定です。これらのオプションを変更する際は、結果を十分に理解し、細心の注意を払ってください。</translation>
     </message>
     <message>
         <source>Allow groupchat highlight events</source>
-        <translation type="unfinished"></translation>
+        <translation>グループチャットのハイライトイベントを許可する</translation>
     </message>
     <message>
         <source>Enable multirow tabs</source>
-        <translation type="unfinished"></translation>
+        <translation>複数行タブを有効にする</translation>
     </message>
     <message>
         <source>Store MUC private messages in history</source>
-        <translation type="unfinished"></translation>
+        <translation>MUCのプライベートメッセージを履歴に保存する</translation>
     </message>
     <message>
         <source>Place current tab at the bottom row in multirow mode</source>
-        <translation type="unfinished"></translation>
+        <translation>複数行モードでは現在のタブを最下段に配置</translation>
     </message>
     <message>
         <source>Hide groupchat when closing window</source>
-        <translation type="unfinished"></translation>
+        <translation>ウィンドウを閉じるときにグループチャットを隠す</translation>
     </message>
     <message>
         <source>Other Colors:</source>
-        <translation type="unfinished"></translation>
+        <translation>その他の色:</translation>
     </message>
     <message>
         <source>&lt;a href=&quot;https://psi-im.org/wiki/doku.php?id=en:skins_css&quot;&gt;CSS for Psi&lt;/a&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;a href=&quot;https://psi-im.org/wiki/doku.php?id=en:skins_css&quot;&gt;Psi用のCSS&lt;/a&gt;</translation>
     </message>
     <message>
         <source>&lt;a href=&quot;https://psi-im.org/wiki/doku.php?id=en:plugins#extended_options_plugin&quot;&gt;Wiki (Online)&lt;/a&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;a href=&quot;https://psi-im.org/wiki/doku.php?id=en:plugins#extended_options_plugin&quot;&gt;Wiki(オンライン)&lt;/a&gt;</translation>
     </message>
 </context>
 <context>
@@ -5051,7 +5114,7 @@ Importantly: a large part of the options are important system settings. These re
     </message>
     <message>
         <source>Receive File</source>
-        <translation type="unfinished"></translation>
+        <translation>ファイル受信</translation>
     </message>
     <message>
         <source>&amp;Accept</source>
@@ -5165,87 +5228,143 @@ that outgoing TCP connections are allowed.</source>
     </message>
     <message>
         <source>Share Files</source>
-        <translation type="unfinished"></translation>
+        <translation>ファイル共有</translation>
     </message>
     <message>
         <source>Share</source>
-        <translation type="unfinished"></translation>
+        <translation>共有</translation>
     </message>
     <message>
         <source>requires compliant client</source>
-        <translation type="unfinished"></translation>
+        <translation>対応クライアントが必要</translation>
+    </message>
+    <message>
+        <source>Require encrypted file transfer</source>
+        <translation>ファイル転送に暗号化を必須とする</translation>
+    </message>
+    <message>
+        <source>Require an encrypted file source. In an encrypted chat, HTTP uploads remain encrypted even when this option is unchecked.</source>
+        <translation>暗号化されたファイルの取得元を必須とします。暗号化されたチャットでは、この項目をオフにしても HTTP でアップロードするファイルは暗号化されます。</translation>
+    </message>
+    <message>
+        <source>The file is unavailable for sharing</source>
+        <translation>このファイルは共有できません</translation>
     </message>
 </context>
 <context>
     <name>FileShareDownloader</name>
     <message>
         <source>The file is larger than the automatic download limit</source>
-        <translation type="unfinished"></translation>
+        <translation>ファイルが自動ダウンロードの上限を超えています</translation>
+    </message>
+    <message>
+        <source>Media exceeds the requested size limit</source>
+        <translation>メディアが指定のサイズ上限を超えています</translation>
     </message>
 </context>
 <context>
     <name>FileShareDownloader::Private</name>
     <message>
         <source>Download sources are not given</source>
-        <translation type="unfinished"></translation>
+        <translation>ダウンロード元が指定されていません</translation>
     </message>
 </context>
 <context>
     <name>FileSharingMediaSave</name>
     <message>
         <source>Download source disappeared</source>
-        <translation type="unfinished"></translation>
+        <translation>ダウンロード元が消失しました</translation>
     </message>
     <message>
         <source>Download failed</source>
-        <translation type="unfinished"></translation>
+        <translation>ダウンロードに失敗しました</translation>
     </message>
     <message>
         <source>Download cancelled</source>
-        <translation type="unfinished"></translation>
+        <translation>ダウンロードはキャンセルされました</translation>
     </message>
     <message>
         <source>Unexpected media size</source>
-        <translation type="unfinished"></translation>
+        <translation>予期しないメディアサイズです</translation>
     </message>
     <message>
         <source>Cannot read media data</source>
-        <translation type="unfinished"></translation>
+        <translation>メディアデータを読み取れません</translation>
     </message>
     <message>
         <source>Media download ended before validation</source>
-        <translation type="unfinished"></translation>
+        <translation>検証前にメディアのダウンロードが終了しました</translation>
     </message>
     <message>
         <source>Incomplete media download</source>
-        <translation type="unfinished"></translation>
+        <translation>メディアのダウンロードが不完全です</translation>
+    </message>
+    <message>
+        <source>Cannot start file download</source>
+        <translation>ファイルのダウンロードを開始できません</translation>
     </message>
 </context>
 <context>
     <name>FileSharingPublication</name>
     <message>
         <source>Published in the private PubSub catalog</source>
-        <translation type="unfinished"></translation>
+        <translation>プライベートPubSubカタログに公開しました</translation>
     </message>
     <message>
         <source>PubSub publication failed: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>PubSubへの公開に失敗しました: %1</translation>
     </message>
     <message>
         <source>Reusing an HTTP upload after checking its availability</source>
-        <translation type="unfinished"></translation>
+        <translation>可用性を確認した後、HTTPアップロードを再利用します</translation>
     </message>
     <message>
         <source>Could not open the file for HTTP upload</source>
-        <translation type="unfinished"></translation>
+        <translation>HTTPアップロード用のファイルを開けませんでした</translation>
     </message>
     <message>
         <source>Published on HttpUpload service</source>
-        <translation type="unfinished"></translation>
+        <translation>HttpUploadサービスに公開しました</translation>
     </message>
     <message>
         <source>Failed to publish on HttpUpload service: %1</source>
         <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>The account is unavailable</source>
+        <translation>アカウントを利用できません</translation>
+    </message>
+    <message>
+        <source>HTTP upload service is unavailable</source>
+        <translation>HTTP アップロードサービスを利用できません</translation>
+    </message>
+    <message>
+        <source>Encrypted file publication is unavailable</source>
+        <translation>暗号化されたファイルを公開できません</translation>
+    </message>
+    <message>
+        <source>The file is too large for encrypted HTTP upload</source>
+        <translation>ファイルが大きすぎるため、暗号化して HTTP でアップロードできません</translation>
+    </message>
+    <message>
+        <source>Cannot read the file for encrypted upload</source>
+        <translation>暗号化してアップロードするファイルを読み取れません</translation>
+    </message>
+    <message>
+        <source>HTTP upload did not finish</source>
+        <translation>HTTP アップロードが完了しませんでした</translation>
+    </message>
+    <message>
+        <source>HTTP upload failed: %1</source>
+        <translation>HTTP アップロードに失敗しました: %1</translation>
+    </message>
+    <message>
+        <source>Encrypted file sharing requires an HTTPS download URL</source>
+        <translation>暗号化されたファイルを共有するには HTTPS のダウンロード URL が必要です</translation>
+    </message>
+    <message>
+        <source>The encrypted HTTP URL is invalid</source>
+        <translation>暗号化された HTTP URL が無効です</translation>
     </message>
 </context>
 <context>
@@ -5474,7 +5593,7 @@ Reason: %3</source>
     </message>
     <message>
         <source>Images (*.png *.xpm *.jpg *.jpeg *.webp *.PNG *.XPM *.JPG *.JPEG *.WEBP)</source>
-        <translation type="unfinished"></translation>
+        <translation>画像 (*.png *.xpm *.jpg *.jpeg *.webp *.PNG *.XPM *.JPG *.JPEG *.WEBP)</translation>
     </message>
 </context>
 <context>
@@ -5488,33 +5607,41 @@ Reason: %3</source>
     <name>Form</name>
     <message>
         <source>Proxy Authentication Required</source>
-        <translation type="unfinished"></translation>
+        <translation>プロキシ認証が必要です</translation>
     </message>
     <message>
         <source>Load Content List</source>
-        <translation type="unfinished"></translation>
+        <translation>コンテンツリストを読み込む</translation>
     </message>
     <message>
         <source>Download and Install</source>
-        <translation type="unfinished"></translation>
+        <translation>ダウンロードしてインストール</translation>
     </message>
     <message>
         <source>&lt;a href=&quot;https://psi-im.org/wiki/doku.php?id=en:plugins#content_downloader_plugin&quot;&gt;Wiki (Online)&lt;/a&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;a href=&quot;https://psi-im.org/wiki/doku.php?id=en:plugins#content_downloader_plugin&quot;&gt;Wiki(オンライン)&lt;/a&gt;</translation>
+    </message>
+    <message>
+        <source>Install Skin</source>
+        <translation>スキンをインストール</translation>
+    </message>
+    <message>
+        <source>Invalid content preview.</source>
+        <translation>コンテンツのプレビューが無効です。</translation>
     </message>
 </context>
 <context>
     <name>Frame</name>
     <message>
         <source>Frame</source>
-        <translation type="unfinished"></translation>
+        <translation>フレーム</translation>
     </message>
 </context>
 <context>
     <name>GCMainDlg</name>
     <message>
         <source>Find toolbar</source>
-        <translation type="unfinished"></translation>
+        <translation>検索ツールバー</translation>
     </message>
     <message>
         <source>Change Nickname...</source>
@@ -5526,7 +5653,7 @@ Reason: %3</source>
     </message>
     <message>
         <source>Copy Groupchat JID</source>
-        <translation type="unfinished"></translation>
+        <translation>グループチャットのJIDをコピー</translation>
     </message>
     <message>
         <source> by %1</source>
@@ -5540,11 +5667,11 @@ Reason: %1</source>
     </message>
     <message>
         <source>Edit Bookmark</source>
-        <translation type="unfinished"></translation>
+        <translation>ブックマークを編集</translation>
     </message>
     <message>
         <source>Add to bookmarks</source>
-        <translation type="unfinished"></translation>
+        <translation>ブックマークに追加</translation>
     </message>
     <message>
         <source>Error: Cannot parse command: </source>
@@ -5602,7 +5729,7 @@ Reason: %1</source>
     </message>
     <message>
         <source> and now is %1</source>
-        <translation type="unfinished"></translation>
+        <translation> （現在は %1）</translation>
     </message>
     <message>
         <source>%1 is now %2 and %3</source>
@@ -5614,7 +5741,7 @@ Reason: %1</source>
     </message>
     <message>
         <source> (Reason: %1)</source>
-        <translation type="unfinished"></translation>
+        <translation> (理由: %1)</translation>
     </message>
     <message>
         <source>This room has been destroyed.</source>
@@ -5718,15 +5845,15 @@ Reason: %1</source>
     </message>
     <message>
         <source>The topic has been set to</source>
-        <translation type="unfinished"></translation>
+        <translation>トピックが設定されました:</translation>
     </message>
     <message>
         <source> has unset the topic</source>
-        <translation type="unfinished"></translation>
+        <translation> がトピックを解除しました</translation>
     </message>
     <message>
         <source> has set the topic to</source>
-        <translation type="unfinished"></translation>
+        <translation> がトピックを設定しました:</translation>
     </message>
     <message>
         <source>Connected.</source>
@@ -5746,19 +5873,19 @@ Reason: %1</source>
     </message>
     <message>
         <source>&amp;Name:</source>
-        <translation type="unfinished"></translation>
+        <translation>名前(&amp;N):</translation>
     </message>
     <message>
         <source>N&amp;ick:</source>
-        <translation type="unfinished"></translation>
+        <translation>ニックネーム(&amp;I):</translation>
     </message>
     <message>
         <source>&amp;Auto join:</source>
-        <translation type="unfinished"></translation>
+        <translation>自動参加(&amp;A):</translation>
     </message>
     <message>
         <source>Unable to join groupchat.    Reason: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>グループチャットに参加できません。    理由: %1</translation>
     </message>
     <message>
         <source>Send &amp;Message</source>
@@ -5810,23 +5937,23 @@ Reason: %1</source>
     </message>
     <message>
         <source>Change Affiliation</source>
-        <translation type="unfinished"></translation>
+        <translation>提携の変更</translation>
     </message>
     <message>
         <source>Unaffiliated</source>
-        <translation type="unfinished"></translation>
+        <translation>無所属</translation>
     </message>
     <message>
         <source>Member</source>
-        <translation type="unfinished"></translation>
+        <translation>会員</translation>
     </message>
     <message>
         <source>Administrator</source>
-        <translation type="unfinished"></translation>
+        <translation>管理者</translation>
     </message>
     <message>
         <source>Owner</source>
-        <translation type="unfinished"></translation>
+        <translation>所有者</translation>
     </message>
     <message>
         <source>User &amp;Info</source>
@@ -5834,47 +5961,47 @@ Reason: %1</source>
     </message>
     <message>
         <source>You have been removed from the room due to technical problem</source>
-        <translation type="unfinished"></translation>
+        <translation>あなたは技術的な問題の為、ルームから削除されました</translation>
     </message>
     <message>
         <source>You have been removed from the room by %1 due to technical problem</source>
-        <translation type="unfinished"></translation>
+        <translation>技術的な問題の為、あなたは %1 によってルームから削除されました</translation>
     </message>
     <message>
         <source>%1 has been removed from the room due to technical problem</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 は技術的な問題の為、ルームから削除されました</translation>
     </message>
     <message>
         <source>%1 has been removed from the room by %2 due to technical problem</source>
-        <translation type="unfinished"></translation>
+        <translation>技術的な問題の為、%1 は %2 によってルームから削除されました</translation>
     </message>
     <message>
         <source>Encryption is enabled</source>
-        <translation type="unfinished"></translation>
+        <translation>暗号化は有効です</translation>
     </message>
     <message>
         <source>Encryption is disabled</source>
-        <translation type="unfinished"></translation>
+        <translation>暗号化は無効です</translation>
     </message>
     <message>
         <source>%1 encryption is enabled</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 暗号化は有効です</translation>
     </message>
     <message>
         <source>%1 is not in the room</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 はルームにいません</translation>
     </message>
     <message>
         <source>Insert nickname</source>
-        <translation type="unfinished"></translation>
+        <translation>ニックネームを挿入</translation>
     </message>
     <message>
         <source>Copy nickname</source>
-        <translation type="unfinished"></translation>
+        <translation>ニックネームをコピー</translation>
     </message>
     <message>
         <source>Copy last known address</source>
-        <translation type="unfinished"></translation>
+        <translation>最後に確認されたアドレスをコピー</translation>
     </message>
     <message>
         <source>User Info</source>
@@ -5882,27 +6009,115 @@ Reason: %1</source>
     </message>
     <message>
         <source>Open Chat Window</source>
-        <translation type="unfinished"></translation>
+        <translation>チャットウィンドウを開く</translation>
     </message>
     <message>
         <source>This archive cannot position messages by index. Older history remains available by scrolling.</source>
-        <translation type="unfinished"></translation>
+        <translation>このアーカイブはインデックスでメッセージの位置を特定できません。古い履歴はスクロールして引き続き参照できます。</translation>
     </message>
     <message>
         <source>Hide participants</source>
-        <translation type="unfinished"></translation>
+        <translation>参加者を隠す</translation>
     </message>
     <message>
         <source>Show participants</source>
-        <translation type="unfinished"></translation>
+        <translation>参加者を表示</translation>
     </message>
     <message>
         <source>Account is offline</source>
-        <translation type="unfinished"></translation>
+        <translation>アカウントはオフラインです</translation>
     </message>
     <message>
         <source>Archive response omitted the requested index</source>
-        <translation type="unfinished"></translation>
+        <translation>アーカイブ応答に要求されたインデックスが含まれていません</translation>
+    </message>
+    <message>
+        <source>Could not retract a message as moderator: %1</source>
+        <translation>モデレーターとしてメッセージを取り消せませんでした: %1</translation>
+    </message>
+    <message>
+        <source>Could not decrypt %1 message from %2: %3</source>
+        <translation>%2 からの %1 メッセージを復号できませんでした: %3</translation>
+    </message>
+    <message>
+        <source>Encryption</source>
+        <translation>暗号化</translation>
+    </message>
+    <message>
+        <source>The room topic was not sent: no active XMPP stream.</source>
+        <translation>有効な XMPP ストリームがないため、ルームのトピックは送信されませんでした。</translation>
+    </message>
+    <message>
+        <source>Keep local message history</source>
+        <translation>メッセージ履歴をこのデバイスに保存する</translation>
+    </message>
+    <message>
+        <source>Store this room&apos;s messages on this device when account history logging is enabled.</source>
+        <translation>アカウントで履歴の記録が有効な場合、このルームのメッセージをこのデバイスに保存します。</translation>
+    </message>
+    <message>
+        <source>Cannot share files: the selected room encryption method is unavailable.</source>
+        <translation>ルームで選択した暗号化方式を利用できないため、ファイルを共有できません。</translation>
+    </message>
+    <message>
+        <source>Encryption changed while uploading the file. Its key was not sent.</source>
+        <translation>ファイルのアップロード中に暗号化の設定が変わりました。ファイルの鍵は送信されませんでした。</translation>
+    </message>
+    <message>
+        <source>Select encryption method</source>
+        <translation>暗号化方式を選択</translation>
+    </message>
+    <message>
+        <source>Encrypted file was uploaded, but the room is not ready for secure delivery. Its key was not sent.</source>
+        <translation>暗号化されたファイルをアップロードしましたが、ルームで安全に配信する準備が整っていません。ファイルの鍵は送信されませんでした。</translation>
+    </message>
+    <message>
+        <source>Room membership or encryption policy changed</source>
+        <translation>ルームのメンバー構成または暗号化ポリシーが変わりました</translation>
+    </message>
+    <message>
+        <source>The room is not connected</source>
+        <translation>ルームに接続していません</translation>
+    </message>
+    <message>
+        <source>Encryption: %1</source>
+        <translation>暗号化: %1</translation>
+    </message>
+    <message>
+        <source>Encryption: %1 (%2)</source>
+        <translation>暗号化: %1 (%2)</translation>
+    </message>
+    <message>
+        <source>Encrypted message was NOT sent: %1</source>
+        <translation>暗号化されたメッセージは送信されませんでした: %1</translation>
+    </message>
+    <message>
+        <source>The room encryption selection changed</source>
+        <translation>ルームで選択した暗号化方式が変わりました</translation>
+    </message>
+    <message>
+        <source>The room has no known member JIDs</source>
+        <translation>ルームのメンバーの JID が 1 件も判明していません</translation>
+    </message>
+    <message>
+        <source>Encrypted message was NOT sent: the room encryption policy changed</source>
+        <translation>ルームの暗号化ポリシーが変わったため、暗号化されたメッセージは送信されませんでした</translation>
+    </message>
+    <message>
+        <source>Encrypted message was NOT sent: no active XMPP stream</source>
+        <translation>有効な XMPP ストリームがないため、暗号化されたメッセージは送信されませんでした</translation>
+    </message>
+    <message>
+        <source>Encrypted message was NOT sent: the room encryption session is unavailable</source>
+        <translation>ルームの暗号化セッションを利用できないため、暗号化されたメッセージは送信されませんでした</translation>
+    </message>
+    <message>
+        <source>Encrypted messages cannot be read by the following absent members because they have no published encryption devices: %1</source>
+        <translation>次の不在のメンバーは暗号化用デバイスを公開していないため、暗号化されたメッセージを読めません: %1</translation>
+    </message>
+    <message>
+        <source>Plugins</source>
+        <translation>プラグイン</translation>
     </message>
 </context>
 <context>
@@ -5917,7 +6132,15 @@ Reason: %1</source>
     </message>
     <message>
         <source>Room membership lost; attempting to rejoin.</source>
-        <translation type="unfinished"></translation>
+        <translation>ルームのメンバーシップが失われました。再参加を試みています。</translation>
+    </message>
+    <message>
+        <source>Room Topic</source>
+        <translation>ルームのトピック</translation>
+    </message>
+    <message>
+        <source>The room topic is not end-to-end encrypted. Send it anyway?</source>
+        <translation>ルームのトピックはエンドツーエンドで暗号化されません。それでも送信しますか？</translation>
     </message>
 </context>
 <context>
@@ -6084,32 +6307,32 @@ You lost the game.</source>
     <name>GameModel</name>
     <message>
         <source>The first turn can be only H8.</source>
-        <translation type="unfinished"></translation>
+        <translation>最初の手は H8 のみです。</translation>
     </message>
 </context>
 <context>
     <name>GameSession</name>
     <message>
         <source>%1: Invitation from %2</source>
-        <translation type="unfinished"></translation>
+        <translation>%1: %2 からの招待</translation>
     </message>
 </context>
 <context>
     <name>GameSessionList</name>
     <message>
         <source>From: %1&lt;br /&gt;The game was rejected</source>
-        <translation type="unfinished"></translation>
+        <translation>差出人: %1&lt;br /&gt;ゲームは拒否されました</translation>
     </message>
 </context>
 <context>
     <name>GameSessions</name>
     <message>
         <source>%1: Invitation from %2</source>
-        <translation type="unfinished"></translation>
+        <translation>%1: %2 からの招待</translation>
     </message>
     <message>
         <source>Incorrect parameters</source>
-        <translation type="unfinished"></translation>
+        <translation>パラメーターが正しくありません</translation>
     </message>
     <message>
         <source>You are already playing!</source>
@@ -6117,11 +6340,11 @@ You lost the game.</source>
     </message>
     <message>
         <source>From: %1&lt;br /&gt;The game was rejected</source>
-        <translation type="unfinished"></translation>
+        <translation>差出人: %1&lt;br /&gt;ゲームは拒否されました</translation>
     </message>
     <message>
         <source>From: %1&lt;br /&gt;Game error.</source>
-        <translation type="unfinished"></translation>
+        <translation>差出人: %1&lt;br /&gt;ゲームエラーです。</translation>
     </message>
 </context>
 <context>
@@ -6204,7 +6427,7 @@ You lost the game.</source>
     </message>
     <message>
         <source>Select nick coloring type for conference log</source>
-        <translation type="unfinished"></translation>
+        <translation>カンファレンスログのニックネームの色の種類を選択</translation>
     </message>
     <message>
         <source>None</source>
@@ -6212,78 +6435,78 @@ You lost the game.</source>
     </message>
     <message>
         <source>Automatic</source>
-        <translation type="unfinished"></translation>
+        <translation>自動</translation>
     </message>
     <message>
         <source>Manual palette</source>
-        <translation type="unfinished"></translation>
+        <translation>手動パレット</translation>
     </message>
     <message>
         <source>Nick Coloring Type</source>
-        <translation type="unfinished"></translation>
+        <translation>ニックネームの色の種類</translation>
     </message>
     <message>
         <source>Show joins</source>
-        <translation type="unfinished"></translation>
+        <translation>参加を表示</translation>
     </message>
     <message>
         <source>Show status changes</source>
-        <translation type="unfinished"></translation>
+        <translation>ステータスの変更を表示</translation>
     </message>
     <message>
         <source>Show status with priority</source>
-        <translation type="unfinished"></translation>
+        <translation>優先度付きでステータスを表示</translation>
     </message>
     <message>
         <source>Show initial joins</source>
-        <translation type="unfinished"></translation>
+        <translation>初期参加を表示</translation>
     </message>
     <message>
         <source>Show kick messages caused by some technical problems like client&apos;s connection loss for example.</source>
-        <translation type="unfinished"></translation>
+        <translation>クライアントの接続切断など、何らかの技術的な問題によって発生したキックメッセージを表示します。</translation>
     </message>
     <message>
         <source>Show technical kicks</source>
-        <translation type="unfinished"></translation>
+        <translation>技術的なキックを表示</translation>
     </message>
 </context>
 <context>
     <name>GeoLocation</name>
     <message>
         <source>Set GeoLocation</source>
-        <translation type="unfinished"></translation>
+        <translation>位置情報を設定</translation>
     </message>
     <message>
         <source>Altitude:</source>
-        <translation type="unfinished"></translation>
+        <translation>高度:</translation>
     </message>
     <message>
         <source>Altitude in meters above or below sea level</source>
-        <translation type="unfinished"></translation>
+        <translation>海面を基準とした高度（メートル）</translation>
     </message>
     <message>
         <source>Area:</source>
-        <translation type="unfinished"></translation>
+        <translation>エリア:</translation>
     </message>
     <message>
         <source>A named area such as a campus or neighborhood</source>
-        <translation type="unfinished"></translation>
+        <translation>キャンパスや近隣地域などの名前付きエリア</translation>
     </message>
     <message>
         <source>Bearing:</source>
-        <translation type="unfinished"></translation>
+        <translation>方位:</translation>
     </message>
     <message>
         <source>GPS bearing (direction in which the entity is heading to reach its next waypoint), measured in decimal degrees relative to true north</source>
-        <translation type="unfinished"></translation>
+        <translation>GPS の方位（次のウェイポイントに到達するために進む方向）。真北を基準とした十進法の角度で表します</translation>
     </message>
     <message>
         <source>Building:</source>
-        <translation type="unfinished"></translation>
+        <translation>建物:</translation>
     </message>
     <message>
         <source>A specific building on a street or in an area</source>
-        <translation type="unfinished"></translation>
+        <translation>通りやエリア内の特定の建物</translation>
     </message>
     <message>
         <source>Country:</source>
@@ -6291,15 +6514,15 @@ You lost the game.</source>
     </message>
     <message>
         <source>The nation where the user is located</source>
-        <translation type="unfinished"></translation>
+        <translation>ユーザーが所在する国</translation>
     </message>
     <message>
         <source>Datum:</source>
-        <translation type="unfinished"></translation>
+        <translation>測地系:</translation>
     </message>
     <message>
         <source>GPS datum</source>
-        <translation type="unfinished"></translation>
+        <translation>GPS 測地系</translation>
     </message>
     <message>
         <source>Description:</source>
@@ -6307,7 +6530,7 @@ You lost the game.</source>
     </message>
     <message>
         <source>A natural-language name for or description of the location</source>
-        <translation type="unfinished"></translation>
+        <translation>位置を自然言語で表した名前または説明</translation>
     </message>
     <message>
         <source>Error:</source>
@@ -6315,23 +6538,23 @@ You lost the game.</source>
     </message>
     <message>
         <source>Horizontal GPS error in arc minutes; this element is deprecated in favor of &lt;accuracy/&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>水平方向の GPS 誤差（角度の分単位）。この要素は &lt;accuracy/&gt; に置き換えられたため、非推奨です</translation>
     </message>
     <message>
         <source>Floor:</source>
-        <translation type="unfinished"></translation>
+        <translation>階:</translation>
     </message>
     <message>
         <source>A particular floor in a building</source>
-        <translation type="unfinished"></translation>
+        <translation>建物内の特定の階</translation>
     </message>
     <message>
         <source>Latitude:</source>
-        <translation type="unfinished"></translation>
+        <translation>緯度:</translation>
     </message>
     <message>
         <source>Latitude in decimal degrees North</source>
-        <translation type="unfinished"></translation>
+        <translation>北緯を十進法の角度で表したもの</translation>
     </message>
     <message>
         <source>Locality:</source>
@@ -6339,31 +6562,31 @@ You lost the game.</source>
     </message>
     <message>
         <source>A locality within the administrative region, such as a town or city</source>
-        <translation type="unfinished"></translation>
+        <translation>行政区域内の町や市などの地域</translation>
     </message>
     <message>
         <source>Longitude:</source>
-        <translation type="unfinished"></translation>
+        <translation>経度:</translation>
     </message>
     <message>
         <source>Longitude in decimal degrees East</source>
-        <translation type="unfinished"></translation>
+        <translation>東経を十進法の角度で表したもの</translation>
     </message>
     <message>
         <source>Postalcode:</source>
-        <translation type="unfinished"></translation>
+        <translation>郵便番号:</translation>
     </message>
     <message>
         <source>A code used for postal delivery</source>
-        <translation type="unfinished"></translation>
+        <translation>郵便配送に使用されるコード</translation>
     </message>
     <message>
         <source>Region:</source>
-        <translation type="unfinished"></translation>
+        <translation>地域:</translation>
     </message>
     <message>
         <source>An administrative region of the nation, such as a state or province</source>
-        <translation type="unfinished"></translation>
+        <translation>州や県などの国の行政区域</translation>
     </message>
     <message>
         <source>Room:</source>
@@ -6371,7 +6594,7 @@ You lost the game.</source>
     </message>
     <message>
         <source>A particular room in a building</source>
-        <translation type="unfinished"></translation>
+        <translation>建物内の特定の部屋</translation>
     </message>
     <message>
         <source>Street:</source>
@@ -6379,7 +6602,7 @@ You lost the game.</source>
     </message>
     <message>
         <source>A thoroughfare within the locality, or a crossing of two thoroughfares</source>
-        <translation type="unfinished"></translation>
+        <translation>地域内の道路、または2つの道路の交差点</translation>
     </message>
     <message>
         <source>Text:</source>
@@ -6387,7 +6610,7 @@ You lost the game.</source>
     </message>
     <message>
         <source>A catch-all element that captures any other information about the location</source>
-        <translation type="unfinished"></translation>
+        <translation>位置に関するその他の情報をすべて格納する要素</translation>
     </message>
     <message>
         <source>Reset</source>
@@ -6425,7 +6648,7 @@ You lost the game.</source>
     <name>GetSkinName</name>
     <message>
         <source>Get Skin Name</source>
-        <translation type="unfinished"></translation>
+        <translation>スキン名の取得</translation>
     </message>
     <message>
         <source>Name: </source>
@@ -6452,11 +6675,11 @@ You lost the game.</source>
     <name>GetTextDlg</name>
     <message>
         <source>Enter text</source>
-        <translation type="unfinished"></translation>
+        <translation>テキストを入力</translation>
     </message>
     <message>
         <source>Select Font</source>
-        <translation type="unfinished"></translation>
+        <translation>フォントを選択</translation>
     </message>
 </context>
 <context>
@@ -6486,7 +6709,7 @@ You lost the game.</source>
     </message>
     <message>
         <source>This plugin is designed to add support of GNOME 3 presence status changes</source>
-        <translation type="unfinished"></translation>
+        <translation>このプラグインは、GNOME 3 のプレゼンスステータスの変更をサポートするためのものです</translation>
     </message>
 </context>
 <context>
@@ -6513,7 +6736,8 @@ You lost the game.</source>
     <message>
         <source>Player %1 invites you 
 to play gomoku. He wants to play %2.</source>
-        <translation type="unfinished"></translation>
+        <translation>プレイヤー %1 があなたを五目並べに招待しています 
+%2 での対局を希望しています。</translation>
     </message>
 </context>
 <context>
@@ -6536,16 +6760,17 @@ to play gomoku. He wants to play %2.</source>
     </message>
     <message>
         <source>Gomoku game</source>
-        <translation type="unfinished"></translation>
+        <translation>五目並べゲーム</translation>
     </message>
     <message>
         <source>Gomoku game!</source>
-        <translation type="unfinished"></translation>
+        <translation>五目並べゲーム!</translation>
     </message>
     <message>
         <source>Play gomoku with your friends.
 To invite a friend for a game, you can use contact menu item or the button on the toolbar in a chat window.</source>
-        <translation type="unfinished"></translation>
+        <translation>友達と五目並べを楽しめます。
+対局に友達を招待するには、コンタクトメニューの項目またはチャットウィンドウのツールバーのボタンを使用できます。</translation>
     </message>
 </context>
 <context>
@@ -6559,18 +6784,18 @@ To invite a friend for a game, you can use contact menu item or the button on th
     <name>GpgProcess</name>
     <message>
         <source>Can&apos;t start </source>
-        <translation type="unfinished"></translation>
+        <translation>起動できません: </translation>
     </message>
     <message>
         <source>GnuPG program not found</source>
-        <translation type="unfinished"></translation>
+        <translation>GnuPGプログラムが見つかりません</translation>
     </message>
 </context>
 <context>
     <name>GrabAreaWidget</name>
     <message>
         <source>Select area</source>
-        <translation type="unfinished"></translation>
+        <translation>領域を選択</translation>
     </message>
 </context>
 <context>
@@ -6581,7 +6806,7 @@ To invite a friend for a game, you can use contact menu item or the button on th
     </message>
     <message>
         <source>Press shortcut</source>
-        <translation type="unfinished"></translation>
+        <translation>ショートカットを押してください</translation>
     </message>
     <message>
         <source>Set Keys</source>
@@ -6635,7 +6860,7 @@ To invite a friend for a game, you can use contact menu item or the button on th
     </message>
     <message>
         <source>Hide participants</source>
-        <translation type="unfinished"></translation>
+        <translation>参加者を隠す</translation>
     </message>
 </context>
 <context>
@@ -6650,7 +6875,7 @@ To invite a friend for a game, you can use contact menu item or the button on th
     </message>
     <message>
         <source>Script</source>
-        <translation type="unfinished"></translation>
+        <translation>文字体系</translation>
     </message>
     <message>
         <source>Country</source>
@@ -6688,38 +6913,42 @@ To invite a friend for a game, you can use contact menu item or the button on th
     </message>
     <message>
         <source>Any Language</source>
-        <translation type="unfinished"></translation>
+        <translation>すべての言語</translation>
     </message>
     <message>
         <source>Any Country</source>
-        <translation type="unfinished"></translation>
+        <translation>すべての国</translation>
     </message>
     <message>
         <source>Any Script</source>
-        <translation type="unfinished"></translation>
+        <translation>すべての文字体系</translation>
+    </message>
+    <message>
+        <source>The room topic is not end-to-end encrypted.</source>
+        <translation>ルームのトピックはエンドツーエンドで暗号化されません。</translation>
     </message>
 </context>
 <context>
     <name>HTMLTextMenu</name>
     <message>
         <source>Bold</source>
-        <translation type="unfinished"></translation>
+        <translation>太字</translation>
     </message>
     <message>
         <source>Italic</source>
-        <translation type="unfinished"></translation>
+        <translation>斜体</translation>
     </message>
     <message>
         <source>Underline</source>
-        <translation type="unfinished"></translation>
+        <translation>下線</translation>
     </message>
     <message>
         <source>Strike Out</source>
-        <translation type="unfinished"></translation>
+        <translation>取り消し線</translation>
     </message>
     <message>
         <source>Text Color</source>
-        <translation type="unfinished"></translation>
+        <translation>テキストの色</translation>
     </message>
     <message>
         <source>Background Color</source>
@@ -6750,22 +6979,22 @@ To invite a friend for a game, you can use contact menu item or the button on th
     </message>
     <message>
         <source>All contacts</source>
-        <translation type="unfinished"></translation>
+        <translation>すべてのコンタクト</translation>
     </message>
     <message>
         <source>deleted</source>
-        <translation type="unfinished"></translation>
+        <translation>削除済み</translation>
     </message>
     <message>
         <source>Group chats</source>
-        <translation type="unfinished"></translation>
+        <translation>グループチャット</translation>
     </message>
 </context>
 <context>
     <name>HistoryDlg</name>
     <message>
         <source>HistoryDlg</source>
-        <translation type="unfinished"></translation>
+        <translation>履歴</translation>
     </message>
     <message>
         <source>Refresh history</source>
@@ -6845,7 +7074,7 @@ To invite a friend for a game, you can use contact menu item or the button on th
     </message>
     <message>
         <source>Open link in browser</source>
-        <translation type="unfinished"></translation>
+        <translation>リンクをブラウザで開く</translation>
     </message>
     <message>
         <source>Close</source>
@@ -6853,31 +7082,131 @@ To invite a friend for a game, you can use contact menu item or the button on th
     </message>
     <message>
         <source>Close history</source>
-        <translation type="unfinished"></translation>
+        <translation>履歴を閉じる</translation>
     </message>
     <message>
         <source>All contacts</source>
-        <translation type="unfinished"></translation>
+        <translation>すべてのコンタクト</translation>
     </message>
     <message>
         <source>Search:</source>
-        <translation type="unfinished"></translation>
+        <translation>検索:</translation>
     </message>
     <message>
         <source>All accounts</source>
-        <translation type="unfinished"></translation>
+        <translation>すべてのアカウント</translation>
     </message>
     <message>
         <source>deleted</source>
-        <translation type="unfinished"></translation>
+        <translation>削除済み</translation>
     </message>
     <message>
         <source>%1 of %2 matches</source>
-        <translation type="unfinished"></translation>
+        <translation>%2 件中 %1 件が一致</translation>
     </message>
     <message>
         <source>No matches were found</source>
-        <translation type="unfinished"></translation>
+        <translation>一致するものは見つかりませんでした</translation>
+    </message>
+    <message>
+        <source>Back to results</source>
+        <translation>検索結果に戻る</translation>
+    </message>
+    <message>
+        <source>Continue scanning</source>
+        <translation>スキャンを続ける</translation>
+    </message>
+    <message>
+        <source>Cancel request</source>
+        <translation>リクエストをキャンセル</translation>
+    </message>
+    <message>
+        <source>Local history</source>
+        <translation>ローカル履歴</translation>
+    </message>
+    <message>
+        <source>Server archive</source>
+        <translation>サーバーアーカイブ</translation>
+    </message>
+    <message>
+        <source>Scan server archive</source>
+        <translation>サーバーアーカイブをスキャン</translation>
+    </message>
+    <message>
+        <source>Server archive uses advertised full-text search when available. Scan reads bounded MAM pages and matches readable messages locally.</source>
+        <translation>サーバーが全文検索に対応している場合は、その機能でアーカイブを検索します。スキャンでは、MAM で件数を制限して 1 ページずつ取得し、読み取れるメッセージをデバイス上で検索します。</translation>
+    </message>
+    <message>
+        <source>Request cancelled</source>
+        <translation>リクエストをキャンセルしました</translation>
+    </message>
+    <message>
+        <source>Local history changed. Refresh to search again.</source>
+        <translation>ローカル履歴が変わりました。更新して再検索してください。</translation>
+    </message>
+    <message>
+        <source>Account is offline. Local history is still available.</source>
+        <translation>アカウントはオフラインです。ローカル履歴は引き続き利用できます。</translation>
+    </message>
+    <message>
+        <source>Server archive is unavailable while offline or for this selection.</source>
+        <translation>オフラインか、現在の選択ではサーバーアーカイブを利用できません。</translation>
+    </message>
+    <message>
+        <source>Could not discover archive capabilities: %1</source>
+        <translation>アーカイブの対応機能を取得できませんでした: %1</translation>
+    </message>
+    <message>
+        <source>This archive does not advertise MAM.</source>
+        <translation>このアーカイブは MAM への対応を通知していません。</translation>
+    </message>
+    <message>
+        <source>Archive pagination did not advance</source>
+        <translation>アーカイブの次のページに進めませんでした</translation>
+    </message>
+    <message>
+        <source>Loading server archive…</source>
+        <translation>サーバーアーカイブを読み込み中…</translation>
+    </message>
+    <message>
+        <source>Message context</source>
+        <translation>前後のメッセージ</translation>
+    </message>
+    <message>
+        <source>%1 results loaded</source>
+        <translation>検索結果を %1 件読み込みました</translation>
+    </message>
+    <message>
+        <source>%1 messages loaded</source>
+        <translation>メッセージを %1 件読み込みました</translation>
+    </message>
+    <message>
+        <source>Around %1.</source>
+        <translation>%1 頃。</translation>
+    </message>
+    <message>
+        <source>Server full-text search cannot search encrypted message bodies.</source>
+        <translation>サーバーの全文検索では暗号化されたメッセージの本文を検索できません。</translation>
+    </message>
+    <message>
+        <source>Matching readable messages locally, one bounded archive page at a time.</source>
+        <translation>アーカイブを一定件数ずつ取得し、読み取れるメッセージをデバイス上で検索しています。</translation>
+    </message>
+    <message>
+        <source>Some encrypted messages have no available plaintext and were not searched.</source>
+        <translation>一部の暗号化されたメッセージは平文を取得できないため、検索対象から除外しました。</translation>
+    </message>
+    <message>
+        <source>No new visible messages in this batch. Scroll or continue scanning.</source>
+        <translation>今回取得した範囲に新しく表示できるメッセージはありません。スクロールするか、スキャンを続けてください。</translation>
+    </message>
+    <message>
+        <source>Scroll to load more.</source>
+        <translation>スクロールしてさらに読み込みます。</translation>
+    </message>
+    <message>
+        <source>End of this search.</source>
+        <translation>検索はここまでです。</translation>
     </message>
 </context>
 <context>
@@ -6896,34 +7225,34 @@ To invite a friend for a game, you can use contact menu item or the button on th
     </message>
     <message>
         <source>Upgrade history</source>
-        <translation type="unfinished"></translation>
+        <translation>履歴をアップグレード</translation>
     </message>
     <message>
         <source>The history database needs to be upgraded. This can take some time for a large history. Psi will continue starting after the upgrade finishes. Continue?</source>
-        <translation type="unfinished"></translation>
+        <translation>履歴データベースをアップグレードする必要があります。履歴が多い場合は時間がかかることがあります。アップグレードが完了すると Psi の起動が続行されます。続行しますか?</translation>
     </message>
     <message>
         <source>Upgrading history…</source>
-        <translation type="unfinished"></translation>
+        <translation>履歴をアップグレードしています…</translation>
     </message>
     <message>
         <source>Upgrading history (record %1)…</source>
-        <translation type="unfinished"></translation>
+        <translation>履歴をアップグレードしています (レコード %1)…</translation>
     </message>
     <message>
         <source>The history upgrade failed. Changes were rolled back; Psi cannot continue.</source>
-        <translation type="unfinished"></translation>
+        <translation>履歴のアップグレードに失敗しました。変更はロールバックされたため、Psi は続行できません。</translation>
     </message>
 </context>
 <context>
     <name>HistoryKeeperPlugin</name>
     <message>
         <source>Remove history for contacts:</source>
-        <translation type="unfinished"></translation>
+        <translation>コンタクトの履歴を削除:</translation>
     </message>
     <message>
         <source>Clear history on exit</source>
-        <translation type="unfinished"></translation>
+        <translation>終了時に履歴を消去</translation>
     </message>
     <message>
         <source>Author: </source>
@@ -6936,26 +7265,27 @@ To invite a friend for a game, you can use contact menu item or the button on th
     <message>
         <source>This plugin is designed to remove the history of selected contacts when the Psi is closed.
 You can select or deselect a contact for history removal from the context menu of a contact or via the plugin options.</source>
-        <translation type="unfinished"></translation>
+        <translation>このプラグインは、Psi を閉じたときに選択したコンタクトの履歴を削除するためのものです。
+コンタクトのコンテキストメニューまたはプラグインのオプションから、履歴削除の対象とするコンタクトを選択または解除できます。</translation>
     </message>
     <message>
         <source>&lt;a href=&quot;https://psi-im.org/wiki/doku.php?id=en:plugins#history_keeper_plugin&quot;&gt;Wiki (Online)&lt;/a&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;a href=&quot;https://psi-im.org/wiki/doku.php?id=en:plugins#history_keeper_plugin&quot;&gt;Wiki (オンライン)&lt;/a&gt;</translation>
     </message>
 </context>
 <context>
     <name>HistorySync</name>
     <message>
         <source>Account is offline</source>
-        <translation type="unfinished"></translation>
+        <translation>アカウントはオフラインです</translation>
     </message>
     <message>
         <source>Archive catch-up repeated a cursor</source>
-        <translation type="unfinished"></translation>
+        <translation>アーカイブの追いつき処理で同じカーソルが繰り返されました</translation>
     </message>
     <message>
         <source>Archive response omitted the requested index</source>
-        <translation type="unfinished"></translation>
+        <translation>アーカイブ応答に要求されたインデックスが含まれていません</translation>
     </message>
     <message>
         <source>Unable to decrypt archived message</source>
@@ -6963,19 +7293,55 @@ You can select or deselect a contact for history removal from the context menu o
     </message>
     <message>
         <source>Invalid archive page</source>
-        <translation type="unfinished"></translation>
+        <translation>無効なアーカイブページ</translation>
     </message>
     <message>
         <source>Could not repair cached archive page</source>
-        <translation type="unfinished"></translation>
+        <translation>キャッシュされたアーカイブページを修復できませんでした</translation>
     </message>
     <message>
         <source>Archive catch-up did not advance</source>
-        <translation type="unfinished"></translation>
+        <translation>アーカイブの追いつき処理が進みませんでした</translation>
     </message>
     <message>
         <source>Could not persist archive page</source>
-        <translation type="unfinished"></translation>
+        <translation>アーカイブページを保存できませんでした</translation>
+    </message>
+    <message>
+        <source>Could not read cached archive page</source>
+        <translation>キャッシュされたアーカイブページを読み込めませんでした</translation>
+    </message>
+    <message>
+        <source>Could not read cached archive message</source>
+        <translation>キャッシュされたアーカイブメッセージを読み込めませんでした</translation>
+    </message>
+    <message>
+        <source>Invalid archive message</source>
+        <translation>無効なアーカイブメッセージ</translation>
+    </message>
+    <message>
+        <source>Invalid archive conversation</source>
+        <translation>無効なアーカイブ会話</translation>
+    </message>
+    <message>
+        <source>Could not check locally deleted messages</source>
+        <translation>ローカルで削除されたメッセージを確認できませんでした</translation>
+    </message>
+    <message>
+        <source>Cached archive positions changed</source>
+        <translation>キャッシュされたアーカイブの位置が変更されました</translation>
+    </message>
+    <message>
+        <source>Server archive is unavailable while offline</source>
+        <translation>オフラインではサーバーアーカイブを利用できません</translation>
+    </message>
+    <message>
+        <source>Could not read local message plaintext</source>
+        <translation>デバイス上のメッセージの平文を読み取れませんでした</translation>
+    </message>
+    <message>
+        <source>Could not persist archive search results</source>
+        <translation>アーカイブの検索結果を保存できませんでした</translation>
     </message>
 </context>
 <context>
@@ -7085,87 +7451,87 @@ You can select or deselect a contact for history removal from the context menu o
     </message>
     <message>
         <source>Image preview width</source>
-        <translation type="unfinished"></translation>
+        <translation>画像プレビューの幅</translation>
     </message>
     <message>
         <source>Resize images</source>
-        <translation type="unfinished"></translation>
+        <translation>画像をリサイズ</translation>
     </message>
     <message>
         <source>If width or height is bigger than</source>
-        <translation type="unfinished"></translation>
+        <translation>幅または高さが次を超える場合</translation>
     </message>
     <message>
         <source>JPEG quality</source>
-        <translation type="unfinished"></translation>
+        <translation>JPEG品質</translation>
     </message>
     <message>
         <source>Please wait</source>
-        <translation type="unfinished"></translation>
+        <translation>お待ちください</translation>
     </message>
     <message>
         <source>Another upload operation is already in progress. Please wait up to %1 sec for it to complete or fail.</source>
-        <translation type="unfinished"></translation>
+        <translation>別のアップロードが既に進行中です。完了または失敗するまで最大%1秒お待ちください。</translation>
     </message>
     <message>
         <source>Not supported</source>
-        <translation type="unfinished"></translation>
+        <translation>サポートされていません</translation>
     </message>
     <message>
         <source>Server for account %1 does not support HTTP Upload (XEP-363)</source>
-        <translation type="unfinished"></translation>
+        <translation>アカウント%1のサーバーはHTTPアップロード(XEP-363)をサポートしていません</translation>
     </message>
     <message>
         <source>Upload file</source>
-        <translation type="unfinished"></translation>
+        <translation>ファイルをアップロード</translation>
     </message>
     <message>
         <source>Upload image</source>
-        <translation type="unfinished"></translation>
+        <translation>画像をアップロード</translation>
     </message>
     <message>
         <source>Error opening file %1</source>
-        <translation type="unfinished"></translation>
+        <translation>ファイル%1を開く際にエラーが発生しました</translation>
     </message>
     <message>
         <source>The file size is too large.</source>
-        <translation type="unfinished"></translation>
+        <translation>ファイルサイズが大きすぎます。</translation>
     </message>
     <message>
         <source>File size must be less than %1 bytes</source>
-        <translation type="unfinished"></translation>
+        <translation>ファイルサイズは%1バイト未満である必要があります</translation>
     </message>
     <message>
         <source>This plugin allows uploading images and other files via XEP-0363.</source>
-        <translation type="unfinished"></translation>
+        <translation>このプラグインはXEP-0363経由で画像やその他のファイルをアップロードできます。</translation>
     </message>
     <message>
         <source>Error requesting slot</source>
-        <translation type="unfinished"></translation>
+        <translation>スロットの要求中にエラーが発生しました</translation>
     </message>
     <message>
         <source>Either put or get URL is missing in the server&apos;s reply.</source>
-        <translation type="unfinished"></translation>
+        <translation>サーバーの応答にputまたはgetのURLがありません。</translation>
     </message>
     <message>
         <source>Error uploading</source>
-        <translation type="unfinished"></translation>
+        <translation>アップロード中にエラーが発生しました</translation>
     </message>
     <message>
         <source>No data to upload, this maybe a result of timeout or other error.</source>
-        <translation type="unfinished"></translation>
+        <translation>アップロードするデータがありません。タイムアウトまたはその他のエラーが原因の可能性があります。</translation>
     </message>
     <message>
         <source>Timeout waiting for an upload slot</source>
-        <translation type="unfinished"></translation>
+        <translation>アップロードスロットの待機がタイムアウトしました</translation>
     </message>
     <message>
         <source>Upload error %1; HTTP code %2, message: %3</source>
-        <translation type="unfinished"></translation>
+        <translation>アップロードエラー%1、HTTPコード%2、メッセージ: %3</translation>
     </message>
     <message>
         <source>Something has gone wrong, please try again or disable OMEMO encryption</source>
-        <translation type="unfinished"></translation>
+        <translation>問題が発生しました。もう一度お試しいただくか、OMEMO暗号化を無効にしてください</translation>
     </message>
 </context>
 <context>
@@ -7179,11 +7545,11 @@ You can select or deselect a contact for history removal from the context menu o
     <name>IconsetActivity</name>
     <message>
         <source>IconsetActivityUI</source>
-        <translation type="unfinished"></translation>
+        <translation>IconsetActivityUI</translation>
     </message>
     <message>
         <source>Activity iconsets</source>
-        <translation type="unfinished"></translation>
+        <translation>アクティビティのアイコンセット</translation>
     </message>
     <message>
         <source>&amp;Show Details</source>
@@ -7194,11 +7560,11 @@ You can select or deselect a contact for history removal from the context menu o
     <name>IconsetAffiliation</name>
     <message>
         <source>IconsetClientUI</source>
-        <translation type="unfinished"></translation>
+        <translation>IconsetClientUI</translation>
     </message>
     <message>
         <source>Affiliation iconsets</source>
-        <translation type="unfinished"></translation>
+        <translation>提携のアイコンセット</translation>
     </message>
     <message>
         <source>&amp;Show Details</source>
@@ -7209,11 +7575,11 @@ You can select or deselect a contact for history removal from the context menu o
     <name>IconsetClient</name>
     <message>
         <source>IconsetClientUI</source>
-        <translation type="unfinished"></translation>
+        <translation>IconsetClientUI</translation>
     </message>
     <message>
         <source>Client iconsets</source>
-        <translation type="unfinished"></translation>
+        <translation>クライアントのアイコンセット</translation>
     </message>
     <message>
         <source>&amp;Show Details</source>
@@ -7297,11 +7663,11 @@ You can select or deselect a contact for history removal from the context menu o
     <name>IconsetMood</name>
     <message>
         <source>IconsetMoodUI</source>
-        <translation type="unfinished"></translation>
+        <translation>IconsetMoodUI</translation>
     </message>
     <message>
         <source>Mood iconsets</source>
-        <translation type="unfinished"></translation>
+        <translation>気分のアイコンセット</translation>
     </message>
     <message>
         <source>&amp;Show Details</source>
@@ -7328,7 +7694,7 @@ You can select or deselect a contact for history removal from the context menu o
     </message>
     <message>
         <source>Services</source>
-        <translation>サービス&#x3000;</translation>
+        <translation>サービス　</translation>
     </message>
     <message>
         <source>Use transport specific icons for contacts</source>
@@ -7405,35 +7771,35 @@ You can select or deselect a contact for history removal from the context menu o
     <name>ImagePlugin</name>
     <message>
         <source>Send Image</source>
-        <translation type="unfinished"></translation>
+        <translation>画像を送信</translation>
     </message>
     <message>
         <source>Open file</source>
-        <translation type="unfinished"></translation>
+        <translation>ファイルを開く</translation>
     </message>
     <message>
         <source>From clipboard</source>
-        <translation type="unfinished"></translation>
+        <translation>クリップボードから</translation>
     </message>
     <message>
         <source>Open Image</source>
-        <translation type="unfinished"></translation>
+        <translation>画像を開く</translation>
     </message>
     <message>
         <source>Images (*.png *.gif *.jpg *.jpeg *.ico)</source>
-        <translation type="unfinished"></translation>
+        <translation>画像 (*.png *.gif *.jpg *.jpeg *.ico)</translation>
     </message>
     <message>
         <source>The image size is too large.</source>
-        <translation type="unfinished"></translation>
+        <translation>画像サイズが大きすぎます。</translation>
     </message>
     <message>
         <source>Image size must be less than 60 kb</source>
-        <translation type="unfinished"></translation>
+        <translation>画像サイズは60 KB未満である必要があります</translation>
     </message>
     <message>
         <source>Image %1 bytes received.</source>
-        <translation type="unfinished"></translation>
+        <translation>画像%1バイトを受信しました。</translation>
     </message>
     <message>
         <source>Authors: </source>
@@ -7443,19 +7809,21 @@ You can select or deselect a contact for history removal from the context menu o
         <source>This plugin is designed to send images to roster contacts.
 Your contact&apos;s client must be support XEP-0071: XHTML-IM and support the data:URI scheme.
 Note: To work correctly, the option options.ui.chat.central-toolbar  must be set to true.</source>
-        <translation type="unfinished"></translation>
+        <translation>このプラグインは、名簿のコンタクトに画像を送信するためのものです。
+相手のクライアントがXEP-0071: XHTML-IMとdata:URIスキームをサポートしている必要があります。
+注: 正しく動作させるには、オプション options.ui.chat.central-toolbar をtrueに設定する必要があります。</translation>
     </message>
     <message>
         <source>An image from the clipboard is sent</source>
-        <translation type="unfinished"></translation>
+        <translation>クリップボードから画像を送信します</translation>
     </message>
     <message>
         <source>Image %1 is sent</source>
-        <translation type="unfinished"></translation>
+        <translation>画像%1を送信しました</translation>
     </message>
     <message>
         <source>&lt;a href=&quot;https://psi-im.org/wiki/doku.php?id=en:plugins#image_plugin&quot;&gt;Wiki (Online)&lt;/a&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;a href=&quot;https://psi-im.org/wiki/doku.php?id=en:plugins#image_plugin&quot;&gt;Wiki (オンライン)&lt;/a&gt;</translation>
     </message>
 </context>
 <context>
@@ -7466,39 +7834,39 @@ Note: To work correctly, the option options.ui.chat.central-toolbar  must be set
     </message>
     <message>
         <source>Maximum image size</source>
-        <translation type="unfinished"></translation>
+        <translation>画像の最大サイズ</translation>
     </message>
     <message>
         <source>Image preview size in pixels</source>
-        <translation type="unfinished"></translation>
+        <translation>画像プレビューのサイズ (ピクセル)</translation>
     </message>
     <message>
         <source>Allow upscale</source>
-        <translation type="unfinished"></translation>
+        <translation>拡大を許可</translation>
     </message>
     <message>
         <source>Exceptions</source>
-        <translation type="unfinished"></translation>
+        <translation>例外</translation>
     </message>
     <message>
         <source>512 Kb</source>
-        <translation type="unfinished"></translation>
+        <translation>512 Kb</translation>
     </message>
     <message>
         <source>1 Mb</source>
-        <translation type="unfinished"></translation>
+        <translation>1 Mb</translation>
     </message>
     <message>
         <source>2 Mb</source>
-        <translation type="unfinished"></translation>
+        <translation>2 Mb</translation>
     </message>
     <message>
         <source>5 Mb</source>
-        <translation type="unfinished"></translation>
+        <translation>5 Mb</translation>
     </message>
     <message>
         <source>10 Mb</source>
-        <translation type="unfinished"></translation>
+        <translation>10 Mb</translation>
     </message>
 </context>
 <context>
@@ -7510,7 +7878,8 @@ Note: To work correctly, the option options.ui.chat.central-toolbar  must be set
     <message>
         <source>This plugin shows images URLs&apos; previews in chats for non-webkit Psi version.
 </source>
-        <translation type="unfinished"></translation>
+        <translation>このプラグインは、WebKit以外のPsiバージョンでチャット内に画像URLのプレビューを表示します。
+</translation>
     </message>
 </context>
 <context>
@@ -7619,6 +7988,18 @@ Note: To work correctly, the option options.ui.chat.central-toolbar  must be set
         <source>Status</source>
         <translation>ステータス</translation>
     </message>
+    <message>
+        <source>Female</source>
+        <translation>女性</translation>
+    </message>
+    <message>
+        <source>Gender:</source>
+        <translation>性別:</translation>
+    </message>
+    <message>
+        <source>Male</source>
+        <translation>男性</translation>
+    </message>
 </context>
 <context>
     <name>InfoDlg</name>
@@ -7671,11 +8052,11 @@ Note: To work correctly, the option options.ui.chat.central-toolbar  must be set
     </message>
     <message>
         <source>Edit names</source>
-        <translation type="unfinished"></translation>
+        <translation>名前を編集</translation>
     </message>
     <message>
         <source>View names</source>
-        <translation type="unfinished"></translation>
+        <translation>名前を表示</translation>
     </message>
     <message>
         <source>Open web browser</source>
@@ -7747,20 +8128,22 @@ available</source>
     <message>
         <source>You have not published conference information changes.
 Are you sure you want to discard them?</source>
-        <translation type="unfinished"></translation>
+        <translation>グループチャット情報の変更が公開されていません。
+変更を破棄してもよろしいですか?</translation>
     </message>
     <message>
         <source>Your conference information has been published.</source>
-        <translation type="unfinished"></translation>
+        <translation>グループチャット情報を公開しました。</translation>
     </message>
     <message>
         <source>Unable to retrieve information about this conference.
 Reason: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>このグループチャットの情報を取得できません。
+理由: %1</translation>
     </message>
     <message>
         <source>Abuse</source>
-        <translation type="unfinished"></translation>
+        <translation>不正利用</translation>
     </message>
     <message>
         <source>Administrators</source>
@@ -7768,19 +8151,19 @@ Reason: %1</source>
     </message>
     <message>
         <source>Feedback</source>
-        <translation type="unfinished"></translation>
+        <translation>フィードバック</translation>
     </message>
     <message>
         <source>Sales</source>
-        <translation type="unfinished"></translation>
+        <translation>営業</translation>
     </message>
     <message>
         <source>Security</source>
-        <translation type="unfinished"></translation>
+        <translation>セキュリティ</translation>
     </message>
     <message>
         <source>Support</source>
-        <translation type="unfinished"></translation>
+        <translation>サポート</translation>
     </message>
     <message>
         <source>Edit</source>
@@ -7790,28 +8173,100 @@ Reason: %1</source>
         <source>Details</source>
         <translation>詳細</translation>
     </message>
+    <message>
+        <source>Device</source>
+        <translation>デバイス</translation>
+    </message>
+    <message>
+        <source>ID</source>
+        <translation>ID</translation>
+    </message>
+    <message>
+        <source>Profile</source>
+        <translation>プロファイル</translation>
+    </message>
+    <message>
+        <source>Trust</source>
+        <translation>信頼</translation>
+    </message>
+    <message>
+        <source>Fingerprint</source>
+        <translation>フィンガープリント</translation>
+    </message>
+    <message>
+        <source>Do not trust</source>
+        <translation>信頼しない</translation>
+    </message>
+    <message>
+        <source>Copy fingerprint</source>
+        <translation>フィンガープリントをコピー</translation>
+    </message>
+    <message>
+        <source>Copy legacy fingerprint</source>
+        <translation>旧形式のフィンガープリントをコピー</translation>
+    </message>
+    <message>
+        <source>OMEMO</source>
+        <translation>OMEMO</translation>
+    </message>
+    <message>
+        <source>Could not save the trust decision.</source>
+        <translation>信頼の決定を保存できませんでした。</translation>
+    </message>
+    <message>
+        <source>This device</source>
+        <translation>このデバイス</translation>
+    </message>
+    <message>
+        <source>Local</source>
+        <translation>ローカル</translation>
+    </message>
+    <message>
+        <source>Own key</source>
+        <translation>自分の鍵</translation>
+    </message>
+    <message>
+        <source>Unnamed device</source>
+        <translation>名前のないデバイス</translation>
+    </message>
+    <message>
+        <source> (inactive)</source>
+        <translation> (非アクティブ)</translation>
+    </message>
+    <message>
+        <source>Legacy OMEMO</source>
+        <translation>レガシーOMEMO</translation>
+    </message>
+    <message>
+        <source>Could not start the vCard update.</source>
+        <translation>vCard の更新を開始できませんでした。</translation>
+    </message>
+    <message>
+        <source>The server did not confirm the update.</source>
+        <translation>サーバーから更新の確認が届きませんでした。</translation>
+    </message>
 </context>
 <context>
     <name>InvateDialog</name>
     <message>
         <source>Gomoku Game Plugin - Invite</source>
-        <translation type="unfinished"></translation>
+        <translation>五目並べゲームプラグイン - 招待</translation>
     </message>
     <message>
         <source>Opponent:</source>
-        <translation type="unfinished"></translation>
+        <translation>対戦相手:</translation>
     </message>
     <message>
         <source>Select resource:</source>
-        <translation type="unfinished"></translation>
+        <translation>リソースを選択:</translation>
     </message>
     <message>
         <source>Play Black</source>
-        <translation type="unfinished"></translation>
+        <translation>黒番でプレイ</translation>
     </message>
     <message>
         <source>Play White</source>
-        <translation type="unfinished"></translation>
+        <translation>白番でプレイ</translation>
     </message>
     <message>
         <source>Cancel</source>
@@ -7822,7 +8277,7 @@ Reason: %1</source>
     <name>InvitationDialog</name>
     <message>
         <source>Chess Plugin - Invitation</source>
-        <translation type="unfinished"></translation>
+        <translation>チェスプラグイン - 招待</translation>
     </message>
     <message>
         <source>Accept</source>
@@ -7834,22 +8289,23 @@ Reason: %1</source>
     </message>
     <message>
         <source>Gomoku Game Plugin - Invitation</source>
-        <translation type="unfinished"></translation>
+        <translation>五目並べゲームプラグイン - 招待</translation>
     </message>
     <message>
         <source>second</source>
         <comment>He wants to play second</comment>
-        <translation type="unfinished"></translation>
+        <translation>後手</translation>
     </message>
     <message>
         <source>first</source>
         <comment>He wants to play first</comment>
-        <translation type="unfinished"></translation>
+        <translation>先手</translation>
     </message>
     <message>
         <source>Player %1 invites you 
 to play battleship. He wants to play %2.</source>
-        <translation type="unfinished"></translation>
+        <translation>プレイヤー%1があなたを
+海戦ゲームに招待しました。相手は%2を希望しています。</translation>
     </message>
 </context>
 <context>
@@ -7860,11 +8316,11 @@ to play battleship. He wants to play %2.</source>
     </message>
     <message>
         <source>Opponent:</source>
-        <translation type="unfinished"></translation>
+        <translation>対戦相手:</translation>
     </message>
     <message>
         <source>Select resource:</source>
-        <translation type="unfinished"></translation>
+        <translation>リソースを選択:</translation>
     </message>
     <message>
         <source>Cancel</source>
@@ -7872,23 +8328,23 @@ to play battleship. He wants to play %2.</source>
     </message>
     <message>
         <source>Play White</source>
-        <translation type="unfinished"></translation>
+        <translation>白番でプレイ</translation>
     </message>
     <message>
         <source>Play Black</source>
-        <translation type="unfinished"></translation>
+        <translation>黒番でプレイ</translation>
     </message>
     <message>
         <source>I want to play first</source>
-        <translation type="unfinished"></translation>
+        <translation>先手でプレイしたい</translation>
     </message>
     <message>
         <source>I want to play second</source>
-        <translation type="unfinished"></translation>
+        <translation>後手でプレイしたい</translation>
     </message>
     <message>
         <source>Battleship Game Plugin - Invite</source>
-        <translation type="unfinished"></translation>
+        <translation>海戦ゲームプラグイン - 招待</translation>
     </message>
     <message>
         <source>Battliship Game Plugin - Invite</source>
@@ -7899,11 +8355,11 @@ to play battleship. He wants to play %2.</source>
     <name>JDMainWin</name>
     <message>
         <source>Refresh</source>
-        <translation type="unfinished"></translation>
+        <translation>更新</translation>
     </message>
     <message>
         <source>Clear log</source>
-        <translation type="unfinished"></translation>
+        <translation>ログを消去</translation>
     </message>
     <message>
         <source>Send</source>
@@ -7911,15 +8367,15 @@ to play battleship. He wants to play %2.</source>
     </message>
     <message>
         <source>Jabber Disk - %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Jabber Disk - %1</translation>
     </message>
     <message>
         <source>&lt;b&gt;You:&lt;/b&gt; </source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;b&gt;あなた:&lt;/b&gt; </translation>
     </message>
     <message>
         <source>&lt;b&gt;Disk:&lt;/b&gt; </source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;b&gt;ディスク:&lt;/b&gt; </translation>
     </message>
     <message>
         <source>Remove</source>
@@ -7927,11 +8383,11 @@ to play battleship. He wants to play %2.</source>
     </message>
     <message>
         <source>Make dir</source>
-        <translation type="unfinished"></translation>
+        <translation>ディレクトリを作成</translation>
     </message>
     <message>
         <source>Get File</source>
-        <translation type="unfinished"></translation>
+        <translation>ファイルを取得</translation>
     </message>
     <message>
         <source>Send File</source>
@@ -7939,11 +8395,11 @@ to play battleship. He wants to play %2.</source>
     </message>
     <message>
         <source>Hash</source>
-        <translation type="unfinished"></translation>
+        <translation>ハッシュ</translation>
     </message>
     <message>
         <source>Link</source>
-        <translation type="unfinished"></translation>
+        <translation>リンク</translation>
     </message>
     <message>
         <source>Help</source>
@@ -7951,46 +8407,46 @@ to play battleship. He wants to play %2.</source>
     </message>
     <message>
         <source>Intro</source>
-        <translation type="unfinished"></translation>
+        <translation>はじめに</translation>
     </message>
     <message>
         <source>Statistics</source>
-        <translation type="unfinished"></translation>
+        <translation>統計</translation>
     </message>
     <message>
         <source>Rename</source>
-        <translation type="unfinished"></translation>
+        <translation>名前を変更</translation>
     </message>
     <message>
         <source>Move to...</source>
-        <translation type="unfinished"></translation>
+        <translation>移動...</translation>
     </message>
     <message>
         <source>Remove Item</source>
-        <translation type="unfinished"></translation>
+        <translation>項目を削除</translation>
     </message>
     <message>
         <source>Are you sure?</source>
-        <translation type="unfinished"></translation>
+        <translation>よろしいですか?</translation>
     </message>
     <message>
         <source>Input Dir Name</source>
-        <translation type="unfinished"></translation>
+        <translation>ディレクトリ名を入力</translation>
     </message>
     <message>
         <source>Input Full JID</source>
-        <translation type="unfinished"></translation>
+        <translation>完全なJIDを入力</translation>
     </message>
     <message>
         <source>Input New Name</source>
-        <translation type="unfinished"></translation>
+        <translation>新しい名前を入力</translation>
     </message>
 </context>
 <context>
     <name>JabberDiskPlugin</name>
     <message>
         <source>Jabber Disk</source>
-        <translation type="unfinished"></translation>
+        <translation>Jabber Disk</translation>
     </message>
     <message>
         <source>Author: </source>
@@ -8002,22 +8458,22 @@ to play battleship. He wants to play %2.</source>
     </message>
     <message>
         <source>Treat some jids as services implementing Jabber Disk protocol and handle your files with them.</source>
-        <translation type="unfinished"></translation>
+        <translation>一部のJIDをJabber Diskプロトコルを実装したサービスとして扱い、それらでファイルを管理します。</translation>
     </message>
 </context>
 <context>
     <name>JingleFileShareDownloader</name>
     <message>
         <source>Jingle data source is offline</source>
-        <translation type="unfinished"></translation>
+        <translation>Jingleデータソースがオフラインです</translation>
     </message>
     <message>
         <source>Invalid Jingle-FT URI</source>
-        <translation type="unfinished"></translation>
+        <translation>無効なJingle-FT URI</translation>
     </message>
     <message>
         <source>Unexpected incoming content</source>
-        <translation type="unfinished"></translation>
+        <translation>予期しない受信コンテンツ</translation>
     </message>
     <message>
         <source>Jingle download failed: %s</source>
@@ -8025,14 +8481,18 @@ to play battleship. He wants to play %2.</source>
     </message>
     <message>
         <source>Jingle file transfer is disabled</source>
-        <translation type="unfinished"></translation>
+        <translation>Jingleファイル転送が無効になっています</translation>
+    </message>
+    <message>
+        <source>Jingle download failed: %1</source>
+        <translation>Jingle でのダウンロードに失敗しました: %1</translation>
     </message>
 </context>
 <context>
     <name>JuickJidDialog</name>
     <message>
         <source>Set JIDs of Juick Bot</source>
-        <translation type="unfinished"></translation>
+        <translation>JuickボットのJIDを設定</translation>
     </message>
     <message>
         <source>Add</source>
@@ -8051,7 +8511,7 @@ to play battleship. He wants to play %2.</source>
     <name>JuickJidList</name>
     <message>
         <source>Input JID</source>
-        <translation type="unfinished"></translation>
+        <translation>JIDを入力</translation>
     </message>
 </context>
 <context>
@@ -8063,23 +8523,24 @@ to play battleship. He wants to play %2.</source>
     <message>
         <source>can&apos;t create folder %1 
 caching avatars will be not available</source>
-        <translation type="unfinished"></translation>
+        <translation>フォルダ%1を作成できません
+アバターのキャッシュは利用できなくなります</translation>
     </message>
     <message>
         <source>Time stamp: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>タイムスタンプ: %1</translation>
     </message>
     <message>
         <source> replied:</source>
-        <translation type="unfinished"></translation>
+        <translation> が返信しました:</translation>
     </message>
     <message>
         <source>Send personal message to %1</source>
-        <translation type="unfinished"></translation>
+        <translation>%1に個人メッセージを送信</translation>
     </message>
     <message>
         <source>Subscribe to %1&apos;s blog</source>
-        <translation type="unfinished"></translation>
+        <translation>%1のブログを購読</translation>
     </message>
     <message>
         <source>Delete</source>
@@ -8087,7 +8548,7 @@ caching avatars will be not available</source>
     </message>
     <message>
         <source>Add to favorites</source>
-        <translation type="unfinished"></translation>
+        <translation>お気に入りに追加</translation>
     </message>
     <message>
         <source>Authors: </source>
@@ -8101,7 +8562,13 @@ Currently, the plugin is able to:
 * Enable clickable @nick, *tag, #message_id and other control elements to insert them into the typing area
 
 Note: To work correctly, the option options.html.chat.render    must be set to true. </source>
-        <translation type="unfinished"></translation>
+        <translation>このプラグインは、Juickマイクロブログサービスを効率的かつ快適に利用するために設計されています。
+現在、このプラグインは次のことができます: 
+* juick@juick.comボットからのメッセージ内の@nick、*tag、#message_idを色分け
+* メッセージ内の&gt;引用を検出
+* クリック可能な@nick、*tag、#message_idなどの操作要素を有効にし、入力エリアに挿入できるようにする
+
+注: 正しく動作させるには、オプション options.html.chat.render をtrueに設定する必要があります。 </translation>
     </message>
 </context>
 <context>
@@ -8160,7 +8627,7 @@ Note: To work correctly, the option options.html.chat.render    must be set to t
     </message>
     <message>
         <source>psi/arrowRight</source>
-        <translation type="unfinished"></translation>
+        <translation>psi/arrowRight</translation>
     </message>
     <message>
         <source>A&amp;vailable actions:</source>
@@ -8168,7 +8635,7 @@ Note: To work correctly, the option options.html.chat.render    must be set to t
     </message>
     <message>
         <source>psi/arrowLeft</source>
-        <translation type="unfinished"></translation>
+        <translation>psi/arrowLeft</translation>
     </message>
     <message>
         <source>Curr&amp;ent actions:</source>
@@ -8183,7 +8650,7 @@ Note: To work correctly, the option options.html.chat.render    must be set to t
     </message>
     <message>
         <source>Reason</source>
-        <translation type="unfinished"></translation>
+        <translation>理由</translation>
     </message>
     <message>
         <source>Members</source>
@@ -8246,15 +8713,15 @@ Note: To work correctly, the option options.html.chat.render    must be set to t
     </message>
     <message>
         <source>&amp;General</source>
-        <translation type="unfinished"></translation>
+        <translation>一般(&amp;G)</translation>
     </message>
     <message>
         <source>&amp;Affiliations</source>
-        <translation type="unfinished"></translation>
+        <translation>提携(&amp;A)</translation>
     </message>
     <message>
         <source>&amp;Profile</source>
-        <translation type="unfinished"></translation>
+        <translation>プロフィール(&amp;P)</translation>
     </message>
 </context>
 <context>
@@ -8340,7 +8807,7 @@ Note: To work correctly, the option options.html.chat.render    must be set to t
     </message>
     <message>
         <source>Room</source>
-        <translation type="unfinished"></translation>
+        <translation>ルーム</translation>
     </message>
     <message>
         <source>Password</source>
@@ -8348,11 +8815,11 @@ Note: To work correctly, the option options.html.chat.render    must be set to t
     </message>
     <message>
         <source>Host</source>
-        <translation type="unfinished"></translation>
+        <translation>ホスト</translation>
     </message>
     <message>
         <source>&amp;Favorites</source>
-        <translation type="unfinished"></translation>
+        <translation>お気に入り(&amp;F)</translation>
     </message>
 </context>
 <context>
@@ -8392,15 +8859,15 @@ Reason: %1</source>
     </message>
     <message>
         <source>No response from server for %1 seconds</source>
-        <translation type="unfinished"></translation>
+        <translation>%1秒間サーバーから応答がありません</translation>
     </message>
     <message>
         <source>Remove from bookmarks</source>
-        <translation type="unfinished"></translation>
+        <translation>ブックマークから削除</translation>
     </message>
     <message>
         <source>Add to bookmarks</source>
-        <translation type="unfinished"></translation>
+        <translation>ブックマークに追加</translation>
     </message>
     <message>
         <source>Remove</source>
@@ -8412,7 +8879,7 @@ Reason: %1</source>
     </message>
     <message>
         <source>Room</source>
-        <translation type="unfinished"></translation>
+        <translation>ルーム</translation>
     </message>
 </context>
 <context>
@@ -8472,6 +8939,26 @@ Reason: %1</source>
     <message>
         <source>Failed to perform operation: </source>
         <translation>操作の実行に失敗しました:</translation>
+    </message>
+    <message>
+        <source>Room membership discovery is unavailable</source>
+        <translation>ルームのメンバー情報を取得する機能を利用できません</translation>
+    </message>
+    <message>
+        <source>Could not retrieve the MUC membership list</source>
+        <translation>グループチャットのメンバー一覧を取得できませんでした</translation>
+    </message>
+    <message>
+        <source>A MUC affiliation entry has no real JID</source>
+        <translation>グループチャットの所属情報に実際の JID がない項目があります</translation>
+    </message>
+    <message>
+        <source>Conflicting MUC affiliations for %1</source>
+        <translation>%1 のグループチャット所属情報に矛盾があります</translation>
+    </message>
+    <message>
+        <source>The MUC membership snapshot is no longer valid</source>
+        <translation>取得済みのグループチャットのメンバー情報はもう有効ではありません</translation>
     </message>
 </context>
 <context>
@@ -8577,21 +9064,23 @@ Reason: %1</source>
     </message>
     <message>
         <source>Active accounts:</source>
-        <translation type="unfinished"></translation>
+        <translation>アクティブなアカウント:</translation>
     </message>
     <message>
         <source>
 Active accounts:</source>
-        <translation type="unfinished"></translation>
+        <translation>
+アクティブなアカウント:</translation>
     </message>
     <message>
         <source>Incoming event(s) from:</source>
-        <translation type="unfinished"></translation>
+        <translation>受信イベントの送信元:</translation>
     </message>
     <message>
         <source>
 Incoming event(s) from:</source>
-        <translation type="unfinished"></translation>
+        <translation>
+受信イベントの送信元:</translation>
     </message>
     <message>
         <source>Connecting</source>
@@ -8623,19 +9112,177 @@ Incoming event(s) from:</source>
     </message>
     <message>
         <source>Question</source>
-        <translation type="unfinished"></translation>
+        <translation>質問</translation>
     </message>
     <message>
         <source>Are you sure you want to clear all events?</source>
-        <translation type="unfinished"></translation>
+        <translation>すべてのイベントを消去してもよろしいですか?</translation>
     </message>
     <message>
         <source>Disable Sounds</source>
-        <translation type="unfinished"></translation>
+        <translation>サウンドを無効化</translation>
     </message>
     <message>
         <source>Enable Sounds</source>
-        <translation type="unfinished"></translation>
+        <translation>サウンドを有効化</translation>
+    </message>
+    <message>
+        <source>CMS Signer</source>
+        <translation>CMS 署名ツール</translation>
+    </message>
+    <message>
+        <source>Keyring</source>
+        <translation>鍵リング</translation>
+    </message>
+    <message>
+        <source>Authorities</source>
+        <translation>認証局</translation>
+    </message>
+    <message>
+        <source>Text:</source>
+        <translation>テキスト:</translation>
+    </message>
+    <message>
+        <source>Signature:</source>
+        <translation>署名:</translation>
+    </message>
+    <message>
+        <source>&amp;Sign</source>
+        <translation>署名(&amp;S)</translation>
+    </message>
+    <message>
+        <source>&amp;Verify</source>
+        <translation>検証(&amp;V)</translation>
+    </message>
+    <message>
+        <source>&amp;File</source>
+        <translation>ファイル</translation>
+    </message>
+    <message>
+        <source>Load Identity From &amp;File...</source>
+        <translation>ファイルから ID を読み込む(&amp;F)...</translation>
+    </message>
+    <message>
+        <source>Load Identity From &amp;Storage Device...</source>
+        <translation>ストレージデバイスから ID を読み込む(&amp;D)...</translation>
+    </message>
+    <message>
+        <source>&amp;Quit</source>
+        <translation>終了(&amp;Q)</translation>
+    </message>
+    <message>
+        <source>About CMS Signer</source>
+        <translation>CMS 署名ツールについて</translation>
+    </message>
+    <message>
+        <source>Configure &amp;PKCS#11 Modules...</source>
+        <translation>PKCS#11 モジュールの設定(&amp;P)...</translation>
+    </message>
+    <message>
+        <source>Load &amp;Authority...</source>
+        <translation>認証局を読み込む(&amp;A)...</translation>
+    </message>
+    <message>
+        <source>&amp;View</source>
+        <translation>表示(&amp;V)</translation>
+    </message>
+    <message>
+        <source>Re&amp;name</source>
+        <translation>名前の変更(&amp;n)</translation>
+    </message>
+    <message>
+        <source>Rem&amp;ove</source>
+        <translation>削除(&amp;O)</translation>
+    </message>
+    <message>
+        <source>Open File</source>
+        <translation>ファイルを開く</translation>
+    </message>
+    <message>
+        <source>X.509 Identities (*.p12 *.pfx)</source>
+        <translation>X.509 ID (*.p12 *.pfx)</translation>
+    </message>
+    <message>
+        <source>X.509 Certificates (*.pem *.crt)</source>
+        <translation>X.509 証明書 (*.pem *.crt)</translation>
+    </message>
+    <message>
+        <source>Error</source>
+        <translation>エラー</translation>
+    </message>
+    <message>
+        <source>Error opening certificate file.</source>
+        <translation>証明書ファイルを開けませんでした。</translation>
+    </message>
+    <message>
+        <source>User added</source>
+        <translation>ユーザーを追加しました</translation>
+    </message>
+    <message>
+        <source>This signature was made by a previously unknown user, and so the user has now been added to the keyring as &quot;%1&quot;.</source>
+        <translation>この署名は未登録のユーザーによるものです。このユーザーを「%1」として鍵リングに追加しました。</translation>
+    </message>
+    <message>
+        <source>No provider available supporting standard PKCS#11 configuration.</source>
+        <translation>標準の PKCS#11 設定に対応するプロバイダーがありません。</translation>
+    </message>
+    <message>
+        <source>CMS Signer version %1 by Justin Karneges</source>
+        <translation>CMS 署名ツール バージョン %1、作者 Justin Karneges</translation>
+    </message>
+    <message>
+        <source>A simple tool for creating and verifying digital signatures.</source>
+        <translation>デジタル署名を作成・検証するためのシンプルなツールです。</translation>
+    </message>
+    <message>
+        <source>Using QCA version %1</source>
+        <translation>QCA バージョン %1 を使用</translation>
+    </message>
+    <message>
+        <source>Icons by Jason Kim</source>
+        <translation>アイコン制作: Jason Kim</translation>
+    </message>
+    <message>
+        <source>Verify</source>
+        <translation>検証</translation>
+    </message>
+    <message>
+        <source>Signature verified successfully.</source>
+        <translation>署名の検証に成功しました。</translation>
+    </message>
+    <message>
+        <source>Self-signed certificate</source>
+        <translation>自己署名証明書</translation>
+    </message>
+    <message>
+        <source>&lt;qt&gt;The signature is made by an unknown user, and the certificate is self-signed.&lt;br&gt;
+&lt;br&gt;
+&lt;nobr&gt;Common Name: %1&lt;/nobr&gt;&lt;br&gt;
+&lt;nobr&gt;SHA1 Fingerprint: %2&lt;/nobr&gt;&lt;br&gt;
+&lt;br&gt;
+Trust the certificate?&lt;/qt&gt;</source>
+        <translation>&lt;qt&gt;署名者は不明なユーザーで、証明書は自己署名されています。&lt;br&gt;
+&lt;br&gt;
+&lt;nobr&gt;コモンネーム: %1&lt;/nobr&gt;&lt;br&gt;
+&lt;nobr&gt;SHA1 フィンガープリント: %2&lt;/nobr&gt;&lt;br&gt;
+&lt;br&gt;
+この証明書を信頼しますか？&lt;/qt&gt;</translation>
+    </message>
+    <message>
+        <source>No support for CMS is available.  Please install an appropriate QCA plugin, such as qca-ossl.</source>
+        <translation>CMS を利用できません。qca-ossl などの適切な QCA プラグインをインストールしてください。</translation>
+    </message>
+    <message>
+        <source>About PsiMedia</source>
+        <translation>PsiMediaについて</translation>
+    </message>
+    <message>
+        <source>Check for updates</source>
+        <translation>アップデートを確認</translation>
+    </message>
+    <message>
+        <source>Update Psi</source>
+        <translation>Psi を更新</translation>
     </message>
 </context>
 <context>
@@ -8698,27 +9345,27 @@ Russia, Tambov, 2005 (denis@silversoft.net)</translation>
     </message>
     <message>
         <source>Add reaction</source>
-        <translation type="unfinished"></translation>
+        <translation>リアクションを追加</translation>
     </message>
     <message>
         <source>More actions</source>
-        <translation type="unfinished"></translation>
+        <translation>その他の操作</translation>
     </message>
     <message>
         <source>Retract message</source>
-        <translation type="unfinished"></translation>
+        <translation>メッセージを撤回</translation>
     </message>
     <message>
         <source>Archive response omitted the requested index</source>
-        <translation type="unfinished"></translation>
+        <translation>アーカイブ応答に要求されたインデックスが含まれていません</translation>
     </message>
     <message>
         <source>Select message</source>
-        <translation type="unfinished"></translation>
+        <translation>メッセージを選択</translation>
     </message>
     <message>
         <source>Me</source>
-        <translation type="unfinished"></translation>
+        <translation>自分</translation>
     </message>
     <message>
         <source>Message</source>
@@ -8726,27 +9373,27 @@ Russia, Tambov, 2005 (denis@silversoft.net)</translation>
     </message>
     <message>
         <source>Read</source>
-        <translation type="unfinished"></translation>
+        <translation>既読</translation>
     </message>
     <message>
         <source>Delivered</source>
-        <translation type="unfinished"></translation>
+        <translation>配信済み</translation>
     </message>
     <message>
         <source>Not encrypted</source>
-        <translation type="unfinished"></translation>
+        <translation>暗号化されていません</translation>
     </message>
     <message>
         <source>Encrypted</source>
-        <translation type="unfinished"></translation>
+        <translation>暗号化済み</translation>
     </message>
     <message>
         <source>Encrypted with %1</source>
-        <translation type="unfinished"></translation>
+        <translation>%1で暗号化済み</translation>
     </message>
     <message>
         <source>The message was corrected</source>
-        <translation type="unfinished"></translation>
+        <translation>メッセージが修正されました</translation>
     </message>
     <message>
         <source>Edited message</source>
@@ -8754,60 +9401,61 @@ Russia, Tambov, 2005 (denis@silversoft.net)</translation>
     </message>
     <message>
         <source>Received</source>
-        <translation type="unfinished"></translation>
+        <translation>受信済み</translation>
     </message>
     <message>
         <source>Sent</source>
-        <translation type="unfinished"></translation>
+        <translation>送信済み</translation>
     </message>
     <message>
         <source>Unknown size</source>
-        <translation type="unfinished"></translation>
+        <translation>サイズ不明</translation>
     </message>
     <message>
         <source>Type: %1
 Size: %2</source>
-        <translation type="unfinished"></translation>
+        <translation>種類: %1
+サイズ: %2</translation>
     </message>
     <message>
         <source>Download file</source>
-        <translation type="unfinished"></translation>
+        <translation>ファイルをダウンロード</translation>
     </message>
     <message>
         <source>Open file</source>
-        <translation type="unfinished"></translation>
+        <translation>ファイルを開く</translation>
     </message>
     <message>
         <source>Show in file manager</source>
-        <translation type="unfinished"></translation>
+        <translation>ファイルマネージャーで表示</translation>
     </message>
     <message>
         <source>Copy file path</source>
-        <translation type="unfinished"></translation>
+        <translation>ファイルパスをコピー</translation>
     </message>
     <message>
         <source>Open in browser</source>
-        <translation type="unfinished"></translation>
+        <translation>ブラウザで開く</translation>
     </message>
     <message>
         <source>Cancel download</source>
-        <translation type="unfinished"></translation>
+        <translation>ダウンロードをキャンセル</translation>
     </message>
     <message>
         <source>Could not create a temporary directory</source>
-        <translation type="unfinished"></translation>
+        <translation>一時ディレクトリを作成できませんでした</translation>
     </message>
     <message>
         <source>Contact</source>
-        <translation type="unfinished"></translation>
+        <translation>コンタクト</translation>
     </message>
     <message>
         <source>Message retracted</source>
-        <translation type="unfinished"></translation>
+        <translation>メッセージが撤回されました</translation>
     </message>
     <message>
         <source>Referenced message is not available locally</source>
-        <translation type="unfinished"></translation>
+        <translation>参照されたメッセージはローカルに存在しません</translation>
     </message>
     <message>
         <source>Quote</source>
@@ -8815,11 +9463,11 @@ Size: %2</source>
     </message>
     <message>
         <source>The message has no reply identifier assigned by its sender or room.</source>
-        <translation type="unfinished"></translation>
+        <translation>このメッセージには、送信者またはルームによって返信識別子が割り当てられていません。</translation>
     </message>
     <message>
         <source>Edit message</source>
-        <translation type="unfinished"></translation>
+        <translation>メッセージを編集</translation>
     </message>
     <message>
         <source>Forward</source>
@@ -8827,27 +9475,87 @@ Size: %2</source>
     </message>
     <message>
         <source>Copy image</source>
-        <translation type="unfinished"></translation>
+        <translation>画像をコピー</translation>
     </message>
     <message>
         <source>View image</source>
-        <translation type="unfinished"></translation>
+        <translation>画像を表示</translation>
     </message>
     <message>
         <source>Copy image link</source>
-        <translation type="unfinished"></translation>
+        <translation>画像リンクをコピー</translation>
     </message>
     <message>
         <source>Open link</source>
-        <translation type="unfinished"></translation>
+        <translation>リンクを開く</translation>
     </message>
     <message>
         <source>Copy link address</source>
-        <translation type="unfinished"></translation>
+        <translation>リンクアドレスをコピー</translation>
     </message>
     <message>
         <source>%1 selected</source>
-        <translation type="unfinished"></translation>
+        <translation>%1件選択中</translation>
+    </message>
+    <message>
+        <source>Delete locally</source>
+        <translation>ローカルで削除</translation>
+    </message>
+    <message>
+        <source>Remove this message from this device. Cached files are kept.</source>
+        <translation>このメッセージをこのデバイスから削除します。キャッシュされたファイルは保持されます。</translation>
+    </message>
+    <message>
+        <source>Remove selected messages from this device. Cached files are kept.</source>
+        <translation>選択したメッセージをこのデバイスから削除します。キャッシュされたファイルは残ります。</translation>
+    </message>
+    <message>
+        <source>Retract</source>
+        <translation>送信を取り消す</translation>
+    </message>
+    <message>
+        <source>Request retraction for eligible selected messages.</source>
+        <translation>選択したメッセージのうち、取り消し可能なものについて送信の取り消しを要求します。</translation>
+    </message>
+    <message>
+        <source>Typing</source>
+        <translation>入力中</translation>
+    </message>
+    <message>
+        <source>Waiting for refresh</source>
+        <translation>更新待ち</translation>
+    </message>
+    <message>
+        <source>Preview image</source>
+        <translation>画像をプレビュー</translation>
+    </message>
+    <message>
+        <source>Copy file link</source>
+        <translation>ファイルのリンクをコピー</translation>
+    </message>
+    <message>
+        <source>Copy selected messages</source>
+        <translation>選択したメッセージをコピー</translation>
+    </message>
+    <message>
+        <source>Retract messages</source>
+        <translation>メッセージの送信を取り消す</translation>
+    </message>
+    <message>
+        <source>Only eligible messages will be retracted. Other selected messages are left unchanged.</source>
+        <translation>取り消し可能なメッセージのみ送信を取り消します。選択した他のメッセージは変更されません。</translation>
+    </message>
+    <message>
+        <source>Clear selection</source>
+        <translation>選択を解除</translation>
+    </message>
+    <message>
+        <source>Show surrounding messages</source>
+        <translation>前後のメッセージを表示</translation>
+    </message>
+    <message>
+        <source>Some messages could not be loaded from local history.</source>
+        <translation>一部のメッセージをローカル履歴から読み込めませんでした。</translation>
     </message>
 </context>
 <context>
@@ -8861,11 +9569,11 @@ Size: %2</source>
     <name>Mattermost::OverlayScrollBarManager</name>
     <message>
         <source>Scroll to top</source>
-        <translation type="unfinished"></translation>
+        <translation>一番上へスクロール</translation>
     </message>
     <message>
         <source>Scroll to bottom</source>
-        <translation type="unfinished"></translation>
+        <translation>一番下へスクロール</translation>
     </message>
 </context>
 <context>
@@ -8880,22 +9588,22 @@ Size: %2</source>
     </message>
     <message>
         <source>Can drop incoming stanzas according to various filters like source/destination address or specific message contents</source>
-        <translation type="unfinished"></translation>
+        <translation>送信元/宛先アドレスや特定のメッセージ内容など、さまざまなフィルターに従って受信スタンザを破棄できます</translation>
     </message>
 </context>
 <context>
     <name>MessagePreview</name>
     <message>
         <source>Cancel reply</source>
-        <translation type="unfinished"></translation>
+        <translation>返信をキャンセル</translation>
     </message>
     <message>
         <source>Show less</source>
-        <translation type="unfinished"></translation>
+        <translation>表示を減らす</translation>
     </message>
     <message>
         <source>Show more…</source>
-        <translation type="unfinished"></translation>
+        <translation>もっと見る…</translation>
     </message>
 </context>
 <context>
@@ -8935,11 +9643,11 @@ Details: %1</source>
     </message>
     <message>
         <source>Created</source>
-        <translation type="unfinished"></translation>
+        <translation>作成日</translation>
     </message>
     <message>
         <source>Length</source>
-        <translation type="unfinished"></translation>
+        <translation>長さ</translation>
     </message>
     <message>
         <source>Comment</source>
@@ -8947,39 +9655,39 @@ Details: %1</source>
     </message>
     <message>
         <source>Algorithm</source>
-        <translation type="unfinished"></translation>
+        <translation>アルゴリズム</translation>
     </message>
     <message>
         <source>Short ID</source>
-        <translation type="unfinished"></translation>
+        <translation>ショートID</translation>
     </message>
     <message>
         <source>Fingerprint</source>
-        <translation type="unfinished"></translation>
+        <translation>フィンガープリント</translation>
     </message>
     <message>
         <source>Enable/Disable</source>
-        <translation type="unfinished"></translation>
+        <translation>有効/無効</translation>
     </message>
     <message>
         <source>JID (or part of JID)</source>
-        <translation type="unfinished"></translation>
+        <translation>JID（またはJIDの一部）</translation>
     </message>
     <message>
         <source>Watch for JIDs</source>
-        <translation type="unfinished"></translation>
+        <translation>JIDを監視</translation>
     </message>
     <message>
         <source>Sounds (if empty default sound will be used)</source>
-        <translation type="unfinished"></translation>
+        <translation>サウンド（空の場合はデフォルトのサウンドが使用されます）</translation>
     </message>
     <message>
         <source>Expiration</source>
-        <translation type="unfinished"></translation>
+        <translation>有効期限</translation>
     </message>
     <message>
         <source>Email</source>
-        <translation type="unfinished"></translation>
+        <translation>メール</translation>
     </message>
 </context>
 <context>
@@ -9036,18 +9744,18 @@ Details: %1</source>
     </message>
     <message>
         <source>&amp;General</source>
-        <translation type="unfinished"></translation>
+        <translation>一般(&amp;G)</translation>
     </message>
     <message>
         <source>&amp;Profile</source>
-        <translation type="unfinished"></translation>
+        <translation>プロフィール(&amp;P)</translation>
     </message>
 </context>
 <context>
     <name>MultiFileTransferDelegate</name>
     <message>
         <source>[Pending]</source>
-        <translation type="unfinished"></translation>
+        <translation>[保留中]</translation>
     </message>
     <message>
         <source>[Stalled]</source>
@@ -9059,7 +9767,7 @@ Details: %1</source>
     </message>
     <message>
         <source>[Failed]</source>
-        <translation type="unfinished"></translation>
+        <translation>[失敗]</translation>
     </message>
     <message>
         <source>[Done]</source>
@@ -9071,35 +9779,35 @@ Details: %1</source>
     </message>
     <message>
         <source>Description for</source>
-        <translation type="unfinished"></translation>
+        <translation>説明:</translation>
     </message>
     <message>
         <source>%1d</source>
-        <translation type="unfinished">%1d</translation>
+        <translation>%1日</translation>
     </message>
     <message>
         <source>%1h</source>
-        <translation type="unfinished">%1h</translation>
+        <translation>%1時間</translation>
     </message>
     <message>
         <source>%1m</source>
-        <translation type="unfinished">%1m</translation>
+        <translation>%1分</translation>
     </message>
     <message>
         <source>%1s</source>
-        <translation type="unfinished">%1s</translation>
+        <translation>%1秒</translation>
     </message>
     <message>
         <source>%1 remaining</source>
-        <translation type="unfinished"></translation>
+        <translation>残り%1</translation>
     </message>
     <message>
         <source>Open Destination Folder</source>
-        <translation type="unfinished"></translation>
+        <translation>保存先フォルダーを開く</translation>
     </message>
     <message>
         <source>not defined</source>
-        <translation type="unfinished"></translation>
+        <translation>不明</translation>
     </message>
 </context>
 <context>
@@ -9114,11 +9822,11 @@ Details: %1</source>
     </message>
     <message>
         <source>%1 File(s)</source>
-        <translation type="unfinished"></translation>
+        <translation>%1個のファイル</translation>
     </message>
     <message>
         <source>Receive</source>
-        <translation type="unfinished"></translation>
+        <translation>受信</translation>
     </message>
     <message>
         <source>Open Files</source>
@@ -9141,11 +9849,11 @@ Details: %1</source>
     <name>MultiFileTransferItem</name>
     <message>
         <source>Transferred: %1/%2 bytes</source>
-        <translation type="unfinished"></translation>
+        <translation>転送済み: %1/%2 バイト</translation>
     </message>
     <message>
         <source>not defined</source>
-        <translation type="unfinished"></translation>
+        <translation>不明</translation>
     </message>
 </context>
 <context>
@@ -9159,92 +9867,105 @@ Details: %1</source>
     <name>NAMFileShareDownloader</name>
     <message>
         <source>Unexpected HTTP status</source>
-        <translation type="unfinished"></translation>
+        <translation>予期しないHTTPステータス</translation>
+    </message>
+    <message>
+        <source>Media exceeds the requested size limit</source>
+        <translation>メディアが指定のサイズ上限を超えています</translation>
+    </message>
+    <message>
+        <source>Cannot store encrypted media</source>
+        <translation>暗号化されたメディアを保存できません</translation>
+    </message>
+    <message>
+        <source>Cannot retain authenticated media</source>
+        <translation>認証済みのメディアを保持できません</translation>
     </message>
 </context>
 <context>
     <name>NativeChatThemes</name>
     <message>
         <source>Bubble</source>
-        <translation type="unfinished"></translation>
+        <translation>バブル</translation>
     </message>
     <message>
         <source>Speech bubbles, your messages on the right</source>
-        <translation type="unfinished"></translation>
+        <translation>吹き出し形式、自分のメッセージは右側</translation>
     </message>
     <message>
         <source>Classic</source>
-        <translation type="unfinished"></translation>
+        <translation>クラシック</translation>
     </message>
     <message>
         <source>Compact text layout</source>
-        <translation type="unfinished"></translation>
+        <translation>コンパクトなテキストレイアウト</translation>
     </message>
     <message>
         <source>Modern</source>
-        <translation type="unfinished"></translation>
+        <translation>モダン</translation>
     </message>
     <message>
         <source>Avatars and message headers</source>
-        <translation type="unfinished"></translation>
+        <translation>アバターとメッセージヘッダー</translation>
     </message>
 </context>
 <context>
     <name>NativeChatViewThemeProvider</name>
     <message>
         <source>Groupchat Message Style</source>
-        <translation type="unfinished"></translation>
+        <translation>グループチャットのメッセージスタイル</translation>
     </message>
     <message>
         <source>Chat Message Style</source>
-        <translation type="unfinished"></translation>
+        <translation>チャットのメッセージスタイル</translation>
     </message>
     <message>
         <source>Choose the native message layout</source>
-        <translation type="unfinished"></translation>
+        <translation>ネイティブのメッセージレイアウトを選択</translation>
     </message>
 </context>
 <context>
     <name>NoteModel</name>
     <message>
         <source>Title: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>タイトル: %1</translation>
     </message>
     <message>
         <source>
 Tags: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>
+タグ: %1</translation>
     </message>
 </context>
 <context>
     <name>Notes</name>
     <message>
         <source>Notebook</source>
-        <translation type="unfinished"></translation>
+        <translation>ノートブック</translation>
     </message>
     <message>
         <source>Add note</source>
-        <translation type="unfinished"></translation>
+        <translation>ノートを追加</translation>
     </message>
     <message>
         <source>Edit note</source>
-        <translation type="unfinished"></translation>
+        <translation>ノートを編集</translation>
     </message>
     <message>
         <source>Delete note</source>
-        <translation type="unfinished"></translation>
+        <translation>ノートを削除</translation>
     </message>
     <message>
         <source>Load notes</source>
-        <translation type="unfinished"></translation>
+        <translation>ノートを読み込む</translation>
     </message>
     <message>
         <source>Reload</source>
-        <translation type="unfinished"></translation>
+        <translation>再読み込み</translation>
     </message>
     <message>
         <source>Save notes</source>
-        <translation type="unfinished"></translation>
+        <translation>ノートを保存</translation>
     </message>
     <message>
         <source>Save</source>
@@ -9260,41 +9981,41 @@ Tags: %1</source>
     </message>
     <message>
         <source>Some changes are not saved. Are you sure you want to quit?</source>
-        <translation type="unfinished"></translation>
+        <translation>一部の変更が保存されていません。本当に終了しますか？</translation>
     </message>
     <message>
         <source>Some changes are not saved. Are you sure you want to continue?</source>
-        <translation type="unfinished"></translation>
+        <translation>一部の変更が保存されていません。本当に続行しますか？</translation>
     </message>
     <message>
         <source>Error! Perhaps the function is not implemented on the server.</source>
-        <translation type="unfinished"></translation>
+        <translation>エラー！この機能はサーバーで実装されていない可能性があります。</translation>
     </message>
     <message>
         <source>Storage Notes Plugin</source>
-        <translation type="unfinished"></translation>
+        <translation>ストレージノートプラグイン</translation>
     </message>
     <message>
         <source>Notes has been saved.</source>
-        <translation type="unfinished"></translation>
+        <translation>ノートを保存しました。</translation>
     </message>
 </context>
 <context>
     <name>NoughtsAndCrossesPlugin</name>
     <message>
         <source>Send command: noughtsandcrosses start</source>
-        <translation type="unfinished"></translation>
+        <translation>コマンドを送信: noughtsandcrosses start</translation>
     </message>
     <message>
         <source>Play Noughts And Crosses (Tic-tac-toe)</source>
-        <translation type="unfinished"></translation>
+        <translation>三目並べ（◯×ゲーム）をプレイ</translation>
     </message>
 </context>
 <context>
     <name>OpenPgpMessaging</name>
     <message>
         <source>Public key &quot;%1&quot; sent</source>
-        <translation type="unfinished"></translation>
+        <translation>公開鍵「%1」を送信しました</translation>
     </message>
     <message>
         <source>There was an error trying to sign your status.
@@ -9307,58 +10028,58 @@ Reason: %1.</source>
     <name>OpenPgpPlugin</name>
     <message>
         <source>Embedded Keys Manager can do only basic operations like creating, removing, exporting and importing PGP keys. This should be enough to most of users needs. For more complicated cases use special software.</source>
-        <translation type="unfinished"></translation>
+        <translation>内蔵キーマネージャーは、PGP鍵の作成、削除、エクスポート、インポートなどの基本操作のみ可能です。ほとんどのユーザーのニーズにはこれで十分でしょう。より複雑な場合は専用のソフトウェアを使用してください。</translation>
     </message>
     <message>
         <source>OpenPGP encryption</source>
-        <translation type="unfinished"></translation>
+        <translation>OpenPGP暗号化</translation>
     </message>
     <message>
         <source>OpenPGP is the most widely used encryption standard. It is extremely simple in usage:&lt;br/&gt;* Generate a key pair (public key + secret key) or choose existing one and set it in program settings.&lt;br/&gt;* Protect your secret key with a strong password and never give it to anyone.&lt;br/&gt;* Share your public key with buddies and get their public keys using any communication channel which you trust (xmpp, email, PGP keys server).&lt;br/&gt;* Enable PGP encryption in chat with you buddy and have fun the protected conversation.</source>
-        <translation type="unfinished"></translation>
+        <translation>OpenPGPは最も広く使われている暗号化標準です。使い方は非常に簡単です:&lt;br/&gt;* 鍵ペア（公開鍵 + 秘密鍵）を生成するか、既存の鍵を選択してプログラム設定に設定します。&lt;br/&gt;* 秘密鍵は強力なパスワードで保護し、決して他人に渡さないでください。&lt;br/&gt;* 公開鍵を友だちと共有し、信頼できる任意の通信手段（xmpp、メール、PGP鍵サーバー）を使って友だちの公開鍵を取得します。&lt;br/&gt;* 友だちとのチャットでPGP暗号化を有効にすると、保護された会話を楽しめます。</translation>
     </message>
     <message>
         <source>OpenPGP features:&lt;br/&gt;* Offline messages.&lt;br/&gt;* File transfer. (Not supported by plugin yet.)</source>
-        <translation type="unfinished"></translation>
+        <translation>OpenPGPの機能:&lt;br/&gt;* オフラインメッセージ。&lt;br/&gt;* ファイル転送（プラグインではまだサポートされていません）。</translation>
     </message>
     <message>
         <source>OpenPGP limitations:&lt;br/&gt;* No support of message copies to multiple devices.&lt;br/&gt;* No support of multi-user chats.</source>
-        <translation type="unfinished"></translation>
+        <translation>OpenPGPの制限:&lt;br/&gt;* 複数デバイスへのメッセージコピーはサポートされていません。&lt;br/&gt;* マルチユーザーチャットはサポートされていません。</translation>
     </message>
     <message>
         <source>OpenPGP plugin uses standard command-line tool GnuPG, so attentively check that you properly installed and configured gpg and gpg-agent. For example, in your system:</source>
-        <translation type="unfinished"></translation>
+        <translation>OpenPGPプラグインは標準のコマンドラインツールGnuPGを使用するため、gpgとgpg-agentが正しくインストールおよび設定されているかよく確認してください。たとえば、お使いのシステムでは:</translation>
     </message>
     <message>
         <source>1) Download and install &quot;%1&quot; from official website:</source>
-        <translation type="unfinished"></translation>
+        <translation>1) 公式ウェブサイトから「%1」をダウンロードしてインストールします:</translation>
     </message>
     <message>
         <source>1) Install gpg and gpg-agent using Homebrew:</source>
-        <translation type="unfinished"></translation>
+        <translation>1) Homebrewを使ってgpgとgpg-agentをインストールします:</translation>
     </message>
     <message>
         <source>1) Install gpg and gpg-agent using system packaging tool.</source>
-        <translation type="unfinished"></translation>
+        <translation>1) システムのパッケージ管理ツールを使ってgpgとgpg-agentをインストールします。</translation>
     </message>
     <message>
         <source>2) Edit configuration file %1 if necessary.</source>
-        <translation type="unfinished"></translation>
+        <translation>2) 必要に応じて設定ファイル%1を編集します。</translation>
     </message>
     <message>
         <source>In comparison with OTR and OMEMO, OpenPGP allows one to keep encrypted messages history on server side but lucks support of forward secrecy (they are mutually exclusive).</source>
-        <translation type="unfinished"></translation>
+        <translation>OTRやOMEMOと比較して、OpenPGPは暗号化されたメッセージ履歴をサーバー側に保持できますが、前方秘匿性のサポートはありません（これらは両立しません）。</translation>
     </message>
 </context>
 <context>
     <name>OpenPgpPluginNamespace::GpgProcess</name>
     <message>
         <source>Can&apos;t start </source>
-        <translation type="unfinished"></translation>
+        <translation>起動できません: </translation>
     </message>
     <message>
         <source>GnuPG program not found</source>
-        <translation type="unfinished"></translation>
+        <translation>GnuPGプログラムが見つかりません</translation>
     </message>
 </context>
 <context>
@@ -9404,19 +10125,19 @@ Reason: %1.</source>
     </message>
     <message>
         <source>Disables the sending of message events such as &quot;Contact is Typing...&quot;</source>
-        <translation type="unfinished"></translation>
+        <translation>「コンタクトが入力中...」などのメッセージイベントの送信を無効にします</translation>
     </message>
     <message>
         <source>Do not send composing events</source>
-        <translation type="unfinished"></translation>
+        <translation>入力中イベントを送信しない</translation>
     </message>
     <message>
         <source>Request receipts</source>
-        <translation type="unfinished"></translation>
+        <translation>開封確認を要求</translation>
     </message>
     <message>
         <source>Send receipts</source>
-        <translation type="unfinished"></translation>
+        <translation>開封確認を送信</translation>
     </message>
     <message>
         <source>Enable remote controlling from other locations</source>
@@ -9480,7 +10201,7 @@ Reason: %1.</source>
     </message>
     <message>
         <source>Ignore &quot;Headline&quot; events (e.g. announcements)</source>
-        <translation type="unfinished"></translation>
+        <translation>「ヘッドライン」イベント（お知らせなど）を無視</translation>
     </message>
 </context>
 <context>
@@ -9587,11 +10308,11 @@ Reason: %1.</source>
     </message>
     <message>
         <source>Specifies the color for additional text of system messages. MUC topic for example.</source>
-        <translation type="unfinished"></translation>
+        <translation>システムメッセージの追加テキストの色を指定します。たとえばMUCのトピックなど。</translation>
     </message>
     <message>
         <source>Additional message text:</source>
-        <translation type="unfinished"></translation>
+        <translation>メッセージの追加テキスト:</translation>
     </message>
     <message>
         <source>Fonts</source>
@@ -9619,59 +10340,59 @@ Reason: %1.</source>
     </message>
     <message>
         <source>Highlight:</source>
-        <translation type="unfinished"></translation>
+        <translation>ハイライト:</translation>
     </message>
     <message>
         <source>Tooltip:</source>
-        <translation type="unfinished"></translation>
+        <translation>ツールチップ:</translation>
     </message>
     <message>
         <source>Visited Link:</source>
-        <translation type="unfinished"></translation>
+        <translation>訪問済みリンク:</translation>
     </message>
     <message>
         <source>Link:</source>
-        <translation type="unfinished"></translation>
+        <translation>リンク:</translation>
     </message>
     <message>
         <source>Tooltip background:</source>
-        <translation type="unfinished"></translation>
+        <translation>ツールチップの背景色:</translation>
     </message>
     <message>
         <source>Group chat participants:</source>
-        <translation type="unfinished"></translation>
+        <translation>グループチャットの参加者:</translation>
     </message>
     <message>
         <source>Group chat moderators:</source>
-        <translation type="unfinished"></translation>
+        <translation>グループチャットのモデレーター:</translation>
     </message>
     <message>
         <source>Group chat visitors:</source>
-        <translation type="unfinished"></translation>
+        <translation>グループチャットのビジター:</translation>
     </message>
     <message>
         <source>Group chat contacts without role:</source>
-        <translation type="unfinished"></translation>
+        <translation>役割のないグループチャットのコンタクト:</translation>
     </message>
     <message>
         <source>Desktop palette:</source>
-        <translation type="unfinished"></translation>
+        <translation>デスクトップのパレット:</translation>
     </message>
     <message>
         <source>Muted color for quoted text and the vertical quote line.</source>
-        <translation type="unfinished"></translation>
+        <translation>引用テキストと引用の縦線に使用する控えめな色。</translation>
     </message>
     <message>
         <source>Quoted messages:</source>
-        <translation type="unfinished"></translation>
+        <translation>引用メッセージ:</translation>
     </message>
     <message>
         <source>Chat background</source>
-        <translation type="unfinished"></translation>
+        <translation>チャットの背景色</translation>
     </message>
     <message>
         <source>Chat text</source>
-        <translation type="unfinished"></translation>
+        <translation>チャットのテキスト色</translation>
     </message>
 </context>
 <context>
@@ -9713,15 +10434,15 @@ Reason: %1.</source>
     <name>OptAppearanceTheme</name>
     <message>
         <source>OptAppearanceThemeUI</source>
-        <translation type="unfinished"></translation>
+        <translation>OptAppearanceThemeUI</translation>
     </message>
     <message>
         <source>&lt;a href=&quot;thememanager://showmore/&quot;&gt;More themes&lt;/a&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;a href=&quot;thememanager://showmore/&quot;&gt;その他のテーマ&lt;/a&gt;</translation>
     </message>
     <message>
         <source>Style:</source>
-        <translation type="unfinished"></translation>
+        <translation>スタイル:</translation>
     </message>
 </context>
 <context>
@@ -9732,7 +10453,7 @@ Reason: %1.</source>
     </message>
     <message>
         <source>Automatically launch application when OS starts</source>
-        <translation type="unfinished"></translation>
+        <translation>OSの起動時にアプリケーションを自動的に起動する</translation>
     </message>
     <message>
         <source>Enable docklet</source>
@@ -9784,19 +10505,19 @@ Reason: %1.</source>
     </message>
     <message>
         <source>Keep accounts&apos; passwords in more secure system keyring manager instead of profile settings.</source>
-        <translation type="unfinished"></translation>
+        <translation>アカウントのパスワードをプロファイル設定ではなく、より安全なシステムキーリングマネージャーに保存します。</translation>
     </message>
     <message>
         <source>Use system keyring manager</source>
-        <translation type="unfinished"></translation>
+        <translation>システムキーリングマネージャーを使用する</translation>
     </message>
     <message>
         <source>99999</source>
-        <translation type="unfinished">99999</translation>
+        <translation>99999</translation>
     </message>
     <message>
         <source>Use &quot;double-click&quot; style</source>
-        <translation type="unfinished"></translation>
+        <translation>「ダブルクリック」スタイルを使用する</translation>
     </message>
 </context>
 <context>
@@ -9838,7 +10559,7 @@ Reason: %1.</source>
     </message>
     <message>
         <source>Switch tab on receiving new messages</source>
-        <translation type="unfinished"></translation>
+        <translation>新規メッセージの受信時にタブを切り替える</translation>
     </message>
     <message>
         <source>Open chats in compact mode</source>
@@ -9862,23 +10583,23 @@ Reason: %1.</source>
     </message>
     <message>
         <source>Size of preloaded history</source>
-        <translation type="unfinished"></translation>
+        <translation>プリロードする履歴の件数</translation>
     </message>
     <message>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;The number of messages that will be displayed in the chat log from the chat history with a contact&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;コンタクトとのチャット履歴からチャットログに表示されるメッセージ数&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <source>Show status changes</source>
-        <translation type="unfinished"></translation>
+        <translation>ステータスの変更を表示</translation>
     </message>
     <message>
         <source>Show status with priority</source>
-        <translation type="unfinished"></translation>
+        <translation>優先度付きでステータスを表示</translation>
     </message>
     <message>
         <source>Message time format (all themes)</source>
-        <translation type="unfinished"></translation>
+        <translation>メッセージの時刻形式（すべてのテーマ）</translation>
     </message>
 </context>
 <context>
@@ -9976,11 +10697,11 @@ Reason: %1.</source>
     </message>
     <message>
         <source>OptInputUI</source>
-        <translation type="unfinished"></translation>
+        <translation>OptInputUI</translation>
     </message>
     <message>
         <source>Automatically capitalize the first letter in a sentence</source>
-        <translation type="unfinished"></translation>
+        <translation>文の最初の文字を自動的に大文字にする</translation>
     </message>
 </context>
 <context>
@@ -10011,7 +10732,7 @@ Reason: %1.</source>
     </message>
     <message>
         <source>for mucs, chats and roster in one window</source>
-        <translation type="unfinished"></translation>
+        <translation>グループチャット、チャット、名簿を一つのウィンドウに</translation>
     </message>
     <message>
         <source>[customized]</source>
@@ -10019,7 +10740,7 @@ Reason: %1.</source>
     </message>
     <message>
         <source>Show tab buttons</source>
-        <translation type="unfinished"></translation>
+        <translation>タブボタンを表示</translation>
     </message>
     <message>
         <source>Enable Alt-[0-9] tab shortcuts</source>
@@ -10039,39 +10760,67 @@ Reason: %1.</source>
     </message>
     <message>
         <source>Tabs</source>
-        <translation type="unfinished"></translation>
+        <translation>タブ</translation>
     </message>
     <message>
         <source>Action for mouse middle click on tabs:</source>
-        <translation type="unfinished"></translation>
+        <translation>タブを中クリックしたときの動作:</translation>
     </message>
     <message>
         <source>Action for mouse double click on tabs:</source>
-        <translation type="unfinished"></translation>
+        <translation>タブをダブルクリックしたときの動作:</translation>
     </message>
     <message>
         <source>Record and share audio message</source>
-        <translation type="unfinished"></translation>
+        <translation>音声メッセージを録音して共有する</translation>
     </message>
     <message>
         <source>Enable audio messages</source>
-        <translation type="unfinished"></translation>
+        <translation>音声メッセージを有効にする</translation>
     </message>
     <message>
         <source>Download automatically in chats:</source>
-        <translation type="unfinished"></translation>
+        <translation>チャットで自動ダウンロード:</translation>
     </message>
     <message>
         <source>Download automatically in group chats:</source>
-        <translation type="unfinished"></translation>
+        <translation>グループチャットで自動ダウンロード:</translation>
     </message>
     <message>
         <source>Display received messages in deprecated XHTML-IM formatting (XEP-0071)</source>
-        <translation type="unfinished"></translation>
+        <translation>受信メッセージを非推奨の XHTML-IM 形式 (XEP-0071) で表示する</translation>
     </message>
     <message>
         <source>Send messages in deprecated XHTML-IM formatting (XEP-0071)</source>
-        <translation type="unfinished"></translation>
+        <translation>メッセージを非推奨の XHTML-IM 形式 (XEP-0071) で送信する</translation>
+    </message>
+    <message>
+        <source>Show media previews in chats</source>
+        <translation>チャットでメディアのプレビューを表示する</translation>
+    </message>
+    <message>
+        <source>Show media previews in group chats</source>
+        <translation>グループチャットでメディアのプレビューを表示する</translation>
+    </message>
+    <message>
+        <source>Incomplete shared files</source>
+        <translation>ダウンロードが未完了の共有ファイル</translation>
+    </message>
+    <message>
+        <source>Delete after inactivity:</source>
+        <translation>最後に使用してから削除するまでの期間:</translation>
+    </message>
+    <message>
+        <source> days</source>
+        <translation> 日</translation>
+    </message>
+    <message>
+        <source>Delete now</source>
+        <translation>今すぐ削除</translation>
+    </message>
+    <message>
+        <source>Delete inactive incomplete files. Files being played or downloaded are kept.</source>
+        <translation>使用していないダウンロード未完了のファイルを削除します。再生中またはダウンロード中のファイルは残ります。</translation>
     </message>
 </context>
 <context>
@@ -10082,11 +10831,11 @@ Reason: %1.</source>
     </message>
     <message>
         <source>Plugin Name</source>
-        <translation type="unfinished"></translation>
+        <translation>プラグイン名</translation>
     </message>
     <message>
         <source>Available plugins</source>
-        <translation type="unfinished"></translation>
+        <translation>利用可能なプラグイン</translation>
     </message>
     <message>
         <source>Version</source>
@@ -10094,11 +10843,11 @@ Reason: %1.</source>
     </message>
     <message>
         <source>A</source>
-        <translation type="unfinished"></translation>
+        <translation>情報</translation>
     </message>
     <message>
         <source>S</source>
-        <translation type="unfinished"></translation>
+        <translation>設定</translation>
     </message>
     <message>
         <source>Description</source>
@@ -10109,7 +10858,7 @@ Reason: %1.</source>
     <name>OptPopups</name>
     <message>
         <source>OptPopupsUI</source>
-        <translation type="unfinished"></translation>
+        <translation>OptPopupsUI</translation>
     </message>
     <message>
         <source>Enable popup notifications</source>
@@ -10117,7 +10866,7 @@ Reason: %1.</source>
     </message>
     <message>
         <source>Notifications type</source>
-        <translation type="unfinished"></translation>
+        <translation>通知の種類</translation>
     </message>
     <message>
         <source>General</source>
@@ -10129,67 +10878,67 @@ Reason: %1.</source>
     </message>
     <message>
         <source>On incoming message event</source>
-        <translation type="unfinished"></translation>
+        <translation>メッセージ受信時</translation>
     </message>
     <message>
         <source>Show incoming message on popup</source>
-        <translation type="unfinished"></translation>
+        <translation>ポップアップに受信メッセージを表示</translation>
     </message>
     <message>
         <source>On incoming headline event</source>
-        <translation type="unfinished"></translation>
+        <translation>見出しの受信時</translation>
     </message>
     <message>
         <source>On incoming file event</source>
-        <translation type="unfinished"></translation>
+        <translation>ファイルの受信時</translation>
     </message>
     <message>
         <source>When a contact begins typing</source>
-        <translation type="unfinished"></translation>
+        <translation>コンタクトが入力を開始したとき</translation>
     </message>
     <message>
         <source>When a contact becomes available</source>
-        <translation type="unfinished"></translation>
+        <translation>コンタクトがオンラインになったとき</translation>
     </message>
     <message>
         <source>When a contact becomes unavailable</source>
-        <translation type="unfinished"></translation>
+        <translation>コンタクトがオフラインになったとき</translation>
     </message>
     <message>
         <source>When a contact changes status</source>
-        <translation type="unfinished"></translation>
+        <translation>コンタクトのステータスが変化したとき</translation>
     </message>
     <message>
         <source>Enable popup notifications for every muc message</source>
-        <translation type="unfinished"></translation>
+        <translation>グループチャットの各メッセージにポップアップ通知を有効にする</translation>
     </message>
     <message>
         <source>Limitations</source>
-        <translation type="unfinished"></translation>
+        <translation>制限事項</translation>
     </message>
     <message>
         <source>Maximum JID length:</source>
-        <translation type="unfinished"></translation>
+        <translation>JID の最大長:</translation>
     </message>
     <message>
         <source>Maximum text length:</source>
-        <translation type="unfinished"></translation>
+        <translation>テキストの最大長:</translation>
     </message>
     <message>
         <source>Maximum status length:</source>
-        <translation type="unfinished"></translation>
+        <translation>ステータスの最大長:</translation>
     </message>
     <message>
         <source>Popup location</source>
-        <translation type="unfinished"></translation>
+        <translation>ポップアップの位置</translation>
     </message>
     <message>
         <source>Show popups from top to bottom</source>
-        <translation type="unfinished"></translation>
+        <translation>ポップアップを上から下へ表示</translation>
     </message>
     <message>
         <source>Place popups at left</source>
-        <translation type="unfinished"></translation>
+        <translation>ポップアップを左に配置</translation>
     </message>
     <message>
         <source>Misc</source>
@@ -10197,11 +10946,11 @@ Reason: %1.</source>
     </message>
     <message>
         <source>Avatar size:</source>
-        <translation type="unfinished"></translation>
+        <translation>アバターのサイズ:</translation>
     </message>
     <message>
         <source>Durations, sec.</source>
-        <translation type="unfinished"></translation>
+        <translation>表示時間 (秒)</translation>
     </message>
 </context>
 <context>
@@ -10212,59 +10961,59 @@ Reason: %1.</source>
     </message>
     <message>
         <source>Roster window always on top</source>
-        <translation type="unfinished"></translation>
+        <translation>名簿ウィンドウを常に最前面に表示</translation>
     </message>
     <message>
         <source>Auto-resize contact list</source>
-        <translation type="unfinished"></translation>
+        <translation>コンタクトリストのサイズを自動調整</translation>
     </message>
     <message>
         <source>Use left-click for menu</source>
-        <translation type="unfinished"></translation>
+        <translation>左クリックでメニューを表示</translation>
     </message>
     <message>
         <source>Show menubar</source>
-        <translation type="unfinished"></translation>
+        <translation>メニューバーを表示</translation>
     </message>
     <message>
         <source>Enables avatar frame at the top of roster</source>
-        <translation type="unfinished"></translation>
+        <translation>名簿の上部にアバターフレームを表示します</translation>
     </message>
     <message>
         <source>Enable roster avatar frame</source>
-        <translation type="unfinished"></translation>
+        <translation>名簿のアバターフレームを有効にする</translation>
     </message>
     <message>
         <source>Autohide roster after</source>
-        <translation type="unfinished"></translation>
+        <translation>名簿を自動的に隠すまでの時間</translation>
     </message>
     <message>
         <source>seconds (0 - never)</source>
-        <translation type="unfinished"></translation>
+        <translation>秒 (0 - 隠さない)</translation>
     </message>
     <message>
         <source>Icons</source>
-        <translation type="unfinished"></translation>
+        <translation>アイコン</translation>
     </message>
     <message>
         <source>Show geolocation in roster</source>
-        <translation type="unfinished"></translation>
+        <translation>名簿に位置情報を表示</translation>
     </message>
     <message>
         <source>GeoLocation</source>
-        <translation type="unfinished"></translation>
+        <translation>位置情報</translation>
     </message>
     <message>
         <source>Show moods in roster</source>
-        <translation type="unfinished"></translation>
+        <translation>名簿に気分を表示</translation>
     </message>
     <message>
         <source>Moods</source>
-        <translation type="unfinished"></translation>
+        <translation>気分</translation>
     </message>
     <message>
         <source>Show avatars in roster</source>
-        <translation type="unfinished"></translation>
+        <translation>名簿にアバターを表示</translation>
     </message>
     <message>
         <source>Avatars</source>
@@ -10272,35 +11021,35 @@ Reason: %1.</source>
     </message>
     <message>
         <source>Show activities in roster</source>
-        <translation type="unfinished"></translation>
+        <translation>名簿にアクティビティを表示</translation>
     </message>
     <message>
         <source>Activities</source>
-        <translation type="unfinished"></translation>
+        <translation>アクティビティ</translation>
     </message>
     <message>
         <source>Show icon when contact is listening to music</source>
-        <translation type="unfinished"></translation>
+        <translation>コンタクトが音楽を再生中のときにアイコンを表示</translation>
     </message>
     <message>
         <source>Now playing</source>
-        <translation type="unfinished"></translation>
+        <translation>再生中</translation>
     </message>
     <message>
         <source>Show icon of user client</source>
-        <translation type="unfinished"></translation>
+        <translation>ユーザーのクライアントアイコンを表示</translation>
     </message>
     <message>
         <source>Clients</source>
-        <translation type="unfinished"></translation>
+        <translation>クライアント</translation>
     </message>
     <message>
         <source>all client icons</source>
-        <translation type="unfinished"></translation>
+        <translation>すべてのクライアントアイコン</translation>
     </message>
     <message>
         <source>only highest priority client icon</source>
-        <translation type="unfinished"></translation>
+        <translation>最優先のクライアントアイコンのみ</translation>
     </message>
     <message>
         <source>Avatar settings</source>
@@ -10312,15 +11061,15 @@ Reason: %1.</source>
     </message>
     <message>
         <source>pt</source>
-        <translation type="unfinished"></translation>
+        <translation>pt</translation>
     </message>
     <message>
         <source>Radius of corners</source>
-        <translation type="unfinished"></translation>
+        <translation>角の半径</translation>
     </message>
     <message>
         <source>Place avatars at left</source>
-        <translation type="unfinished"></translation>
+        <translation>アバターを左に配置</translation>
     </message>
     <message>
         <source>Place status icon over avatar</source>
@@ -10335,11 +11084,11 @@ Reason: %1.</source>
     </message>
     <message>
         <source>Icons</source>
-        <translation type="unfinished"></translation>
+        <translation>アイコン</translation>
     </message>
     <message>
         <source>Show icon if contact status like online, away and others.</source>
-        <translation type="unfinished"></translation>
+        <translation>オンライン、離席中などのコンタクトのステータスをアイコンで表示</translation>
     </message>
     <message>
         <source>Status</source>
@@ -10347,15 +11096,15 @@ Reason: %1.</source>
     </message>
     <message>
         <source>Show icon of user client</source>
-        <translation type="unfinished"></translation>
+        <translation>ユーザーのクライアントアイコンを表示</translation>
     </message>
     <message>
         <source>Clients</source>
-        <translation type="unfinished"></translation>
+        <translation>クライアント</translation>
     </message>
     <message>
         <source>Show who is the boss and who is nothing</source>
-        <translation type="unfinished"></translation>
+        <translation>誰が管理者で誰が一般参加者かを表示</translation>
     </message>
     <message>
         <source>Affiliations</source>
@@ -10363,7 +11112,7 @@ Reason: %1.</source>
     </message>
     <message>
         <source>Show avatars in roster</source>
-        <translation type="unfinished"></translation>
+        <translation>名簿にアバターを表示</translation>
     </message>
     <message>
         <source>Avatars</source>
@@ -10379,23 +11128,23 @@ Reason: %1.</source>
     </message>
     <message>
         <source>pt</source>
-        <translation type="unfinished"></translation>
+        <translation>pt</translation>
     </message>
     <message>
         <source>Radius of corners</source>
-        <translation type="unfinished"></translation>
+        <translation>角の半径</translation>
     </message>
     <message>
         <source>Align avatars to the left edge of the roster. Otherwise to the right.</source>
-        <translation type="unfinished"></translation>
+        <translation>アバターを名簿の左端に揃えます。それ以外の場合は右端に揃えます。</translation>
     </message>
     <message>
         <source>Left aligned</source>
-        <translation type="unfinished"></translation>
+        <translation>左揃え</translation>
     </message>
     <message>
         <source>Place groupchat roster at left</source>
-        <translation type="unfinished"></translation>
+        <translation>グループチャットの名簿を左に配置</translation>
     </message>
 </context>
 <context>
@@ -10501,11 +11250,11 @@ Reason: %1.</source>
     </message>
     <message>
         <source>Incoming call (repeated):</source>
-        <translation type="unfinished"></translation>
+        <translation>着信 (繰り返し):</translation>
     </message>
     <message>
         <source>Calling (repeated):</source>
-        <translation type="unfinished"></translation>
+        <translation>発信 (繰り返し):</translation>
     </message>
 </context>
 <context>
@@ -10516,23 +11265,23 @@ Reason: %1.</source>
     </message>
     <message>
         <source>Auto status</source>
-        <translation type="unfinished"></translation>
+        <translation>自動ステータス</translation>
     </message>
     <message>
         <source> minutes</source>
-        <translation type="unfinished"></translation>
+        <translation> 分</translation>
     </message>
     <message>
         <source>Auto offline after:</source>
-        <translation type="unfinished"></translation>
+        <translation>自動オフラインまでの時間:</translation>
     </message>
     <message>
         <source>Auto XA after:</source>
-        <translation type="unfinished"></translation>
+        <translation>自動 XA までの時間:</translation>
     </message>
     <message>
         <source>Auto away after:</source>
-        <translation type="unfinished"></translation>
+        <translation>自動離席までの時間:</translation>
     </message>
     <message>
         <source>Priority:</source>
@@ -10540,35 +11289,35 @@ Reason: %1.</source>
     </message>
     <message>
         <source>Status message:</source>
-        <translation type="unfinished"></translation>
+        <translation>ステータスメッセージ:</translation>
     </message>
     <message>
         <source>Default priority</source>
-        <translation type="unfinished"></translation>
+        <translation>デフォルトの優先度</translation>
     </message>
     <message>
         <source>Online:</source>
-        <translation type="unfinished"></translation>
+        <translation>オンライン:</translation>
     </message>
     <message>
         <source>Away:</source>
-        <translation type="unfinished"></translation>
+        <translation>離席中:</translation>
     </message>
     <message>
         <source>Free For Chat:</source>
-        <translation type="unfinished"></translation>
+        <translation>会話自由:</translation>
     </message>
     <message>
         <source>XA:</source>
-        <translation type="unfinished"></translation>
+        <translation>XA:</translation>
     </message>
     <message>
         <source>Do Not Disturb:</source>
-        <translation type="unfinished"></translation>
+        <translation>妨害禁止:</translation>
     </message>
     <message>
         <source>Invisible:</source>
-        <translation type="unfinished"></translation>
+        <translation>不可視:</translation>
     </message>
 </context>
 <context>
@@ -10579,7 +11328,7 @@ Reason: %1.</source>
     </message>
     <message>
         <source>Prompt for status message when choosing</source>
-        <translation type="unfinished"></translation>
+        <translation>ステータス選択時にステータスメッセージの入力を促す</translation>
     </message>
     <message>
         <source>Online</source>
@@ -10611,15 +11360,15 @@ Reason: %1.</source>
     </message>
     <message>
         <source>Show presets in menus:</source>
-        <translation type="unfinished"></translation>
+        <translation>メニューにプリセットを表示:</translation>
     </message>
     <message>
         <source>As submenu</source>
-        <translation type="unfinished"></translation>
+        <translation>サブメニューとして</translation>
     </message>
     <message>
         <source>With standard statuses</source>
-        <translation type="unfinished"></translation>
+        <translation>標準ステータスと共に</translation>
     </message>
     <message>
         <source>No</source>
@@ -10627,23 +11376,23 @@ Reason: %1.</source>
     </message>
     <message>
         <source>Hide Free for Chat, Away, Not Available and Do not Disturb</source>
-        <translation type="unfinished"></translation>
+        <translation>会話自由、離席中、対応不能、妨害禁止を隠す</translation>
     </message>
     <message>
         <source>Hide standard statuses (Chat, Away, XA, DND)</source>
-        <translation type="unfinished"></translation>
+        <translation>標準ステータス (チャット、離席中、XA、DND) を隠す</translation>
     </message>
     <message>
         <source>Show &quot;Edit presets...&quot;</source>
-        <translation type="unfinished"></translation>
+        <translation>「プリセットを編集...」を表示</translation>
     </message>
     <message>
         <source>Show &quot;Choose...&quot;</source>
-        <translation type="unfinished"></translation>
+        <translation>「選択...」を表示</translation>
     </message>
     <message>
         <source>Show &quot;Reconnect&quot;</source>
-        <translation type="unfinished"></translation>
+        <translation>「再接続」を表示</translation>
     </message>
     <message>
         <source>Presets</source>
@@ -10683,7 +11432,11 @@ Reason: %1.</source>
 p, li { white-space: pre-wrap; }
 &lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;Sans&apos;; font-size:10pt; font-weight:400; font-style:normal;&quot;&gt;
 &lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
+&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
+p, li { white-space: pre-wrap; }
+&lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;Sans&apos;; font-size:10pt; font-weight:400; font-style:normal;&quot;&gt;
+&lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
 </context>
 <context>
@@ -10694,23 +11447,23 @@ p, li { white-space: pre-wrap; }
     </message>
     <message>
         <source>Enter media file extensions to ignore them on tune sending</source>
-        <translation type="unfinished"></translation>
+        <translation>楽曲情報の送信時に無視するメディアファイルの拡張子を入力してください</translation>
     </message>
     <message>
         <source>Add extensions</source>
-        <translation type="unfinished"></translation>
+        <translation>拡張子を追加</translation>
     </message>
     <message>
         <source>Ignored media file extensions on psi tunes sending</source>
-        <translation type="unfinished"></translation>
+        <translation>Psi の楽曲情報送信時に無視されるメディアファイルの拡張子</translation>
     </message>
     <message>
         <source>Tune Controllers</source>
-        <translation type="unfinished"></translation>
+        <translation>楽曲情報コントローラー</translation>
     </message>
     <message>
         <source>Publish Tunes</source>
-        <translation type="unfinished"></translation>
+        <translation>楽曲情報の公開</translation>
     </message>
 </context>
 <context>
@@ -10729,11 +11482,11 @@ p, li { white-space: pre-wrap; }
     </message>
     <message>
         <source>Option Editor</source>
-        <translation type="unfinished"></translation>
+        <translation>オプションエディター</translation>
     </message>
     <message>
         <source>Edit Option %1</source>
-        <translation type="unfinished"></translation>
+        <translation>オプション %1 を編集</translation>
     </message>
     <message>
         <source>Psi: Option Editor</source>
@@ -10760,31 +11513,31 @@ Option names may not be empty, end in &apos;.&apos; or contain &apos;..&apos;.</
     </message>
     <message>
         <source>Redirect to JID:</source>
-        <translation type="unfinished"></translation>
+        <translation>リダイレクト先のJID:</translation>
     </message>
     <message>
         <source>Allow receiving one Attention from the same contact every</source>
-        <translation type="unfinished"></translation>
+        <translation>同じコンタクトからAttentionを1回だけ受信する間隔</translation>
     </message>
     <message>
         <source>sec</source>
-        <translation type="unfinished"></translation>
+        <translation>秒</translation>
     </message>
     <message>
         <source>Don&apos;t hide popup if status is Away or XA</source>
-        <translation type="unfinished"></translation>
+        <translation>ステータスが離席またはXAの場合はポップアップを隠さない</translation>
     </message>
     <message>
         <source>Disable notifications if status is DND</source>
-        <translation type="unfinished"></translation>
+        <translation>ステータスがDNDの場合は通知を無効化</translation>
     </message>
     <message>
         <source>Play sound:</source>
-        <translation type="unfinished"></translation>
+        <translation>サウンドを再生:</translation>
     </message>
     <message>
         <source>Update Birthdays</source>
-        <translation type="unfinished"></translation>
+        <translation>誕生日を更新</translation>
     </message>
     <message>
         <source>Clear Birthdays Cache</source>
@@ -10792,39 +11545,39 @@ Option names may not be empty, end in &apos;.&apos; or contain &apos;..&apos;.</
     </message>
     <message>
         <source>Check Birthdays</source>
-        <translation type="unfinished"></translation>
+        <translation>誕生日を確認</translation>
     </message>
     <message>
         <source>Start notifying</source>
-        <translation type="unfinished"></translation>
+        <translation>通知を開始</translation>
     </message>
     <message>
         <source>days in advance</source>
-        <translation type="unfinished"></translation>
+        <translation>日前から</translation>
     </message>
     <message>
         <source>Check birthdays every</source>
-        <translation type="unfinished"></translation>
+        <translation>誕生日を確認する間隔</translation>
     </message>
     <message>
         <source>hours</source>
-        <translation type="unfinished"></translation>
+        <translation>時間</translation>
     </message>
     <message>
         <source>Update birthdays every</source>
-        <translation type="unfinished"></translation>
+        <translation>誕生日を更新する間隔</translation>
     </message>
     <message>
         <source>days (0 - automatic update disabled)</source>
-        <translation type="unfinished"></translation>
+        <translation>日 (0 - 自動更新は無効)</translation>
     </message>
     <message>
         <source>Remind for contacts from active accounts only</source>
-        <translation type="unfinished"></translation>
+        <translation>アクティブなアカウントのコンタクトのみリマインドする</translation>
     </message>
     <message>
         <source>Check birthdays on startup</source>
-        <translation type="unfinished"></translation>
+        <translation>起動時に誕生日を確認</translation>
     </message>
     <message>
         <source>Options</source>
@@ -10832,11 +11585,11 @@ Option names may not be empty, end in &apos;.&apos; or contain &apos;..&apos;.</
     </message>
     <message>
         <source>Contact menu</source>
-        <translation type="unfinished"></translation>
+        <translation>コンタクトメニュー</translation>
     </message>
     <message>
         <source>Toolbar action</source>
-        <translation type="unfinished"></translation>
+        <translation>ツールバーのアクション</translation>
     </message>
     <message>
         <source>Account Settings</source>
@@ -10856,11 +11609,11 @@ Option names may not be empty, end in &apos;.&apos; or contain &apos;..&apos;.</
     </message>
     <message>
         <source>Import</source>
-        <translation type="unfinished"></translation>
+        <translation>取り込み</translation>
     </message>
     <message>
         <source>Export</source>
-        <translation type="unfinished"></translation>
+        <translation>書き出し</translation>
     </message>
     <message>
         <source>Settings</source>
@@ -10872,27 +11625,27 @@ Option names may not be empty, end in &apos;.&apos; or contain &apos;..&apos;.</
     </message>
     <message>
         <source>Per contact delay between the popup notifications of the same events</source>
-        <translation type="unfinished"></translation>
+        <translation>同じイベントのポップアップ通知のコンタクトごとの間隔</translation>
     </message>
     <message>
         <source>Delay between popups</source>
-        <translation type="unfinished"></translation>
+        <translation>ポップアップ間の間隔</translation>
     </message>
     <message>
         <source>seconds</source>
-        <translation type="unfinished"></translation>
+        <translation>秒</translation>
     </message>
     <message>
         <source>Disable popups if status is DND</source>
-        <translation type="unfinished"></translation>
+        <translation>ステータスがDNDの場合はポップアップを無効化</translation>
     </message>
     <message>
         <source>Enable notifications for:</source>
-        <translation type="unfinished"></translation>
+        <translation>通知を有効にする対象:</translation>
     </message>
     <message>
         <source>Tune</source>
-        <translation type="unfinished"></translation>
+        <translation>調整</translation>
     </message>
     <message>
         <source>Mood</source>
@@ -10900,31 +11653,31 @@ Option names may not be empty, end in &apos;.&apos; or contain &apos;..&apos;.</
     </message>
     <message>
         <source>Activity</source>
-        <translation type="unfinished"></translation>
+        <translation>アクティビティ</translation>
     </message>
     <message>
         <source>Geolocation</source>
-        <translation type="unfinished"></translation>
+        <translation>位置情報</translation>
     </message>
     <message>
         <source>Sound:</source>
-        <translation type="unfinished"></translation>
+        <translation>サウンド:</translation>
     </message>
     <message>
         <source>Main</source>
-        <translation type="unfinished"></translation>
+        <translation>メイン</translation>
     </message>
     <message>
         <source>Question:</source>
-        <translation type="unfinished"></translation>
+        <translation>質問:</translation>
     </message>
     <message>
         <source>Answer:</source>
-        <translation type="unfinished"></translation>
+        <translation>答え:</translation>
     </message>
     <message>
         <source>Congratulation:</source>
-        <translation type="unfinished"></translation>
+        <translation>お祝いの言葉:</translation>
     </message>
     <message>
         <source>Groupchat</source>
@@ -10932,23 +11685,23 @@ Option names may not be empty, end in &apos;.&apos; or contain &apos;..&apos;.</
     </message>
     <message>
         <source>Enable Stop Spam for private messages in groupchat</source>
-        <translation type="unfinished"></translation>
+        <translation>グループチャット内のプライベートメッセージでStop Spamを有効化</translation>
     </message>
     <message>
         <source>Enable Stop Spam for affiliations:</source>
-        <translation type="unfinished"></translation>
+        <translation>提携に対してStop Spamを有効化:</translation>
     </message>
     <message>
         <source>Owner</source>
-        <translation type="unfinished"></translation>
+        <translation>オーナー</translation>
     </message>
     <message>
         <source>Admin</source>
-        <translation type="unfinished"></translation>
+        <translation>管理者</translation>
     </message>
     <message>
         <source>Member</source>
-        <translation type="unfinished"></translation>
+        <translation>メンバー</translation>
     </message>
     <message>
         <source>None</source>
@@ -10956,7 +11709,7 @@ Option names may not be empty, end in &apos;.&apos; or contain &apos;..&apos;.</
     </message>
     <message>
         <source>Enable Stop Spam for roles:</source>
-        <translation type="unfinished"></translation>
+        <translation>役割に対してStop Spamを有効化:</translation>
     </message>
     <message>
         <source>Moderator</source>
@@ -10972,7 +11725,7 @@ Option names may not be empty, end in &apos;.&apos; or contain &apos;..&apos;.</
     </message>
     <message>
         <source>Block all private messages</source>
-        <translation type="unfinished"></translation>
+        <translation>全てのプライベートメッセージをブロック</translation>
     </message>
     <message>
         <source>Send message:</source>
@@ -10984,7 +11737,7 @@ Option names may not be empty, end in &apos;.&apos; or contain &apos;..&apos;.</
     </message>
     <message>
         <source>Number of blocked stanzas:</source>
-        <translation type="unfinished"></translation>
+        <translation>ブロックしたスタンザ数:</translation>
     </message>
     <message>
         <source>View Log</source>
@@ -10996,28 +11749,29 @@ Option names may not be empty, end in &apos;.&apos; or contain &apos;..&apos;.</
     </message>
     <message>
         <source>Send maximum</source>
-        <translation type="unfinished"></translation>
+        <translation>最大</translation>
     </message>
     <message>
         <source>times</source>
-        <translation type="unfinished"></translation>
+        <translation>回</translation>
     </message>
     <message>
         <source>Timeout to reset counter:</source>
-        <translation type="unfinished"></translation>
+        <translation>カウンターをリセットするタイムアウト:</translation>
     </message>
     <message>
         <source>min.</source>
-        <translation type="unfinished"></translation>
+        <translation>分</translation>
     </message>
     <message>
         <source>Log blocked messages to contact&apos;s history</source>
-        <translation type="unfinished"></translation>
+        <translation>ブロックしたメッセージをコンタクトの履歴に記録</translation>
     </message>
     <message>
         <source>Disable stopspam, if don&apos;t match any rule above
 (does not work for muc private messages)</source>
-        <translation type="unfinished"></translation>
+        <translation>上記のどのルールにも一致しない場合はStop Spamを無効化
+(MUCのプライベートメッセージには効果がありません)</translation>
     </message>
     <message>
         <source>Status</source>
@@ -11029,11 +11783,11 @@ Option names may not be empty, end in &apos;.&apos; or contain &apos;..&apos;.</
     </message>
     <message>
         <source>Add row</source>
-        <translation type="unfinished"></translation>
+        <translation>行を追加</translation>
     </message>
     <message>
         <source>Default sound: </source>
-        <translation type="unfinished"></translation>
+        <translation>既定のサウンド: </translation>
     </message>
     <message>
         <source>Messages</source>
@@ -11045,27 +11799,27 @@ Option names may not be empty, end in &apos;.&apos; or contain &apos;..&apos;.</
     </message>
     <message>
         <source>Disable sound if chat window is active</source>
-        <translation type="unfinished"></translation>
+        <translation>チャットウィンドウがアクティブな場合はサウンドを無効化</translation>
     </message>
     <message>
         <source>Show Watch for JID button in contact context menu</source>
-        <translation type="unfinished"></translation>
+        <translation>コンタクトのコンテキストメニューにJID監視ボタンを表示</translation>
     </message>
     <message>
         <source>from file</source>
-        <translation type="unfinished"></translation>
+        <translation>ファイルから</translation>
     </message>
     <message>
         <source>from clipboard</source>
-        <translation type="unfinished"></translation>
+        <translation>クリップボードから</translation>
     </message>
     <message>
         <source>to file</source>
-        <translation type="unfinished"></translation>
+        <translation>ファイルへ</translation>
     </message>
     <message>
         <source>to clipboard</source>
-        <translation type="unfinished"></translation>
+        <translation>クリップボードへ</translation>
     </message>
     <message>
         <source>Cancel</source>
@@ -11073,19 +11827,19 @@ Option names may not be empty, end in &apos;.&apos; or contain &apos;..&apos;.</
     </message>
     <message>
         <source>&lt;b&gt;Please wait!&lt;/b&gt;&lt;br/&gt;We need to generate a lot of random bytes. It is a good idea to perform some other action (type on the keyboard, move the mouse, utilize the disks) during the prime generation; this gives the random number generator a better chance to gain enough entropy.</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;b&gt;しばらくお待ちください!&lt;/b&gt;&lt;br/&gt;大量のランダムバイトを生成する必要があります。素数の生成中に別の操作 (キーボードの入力、マウスの移動、ディスクの使用) を行うと、乱数生成器が十分なエントロピーを得やすくなります。</translation>
     </message>
     <message>
         <source>Key pair generating</source>
-        <translation type="unfinished"></translation>
+        <translation>鍵ペアの生成</translation>
     </message>
     <message>
         <source>Do you want to delete the selected keys?</source>
-        <translation type="unfinished"></translation>
+        <translation>選択した鍵を削除しますか？</translation>
     </message>
     <message>
         <source>ASCII (*.asc)</source>
-        <translation type="unfinished"></translation>
+        <translation>ASCII (*.asc)</translation>
     </message>
     <message>
         <source>All files (*)</source>
@@ -11109,7 +11863,7 @@ Option names may not be empty, end in &apos;.&apos; or contain &apos;..&apos;.</
     </message>
     <message>
         <source>Canceled</source>
-        <translation type="unfinished"></translation>
+        <translation>キャンセル済み</translation>
     </message>
     <message>
         <source>Choose file</source>
@@ -11117,15 +11871,15 @@ Option names may not be empty, end in &apos;.&apos; or contain &apos;..&apos;.</
     </message>
     <message>
         <source>Uploading</source>
-        <translation type="unfinished"></translation>
+        <translation>アップロード中</translation>
     </message>
     <message>
         <source>Error! %1</source>
-        <translation type="unfinished"></translation>
+        <translation>エラー! %1</translation>
     </message>
     <message>
         <source>Cookies are removed</source>
-        <translation type="unfinished"></translation>
+        <translation>Cookieが削除されました</translation>
     </message>
     <message>
         <source>Rules</source>
@@ -11145,31 +11899,31 @@ Option names may not be empty, end in &apos;.&apos; or contain &apos;..&apos;.</
     </message>
     <message>
         <source>Color for outgoing messages numbers</source>
-        <translation type="unfinished"></translation>
+        <translation>送信メッセージ番号の色</translation>
     </message>
     <message>
         <source>Default plugin action</source>
-        <translation type="unfinished"></translation>
+        <translation>既定のプラグインアクション</translation>
     </message>
     <message>
         <source>Disabled</source>
-        <translation type="unfinished"></translation>
+        <translation>無効</translation>
     </message>
     <message>
         <source>Conditions</source>
-        <translation type="unfinished"></translation>
+        <translation>条件</translation>
     </message>
     <message>
         <source>Show message if it satisfies the rule</source>
-        <translation type="unfinished"></translation>
+        <translation>ルールを満たす場合にメッセージを表示</translation>
     </message>
     <message>
         <source>Color for incoming messages numbers</source>
-        <translation type="unfinished"></translation>
+        <translation>受信メッセージ番号の色</translation>
     </message>
     <message>
         <source>If you use this plugin at first time, make sure that all your accounts is online and then press &quot;Update Birthdays&quot; button. It takes some time.</source>
-        <translation type="unfinished"></translation>
+        <translation>このプラグインを初めて使用する場合は、全てのアカウントがオンラインであることを確認してから「誕生日を更新」ボタンを押してください。処理には時間がかかります。</translation>
     </message>
     <message>
         <source>Keys Manager</source>
@@ -11217,11 +11971,11 @@ Option names may not be empty, end in &apos;.&apos; or contain &apos;..&apos;.</
     </message>
     <message>
         <source>Do not show messages with PGP keys</source>
-        <translation type="unfinished"></translation>
+        <translation>PGP鍵を含むメッセージを表示しない</translation>
     </message>
     <message>
         <source>Copy fingerprint</source>
-        <translation type="unfinished"></translation>
+        <translation>フィンガープリントをコピー</translation>
     </message>
     <message>
         <source>&amp;Diagnostics</source>
@@ -11245,7 +11999,7 @@ Option names may not be empty, end in &apos;.&apos; or contain &apos;..&apos;.</
     </message>
     <message>
         <source>Fingerprint</source>
-        <translation type="unfinished"></translation>
+        <translation>フィンガープリント</translation>
     </message>
     <message>
         <source>Are you sure you want to delete the following key?</source>
@@ -11261,11 +12015,11 @@ Option names may not be empty, end in &apos;.&apos; or contain &apos;..&apos;.</
     </message>
     <message>
         <source>Fingerprint: </source>
-        <translation type="unfinished"></translation>
+        <translation>フィンガープリント: </translation>
     </message>
     <message>
         <source>Confirm action</source>
-        <translation type="unfinished"></translation>
+        <translation>操作を確認</translation>
     </message>
     <message>
         <source>Choose Secret Key</source>
@@ -11285,7 +12039,7 @@ Option names may not be empty, end in &apos;.&apos; or contain &apos;..&apos;.</
     </message>
     <message>
         <source>Ask password confirmation each</source>
-        <translation type="unfinished"></translation>
+        <translation>パスワードの確認を求める間隔</translation>
     </message>
     <message>
         <source>Open configuration file</source>
@@ -11293,7 +12047,7 @@ Option names may not be empty, end in &apos;.&apos; or contain &apos;..&apos;.</
     </message>
     <message>
         <source>Attempt to reload gpg-agent config is failed. You need to restart your system to see changes in gpg-agent settings.</source>
-        <translation type="unfinished"></translation>
+        <translation>gpg-agent設定の再読み込みに失敗しました。gpg-agentの設定変更を反映するには、システムを再起動する必要があります。</translation>
     </message>
     <message>
         <source>Warning</source>
@@ -11307,35 +12061,35 @@ Option names may not be empty, end in &apos;.&apos; or contain &apos;..&apos;.</
     </message>
     <message>
         <source>Do not sign own presence status</source>
-        <translation type="unfinished"></translation>
+        <translation>自分の在席ステータスに署名しない</translation>
     </message>
     <message>
         <source>&lt;a href=&quot;https://psi-im.org/wiki/doku.php?id=en:plugins#attention_plugin&quot;&gt;Wiki (Online)&lt;/a&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;a href=&quot;https://psi-im.org/wiki/doku.php?id=en:plugins#attention_plugin&quot;&gt;Wiki (オンライン)&lt;/a&gt;</translation>
     </message>
     <message>
         <source>&lt;a href=&quot;https://psi-im.org/wiki/doku.php?id=en:plugins#birthday_reminder_plugin&quot;&gt;Wiki (Online)&lt;/a&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;a href=&quot;https://psi-im.org/wiki/doku.php?id=en:plugins#birthday_reminder_plugin&quot;&gt;Wiki (オンライン)&lt;/a&gt;</translation>
     </message>
     <message>
         <source>&lt;a href=&quot;https://psi-im.org/wiki/doku.php?id=en:plugins#extended_menu_plugin&quot;&gt;Wiki (Online)&lt;/a&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;a href=&quot;https://psi-im.org/wiki/doku.php?id=en:plugins#extended_menu_plugin&quot;&gt;Wiki (オンライン)&lt;/a&gt;</translation>
     </message>
     <message>
         <source>&lt;a href=&quot;https://psi-im.org/wiki/doku.php?id=en:plugins#jabber_disk_plugin&quot;&gt;Wiki (Online)&lt;/a&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;a href=&quot;https://psi-im.org/wiki/doku.php?id=en:plugins#jabber_disk_plugin&quot;&gt;Wiki (オンライン)&lt;/a&gt;</translation>
     </message>
     <message>
         <source>&lt;a href=&quot;https://psi-im.org/wiki/doku.php?id=en:plugins#pep_change_notify_plugin&quot;&gt;Wiki (Online)&lt;/a&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;a href=&quot;https://psi-im.org/wiki/doku.php?id=en:plugins#pep_change_notify_plugin&quot;&gt;Wiki (オンライン)&lt;/a&gt;</translation>
     </message>
     <message>
         <source>&lt;a href=&quot;https://psi-im.org/wiki/doku.php?id=en:plugins#stop_spam_plugin&quot;&gt;Wiki (Online)&lt;/a&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;a href=&quot;https://psi-im.org/wiki/doku.php?id=en:plugins#stop_spam_plugin&quot;&gt;Wiki (オンライン)&lt;/a&gt;</translation>
     </message>
     <message>
         <source>&lt;a href=&quot;https://psi-im.org/wiki/doku.php?id=en:plugins#watcher_plugin&quot;&gt;Wiki (Online)&lt;/a&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;a href=&quot;https://psi-im.org/wiki/doku.php?id=en:plugins#watcher_plugin&quot;&gt;Wiki (オンライン)&lt;/a&gt;</translation>
     </message>
 </context>
 <context>
@@ -11349,11 +12103,11 @@ Option names may not be empty, end in &apos;.&apos; or contain &apos;..&apos;.</
     <name>OptionsTabAccounts</name>
     <message>
         <source>Accounts</source>
-        <translation type="unfinished"></translation>
+        <translation>アカウント</translation>
     </message>
     <message>
         <source>Manage accounts</source>
-        <translation type="unfinished"></translation>
+        <translation>アカウントを管理</translation>
     </message>
 </context>
 <context>
@@ -11376,11 +12130,11 @@ Option names may not be empty, end in &apos;.&apos; or contain &apos;..&apos;.</
     </message>
     <message>
         <source>Request receipts from contacts on each message.</source>
-        <translation type="unfinished"></translation>
+        <translation>メッセージごとにコンタクトへ開封確認を要求します。</translation>
     </message>
     <message>
         <source>Send receipts to contacts by request.</source>
-        <translation type="unfinished"></translation>
+        <translation>要求に応じてコンタクトへ開封確認を送信します。</translation>
     </message>
     <message>
         <source>Enables remote controlling your client from other locations</source>
@@ -11428,7 +12182,7 @@ Option names may not be empty, end in &apos;.&apos; or contain &apos;..&apos;.</
     </message>
     <message>
         <source>Makes Psi ignore all incoming &quot;headline&quot; events, like announcements, etc.</source>
-        <translation type="unfinished"></translation>
+        <translation>Psiがアナウンスなどの受信「headline」イベントを全て無視するようにします。</translation>
     </message>
 </context>
 <context>
@@ -11506,15 +12260,15 @@ Option names may not be empty, end in &apos;.&apos; or contain &apos;..&apos;.</
     </message>
     <message>
         <source>Light desktop</source>
-        <translation type="unfinished"></translation>
+        <translation>ライトデスクトップ</translation>
     </message>
     <message>
         <source>Dark desktop</source>
-        <translation type="unfinished"></translation>
+        <translation>ダークデスクトップ</translation>
     </message>
     <message>
         <source>Edit each palette independently. Psi automatically uses the palette matching the desktop theme.</source>
-        <translation type="unfinished"></translation>
+        <translation>各パレットを個別に編集します。Psiはデスクトップテーマに一致するパレットを自動的に使用します。</translation>
     </message>
 </context>
 <context>
@@ -11532,34 +12286,34 @@ Option names may not be empty, end in &apos;.&apos; or contain &apos;..&apos;.</
     <name>OptionsTabAppearanceTheme</name>
     <message>
         <source>Psi Theme</source>
-        <translation type="unfinished"></translation>
+        <translation>Psiテーマ</translation>
     </message>
     <message>
         <source>Adium Theme</source>
-        <translation type="unfinished"></translation>
+        <translation>Adiumテーマ</translation>
     </message>
     <message>
         <source>Show theme screenshot</source>
-        <translation type="unfinished"></translation>
+        <translation>テーマのスクリーンショットを表示</translation>
     </message>
     <message>
         <source>%1 Screenshot</source>
-        <translation type="unfinished"></translation>
+        <translation>%1のスクリーンショット</translation>
     </message>
     <message>
         <source>No Image</source>
-        <translation type="unfinished"></translation>
+        <translation>画像なし</translation>
     </message>
 </context>
 <context>
     <name>OptionsTabAppearanceThemes</name>
     <message>
         <source>Themes</source>
-        <translation type="unfinished"></translation>
+        <translation>テーマ</translation>
     </message>
     <message>
         <source>Configure themes</source>
-        <translation type="unfinished"></translation>
+        <translation>テーマを設定</translation>
     </message>
 </context>
 <context>
@@ -11602,7 +12356,7 @@ Option names may not be empty, end in &apos;.&apos; or contain &apos;..&apos;.</
     </message>
     <message>
         <source>(TCP: Disabled, UDP: Auto)</source>
-        <translation type="unfinished"></translation>
+        <translation>(TCP: 無効, UDP: 自動)</translation>
     </message>
     <message>
         <source>(TCP: %1, UDP: %1-%2)</source>
@@ -11656,7 +12410,7 @@ Option names may not be empty, end in &apos;.&apos; or contain &apos;..&apos;.</
     </message>
     <message>
         <source>Makes Psi switch tab on active tabbed window when you receive a new message. It does not take the keyboard focus, so it will not interfere with your work.</source>
-        <translation type="unfinished"></translation>
+        <translation>新しいメッセージを受信した時に、Psiがアクティブなタブ付きウィンドウのタブを切り替えるようにします。キーボードフォーカスは移動しないため、作業の妨げにはなりません。</translation>
     </message>
     <message>
         <source>Makes Psi open chat windows in compact mode.</source>
@@ -11684,15 +12438,15 @@ Option names may not be empty, end in &apos;.&apos; or contain &apos;..&apos;.</
     </message>
     <message>
         <source>Time (HH:mm)</source>
-        <translation type="unfinished"></translation>
+        <translation>時刻 (HH:mm)</translation>
     </message>
     <message>
         <source>Relative (5 minutes ago)</source>
-        <translation type="unfinished"></translation>
+        <translation>相対 (5分前)</translation>
     </message>
     <message>
         <source>Use one timestamp format in chats, group chats and reply previews, regardless of the message theme.</source>
-        <translation type="unfinished"></translation>
+        <translation>メッセージテーマに関係なく、チャット、グループチャット、返信プレビューで同じタイムスタンプ形式を使用します。</translation>
     </message>
 </context>
 <context>
@@ -11761,18 +12515,18 @@ Option names may not be empty, end in &apos;.&apos; or contain &apos;..&apos;.</
     <name>OptionsTabIconset</name>
     <message>
         <source>Icons</source>
-        <translation type="unfinished"></translation>
+        <translation>アイコン</translation>
     </message>
 </context>
 <context>
     <name>OptionsTabIconsetActivity</name>
     <message>
         <source>Activity</source>
-        <translation type="unfinished"></translation>
+        <translation>アクティビティ</translation>
     </message>
     <message>
         <source>Select your activity iconset</source>
-        <translation type="unfinished"></translation>
+        <translation>アクティビティのアイコンセットを選択</translation>
     </message>
 </context>
 <context>
@@ -11783,18 +12537,18 @@ Option names may not be empty, end in &apos;.&apos; or contain &apos;..&apos;.</
     </message>
     <message>
         <source>Select your affiliations iconset</source>
-        <translation type="unfinished"></translation>
+        <translation>提携のアイコンセットを選択</translation>
     </message>
 </context>
 <context>
     <name>OptionsTabIconsetClients</name>
     <message>
         <source>Clients</source>
-        <translation type="unfinished"></translation>
+        <translation>クライアント</translation>
     </message>
     <message>
         <source>Select your clients iconset</source>
-        <translation type="unfinished"></translation>
+        <translation>クライアントのアイコンセットを選択</translation>
     </message>
 </context>
 <context>
@@ -11816,11 +12570,11 @@ Option names may not be empty, end in &apos;.&apos; or contain &apos;..&apos;.</
     <name>OptionsTabIconsetMoods</name>
     <message>
         <source>Moods</source>
-        <translation type="unfinished"></translation>
+        <translation>気分</translation>
     </message>
     <message>
         <source>Select your mood iconset</source>
-        <translation type="unfinished"></translation>
+        <translation>気分のアイコンセットを選択</translation>
     </message>
 </context>
 <context>
@@ -11865,11 +12619,11 @@ Option names may not be empty, end in &apos;.&apos; or contain &apos;..&apos;.</
     <name>OptionsTabInput</name>
     <message>
         <source>Input</source>
-        <translation type="unfinished"></translation>
+        <translation>入力</translation>
     </message>
     <message>
         <source>Input options</source>
-        <translation type="unfinished"></translation>
+        <translation>入力オプション</translation>
     </message>
     <message>
         <source>Check this option if you want your spelling to be checked</source>
@@ -11877,7 +12631,7 @@ Option names may not be empty, end in &apos;.&apos; or contain &apos;..&apos;.</
     </message>
     <message>
         <source>Enables automatic substitution of the first letter in a sentence to the same capital letter</source>
-        <translation type="unfinished"></translation>
+        <translation>文頭の文字を自動的に大文字に変換します</translation>
     </message>
 </context>
 <context>
@@ -11888,18 +12642,18 @@ Option names may not be empty, end in &apos;.&apos; or contain &apos;..&apos;.</
     </message>
     <message>
         <source>Messages options</source>
-        <translation type="unfinished"></translation>
+        <translation>メッセージオプション</translation>
     </message>
 </context>
 <context>
     <name>OptionsTabMsgCommon</name>
     <message>
         <source>Common</source>
-        <translation type="unfinished"></translation>
+        <translation>共通</translation>
     </message>
     <message>
         <source>Сommon options for messages section</source>
-        <translation type="unfinished"></translation>
+        <translation>メッセージセクションの共通オプション</translation>
     </message>
     <message>
         <source>Makes Psi open chats in a tabbed window.</source>
@@ -11919,11 +12673,11 @@ Option names may not be empty, end in &apos;.&apos; or contain &apos;..&apos;.</
     </message>
     <message>
         <source>Never, only when asked</source>
-        <translation type="unfinished"></translation>
+        <translation>しない (要求された場合のみ)</translation>
     </message>
     <message>
         <source>Up to %1</source>
-        <translation type="unfinished"></translation>
+        <translation>%1まで</translation>
     </message>
     <message>
         <source>Pictures, voice messages and other media from contacts in your roster, and from your own other devices, are downloaded and shown right away up to this size. Larger files and files from anyone else are downloaded only when you ask.</source>
@@ -11931,7 +12685,7 @@ Option names may not be empty, end in &apos;.&apos; or contain &apos;..&apos;.</
     </message>
     <message>
         <source>Media in group chats is downloaded and shown right away up to this size, whoever sent it. Larger files are downloaded only when you ask.</source>
-        <translation type="unfinished"></translation>
+        <translation>グループチャット内のメディアは、送信者に関係なく、このサイズまでのものはすぐにダウンロードされて表示されます。それより大きいファイルは、要求した場合にのみダウンロードされます。</translation>
     </message>
     <message>
         <source>If enabled, Psi will display incoming messages formatted in the style specified by the contact by using the deprecated XHTML-IM (XEP-0071)</source>
@@ -11940,6 +12694,50 @@ Option names may not be empty, end in &apos;.&apos; or contain &apos;..&apos;.</
     <message>
         <source>If enabled, Psi will send outcoming formatted messages with additional XHTML-IM (XEP-0071). Note: it&apos;s deprecated badly supported.</source>
         <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Deleting incomplete files…</source>
+        <translation>ダウンロード未完了のファイルを削除中…</translation>
+    </message>
+    <message>
+        <source>Freed %1. Files in use were kept.</source>
+        <translation>%1 の空き容量を確保しました。使用中のファイルは残しました。</translation>
+    </message>
+    <message>
+        <source>Show images and inline audio and video players. When disabled, media is shown as file cards and downloaded only on request.</source>
+        <translation>画像と埋め込みの音声・動画プレーヤーを表示します。無効にすると、メディアはファイルカードとして表示され、手動で操作したときだけダウンロードされます。</translation>
+    </message>
+    <message>
+        <source>Pictures, voice messages and other media from contacts in your roster, and from your other devices, are downloaded and shown right away up to this size. Larger files and files from anyone else are downloaded only when you ask.</source>
+        <translation>名簿にあるコンタクトや自分の他のデバイスから届いた画像、音声メッセージなどは、このサイズまで自動でダウンロードしてすぐに表示します。これより大きなファイルや他の送信者からのファイルは、手動で操作したときだけダウンロードします。</translation>
+    </message>
+    <message>
+        <source>Show the number of characters in your message. This can be useful when using an SMS transport.</source>
+        <translation>メッセージの文字数を表示します。SMS トランスポートを使うときに便利です。</translation>
+    </message>
+    <message>
+        <source>If enabled, Psi will display incoming messages using the contact&apos;s formatting, provided through the deprecated XHTML-IM extension (XEP-0071).</source>
+        <translation>有効にすると、非推奨の XHTML-IM 拡張機能 (XEP-0071) を通じて相手が指定した書式で受信メッセージを表示します。</translation>
+    </message>
+    <message>
+        <source>If enabled, Psi will include formatting in outgoing messages using XHTML-IM (XEP-0071). This extension is deprecated and poorly supported.</source>
+        <translation>有効にすると、Psi は XHTML-IM (XEP-0071) を使って送信メッセージに書式を含めます。この拡張機能は非推奨で、対応するクライアントは少数です。</translation>
+    </message>
+    <message>
+        <source>Close tab</source>
+        <translation>タブを閉じる</translation>
+    </message>
+    <message>
+        <source>Detach tab</source>
+        <translation>タブを切り離す</translation>
+    </message>
+    <message>
+        <source>Do nothing</source>
+        <translation>何もしない</translation>
+    </message>
+    <message>
+        <source>Hide tab</source>
+        <translation>タブを隠す</translation>
     </message>
 </context>
 <context>
@@ -11950,7 +12748,7 @@ Option names may not be empty, end in &apos;.&apos; or contain &apos;..&apos;.</
     </message>
     <message>
         <source>General plugin options</source>
-        <translation type="unfinished"></translation>
+        <translation>プラグインの一般オプション</translation>
     </message>
 </context>
 <context>
@@ -11965,15 +12763,15 @@ Option names may not be empty, end in &apos;.&apos; or contain &apos;..&apos;.</
     </message>
     <message>
         <source>Show information about plugin</source>
-        <translation type="unfinished"></translation>
+        <translation>プラグインの情報を表示</translation>
     </message>
     <message>
         <source>Open plugin settings dialog</source>
-        <translation type="unfinished"></translation>
+        <translation>プラグイン設定ダイアログを開く</translation>
     </message>
     <message>
         <source>About plugin</source>
-        <translation type="unfinished"></translation>
+        <translation>プラグインについて</translation>
     </message>
     <message>
         <source>Authors</source>
@@ -11981,56 +12779,56 @@ Option names may not be empty, end in &apos;.&apos; or contain &apos;..&apos;.</
     </message>
     <message>
         <source>Plugin Path</source>
-        <translation type="unfinished"></translation>
+        <translation>プラグインのパス</translation>
     </message>
 </context>
 <context>
     <name>OptionsTabPopups</name>
     <message>
         <source>Popups</source>
-        <translation type="unfinished"></translation>
+        <translation>ポップアップ</translation>
     </message>
     <message>
         <source>The popups behaviour</source>
-        <translation type="unfinished"></translation>
+        <translation>ポップアップの動作</translation>
     </message>
 </context>
 <context>
     <name>OptionsTabRoster</name>
     <message>
         <source>Roster</source>
-        <translation type="unfinished"></translation>
+        <translation>名簿</translation>
     </message>
     <message>
         <source>Roster options</source>
-        <translation type="unfinished"></translation>
+        <translation>名簿オプション</translation>
     </message>
 </context>
 <context>
     <name>OptionsTabRosterMain</name>
     <message>
         <source>Roster</source>
-        <translation type="unfinished"></translation>
+        <translation>名簿</translation>
     </message>
     <message>
         <source>Roster window options</source>
-        <translation type="unfinished"></translation>
+        <translation>名簿ウィンドウのオプション</translation>
     </message>
     <message>
         <source>Makes the main Psi window always be in front of other windows.</source>
-        <translation type="unfinished"></translation>
+        <translation>Psiのメインウィンドウを常に他のウィンドウより前面に表示します。</translation>
     </message>
     <message>
         <source>Makes the main Psi window resize automatically to fit all contacts.</source>
-        <translation type="unfinished"></translation>
+        <translation>Psiのメインウィンドウを全てのコンタクトが収まるように自動的にサイズ変更します。</translation>
     </message>
     <message>
         <source>Normally, right-clicking with the mouse on a contact will activate the context-menu.  Check this option if you&apos;d rather use a left-click.</source>
-        <translation type="unfinished"></translation>
+        <translation>通常、コンタクトを右クリックするとコンテキストメニューが開きます。左クリックを使用したい場合は、このオプションをチェックしてください。</translation>
     </message>
     <message>
         <source>Shows the menubar in the application window.</source>
-        <translation type="unfinished"></translation>
+        <translation>アプリケーションウィンドウにメニューバーを表示します。</translation>
     </message>
 </context>
 <context>
@@ -12041,18 +12839,18 @@ Option names may not be empty, end in &apos;.&apos; or contain &apos;..&apos;.</
     </message>
     <message>
         <source>Groupchat roster options</source>
-        <translation type="unfinished"></translation>
+        <translation>グループチャット名簿のオプション</translation>
     </message>
 </context>
 <context>
     <name>OptionsTabSecurity</name>
     <message>
         <source>Security</source>
-        <translation type="unfinished"></translation>
+        <translation>セキュリティ</translation>
     </message>
     <message>
         <source>Encryption methods and key management</source>
-        <translation type="unfinished"></translation>
+        <translation>暗号化方式と鍵の管理</translation>
     </message>
     <message>
         <source>Account:</source>
@@ -12060,7 +12858,7 @@ Option names may not be empty, end in &apos;.&apos; or contain &apos;..&apos;.</
     </message>
     <message>
         <source>Review every identity before trusting it. Trusted devices can receive encrypted messages; distrusted devices are excluded.</source>
-        <translation type="unfinished"></translation>
+        <translation>信頼する前に、すべての識別情報を確認してください。信頼済みのデバイスは暗号化メッセージを受信できますが、信頼されていないデバイスは除外されます。</translation>
     </message>
     <message>
         <source>User</source>
@@ -12068,67 +12866,67 @@ Option names may not be empty, end in &apos;.&apos; or contain &apos;..&apos;.</
     </message>
     <message>
         <source>Device ID</source>
-        <translation type="unfinished"></translation>
+        <translation>デバイスID</translation>
     </message>
     <message>
         <source>Profile</source>
-        <translation type="unfinished"></translation>
+        <translation>プロファイル</translation>
     </message>
     <message>
         <source>Trust</source>
-        <translation type="unfinished"></translation>
+        <translation>信頼</translation>
     </message>
     <message>
         <source>Fingerprint</source>
-        <translation type="unfinished"></translation>
+        <translation>フィンガープリント</translation>
     </message>
     <message>
         <source>Do not trust</source>
-        <translation type="unfinished"></translation>
+        <translation>信頼しない</translation>
     </message>
     <message>
         <source>Copy fingerprint</source>
-        <translation type="unfinished"></translation>
+        <translation>フィンガープリントをコピー</translation>
     </message>
     <message>
         <source>Known keys</source>
-        <translation type="unfinished"></translation>
+        <translation>既知の鍵</translation>
     </message>
     <message>
         <source>Current device</source>
-        <translation type="unfinished"></translation>
+        <translation>現在のデバイス</translation>
     </message>
     <message>
         <source>Device ID:</source>
-        <translation type="unfinished"></translation>
+        <translation>デバイスID:</translation>
     </message>
     <message>
         <source>Device name:</source>
-        <translation type="unfinished"></translation>
+        <translation>デバイス名:</translation>
     </message>
     <message>
         <source>Fingerprint:</source>
-        <translation type="unfinished"></translation>
+        <translation>フィンガープリント:</translation>
     </message>
     <message>
         <source>Other devices registered for this account. Retiring one removes it from the published OMEMO device lists, so it will no longer receive encrypted messages.</source>
-        <translation type="unfinished"></translation>
+        <translation>このアカウントに登録されている他のデバイスです。デバイスを無効化すると、公開されているOMEMOデバイスリストから削除され、暗号化メッセージを受信しなくなります。</translation>
     </message>
     <message>
         <source>Device</source>
-        <translation type="unfinished"></translation>
+        <translation>デバイス</translation>
     </message>
     <message>
         <source>Retire device</source>
-        <translation type="unfinished"></translation>
+        <translation>デバイスを無効化</translation>
     </message>
     <message>
         <source>Sanitize OMEMO PEP</source>
-        <translation type="unfinished"></translation>
+        <translation>OMEMO PEPをクリーンアップ</translation>
     </message>
     <message>
         <source>Own keys</source>
-        <translation type="unfinished"></translation>
+        <translation>自分の鍵</translation>
     </message>
     <message>
         <source>OMEMO encryption policy</source>
@@ -12148,7 +12946,7 @@ Option names may not be empty, end in &apos;.&apos; or contain &apos;..&apos;.</
     </message>
     <message>
         <source>This is the global default for new chats. A method selected in an individual chat overrides it for that contact. New OMEMO identities always require an explicit trust decision.</source>
-        <translation type="unfinished"></translation>
+        <translation>これは新しいチャットのグローバルな既定値です。個別のチャットで選択した方式は、そのコンタクトに対してこの設定を上書きします。新しいOMEMO識別情報には、常に明示的な信頼の決定が必要です。</translation>
     </message>
     <message>
         <source>Configuration</source>
@@ -12164,31 +12962,31 @@ Option names may not be empty, end in &apos;.&apos; or contain &apos;..&apos;.</
     </message>
     <message>
         <source>Checking OMEMO PEP data…</source>
-        <translation type="unfinished"></translation>
+        <translation>OMEMO PEPデータを確認中…</translation>
     </message>
     <message>
         <source>OMEMO</source>
-        <translation type="unfinished"></translation>
+        <translation>OMEMO</translation>
     </message>
     <message>
         <source>OMEMO PEP data has been sanitized.</source>
-        <translation type="unfinished"></translation>
+        <translation>OMEMO PEPデータをクリーンアップしました。</translation>
     </message>
     <message>
         <source>Retire OMEMO device</source>
-        <translation type="unfinished"></translation>
+        <translation>OMEMOデバイスを無効化</translation>
     </message>
     <message>
         <source>The selected device will stop receiving new encrypted messages. Its published bundle will remain on the server.</source>
-        <translation type="unfinished"></translation>
+        <translation>選択したデバイスは新しい暗号化メッセージを受信しなくなります。公開されたバンドルはサーバーに残ります。</translation>
     </message>
     <message>
         <source>Select an account to manage its encryption settings.</source>
-        <translation type="unfinished"></translation>
+        <translation>暗号化設定を管理するアカウントを選択してください。</translation>
     </message>
     <message>
         <source>This encryption method does not provide settings for this page.</source>
-        <translation type="unfinished"></translation>
+        <translation>この暗号化方式には、このページで設定できる項目はありません。</translation>
     </message>
     <message>
         <source>Ready</source>
@@ -12196,114 +12994,134 @@ Option names may not be empty, end in &apos;.&apos; or contain &apos;..&apos;.</
     </message>
     <message>
         <source>Not set up</source>
-        <translation type="unfinished"></translation>
+        <translation>未設定</translation>
     </message>
     <message>
         <source>Available</source>
-        <translation type="unfinished"></translation>
+        <translation>利用可能</translation>
     </message>
     <message>
         <source>No encryption methods are available for this account.</source>
-        <translation type="unfinished"></translation>
+        <translation>このアカウントで利用できる暗号化方式はありません。</translation>
     </message>
     <message>
         <source>Manage the selected account&apos;s encryption methods, keys and trust decisions.</source>
-        <translation type="unfinished"></translation>
+        <translation>選択したアカウントの暗号化方式、鍵、信頼の決定を管理します。</translation>
     </message>
     <message>
         <source>OMEMO is unavailable in this build.</source>
-        <translation type="unfinished"></translation>
+        <translation>このビルドではOMEMOを利用できません。</translation>
     </message>
     <message>
         <source>Set up OMEMO</source>
-        <translation type="unfinished"></translation>
+        <translation>OMEMOを設定</translation>
     </message>
     <message>
         <source>Save name and republish</source>
-        <translation type="unfinished"></translation>
+        <translation>名前を保存して再公開</translation>
     </message>
     <message>
         <source>Unnamed device</source>
-        <translation type="unfinished"></translation>
+        <translation>名前のないデバイス</translation>
     </message>
     <message>
         <source>OMEMO support is not compiled in.</source>
-        <translation type="unfinished"></translation>
+        <translation>OMEMOサポートは組み込まれていません。</translation>
     </message>
     <message>
         <source>Could not save the trust decision.</source>
-        <translation type="unfinished"></translation>
+        <translation>信頼の決定を保存できませんでした。</translation>
     </message>
     <message>
         <source>Calls, whiteboards and files</source>
-        <translation type="unfinished"></translation>
+        <translation>通話、ホワイトボード、ファイル</translation>
     </message>
     <message>
         <source>With contacts whose chat uses OMEMO: only with encryption verified by OMEMO</source>
-        <translation type="unfinished"></translation>
+        <translation>チャットでOMEMOを使用しているコンタクトとの間では、OMEMOで検証された暗号化のみを使用</translation>
     </message>
     <message>
         <source>The encryption keys of a call or whiteboard are confirmed with a trusted OMEMO device of the contact, and files are encrypted end to end (JET-OMEMO). Sessions that cannot be protected are refused instead of running unprotected. Contacts whose chat is not encrypted with OMEMO are not affected. Files to OMEMO contacts are encrypted whenever the contact supports it, also without this option.</source>
-        <translation type="unfinished"></translation>
+        <translation>通話やホワイトボードの暗号化鍵は、コンタクトの信頼済みOMEMOデバイスで確認され、ファイルはエンドツーエンドで暗号化されます (JET-OMEMO)。保護できないセッションは、保護されていない状態で実行される代わりに拒否されます。チャットがOMEMOで暗号化されていないコンタクトには影響しません。OMEMOコンタクトへのファイルは、このオプションがなくても、コンタクトが対応していれば暗号化されます。</translation>
+    </message>
+    <message>
+        <source>Published profiles:</source>
+        <translation>公開済みのプロファイル:</translation>
+    </message>
+    <message>
+        <source>Psi will verify this account&apos;s OMEMO 2 device list and bundles. A broken bundle for this device will be republished. Devices with no published bundle in either profile will be removed from the device lists and will stop receiving new encrypted messages.</source>
+        <translation>Psi はこのアカウントの OMEMO 2 デバイス一覧と鍵バンドルを確認します。このデバイスのバンドルが破損している場合は再公開します。どちらのプロファイルにもバンドルを公開していないデバイスは一覧から削除され、新しい暗号化メッセージを受信できなくなります。</translation>
+    </message>
+    <message>
+        <source>Manage OMEMO devices and publication</source>
+        <translation>OMEMO デバイスと鍵の公開を管理</translation>
+    </message>
+    <message>
+        <source>%1 — %2</source>
+        <translation>%1 — %2</translation>
+    </message>
+    <message>
+        <source>No encryption settings are available for this account.</source>
+        <translation>このアカウントで利用できる暗号化設定はありません。</translation>
     </message>
 </context>
 <context>
     <name>OptionsTabServerless</name>
     <message>
         <source>Serverless</source>
-        <translation type="unfinished"></translation>
+        <translation>サーバーレス</translation>
     </message>
     <message>
         <source>Chat on the local network without a server</source>
-        <translation type="unfinished"></translation>
+        <translation>サーバーなしでローカルネットワーク上でチャット</translation>
     </message>
     <message>
         <source>Discover and chat with people on the selected local network using Bonjour / XEP-0174. Messages currently use unencrypted, unauthenticated connections. Enable this only on a network you trust.</source>
-        <translation type="unfinished"></translation>
+        <translation>Bonjour / XEP-0174を使用して、選択したローカルネットワーク上のユーザーを見つけてチャットします。現在、メッセージは暗号化も認証もされていない接続を使用します。信頼できるネットワークでのみ有効にしてください。</translation>
     </message>
     <message>
         <source>Enable serverless messaging</source>
-        <translation type="unfinished"></translation>
+        <translation>サーバーレスメッセージングを有効にする</translation>
     </message>
     <message>
         <source>Serverless messaging is unavailable: this Iris build does not include JDNS support.</source>
-        <translation type="unfinished"></translation>
+        <translation>サーバーレスメッセージングを利用できません: このIrisビルドにはJDNSサポートが含まれていません。</translation>
     </message>
     <message>
         <source>Local network account</source>
-        <translation type="unfinished"></translation>
+        <translation>ローカルネットワークアカウント</translation>
     </message>
     <message>
         <source>Display name:</source>
-        <translation type="unfinished"></translation>
+        <translation>表示名:</translation>
     </message>
     <message>
         <source>Local address:</source>
-        <translation type="unfinished"></translation>
+        <translation>ローカルアドレス:</translation>
     </message>
     <message>
         <source>Refresh</source>
-        <translation type="unfinished"></translation>
+        <translation>更新</translation>
     </message>
     <message>
         <source>Network interface:</source>
-        <translation type="unfinished"></translation>
+        <translation>ネットワークインターフェース:</translation>
     </message>
     <message>
         <source>Automatic</source>
-        <translation type="unfinished"></translation>
+        <translation>自動</translation>
     </message>
     <message>
         <source>Leave Automatic unless a firewall requires a fixed TCP listening port.</source>
-        <translation type="unfinished"></translation>
+        <translation>ファイアウォールが固定のTCP待ち受けポートを必要とする場合を除き、自動のままにしてください。</translation>
     </message>
     <message>
         <source>Listening port:</source>
-        <translation type="unfinished"></translation>
+        <translation>待ち受けポート:</translation>
     </message>
     <message>
         <source>Connect automatically when Psi starts</source>
-        <translation type="unfinished"></translation>
+        <translation>Psiの起動時に自動的に接続する</translation>
     </message>
     <message>
         <source>Status:</source>
@@ -12311,7 +13129,7 @@ Option names may not be empty, end in &apos;.&apos; or contain &apos;..&apos;.</
     </message>
     <message>
         <source>Automatic (active local network)</source>
-        <translation type="unfinished"></translation>
+        <translation>自動 (アクティブなローカルネットワーク)</translation>
     </message>
     <message>
         <source>%1 (%2)</source>
@@ -12319,23 +13137,23 @@ Option names may not be empty, end in &apos;.&apos; or contain &apos;..&apos;.</
     </message>
     <message>
         <source>%1 (unavailable)</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 (利用不可)</translation>
     </message>
     <message>
         <source>Assigned when enabled</source>
-        <translation type="unfinished"></translation>
+        <translation>有効にすると割り当てられます</translation>
     </message>
     <message>
         <source>Disabled</source>
-        <translation type="unfinished"></translation>
+        <translation>無効</translation>
     </message>
     <message>
         <source>Online on the local network</source>
-        <translation type="unfinished"></translation>
+        <translation>ローカルネットワーク上でオンライン</translation>
     </message>
     <message>
         <source>Announcing on the local network…</source>
-        <translation type="unfinished"></translation>
+        <translation>ローカルネットワーク上で通知中…</translation>
     </message>
     <message>
         <source>Offline</source>
@@ -12343,7 +13161,7 @@ Option names may not be empty, end in &apos;.&apos; or contain &apos;..&apos;.</
     </message>
     <message>
         <source>Local network</source>
-        <translation type="unfinished"></translation>
+        <translation>ローカルネットワーク</translation>
     </message>
 </context>
 <context>
@@ -12427,31 +13245,31 @@ Option names may not be empty, end in &apos;.&apos; or contain &apos;..&apos;.</
     <name>OptionsTabStatusAuto</name>
     <message>
         <source>Auto status and priority</source>
-        <translation type="unfinished"></translation>
+        <translation>自動ステータスと優先度</translation>
     </message>
     <message>
         <source>Auto status and priority preferences</source>
-        <translation type="unfinished"></translation>
+        <translation>自動ステータスと優先度の設定</translation>
     </message>
     <message>
         <source>Makes Psi automatically set your status to &quot;away&quot; if your computer is idle for the specified amount of time.</source>
-        <translation type="unfinished"></translation>
+        <translation>指定した時間コンピューターがアイドル状態になると、Psiが自動的にステータスを「離席中」に設定します。</translation>
     </message>
     <message>
         <source>Makes Psi automatically set your status to &quot;extended away&quot; if your computer is idle for the specified amount of time.</source>
-        <translation type="unfinished"></translation>
+        <translation>指定した時間コンピューターがアイドル状態になると、Psiが自動的にステータスを「不在」に設定します。</translation>
     </message>
     <message>
         <source>Specifies an extended message to use if you allow Psi to set your status automatically.  See options above.</source>
-        <translation type="unfinished"></translation>
+        <translation>Psiによるステータスの自動設定を許可した場合に使用する拡張メッセージを指定します。上のオプションを参照してください。</translation>
     </message>
     <message>
         <source>Specifies priority of auto-away status. If empty, Psi will use account&apos;s default priority.</source>
-        <translation type="unfinished"></translation>
+        <translation>自動離席ステータスの優先度を指定します。空の場合、Psiはアカウントの既定の優先度を使用します。</translation>
     </message>
     <message>
         <source>Makes Psi automatically set your status to &quot;offline&quot; if your computer is idle for the specified amount of time.  This will disconnect you from the XMPP server.</source>
-        <translation type="unfinished"></translation>
+        <translation>指定した時間コンピューターがアイドル状態になると、Psiが自動的にステータスを「オフライン」に設定します。これによりXMPPサーバーから切断されます。</translation>
     </message>
 </context>
 <context>
@@ -12462,7 +13280,7 @@ Option names may not be empty, end in &apos;.&apos; or contain &apos;..&apos;.</
     </message>
     <message>
         <source>General status preferences</source>
-        <translation type="unfinished"></translation>
+        <translation>ステータス全般の設定</translation>
     </message>
     <message>
         <source>Edit</source>
@@ -12474,23 +13292,23 @@ Option names may not be empty, end in &apos;.&apos; or contain &apos;..&apos;.</
     </message>
     <message>
         <source>Press this button to create a new status message preset.</source>
-        <translation type="unfinished"></translation>
+        <translation>このボタンを押すと、新しいステータスメッセージのプリセットを作成します。</translation>
     </message>
     <message>
         <source>Press this button to delete a status message preset.</source>
-        <translation type="unfinished"></translation>
+        <translation>このボタンを押すと、ステータスメッセージのプリセットを削除します。</translation>
     </message>
     <message>
         <source>You may edit the message here for the currently selected status message preset in the list to the above.</source>
-        <translation type="unfinished"></translation>
+        <translation>上のリストで現在選択しているステータスメッセージのプリセットについて、ここでメッセージを編集できます。</translation>
     </message>
     <message>
         <source>Use this to choose the status that will be assigned to this preset</source>
-        <translation type="unfinished"></translation>
+        <translation>このプリセットに割り当てるステータスを選択します</translation>
     </message>
     <message>
         <source>Fill in the priority that will be assigned to this preset. If no priority is given, the default account priority will be used.</source>
-        <translation type="unfinished"></translation>
+        <translation>このプリセットに割り当てる優先度を入力します。優先度を指定しない場合は、アカウントの既定の優先度が使用されます。</translation>
     </message>
     <message>
         <source>Error</source>
@@ -12506,18 +13324,18 @@ Option names may not be empty, end in &apos;.&apos; or contain &apos;..&apos;.</
     </message>
     <message>
         <source>XMPP allows you to put extended status messages on all status types.  Normally, Psi does not prompt you for an extended message when you set your status to &quot;online&quot;.  Check this option if you want to have this prompt.</source>
-        <translation type="unfinished"></translation>
+        <translation>XMPPでは、すべてのステータスの種類に拡張ステータスメッセージを設定できます。通常、Psiはステータスを「オンライン」に設定するときに拡張メッセージの入力を求めません。このプロンプトを表示する場合は、このオプションをチェックしてください。</translation>
     </message>
 </context>
 <context>
     <name>OptionsTabStatusPep</name>
     <message>
         <source>PEP</source>
-        <translation type="unfinished"></translation>
+        <translation>PEP</translation>
     </message>
     <message>
         <source>Tunes no-video filter and controllers switcher</source>
-        <translation type="unfinished"></translation>
+        <translation>曲の動画除外フィルターとコントローラーの切り替え</translation>
     </message>
 </context>
 <context>
@@ -12562,7 +13380,7 @@ Option names may not be empty, end in &apos;.&apos; or contain &apos;..&apos;.</
     </message>
     <message>
         <source>Server accounts</source>
-        <translation type="unfinished"></translation>
+        <translation>サーバーアカウント</translation>
     </message>
 </context>
 <context>
@@ -12607,59 +13425,59 @@ Option names may not be empty, end in &apos;.&apos; or contain &apos;..&apos;.</
     </message>
     <message>
         <source>For all accounts</source>
-        <translation type="unfinished"></translation>
+        <translation>すべてのアカウント</translation>
     </message>
     <message>
         <source>Response mode</source>
-        <translation type="unfinished"></translation>
+        <translation>応答モード</translation>
     </message>
     <message>
         <source>allow</source>
-        <translation type="unfinished"></translation>
+        <translation>許可</translation>
     </message>
     <message>
         <source>not implemented</source>
-        <translation type="unfinished"></translation>
+        <translation>未実装</translation>
     </message>
     <message>
         <source>ignore</source>
-        <translation type="unfinished"></translation>
+        <translation>無視</translation>
     </message>
     <message>
         <source>Deny iq time request</source>
-        <translation type="unfinished"></translation>
+        <translation>IQ時刻要求を拒否</translation>
     </message>
     <message>
         <source>OS</source>
-        <translation type="unfinished"></translation>
+        <translation>OS</translation>
     </message>
     <message>
         <source>Template</source>
-        <translation type="unfinished"></translation>
+        <translation>テンプレート</translation>
     </message>
     <message>
         <source>OS name</source>
-        <translation type="unfinished"></translation>
+        <translation>OS名</translation>
     </message>
     <message>
         <source>Client</source>
-        <translation type="unfinished"></translation>
+        <translation>クライアント</translation>
     </message>
     <message>
         <source>Client name</source>
-        <translation type="unfinished"></translation>
+        <translation>クライアント名</translation>
     </message>
     <message>
         <source>Client version</source>
-        <translation type="unfinished"></translation>
+        <translation>クライアントバージョン</translation>
     </message>
     <message>
         <source>Caps node</source>
-        <translation type="unfinished"></translation>
+        <translation>Capsノード</translation>
     </message>
     <message>
         <source>Caps version</source>
-        <translation type="unfinished"></translation>
+        <translation>Capsバージョン</translation>
     </message>
     <message>
         <source>Groupchats</source>
@@ -12671,19 +13489,19 @@ Option names may not be empty, end in &apos;.&apos; or contain &apos;..&apos;.</
     </message>
     <message>
         <source>Format:</source>
-        <translation type="unfinished"></translation>
+        <translation>形式:</translation>
     </message>
     <message>
         <source>File Name:</source>
-        <translation type="unfinished"></translation>
+        <translation>ファイル名:</translation>
     </message>
     <message>
         <source>Modify hotkey</source>
-        <translation type="unfinished"></translation>
+        <translation>ホットキーを変更</translation>
     </message>
     <message>
         <source>Modify</source>
-        <translation type="unfinished"></translation>
+        <translation>変更</translation>
     </message>
     <message>
         <source>Default action</source>
@@ -12691,23 +13509,23 @@ Option names may not be empty, end in &apos;.&apos; or contain &apos;..&apos;.</
     </message>
     <message>
         <source>Capture the desktop</source>
-        <translation type="unfinished"></translation>
+        <translation>デスクトップをキャプチャ</translation>
     </message>
     <message>
         <source>Capture active window</source>
-        <translation type="unfinished"></translation>
+        <translation>アクティブウィンドウをキャプチャ</translation>
     </message>
     <message>
         <source>Select capture area</source>
-        <translation type="unfinished"></translation>
+        <translation>キャプチャ範囲を選択</translation>
     </message>
     <message>
         <source>Servers:</source>
-        <translation type="unfinished"></translation>
+        <translation>サーバー:</translation>
     </message>
     <message>
         <source>*to specify the order of servers, use the drag-n-drop </source>
-        <translation type="unfinished"></translation>
+        <translation>*サーバーの順序を指定するには、ドラッグ＆ドロップを使用してください </translation>
     </message>
     <message>
         <source>Add new server</source>
@@ -12735,51 +13553,51 @@ Option names may not be empty, end in &apos;.&apos; or contain &apos;..&apos;.</
     </message>
     <message>
         <source>Enable for players:</source>
-        <translation type="unfinished"></translation>
+        <translation>プレイヤーごとに有効にする:</translation>
     </message>
     <message>
         <source>Detect full screen applications</source>
-        <translation type="unfinished"></translation>
+        <translation>全画面アプリケーションを検出</translation>
     </message>
     <message>
         <source>Set status:</source>
-        <translation type="unfinished"></translation>
+        <translation>ステータスを設定:</translation>
     </message>
     <message>
         <source>Status message:</source>
-        <translation type="unfinished"></translation>
+        <translation>ステータスメッセージ:</translation>
     </message>
     <message>
         <source>Restore old status if player stops</source>
-        <translation type="unfinished"></translation>
+        <translation>プレイヤーが停止したら以前のステータスに戻す</translation>
     </message>
     <message>
         <source>Delay before setting status, sec</source>
-        <translation type="unfinished"></translation>
+        <translation>ステータス設定までの遅延 (秒)</translation>
     </message>
     <message>
         <source>Delay before restoring status, sec</source>
-        <translation type="unfinished"></translation>
+        <translation>ステータス復元までの遅延 (秒)</translation>
     </message>
     <message>
         <source>&lt;b&gt;Attention!&lt;/b&gt; Thoughtless usage of Client Switcher Plugin may cause to inability of using OMEMO and OpenPGP encryption. Use functions of this plugin very carefully...</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;b&gt;注意!&lt;/b&gt;クライアントスイッチャープラグインを軽率に使用すると、OMEMOやOpenPGP暗号化を使用できなくなる可能性があります。このプラグインの機能は慎重に使用してください。…</translation>
     </message>
     <message>
         <source>OS version</source>
-        <translation type="unfinished"></translation>
+        <translation>OSバージョン</translation>
     </message>
     <message>
         <source>&lt;a href=&quot;https://psi-im.org/wiki/doku.php?id=en:plugins#screenshot_plugin&quot;&gt;Wiki (Online)&lt;/a&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;a href=&quot;https://psi-im.org/wiki/doku.php?id=en:plugins#screenshot_plugin&quot;&gt;Wiki (オンライン)&lt;/a&gt;</translation>
     </message>
     <message>
         <source>&lt;a href=&quot;https://psi-im.org/wiki/doku.php?id=en:plugins#client_switcher_plugin&quot;&gt;Wiki (Online)&lt;/a&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;a href=&quot;https://psi-im.org/wiki/doku.php?id=en:plugins#client_switcher_plugin&quot;&gt;Wiki (オンライン)&lt;/a&gt;</translation>
     </message>
     <message>
         <source>&lt;a href=&quot;https://psi-im.org/wiki/doku.php?id=en:plugins#video_status_changer_plugin&quot;&gt;Wiki (Online)&lt;/a&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;a href=&quot;https://psi-im.org/wiki/doku.php?id=en:plugins#video_status_changer_plugin&quot;&gt;Wiki (オンライン)&lt;/a&gt;</translation>
     </message>
 </context>
 <context>
@@ -12845,7 +13663,7 @@ Reason: %1.</source>
     <name>PassDialog</name>
     <message>
         <source>Wrong Account Password</source>
-        <translation type="unfinished"></translation>
+        <translation>アカウントのパスワードが正しくありません</translation>
     </message>
     <message>
         <source>Save Password</source>
@@ -12861,7 +13679,7 @@ Reason: %1.</source>
     </message>
     <message>
         <source>Please enter your password for %1:</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 のパスワードを入力してください:</translation>
     </message>
 </context>
 <context>
@@ -12896,11 +13714,11 @@ Please enter your passphrase below:</source>
     <name>PasswordDialog</name>
     <message>
         <source>Wrong Account Password</source>
-        <translation type="unfinished"></translation>
+        <translation>アカウントのパスワードが正しくありません</translation>
     </message>
     <message>
         <source>Please enter your password for %1:</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 のパスワードを入力してください:</translation>
     </message>
     <message>
         <source>Save Password</source>
@@ -12911,15 +13729,15 @@ Please enter your passphrase below:</source>
     <name>PepPlugin</name>
     <message>
         <source>Now listening: </source>
-        <translation type="unfinished"></translation>
+        <translation>再生中: </translation>
     </message>
     <message>
         <source>Mood changed to &quot;%1</source>
-        <translation type="unfinished"></translation>
+        <translation>気分が変更されました: &quot;%1</translation>
     </message>
     <message>
         <source>Activity changed to &quot;%1</source>
-        <translation type="unfinished"></translation>
+        <translation>アクティビティが変更されました: &quot;%1</translation>
     </message>
     <message>
         <source>Choose a sound file</source>
@@ -12939,22 +13757,22 @@ Please enter your passphrase below:</source>
     </message>
     <message>
         <source>This plugin shows popup notifications when users from your roster changes their mood, tune or activity.</source>
-        <translation type="unfinished"></translation>
+        <translation>このプラグインは、名簿のユーザーが気分、再生中の曲、アクティビティを変更したときにポップアップ通知を表示します。</translation>
     </message>
 </context>
 <context>
     <name>PixmapWidget</name>
     <message>
         <source>Input radius</source>
-        <translation type="unfinished"></translation>
+        <translation>半径を入力</translation>
     </message>
     <message>
         <source>Radius</source>
-        <translation type="unfinished"></translation>
+        <translation>半径</translation>
     </message>
     <message>
         <source>Cut</source>
-        <translation type="unfinished"></translation>
+        <translation>切り取り</translation>
     </message>
     <message>
         <source>Copy</source>
@@ -12962,7 +13780,7 @@ Please enter your passphrase below:</source>
     </message>
     <message>
         <source>Blur</source>
-        <translation type="unfinished"></translation>
+        <translation>ぼかし</translation>
     </message>
 </context>
 <context>
@@ -12980,18 +13798,22 @@ Please enter your passphrase below:</source>
     <name>PluginManager</name>
     <message>
         <source>This plugin has no user configurable options</source>
-        <translation type="unfinished"></translation>
+        <translation>このプラグインにはユーザーが設定できるオプションはありません</translation>
+    </message>
+    <message>
+        <source>The plugin message was not sent without encryption.</source>
+        <translation>プラグインのメッセージを暗号化できなかったため、送信しませんでした。</translation>
     </message>
 </context>
 <context>
     <name>PluginWindow</name>
     <message>
         <source>Gomoku Game</source>
-        <translation type="unfinished"></translation>
+        <translation>五目並べゲーム</translation>
     </message>
     <message>
         <source>Opponent:</source>
-        <translation type="unfinished"></translation>
+        <translation>対戦相手:</translation>
     </message>
     <message>
         <source>Status:</source>
@@ -13003,11 +13825,11 @@ Please enter your passphrase below:</source>
     </message>
     <message>
         <source>Exit</source>
-        <translation type="unfinished"></translation>
+        <translation>終了</translation>
     </message>
     <message>
         <source>Skin</source>
-        <translation type="unfinished"></translation>
+        <translation>スキン</translation>
     </message>
     <message>
         <source>File</source>
@@ -13015,7 +13837,7 @@ Please enter your passphrase below:</source>
     </message>
     <message>
         <source>New game</source>
-        <translation type="unfinished"></translation>
+        <translation>新しいゲーム</translation>
     </message>
     <message>
         <source>Load game</source>
@@ -13035,31 +13857,31 @@ Please enter your passphrase below:</source>
     </message>
     <message>
         <source>Switch color</source>
-        <translation type="unfinished"></translation>
+        <translation>色を切り替え</translation>
     </message>
     <message>
         <source>Standard</source>
-        <translation type="unfinished"></translation>
+        <translation>標準</translation>
     </message>
     <message>
         <source>Yellow wood</source>
-        <translation type="unfinished"></translation>
+        <translation>黄色の木目</translation>
     </message>
     <message>
         <source>Waiting for opponent</source>
-        <translation type="unfinished"></translation>
+        <translation>対戦相手を待っています</translation>
     </message>
     <message>
         <source>Waiting for accept</source>
-        <translation type="unfinished"></translation>
+        <translation>承認を待っています</translation>
     </message>
     <message>
         <source>Your turn</source>
-        <translation type="unfinished"></translation>
+        <translation>あなたの番です</translation>
     </message>
     <message>
         <source>End of game</source>
-        <translation type="unfinished"></translation>
+        <translation>ゲーム終了</translation>
     </message>
     <message>
         <source>Error</source>
@@ -13067,37 +13889,37 @@ Please enter your passphrase below:</source>
     </message>
     <message>
         <source>Win!</source>
-        <translation type="unfinished"></translation>
+        <translation>勝利!</translation>
     </message>
     <message>
         <source>Lose.</source>
-        <translation type="unfinished"></translation>
+        <translation>負け。</translation>
     </message>
     <message>
         <source>Draw.</source>
-        <translation type="unfinished"></translation>
+        <translation>引き分け。</translation>
     </message>
     <message>
         <source>You</source>
-        <translation type="unfinished"></translation>
+        <translation>あなた</translation>
     </message>
     <message>
         <source>Opp</source>
         <comment>Opponent</comment>
-        <translation type="unfinished"></translation>
+        <translation>相手</translation>
     </message>
     <message>
         <source>%1: %2 - swch</source>
         <comment>Switch color</comment>
-        <translation type="unfinished"></translation>
+        <translation>%1: %2 - 色切替</translation>
     </message>
     <message>
         <source>Gomoku Plugin</source>
-        <translation type="unfinished"></translation>
+        <translation>五目並べプラグイン</translation>
     </message>
     <message>
         <source>Game Error!</source>
-        <translation type="unfinished"></translation>
+        <translation>ゲームエラー!</translation>
     </message>
     <message>
         <source>Your opponent has closed the board!
@@ -13107,7 +13929,7 @@ Please enter your passphrase below:</source>
     </message>
     <message>
         <source>You want to switch color?</source>
-        <translation type="unfinished"></translation>
+        <translation>色を切り替えますか?</translation>
     </message>
     <message>
         <source>You Lose.</source>
@@ -13119,11 +13941,11 @@ Please enter your passphrase below:</source>
     </message>
     <message>
         <source>You really want to begin new game?</source>
-        <translation type="unfinished"></translation>
+        <translation>本当に新しいゲームを始めますか?</translation>
     </message>
     <message>
         <source>You really want to begin loaded game?</source>
-        <translation type="unfinished"></translation>
+        <translation>本当に読み込んだゲームを始めますか?</translation>
     </message>
     <message>
         <source>Battleship game</source>
@@ -13131,51 +13953,51 @@ Please enter your passphrase below:</source>
     </message>
     <message>
         <source>Freeze ships position</source>
-        <translation type="unfinished"></translation>
+        <translation>船の位置を確定</translation>
     </message>
     <message>
         <source>Press button and make move if you want to propose draw</source>
-        <translation type="unfinished"></translation>
+        <translation>引き分けを提案する場合は、ボタンを押して手を指してください</translation>
     </message>
     <message>
         <source>Propose a draw</source>
-        <translation type="unfinished"></translation>
+        <translation>引き分けを提案</translation>
     </message>
     <message>
         <source>Press button if you want to accept the draw proposal</source>
-        <translation type="unfinished"></translation>
+        <translation>引き分けの提案を承認する場合はボタンを押してください</translation>
     </message>
     <message>
         <source>Accept the draw proposal</source>
-        <translation type="unfinished"></translation>
+        <translation>引き分けの提案を承認</translation>
     </message>
     <message>
         <source>Press button if you want to resign</source>
-        <translation type="unfinished"></translation>
+        <translation>降参する場合はボタンを押してください</translation>
     </message>
     <message>
         <source>Resign the game</source>
-        <translation type="unfinished"></translation>
+        <translation>降参する</translation>
     </message>
     <message>
         <source>--</source>
-        <translation type="unfinished"></translation>
+        <translation>--</translation>
     </message>
     <message>
         <source>Setting ships position</source>
-        <translation type="unfinished"></translation>
+        <translation>船の位置を設定中</translation>
     </message>
     <message>
         <source>Draw</source>
-        <translation type="unfinished"></translation>
+        <translation>引き分け</translation>
     </message>
     <message>
         <source>You Won!</source>
-        <translation type="unfinished"></translation>
+        <translation>勝利!</translation>
     </message>
     <message>
         <source>You Lost.</source>
-        <translation type="unfinished"></translation>
+        <translation>負け。</translation>
     </message>
 </context>
 <context>
@@ -13193,22 +14015,22 @@ Please enter your passphrase below:</source>
     <name>PreviewFileDialog</name>
     <message>
         <source>Preview</source>
-        <translation type="unfinished"></translation>
+        <translation>プレビュー</translation>
     </message>
     <message>
         <source>Not an image</source>
-        <translation type="unfinished"></translation>
+        <translation>画像ではありません</translation>
     </message>
 </context>
 <context>
     <name>Previewer</name>
     <message>
         <source>Preview Skin</source>
-        <translation type="unfinished"></translation>
+        <translation>スキンのプレビュー</translation>
     </message>
     <message>
         <source>Preview unavailable</source>
-        <translation type="unfinished"></translation>
+        <translation>プレビューを利用できません</translation>
     </message>
     <message>
         <source>Name: </source>
@@ -13232,7 +14054,7 @@ Please enter your passphrase below:</source>
     </message>
     <message>
         <source>Skin is not valid!</source>
-        <translation type="unfinished"></translation>
+        <translation>スキンが無効です!</translation>
     </message>
 </context>
 <context>
@@ -13334,7 +14156,7 @@ Please enter your passphrase below:</source>
     </message>
     <message>
         <source>Input new name</source>
-        <translation type="unfinished"></translation>
+        <translation>新しい名前を入力</translation>
     </message>
 </context>
 <context>
@@ -13423,7 +14245,7 @@ Please enter your passphrase below:</source>
     <name>ProfileItemDelegate</name>
     <message>
         <source>Delete profile</source>
-        <translation type="unfinished"></translation>
+        <translation>プロファイルを削除</translation>
     </message>
 </context>
 <context>
@@ -13612,31 +14434,31 @@ Check the &lt;i&gt;Enable Emoticons&lt;/i&gt; checkbox if you&apos;d like text s
     </message>
     <message>
         <source>Profiles</source>
-        <translation type="unfinished"></translation>
+        <translation>プロファイル</translation>
     </message>
     <message>
         <source>New profile</source>
-        <translation type="unfinished"></translation>
+        <translation>新しいプロファイル</translation>
     </message>
     <message>
         <source>Add profile</source>
-        <translation type="unfinished"></translation>
+        <translation>プロファイルを追加</translation>
     </message>
     <message>
         <source>Startup and language</source>
-        <translation type="unfinished"></translation>
+        <translation>起動と言語</translation>
     </message>
     <message>
         <source>&amp;Automatically open this profile on startup</source>
-        <translation type="unfinished"></translation>
+        <translation>起動時にこのプロファイルを自動的に開く(&amp;A)</translation>
     </message>
     <message>
         <source>The last opened profile will be used.</source>
-        <translation type="unfinished"></translation>
+        <translation>最後に開いたプロファイルが使用されます。</translation>
     </message>
     <message>
         <source>Application language:</source>
-        <translation type="unfinished"></translation>
+        <translation>アプリケーションの言語:</translation>
     </message>
 </context>
 <context>
@@ -13655,35 +14477,35 @@ Check the &lt;i&gt;Enable Emoticons&lt;/i&gt; checkbox if you&apos;d like text s
     </message>
     <message>
         <source>Double-click or press F2 to rename a profile. Press Delete to remove it.</source>
-        <translation type="unfinished"></translation>
+        <translation>プロファイルの名前を変更するにはダブルクリックするかF2キーを押します。削除するにはDeleteキーを押します。</translation>
     </message>
     <message>
         <source>Choose the application language. This setting applies to all profiles.</source>
-        <translation type="unfinished"></translation>
+        <translation>アプリケーションの言語を選択してください。この設定はすべてのプロファイルに適用されます。</translation>
     </message>
     <message>
         <source>Open the selected profile automatically the next time Psi starts.</source>
-        <translation type="unfinished"></translation>
+        <translation>次回Psiの起動時に、選択したプロファイルを自動的に開きます。</translation>
     </message>
     <message>
         <source>Unable to create this profile. Check folder permissions.</source>
-        <translation type="unfinished"></translation>
+        <translation>このプロファイルを作成できませんでした。フォルダーの権限を確認してください。</translation>
     </message>
     <message>
         <source>Profile created, but its default options could not be saved.</source>
-        <translation type="unfinished"></translation>
+        <translation>プロファイルは作成されましたが、既定のオプションを保存できませんでした。</translation>
     </message>
     <message>
         <source>Profile names may contain only letters and numbers.</source>
-        <translation type="unfinished"></translation>
+        <translation>プロファイル名には英数字のみ使用できます。</translation>
     </message>
     <message>
         <source>A profile with this name already exists.</source>
-        <translation type="unfinished"></translation>
+        <translation>この名前のプロファイルは既に存在します。</translation>
     </message>
     <message>
         <source>Unable to rename the profile. Check folder permissions.</source>
-        <translation type="unfinished"></translation>
+        <translation>プロファイルの名前を変更できませんでした。フォルダーの権限を確認してください。</translation>
     </message>
     <message>
         <source>Delete Profile</source>
@@ -13693,11 +14515,13 @@ Check the &lt;i&gt;Enable Emoticons&lt;/i&gt; checkbox if you&apos;d like text s
         <source>Delete profile &quot;%1&quot;?
 
 All of its message history, settings, and cached files will be deleted.</source>
-        <translation type="unfinished"></translation>
+        <translation>プロファイル「%1」を削除しますか?
+
+メッセージ履歴、設定、キャッシュされたファイルはすべて削除されます。</translation>
     </message>
     <message>
         <source>Unable to delete the profile completely. Check folder permissions.</source>
-        <translation type="unfinished"></translation>
+        <translation>プロファイルを完全に削除できませんでした。フォルダーの権限を確認してください。</translation>
     </message>
 </context>
 <context>
@@ -13752,23 +14576,23 @@ All of its message history, settings, and cached files will be deleted.</source>
     </message>
     <message>
         <source>DNS through the proxy</source>
-        <translation type="unfinished"></translation>
+        <translation>プロキシ経由のDNS</translation>
     </message>
     <message>
         <source>Remote DNS:</source>
-        <translation type="unfinished"></translation>
+        <translation>リモートDNS:</translation>
     </message>
     <message>
         <source>DoH URL:</source>
-        <translation type="unfinished"></translation>
+        <translation>DoH URL:</translation>
     </message>
     <message>
         <source>DNS server:</source>
-        <translation type="unfinished"></translation>
+        <translation>DNSサーバー:</translation>
     </message>
     <message>
         <source>Test DNS...</source>
-        <translation type="unfinished"></translation>
+        <translation>DNSをテスト...</translation>
     </message>
 </context>
 <context>
@@ -13810,15 +14634,15 @@ All of its message history, settings, and cached files will be deleted.</source>
     </message>
     <message>
         <source>DNS over HTTPS</source>
-        <translation type="unfinished"></translation>
+        <translation>DNS over HTTPS</translation>
     </message>
     <message>
         <source>DNS over TCP</source>
-        <translation type="unfinished"></translation>
+        <translation>DNS over TCP</translation>
     </message>
     <message>
         <source>A DNS server reached through this proxy. Accounts that use the proxy can look up their server with it (remote SRV lookup), so that no DNS query leaves this computer.</source>
-        <translation type="unfinished"></translation>
+        <translation>このプロキシ経由で到達するDNSサーバーです。プロキシを使用するアカウントは、このサーバーを使って自分のサーバーを検索できるため(リモートSRV検索)、DNSクエリがこのコンピューターから外部に送信されることはありません。</translation>
     </message>
 </context>
 <context>
@@ -13829,31 +14653,31 @@ All of its message history, settings, and cached files will be deleted.</source>
     </message>
     <message>
         <source>Test proxy DNS</source>
-        <translation type="unfinished"></translation>
+        <translation>プロキシDNSをテスト</translation>
     </message>
     <message>
         <source>Invalid proxy host or port.</source>
-        <translation type="unfinished"></translation>
+        <translation>プロキシホストまたはポートが無効です。</translation>
     </message>
     <message>
         <source>Invalid DNS server address.</source>
-        <translation type="unfinished"></translation>
+        <translation>DNSサーバーアドレスが無効です。</translation>
     </message>
     <message>
         <source>XMPP domain to look up:</source>
-        <translation type="unfinished"></translation>
+        <translation>検索するXMPPドメイン:</translation>
     </message>
     <message>
         <source>No XMPP server was found.</source>
-        <translation type="unfinished"></translation>
+        <translation>XMPPサーバーが見つかりませんでした。</translation>
     </message>
     <message>
         <source>No SRV, the domain:</source>
-        <translation type="unfinished"></translation>
+        <translation>SRVレコードなし、ドメイン:</translation>
     </message>
     <message>
         <source>SRV %1:</source>
-        <translation type="unfinished"></translation>
+        <translation>SRV %1:</translation>
     </message>
 </context>
 <context>
@@ -14107,7 +14931,7 @@ Details: %1</source>
     </message>
     <message>
         <source>Whiteboard invitation</source>
-        <translation type="unfinished"></translation>
+        <translation>ホワイトボードへの招待</translation>
     </message>
     <message>
         <source>Incoming file</source>
@@ -14127,27 +14951,27 @@ Details: %1</source>
     </message>
     <message>
         <source>Unregister from %1</source>
-        <translation type="unfinished"></translation>
+        <translation>%1から登録解除</translation>
     </message>
     <message>
         <source>Are you sure?</source>
-        <translation type="unfinished"></translation>
+        <translation>よろしいですか?</translation>
     </message>
     <message>
         <source>Name:	</source>
-        <translation type="unfinished"></translation>
+        <translation>名前:	</translation>
     </message>
     <message>
         <source>Version:	</source>
-        <translation type="unfinished"></translation>
+        <translation>バージョン:	</translation>
     </message>
     <message>
         <source>Os:	</source>
-        <translation type="unfinished"></translation>
+        <translation>OS:	</translation>
     </message>
     <message>
         <source>Version Query Information</source>
-        <translation type="unfinished"></translation>
+        <translation>バージョン問い合わせ情報</translation>
     </message>
     <message>
         <source>Headline</source>
@@ -14185,51 +15009,51 @@ Reason: %1.</source>
     </message>
     <message>
         <source>Cannot connect: Encryption is enabled but no QCA keystore manager is not available.</source>
-        <translation type="unfinished"></translation>
+        <translation>接続できません: 暗号化は有効ですが、QCAキーストアマネージャーが利用できません。</translation>
     </message>
     <message>
         <source>Server refused to resume the session (SM)</source>
-        <translation type="unfinished"></translation>
+        <translation>サーバーがセッションの再開を拒否しました (SM)</translation>
     </message>
     <message>
         <source>Invalid From</source>
-        <translation type="unfinished"></translation>
+        <translation>無効なFrom</translation>
     </message>
     <message>
         <source>Stream reset (security implications)</source>
-        <translation type="unfinished"></translation>
+        <translation>ストリームのリセット (セキュリティ上の問題)</translation>
     </message>
     <message>
         <source>Authentication aborted</source>
-        <translation type="unfinished"></translation>
+        <translation>認証が中止されました</translation>
     </message>
     <message>
         <source>Account disabled</source>
-        <translation type="unfinished"></translation>
+        <translation>アカウントが無効化されています</translation>
     </message>
     <message>
         <source>Credentials expired</source>
-        <translation type="unfinished"></translation>
+        <translation>認証情報の有効期限が切れました</translation>
     </message>
     <message>
         <source>Malformed request</source>
-        <translation type="unfinished"></translation>
+        <translation>不正なリクエスト</translation>
     </message>
     <message>
         <source>Keychain failure</source>
-        <translation type="unfinished"></translation>
+        <translation>キーチェーンのエラー</translation>
     </message>
     <message>
         <source>Psi switched to the internal password storage because system password manager is unavailable (%s).</source>
-        <translation type="unfinished"></translation>
+        <translation>システムのパスワードマネージャーが利用できないため、Psiは内部のパスワードストレージに切り替えました (%s)。</translation>
     </message>
     <message>
         <source>The selected encryption method &apos;%1&apos; is not available.</source>
-        <translation type="unfinished"></translation>
+        <translation>選択した暗号化方式「%1」は利用できません。</translation>
     </message>
     <message>
         <source>The selected encryption session is unavailable.</source>
-        <translation type="unfinished"></translation>
+        <translation>選択した暗号化セッションは利用できません。</translation>
     </message>
     <message>
         <source>The chat could not create an encryption session.</source>
@@ -14237,19 +15061,19 @@ Reason: %1.</source>
     </message>
     <message>
         <source>The chat encryption session was closed before the message could be retried.</source>
-        <translation type="unfinished"></translation>
+        <translation>メッセージを再送する前に、チャットの暗号化セッションが閉じられました。</translation>
     </message>
     <message>
         <source>Encryption failed: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>暗号化に失敗しました: %1</translation>
     </message>
     <message>
         <source>Bookmark synchronization failed</source>
-        <translation type="unfinished"></translation>
+        <translation>ブックマークの同期に失敗しました</translation>
     </message>
     <message>
         <source>Serverless delivery failed</source>
-        <translation type="unfinished"></translation>
+        <translation>サーバーレス配信に失敗しました</translation>
     </message>
     <message>
         <source>Unsupported</source>
@@ -14257,7 +15081,37 @@ Reason: %1.</source>
     </message>
     <message>
         <source>Group chat whiteboards are not supported yet.</source>
-        <translation type="unfinished"></translation>
+        <translation>グループチャットのホワイトボードはまだサポートされていません。</translation>
+    </message>
+    <message>
+        <source>No authenticated real JID for historical MUC sender %1</source>
+        <translation>グループチャット履歴の送信者 %1 に対応する認証済みの実 JID がありません</translation>
+    </message>
+    <message>
+        <source>Could not read cached room message</source>
+        <translation>キャッシュされたルームのメッセージを読み取れませんでした</translation>
+    </message>
+    <message>
+        <source>Cannot create a room history decryption session</source>
+        <translation>ルーム履歴の復号セッションを作成できません</translation>
+    </message>
+    <message>
+        <source>The encrypted file key was not sent without encryption.</source>
+        <translation>暗号化ファイルの鍵を暗号化できなかったため、鍵は送信しませんでした。</translation>
+    </message>
+    <message>
+        <source>Message NOT sent: %1</source>
+        <translation>メッセージは送信されませんでした: %1</translation>
+    </message>
+    <message>
+        <source>Avatar</source>
+        <translation>アバター</translation>
+    </message>
+    <message>
+        <source>Unable to update the avatar for %1.
+%2</source>
+        <translation>%1 のアバターを更新できませんでした。
+%2</translation>
     </message>
 </context>
 <context>
@@ -14348,11 +15202,11 @@ Reason: %1.</source>
     </message>
     <message>
         <source>Active contacts</source>
-        <translation type="unfinished"></translation>
+        <translation>アクティブなコンタクト</translation>
     </message>
     <message>
         <source>Simple way to find contacts with opened chats</source>
-        <translation type="unfinished"></translation>
+        <translation>チャットを開いているコンタクトを簡単に見つける方法</translation>
     </message>
     <message>
         <source>Buttons</source>
@@ -14488,23 +15342,23 @@ Reason: %1.</source>
     </message>
     <message>
         <source>Set Mood for all active accounts</source>
-        <translation type="unfinished"></translation>
+        <translation>すべてのアクティブなアカウントの気分を設定</translation>
     </message>
     <message>
         <source>Set Activity</source>
-        <translation type="unfinished"></translation>
+        <translation>アクティビティの設定</translation>
     </message>
     <message>
         <source>Set Activity for all active accounts</source>
-        <translation type="unfinished"></translation>
+        <translation>すべてのアクティブなアカウントのアクティビティを設定</translation>
     </message>
     <message>
         <source>Set Geolocation</source>
-        <translation type="unfinished"></translation>
+        <translation>位置情報の設定</translation>
     </message>
     <message>
         <source>Set Geolocation for all active accounts</source>
-        <translation type="unfinished"></translation>
+        <translation>すべてのアクティブなアカウントの位置情報を設定</translation>
     </message>
     <message>
         <source>Publish</source>
@@ -14552,7 +15406,7 @@ Reason: %1.</source>
     </message>
     <message>
         <source>Show dialog to set your status</source>
-        <translation type="unfinished"></translation>
+        <translation>ステータスを設定するダイアログを表示</translation>
     </message>
     <message>
         <source>Reconnect</source>
@@ -14560,7 +15414,7 @@ Reason: %1.</source>
     </message>
     <message>
         <source>Reconnect all active accounts</source>
-        <translation type="unfinished"></translation>
+        <translation>すべてのアクティブなアカウントを再接続</translation>
     </message>
     <message>
         <source>Invisible</source>
@@ -14684,11 +15538,11 @@ Reason: %1.</source>
     </message>
     <message>
         <source>Set Text Format</source>
-        <translation type="unfinished"></translation>
+        <translation>テキスト形式の設定</translation>
     </message>
     <message>
         <source>Add Contact To Roster</source>
-        <translation type="unfinished"></translation>
+        <translation>名簿にコンタクトを追加</translation>
     </message>
     <message>
         <source>Add Contact</source>
@@ -14724,11 +15578,11 @@ Reason: %1.</source>
     </message>
     <message>
         <source>Chat basic buttons</source>
-        <translation type="unfinished"></translation>
+        <translation>チャットの基本ボタン</translation>
     </message>
     <message>
         <source>Groupchat basic buttons</source>
-        <translation type="unfinished"></translation>
+        <translation>グループチャットの基本ボタン</translation>
     </message>
     <message>
         <source>Configure Room</source>
@@ -14740,19 +15594,19 @@ Reason: %1.</source>
     </message>
     <message>
         <source>Templates</source>
-        <translation type="unfinished"></translation>
+        <translation>テンプレート</translation>
     </message>
     <message>
         <source>Share Files</source>
-        <translation type="unfinished"></translation>
+        <translation>ファイル共有</translation>
     </message>
     <message>
         <source>Pin/UnPin Tab</source>
-        <translation type="unfinished"></translation>
+        <translation>タブを固定/固定解除</translation>
     </message>
     <message>
         <source>Join Psi Discussion Room (Online)</source>
-        <translation type="unfinished"></translation>
+        <translation>Psiディスカッションルームに参加(オンライン)</translation>
     </message>
     <message>
         <source>Psi Forum (Online)</source>
@@ -14764,7 +15618,7 @@ Reason: %1.</source>
     </message>
     <message>
         <source>&amp;Join Psi Discussion Room (Online)</source>
-        <translation type="unfinished"></translation>
+        <translation>Psiディスカッションルームに参加(オンライン)(&amp;J)</translation>
     </message>
     <message>
         <source>Information</source>
@@ -14772,34 +15626,42 @@ Reason: %1.</source>
     </message>
     <message>
         <source>Set Topic</source>
-        <translation type="unfinished"></translation>
+        <translation>トピックの設定</translation>
     </message>
     <message>
         <source>Manage Accounts</source>
-        <translation type="unfinished"></translation>
+        <translation>アカウントの管理</translation>
     </message>
     <message>
         <source>&amp;Manage Accounts</source>
-        <translation type="unfinished"></translation>
+        <translation>アカウントの管理(&amp;M)</translation>
     </message>
     <message>
         <source>&amp;XMPP Console</source>
-        <translation type="unfinished"></translation>
+        <translation>XMPP コンソール(&amp;X)</translation>
     </message>
     <message>
         <source>Paste and Send</source>
-        <translation type="unfinished"></translation>
+        <translation>貼り付けて送信</translation>
     </message>
     <message>
         <source>Encryption</source>
         <translation>暗号化</translation>
+    </message>
+    <message>
+        <source>About PsiMedia</source>
+        <translation>PsiMediaについて</translation>
+    </message>
+    <message>
+        <source>About Psi&amp;Media</source>
+        <translation>Psi&amp;Media について</translation>
     </message>
 </context>
 <context>
     <name>PsiChatDlg</name>
     <message>
         <source>Copy user JID</source>
-        <translation type="unfinished"></translation>
+        <translation>ユーザーJIDをコピー</translation>
     </message>
     <message>
         <source>Input command...</source>
@@ -14807,7 +15669,7 @@ Reason: %1.</source>
     </message>
     <message>
         <source>Find toolbar</source>
-        <translation type="unfinished"></translation>
+        <translation>検索ツールバー</translation>
     </message>
     <message>
         <source>Chat Toolbar</source>
@@ -14815,7 +15677,7 @@ Reason: %1.</source>
     </message>
     <message>
         <source>Contact has been switched: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>コンタクトを切り替えました: %1</translation>
     </message>
     <message>
         <source>Warning</source>
@@ -14837,15 +15699,15 @@ Reason: %1.</source>
     </message>
     <message>
         <source>turn off autojid</source>
-        <translation type="unfinished"></translation>
+        <translation>autojidをオフにする</translation>
     </message>
     <message>
         <source>turn on autojid</source>
-        <translation type="unfinished"></translation>
+        <translation>autojidをオンにする</translation>
     </message>
     <message>
         <source>Fingerprint for account &quot;%1&quot;: %2</source>
-        <translation type="unfinished"></translation>
+        <translation>アカウント「%1」の指紋: %2</translation>
     </message>
     <message>
         <source>Assign Open&amp;PGP Key</source>
@@ -14857,23 +15719,23 @@ Reason: %1.</source>
     </message>
     <message>
         <source>Show own &amp;fingerprint</source>
-        <translation type="unfinished"></translation>
+        <translation>自分の指紋を表示(&amp;f)</translation>
     </message>
     <message>
         <source>Public key &quot;%1&quot; sent</source>
-        <translation type="unfinished"></translation>
+        <translation>公開鍵「%1」を送信しました</translation>
     </message>
     <message>
         <source>Choose Public Key</source>
-        <translation type="unfinished"></translation>
+        <translation>公開鍵を選択</translation>
     </message>
     <message>
         <source>Send own public key</source>
-        <translation type="unfinished"></translation>
+        <translation>自分の公開鍵を送信</translation>
     </message>
     <message>
         <source>Send public key...</source>
-        <translation type="unfinished"></translation>
+        <translation>公開鍵を送信...</translation>
     </message>
     <message>
         <source>Command</source>
@@ -14881,15 +15743,15 @@ Reason: %1.</source>
     </message>
     <message>
         <source>Encryption is disabled</source>
-        <translation type="unfinished"></translation>
+        <translation>暗号化は無効です</translation>
     </message>
     <message>
         <source>Encryption: %1 (unavailable for this contact)</source>
-        <translation type="unfinished"></translation>
+        <translation>暗号化: %1 (このコンタクトでは利用できません)</translation>
     </message>
     <message>
         <source>Encryption: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>暗号化: %1</translation>
     </message>
     <message>
         <source>No encryption</source>
@@ -14897,47 +15759,47 @@ Reason: %1.</source>
     </message>
     <message>
         <source>This encryption method is not available for the selected resource.</source>
-        <translation type="unfinished"></translation>
+        <translation>この暗号化方式は選択したリソースでは利用できません。</translation>
     </message>
     <message>
         <source>OpenPGP management</source>
-        <translation type="unfinished"></translation>
+        <translation>OpenPGP管理</translation>
     </message>
     <message>
         <source>OMEMO devices and fingerprints…</source>
-        <translation type="unfinished"></translation>
+        <translation>OMEMOデバイスと指紋…</translation>
     </message>
     <message>
         <source>Own device: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>自分のデバイス: %1</translation>
     </message>
     <message>
         <source>Own fingerprint: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>自分の指紋: %1</translation>
     </message>
     <message>
         <source>No remote OMEMO devices are known yet.</source>
-        <translation type="unfinished"></translation>
+        <translation>リモートのOMEMOデバイスはまだ認識されていません。</translation>
     </message>
     <message>
         <source>Remote devices:</source>
-        <translation type="unfinished"></translation>
+        <translation>リモートデバイス:</translation>
     </message>
     <message>
         <source>distrusted</source>
-        <translation type="unfinished"></translation>
+        <translation>信頼しない</translation>
     </message>
     <message>
         <source>undecided</source>
-        <translation type="unfinished"></translation>
+        <translation>未決定</translation>
     </message>
     <message>
         <source>trusted</source>
-        <translation type="unfinished"></translation>
+        <translation>信頼済み</translation>
     </message>
     <message>
         <source>OMEMO devices</source>
-        <translation type="unfinished"></translation>
+        <translation>OMEMOデバイス</translation>
     </message>
     <message>
         <source>Encryption</source>
@@ -14945,15 +15807,15 @@ Reason: %1.</source>
     </message>
     <message>
         <source>Account is offline</source>
-        <translation type="unfinished"></translation>
+        <translation>アカウントはオフラインです</translation>
     </message>
     <message>
         <source>Archive response omitted the requested index</source>
-        <translation type="unfinished"></translation>
+        <translation>アーカイブ応答に要求されたインデックスが含まれていません</translation>
     </message>
     <message>
         <source>This archive cannot position messages by index. Older history remains available by scrolling.</source>
-        <translation type="unfinished"></translation>
+        <translation>このアーカイブはインデックスでメッセージの位置を特定できません。古い履歴はスクロールして引き続き参照できます。</translation>
     </message>
     <message>
         <source>Voice Call</source>
@@ -14961,11 +15823,51 @@ Reason: %1.</source>
     </message>
     <message>
         <source>Whiteboard</source>
-        <translation type="unfinished"></translation>
+        <translation>ホワイトボード</translation>
     </message>
     <message>
         <source>Whiteboard only</source>
-        <translation type="unfinished"></translation>
+        <translation>ホワイトボードのみ</translation>
+    </message>
+    <message>
+        <source>Delete locally</source>
+        <translation>ローカルで削除</translation>
+    </message>
+    <message>
+        <source>Could not delete this message locally. Refresh history and try again.</source>
+        <translation>このメッセージをローカルで削除できませんでした。履歴を更新してもう一度お試しください。</translation>
+    </message>
+    <message>
+        <source>Cannot share files: the selected encryption method is unavailable.</source>
+        <translation>選択した暗号化方式を利用できないため、ファイルを共有できません。</translation>
+    </message>
+    <message>
+        <source>Encryption changed while uploading the file. Its key was not sent.</source>
+        <translation>ファイルのアップロード中に暗号化の設定が変わりました。ファイルの鍵は送信されませんでした。</translation>
+    </message>
+    <message>
+        <source>Select encryption method</source>
+        <translation>暗号化方式を選択</translation>
+    </message>
+    <message>
+        <source>The encrypted file was uploaded, but secure delivery is unavailable. Its key was not sent.</source>
+        <translation>暗号化されたファイルをアップロードしましたが、安全に配信できません。ファイルの鍵は送信されませんでした。</translation>
+    </message>
+    <message>
+        <source>The chat changed while sending the file. Remaining messages were not sent.</source>
+        <translation>ファイルの送信中にチャットが変わりました。残りのメッセージは送信されませんでした。</translation>
+    </message>
+    <message>
+        <source>Devices and fingerprints…</source>
+        <translation>デバイスとフィンガープリント…</translation>
+    </message>
+    <message>
+        <source>OMEMO</source>
+        <translation>OMEMO</translation>
+    </message>
+    <message>
+        <source>OpenPGP</source>
+        <translation>OpenPGP</translation>
     </message>
 </context>
 <context>
@@ -15062,7 +15964,7 @@ Reason: %1.</source>
     </message>
     <message>
         <source>Go to &lt;https://psi-im.org/&gt; for more information about Psi.</source>
-        <translation type="unfinished"></translation>
+        <translation>Psi の詳細については &lt;https://psi-im.org/&gt; をご覧ください。</translation>
     </message>
     <message>
         <source>Psi is a cross-platform XMPP client aimed at experienced users.</source>
@@ -15070,15 +15972,15 @@ Reason: %1.</source>
     </message>
     <message>
         <source>Psi is a cross-platform XMPP client designed for experienced users.</source>
-        <translation type="unfinished"></translation>
+        <translation>Psi は経験豊富なユーザー向けに設計されたクロスプラットフォームの XMPP クライアントです。</translation>
     </message>
     <message>
         <source>Receive next pending event.</source>
-        <translation type="unfinished"></translation>
+        <translation>次の保留中のイベントを受信します。</translation>
     </message>
     <message>
         <source>Quit the application</source>
-        <translation type="unfinished"></translation>
+        <translation>アプリケーションを終了します</translation>
     </message>
 </context>
 <context>
@@ -15159,22 +16061,25 @@ This may mean you are already running another instance of Psi. You may experienc
     </message>
     <message>
         <source>Migration is impossible</source>
-        <translation type="unfinished"></translation>
+        <translation>移行できません</translation>
     </message>
     <message>
         <source>Found no more supported configuration file from some very old version:
 %1
 
 Migration is possible with Psi-0.15</source>
-        <translation type="unfinished"></translation>
+        <translation>非常に古いバージョンの対応する設定ファイルはこれ以上見つかりませんでした:
+%1
+
+移行は Psi-0.15 で可能です</translation>
     </message>
     <message>
         <source>Unable to load &quot;%1&quot; theme! Please make sure Psi is properly installed.</source>
-        <translation type="unfinished"></translation>
+        <translation>テーマ「%1」を読み込めません！Psi が正しくインストールされていることを確認してください。</translation>
     </message>
     <message>
         <source>Forward...</source>
-        <translation type="unfinished"></translation>
+        <translation>転送...</translation>
     </message>
     <message>
         <source>Forward</source>
@@ -15240,7 +16145,7 @@ Migration is possible with Psi-0.15</source>
     </message>
     <message>
         <source>Sen&amp;d Status</source>
-        <translation type="unfinished"></translation>
+        <translation>ステータスを送信(&amp;d)</translation>
     </message>
     <message>
         <source>&amp;Assign Custom Picture</source>
@@ -15280,7 +16185,7 @@ Migration is possible with Psi-0.15</source>
     </message>
     <message>
         <source>Leave</source>
-        <translation type="unfinished"></translation>
+        <translation>退出</translation>
     </message>
     <message>
         <source>Block</source>
@@ -15288,7 +16193,7 @@ Migration is possible with Psi-0.15</source>
     </message>
     <message>
         <source>Always Visible</source>
-        <translation type="unfinished"></translation>
+        <translation>常に表示</translation>
     </message>
     <message>
         <source>&amp;Picture</source>
@@ -15352,39 +16257,39 @@ Migration is possible with Psi-0.15</source>
     </message>
     <message>
         <source>&amp;Log On</source>
-        <translation type="unfinished"></translation>
+        <translation>ログオン(&amp;L)</translation>
     </message>
     <message>
         <source>Log &amp;Off</source>
-        <translation type="unfinished"></translation>
+        <translation>ログオフ(&amp;O)</translation>
     </message>
     <message>
         <source>Re&amp;send Authorization To</source>
-        <translation type="unfinished"></translation>
+        <translation>承認を再送信(&amp;s)</translation>
     </message>
     <message>
         <source>Re&amp;request Authorization From</source>
-        <translation type="unfinished"></translation>
+        <translation>承認を再要求(&amp;r)</translation>
     </message>
     <message>
         <source>Re&amp;move Authorization From</source>
-        <translation type="unfinished"></translation>
+        <translation>承認を削除(&amp;m)</translation>
     </message>
     <message>
         <source>In&amp;vite To</source>
-        <translation type="unfinished"></translation>
+        <translation>招待(&amp;v)</translation>
     </message>
     <message>
         <source>Send Message T&amp;o</source>
-        <translation type="unfinished"></translation>
+        <translation>メッセージを送信(&amp;o)</translation>
     </message>
     <message>
         <source>Open Chat &amp;To</source>
-        <translation type="unfinished"></translation>
+        <translation>チャットを開く(&amp;T)</translation>
     </message>
     <message>
         <source>&amp;Active Chats</source>
-        <translation type="unfinished"></translation>
+        <translation>アクティブチャット(&amp;A)</translation>
     </message>
     <message>
         <source>&amp;Authorization</source>
@@ -15392,27 +16297,27 @@ Migration is possible with Psi-0.15</source>
     </message>
     <message>
         <source>Copy User JID</source>
-        <translation type="unfinished"></translation>
+        <translation>ユーザーJIDをコピー</translation>
     </message>
     <message>
         <source>Copy Groupchat JID</source>
-        <translation type="unfinished"></translation>
+        <translation>グループチャットのJIDをコピー</translation>
     </message>
     <message>
         <source>Advanc&amp;ed</source>
-        <translation type="unfinished"></translation>
+        <translation>詳細(&amp;e)</translation>
     </message>
     <message>
         <source>Add To Bookmarks</source>
-        <translation type="unfinished"></translation>
+        <translation>ブックマークに追加</translation>
     </message>
     <message>
         <source>Call &amp;To</source>
-        <translation type="unfinished"></translation>
+        <translation>通話(&amp;T)</translation>
     </message>
     <message>
         <source>&amp;Whiteboard</source>
-        <translation type="unfinished"></translation>
+        <translation>ホワイトボード(&amp;W)</translation>
     </message>
 </context>
 <context>
@@ -15423,7 +16328,7 @@ Migration is possible with Psi-0.15</source>
     </message>
     <message>
         <source>Whiteboard invitation</source>
-        <translation type="unfinished"></translation>
+        <translation>ホワイトボードの招待</translation>
     </message>
     <message>
         <source>Accept</source>
@@ -15431,30 +16336,30 @@ Migration is possible with Psi-0.15</source>
     </message>
     <message>
         <source>Decline</source>
-        <translation type="unfinished"></translation>
+        <translation>辞退</translation>
     </message>
 </context>
 <context>
     <name>PsiEncryptionController</name>
     <message>
         <source>Decryption failed: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>復号に失敗しました: %1</translation>
     </message>
     <message>
         <source>Could not prepare session recovery: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>セッションの復元を準備できませんでした: %1</translation>
     </message>
     <message>
         <source>Session recovery was not offered because the sending device is unavailable or explicitly distrusted.</source>
-        <translation type="unfinished"></translation>
+        <translation>送信デバイスが利用できないか、明示的に信頼されていないため、セッションの復元は提案されませんでした。</translation>
     </message>
     <message>
         <source>Sent a new key exchange to %1 device %2. Future messages from it can be decrypted, but the failed message must be sent again.</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 のデバイス %2 に新しい鍵交換を送信しました。今後このデバイスからのメッセージは復号できますが、失敗したメッセージは再送する必要があります。</translation>
     </message>
     <message>
         <source>Session recovery failed: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>セッションの復元に失敗しました: %1</translation>
     </message>
     <message>
         <source>Review OMEMO devices</source>
@@ -15470,7 +16375,7 @@ Migration is possible with Psi-0.15</source>
     </message>
     <message>
         <source>Device</source>
-        <translation type="unfinished"></translation>
+        <translation>デバイス</translation>
     </message>
     <message>
         <source>Address</source>
@@ -15478,15 +16383,15 @@ Migration is possible with Psi-0.15</source>
     </message>
     <message>
         <source>Profile</source>
-        <translation type="unfinished"></translation>
+        <translation>プロファイル</translation>
     </message>
     <message>
         <source>Fingerprint</source>
-        <translation type="unfinished"></translation>
+        <translation>指紋</translation>
     </message>
     <message>
         <source>Unnamed device (%1)</source>
-        <translation type="unfinished"></translation>
+        <translation>名前のないデバイス (%1)</translation>
     </message>
     <message>
         <source>%1 (%2)</source>
@@ -15494,15 +16399,15 @@ Migration is possible with Psi-0.15</source>
     </message>
     <message>
         <source>Your account (%1)</source>
-        <translation type="unfinished"></translation>
+        <translation>あなたのアカウント (%1)</translation>
     </message>
     <message>
         <source>This device did not publish a verifiable name.</source>
-        <translation type="unfinished"></translation>
+        <translation>このデバイスは検証可能な名前を公開していません。</translation>
     </message>
     <message>
         <source>The device name was verified against this OMEMO identity key.</source>
-        <translation type="unfinished"></translation>
+        <translation>デバイス名はこのOMEMO ID鍵に対して検証されました。</translation>
     </message>
     <message>
         <source>Repair creates a fresh Double Ratchet session and sends an empty OMEMO key exchange. It cannot recover the missed message; the sender must send it again. Distrust prevents session recovery.</source>
@@ -15522,15 +16427,15 @@ Migration is possible with Psi-0.15</source>
     </message>
     <message>
         <source>Trust and repair</source>
-        <translation type="unfinished"></translation>
+        <translation>信頼して修復</translation>
     </message>
     <message>
         <source>Repair session</source>
-        <translation type="unfinished"></translation>
+        <translation>セッションを修復</translation>
     </message>
     <message>
         <source>Distrust selected</source>
-        <translation type="unfinished"></translation>
+        <translation>選択項目を信頼しない</translation>
     </message>
     <message>
         <source>Distrust device</source>
@@ -15538,15 +16443,15 @@ Migration is possible with Psi-0.15</source>
     </message>
     <message>
         <source>Not now</source>
-        <translation type="unfinished"></translation>
+        <translation>今はしない</translation>
     </message>
     <message>
         <source>Could not save the OMEMO trust decision.</source>
-        <translation type="unfinished"></translation>
+        <translation>OMEMO の信頼の判断を保存できませんでした。</translation>
     </message>
     <message>
         <source>OMEMO setup failed: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>OMEMO のセットアップに失敗しました: %1</translation>
     </message>
     <message>
         <source>Could not decrypt a message: the encryption session with this device is broken (%1)</source>
@@ -15561,6 +16466,74 @@ Migration is possible with Psi-0.15</source>
 
 This device&apos;s identity key is already trusted. Only its encryption session needs to be repaired.</source>
         <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Review OMEMO devices — %1</source>
+        <translation>OMEMO デバイスの確認 — %1</translation>
+    </message>
+    <message>
+        <source>Review new identity keys and session repair requests. Newly discovered devices are added to this list while it is open.</source>
+        <translation>新しい識別鍵とセッションの修復リクエストを確認してください。一覧を開いている間に新しく検出されたデバイスも追加されます。</translation>
+    </message>
+    <message>
+        <source>Action</source>
+        <translation>アクション</translation>
+    </message>
+    <message>
+        <source>Trust / approve selected verifies the checked identities and authorizes session repair only for rows marked for repair. Repair cannot recover the missed message. Not now leaves unresolved identities unchanged.</source>
+        <translation>「選択項目を信頼・承認」はチェックした識別情報を検証し、修復対象としてマークされた行に限りセッションの修復を許可します。修復しても受信できなかったメッセージは復元できません。「今はしない」を選ぶと、未確認の識別情報はそのまま残ります。</translation>
+    </message>
+    <message>
+        <source>Trust / approve selected</source>
+        <translation>選択項目を信頼・承認</translation>
+    </message>
+    <message>
+        <source>Verify identity</source>
+        <translation>本人確認</translation>
+    </message>
+    <message>
+        <source>Could not decrypt a message: the encryption session with this device may need repair (%1)</source>
+        <translation>メッセージを復号できませんでした。このデバイスとの暗号化セッションを修復する必要があるかもしれません (%1)</translation>
+    </message>
+    <message>
+        <source>The selected encryption method does not support groupchat</source>
+        <translation>選択した暗号化方式はグループチャットに対応していません</translation>
+    </message>
+    <message>
+        <source>Checking room encryption requirements</source>
+        <translation>ルームの暗号化要件を確認中</translation>
+    </message>
+    <message>
+        <source>This encryption method requires a members-only room</source>
+        <translation>この暗号化方式にはメンバー専用のルームが必要です</translation>
+    </message>
+    <message>
+        <source>This encryption method requires a non-anonymous room</source>
+        <translation>この暗号化方式には匿名ではないルームが必要です</translation>
+    </message>
+    <message>
+        <source>This account&apos;s server cannot publish OMEMO 2 keys for groupchat</source>
+        <translation>このアカウントのサーバーはグループチャット用の OMEMO 2 鍵を公開できません</translation>
+    </message>
+    <message>
+        <source>The OMEMO 2 profile is not ready for groupchat</source>
+        <translation>OMEMO 2 プロファイルはまだグループチャットで使用できません</translation>
+    </message>
+    <message>
+        <source>No encryption</source>
+        <translation>暗号化なし</translation>
+    </message>
+    <message>
+        <source>%1 (unavailable)</source>
+        <translation>%1 (利用不可)</translation>
+    </message>
+    <message>
+        <source>The selected encryption method is unavailable.</source>
+        <translation>選択した暗号化方式を利用できません。</translation>
+    </message>
+    <message>
+        <source>Extra</source>
+        <translation>その他</translation>
     </message>
 </context>
 <context>
@@ -15633,7 +16606,7 @@ Would you like to activate that session now?</source>
     <name>PsiMedia::ScreenCapture</name>
     <message>
         <source>The media backend does not support screen sharing.</source>
-        <translation type="unfinished"></translation>
+        <translation>メディアバックエンドは画面共有をサポートしていません。</translation>
     </message>
 </context>
 <context>
@@ -15644,7 +16617,7 @@ Would you like to activate that session now?</source>
     </message>
     <message>
         <source>Media plugin provides functionality required for Audio/Video calls and can also replace some parts of QtMultimedia.</source>
-        <translation type="unfinished"></translation>
+        <translation>メディアプラグインは音声/ビデオ通話に必要な機能を提供し、QtMultimedia の一部を置き換えることもできます。</translation>
     </message>
 </context>
 <context>
@@ -15766,11 +16739,11 @@ Would you like to activate that session now?</source>
     </message>
     <message>
         <source>Delete...</source>
-        <translation type="unfinished"></translation>
+        <translation>削除...</translation>
     </message>
     <message>
         <source>Reset...</source>
-        <translation type="unfinished"></translation>
+        <translation>リセット...</translation>
     </message>
     <message>
         <source>Edit...</source>
@@ -15806,15 +16779,15 @@ Would you like to activate that session now?</source>
     </message>
     <message>
         <source>Really reset options %1 to default value?</source>
-        <translation type="unfinished"></translation>
+        <translation>本当にオプション %1 を既定値にリセットしてもよろしいですか?</translation>
     </message>
     <message>
         <source>Really reset all options starting with %1. to default value?</source>
-        <translation type="unfinished"></translation>
+        <translation>本当に %1 から始まる全てのオプションを既定値にリセットしてもよろしいですか?</translation>
     </message>
     <message>
         <source>Options filter</source>
-        <translation type="unfinished"></translation>
+        <translation>オプションフィルター</translation>
     </message>
     <message>
         <source>Filter</source>
@@ -15822,15 +16795,15 @@ Would you like to activate that session now?</source>
     </message>
     <message>
         <source>Display options as a flat list</source>
-        <translation type="unfinished"></translation>
+        <translation>オプションをフラットリストで表示</translation>
     </message>
     <message>
         <source>Display options as a flat list.</source>
-        <translation type="unfinished"></translation>
+        <translation>オプションをフラットリストで表示します。</translation>
     </message>
     <message>
         <source>Option Editor</source>
-        <translation type="unfinished"></translation>
+        <translation>オプションエディター</translation>
     </message>
 </context>
 <context>
@@ -15841,15 +16814,15 @@ Would you like to activate that session now?</source>
     </message>
     <message>
         <source> is typing...</source>
-        <translation type="unfinished"></translation>
+        <translation> が入力中...</translation>
     </message>
     <message>
         <source>invites you to a whiteboard</source>
-        <translation type="unfinished"></translation>
+        <translation>がホワイトボードに招待しています</translation>
     </message>
     <message>
         <source>is calling you</source>
-        <translation type="unfinished"></translation>
+        <translation>から着信があります</translation>
     </message>
 </context>
 <context>
@@ -15860,7 +16833,7 @@ Would you like to activate that session now?</source>
     </message>
     <message>
         <source>Decline</source>
-        <translation type="unfinished"></translation>
+        <translation>辞退</translation>
     </message>
 </context>
 <context>
@@ -15874,11 +16847,11 @@ Would you like to activate that session now?</source>
     <name>PsiTextView</name>
     <message>
         <source>unknown size</source>
-        <translation type="unfinished"></translation>
+        <translation>サイズ不明</translation>
     </message>
     <message>
         <source>Shared media is downloading (%1, %2)</source>
-        <translation type="unfinished"></translation>
+        <translation>共有メディアをダウンロード中 (%1, %2)</translation>
     </message>
 </context>
 <context>
@@ -15893,11 +16866,11 @@ Would you like to activate that session now?</source>
     </message>
     <message>
         <source>Released on</source>
-        <translation type="unfinished"></translation>
+        <translation>リリース日</translation>
     </message>
     <message>
         <source>Home</source>
-        <translation type="unfinished"></translation>
+        <translation>ホーム</translation>
     </message>
 </context>
 <context>
@@ -16045,59 +17018,59 @@ Would you like to activate that session now?</source>
     </message>
     <message>
         <source>Doing Chores</source>
-        <translation type="unfinished"></translation>
+        <translation>家事</translation>
     </message>
     <message>
         <source>Buying Groceries</source>
-        <translation type="unfinished"></translation>
+        <translation>食料品の買い出し</translation>
     </message>
     <message>
         <source>Cleaning</source>
-        <translation type="unfinished"></translation>
+        <translation>掃除</translation>
     </message>
     <message>
         <source>Cooking</source>
-        <translation type="unfinished"></translation>
+        <translation>料理</translation>
     </message>
     <message>
         <source>Doing Maintenance</source>
-        <translation type="unfinished"></translation>
+        <translation>メンテナンス</translation>
     </message>
     <message>
         <source>Doing The Dishes</source>
-        <translation type="unfinished"></translation>
+        <translation>皿洗い</translation>
     </message>
     <message>
         <source>Doing The Laundry</source>
-        <translation type="unfinished"></translation>
+        <translation>洗濯</translation>
     </message>
     <message>
         <source>Gardening</source>
-        <translation type="unfinished"></translation>
+        <translation>ガーデニング</translation>
     </message>
     <message>
         <source>Running An Errand</source>
-        <translation type="unfinished"></translation>
+        <translation>用事</translation>
     </message>
     <message>
         <source>Walking The Dog</source>
-        <translation type="unfinished"></translation>
+        <translation>犬の散歩</translation>
     </message>
     <message>
         <source>Drinking</source>
-        <translation type="unfinished"></translation>
+        <translation>飲酒</translation>
     </message>
     <message>
         <source>Having A Beer</source>
-        <translation type="unfinished"></translation>
+        <translation>ビール</translation>
     </message>
     <message>
         <source>Having Coffee</source>
-        <translation type="unfinished"></translation>
+        <translation>コーヒー</translation>
     </message>
     <message>
         <source>Having Tea</source>
-        <translation type="unfinished"></translation>
+        <translation>お茶</translation>
     </message>
     <message>
         <source>Eating</source>
@@ -16105,251 +17078,251 @@ Would you like to activate that session now?</source>
     </message>
     <message>
         <source>Having A Snack</source>
-        <translation type="unfinished"></translation>
+        <translation>軽食</translation>
     </message>
     <message>
         <source>Having Breakfast</source>
-        <translation type="unfinished"></translation>
+        <translation>朝食</translation>
     </message>
     <message>
         <source>Having Lunch</source>
-        <translation type="unfinished"></translation>
+        <translation>昼食</translation>
     </message>
     <message>
         <source>Having Dinner</source>
-        <translation type="unfinished"></translation>
+        <translation>夕食</translation>
     </message>
     <message>
         <source>Exercising</source>
-        <translation type="unfinished"></translation>
+        <translation>運動</translation>
     </message>
     <message>
         <source>Cycling</source>
-        <translation type="unfinished"></translation>
+        <translation>サイクリング</translation>
     </message>
     <message>
         <source>Dancing</source>
-        <translation type="unfinished"></translation>
+        <translation>ダンス</translation>
     </message>
     <message>
         <source>Hiking</source>
-        <translation type="unfinished"></translation>
+        <translation>ハイキング</translation>
     </message>
     <message>
         <source>Jogging</source>
-        <translation type="unfinished"></translation>
+        <translation>ジョギング</translation>
     </message>
     <message>
         <source>Playing Sports</source>
-        <translation type="unfinished"></translation>
+        <translation>スポーツ</translation>
     </message>
     <message>
         <source>Running</source>
-        <translation type="unfinished"></translation>
+        <translation>ランニング</translation>
     </message>
     <message>
         <source>Skiing</source>
-        <translation type="unfinished"></translation>
+        <translation>スキー</translation>
     </message>
     <message>
         <source>Swimming</source>
-        <translation type="unfinished"></translation>
+        <translation>水泳</translation>
     </message>
     <message>
         <source>Working Out</source>
-        <translation type="unfinished"></translation>
+        <translation>ワークアウト</translation>
     </message>
     <message>
         <source>Grooming</source>
-        <translation type="unfinished"></translation>
+        <translation>身だしなみ</translation>
     </message>
     <message>
         <source>At The Spa</source>
-        <translation type="unfinished"></translation>
+        <translation>スパ</translation>
     </message>
     <message>
         <source>Brushing Teeth</source>
-        <translation type="unfinished"></translation>
+        <translation>歯磨き</translation>
     </message>
     <message>
         <source>Getting A Haircut</source>
-        <translation type="unfinished"></translation>
+        <translation>散髪</translation>
     </message>
     <message>
         <source>Shaving</source>
-        <translation type="unfinished"></translation>
+        <translation>髭剃り</translation>
     </message>
     <message>
         <source>Taking A Bath</source>
-        <translation type="unfinished"></translation>
+        <translation>入浴</translation>
     </message>
     <message>
         <source>Taking A Shower</source>
-        <translation type="unfinished"></translation>
+        <translation>シャワー</translation>
     </message>
     <message>
         <source>Having Appointment</source>
-        <translation type="unfinished"></translation>
+        <translation>約束</translation>
     </message>
     <message>
         <source>Inactive</source>
-        <translation type="unfinished"></translation>
+        <translation>非アクティブ</translation>
     </message>
     <message>
         <source>Day Off</source>
-        <translation type="unfinished"></translation>
+        <translation>休日</translation>
     </message>
     <message>
         <source>Hanging Out</source>
-        <translation type="unfinished"></translation>
+        <translation>遊び</translation>
     </message>
     <message>
         <source>Hiding</source>
-        <translation type="unfinished"></translation>
+        <translation>隠れている</translation>
     </message>
     <message>
         <source>On Vacation</source>
-        <translation type="unfinished"></translation>
+        <translation>休暇中</translation>
     </message>
     <message>
         <source>Praying</source>
-        <translation type="unfinished"></translation>
+        <translation>祈り</translation>
     </message>
     <message>
         <source>Scheduled Holiday</source>
-        <translation type="unfinished"></translation>
+        <translation>予定休暇</translation>
     </message>
     <message>
         <source>Sleeping</source>
-        <translation type="unfinished"></translation>
+        <translation>睡眠中</translation>
     </message>
     <message>
         <source>Thinking</source>
-        <translation type="unfinished"></translation>
+        <translation>考え事</translation>
     </message>
     <message>
         <source>Relaxing</source>
-        <translation type="unfinished"></translation>
+        <translation>くつろぎ</translation>
     </message>
     <message>
         <source>Fishing</source>
-        <translation type="unfinished"></translation>
+        <translation>釣り</translation>
     </message>
     <message>
         <source>Gaming</source>
-        <translation type="unfinished"></translation>
+        <translation>ゲーム</translation>
     </message>
     <message>
         <source>Going Out</source>
-        <translation type="unfinished"></translation>
+        <translation>外出</translation>
     </message>
     <message>
         <source>Partying</source>
-        <translation type="unfinished"></translation>
+        <translation>パーティー</translation>
     </message>
     <message>
         <source>Reading</source>
-        <translation type="unfinished"></translation>
+        <translation>読書</translation>
     </message>
     <message>
         <source>Rehearsing</source>
-        <translation type="unfinished"></translation>
+        <translation>リハーサル</translation>
     </message>
     <message>
         <source>Shopping</source>
-        <translation type="unfinished"></translation>
+        <translation>買い物</translation>
     </message>
     <message>
         <source>Smoking</source>
-        <translation type="unfinished"></translation>
+        <translation>喫煙</translation>
     </message>
     <message>
         <source>Socializing</source>
-        <translation type="unfinished"></translation>
+        <translation>交流</translation>
     </message>
     <message>
         <source>Sunbathing</source>
-        <translation type="unfinished"></translation>
+        <translation>日光浴</translation>
     </message>
     <message>
         <source>Watching TV</source>
-        <translation type="unfinished"></translation>
+        <translation>テレビ鑑賞</translation>
     </message>
     <message>
         <source>Watching A Movie</source>
-        <translation type="unfinished"></translation>
+        <translation>映画鑑賞</translation>
     </message>
     <message>
         <source>Talking</source>
-        <translation type="unfinished"></translation>
+        <translation>会話</translation>
     </message>
     <message>
         <source>In Real Life</source>
-        <translation type="unfinished"></translation>
+        <translation>現実の生活</translation>
     </message>
     <message>
         <source>On The Phone</source>
-        <translation type="unfinished"></translation>
+        <translation>電話中</translation>
     </message>
     <message>
         <source>On Video Phone</source>
-        <translation type="unfinished"></translation>
+        <translation>ビデオ通話中</translation>
     </message>
     <message>
         <source>Traveling</source>
-        <translation type="unfinished"></translation>
+        <translation>旅行</translation>
     </message>
     <message>
         <source>Commuting</source>
-        <translation type="unfinished"></translation>
+        <translation>通勤</translation>
     </message>
     <message>
         <source>Driving</source>
-        <translation type="unfinished"></translation>
+        <translation>運転</translation>
     </message>
     <message>
         <source>In A Car</source>
-        <translation type="unfinished"></translation>
+        <translation>車内</translation>
     </message>
     <message>
         <source>On A Bus</source>
-        <translation type="unfinished"></translation>
+        <translation>バス</translation>
     </message>
     <message>
         <source>On A Plane</source>
-        <translation type="unfinished"></translation>
+        <translation>飛行機</translation>
     </message>
     <message>
         <source>On A Train</source>
-        <translation type="unfinished"></translation>
+        <translation>電車</translation>
     </message>
     <message>
         <source>On A Trip</source>
-        <translation type="unfinished"></translation>
+        <translation>旅行中</translation>
     </message>
     <message>
         <source>Walking</source>
-        <translation type="unfinished"></translation>
+        <translation>散歩</translation>
     </message>
     <message>
         <source>Working</source>
-        <translation type="unfinished"></translation>
+        <translation>仕事</translation>
     </message>
     <message>
         <source>Coding</source>
-        <translation type="unfinished"></translation>
+        <translation>コーディング</translation>
     </message>
     <message>
         <source>In A Meeting</source>
-        <translation type="unfinished"></translation>
+        <translation>会議中</translation>
     </message>
     <message>
         <source>Studying</source>
-        <translation type="unfinished"></translation>
+        <translation>勉強</translation>
     </message>
     <message>
         <source>Writing</source>
-        <translation type="unfinished"></translation>
+        <translation>執筆</translation>
     </message>
     <message>
         <source>Other</source>
@@ -16405,67 +17378,79 @@ Would you like to activate that session now?</source>
     </message>
     <message>
         <source>Latitude/Longitude/Altitude: </source>
-        <translation type="unfinished"></translation>
+        <translation>緯度/経度/高度: </translation>
     </message>
     <message>
         <source>
 Bearing: </source>
-        <translation type="unfinished"></translation>
+        <translation>
+方位: </translation>
     </message>
     <message>
         <source>
 Error: </source>
-        <translation type="unfinished"></translation>
+        <translation>
+エラー: </translation>
     </message>
     <message>
         <source>
 Datum: </source>
-        <translation type="unfinished"></translation>
+        <translation>
+測地系: </translation>
     </message>
     <message>
         <source>
 Country: </source>
-        <translation type="unfinished"></translation>
+        <translation>
+国: </translation>
     </message>
     <message>
         <source>
 Postalcode: </source>
-        <translation type="unfinished"></translation>
+        <translation>
+郵便番号: </translation>
     </message>
     <message>
         <source>
 Region: </source>
-        <translation type="unfinished"></translation>
+        <translation>
+地域: </translation>
     </message>
     <message>
         <source>
 Locality: </source>
-        <translation type="unfinished"></translation>
+        <translation>
+市区町村: </translation>
     </message>
     <message>
         <source>
 Area: </source>
-        <translation type="unfinished"></translation>
+        <translation>
+地区: </translation>
     </message>
     <message>
         <source>
 Street: </source>
-        <translation type="unfinished"></translation>
+        <translation>
+通り: </translation>
     </message>
     <message>
         <source>
 Floor: </source>
-        <translation type="unfinished"></translation>
+        <translation>
+階: </translation>
     </message>
     <message>
         <source>
 Room: </source>
-        <translation type="unfinished"></translation>
+        <translation>
+部屋: </translation>
     </message>
     <message>
         <source>
 Description: </source>
-        <translation type="unfinished"></translation>
+        <translation>
+説明: </translation>
     </message>
     <message>
         <source>Warning: %1 is deprecated and will be removed in the future</source>
@@ -16497,7 +17482,7 @@ Description: </source>
     </message>
     <message>
         <source>Amorous</source>
-        <translation type="unfinished"></translation>
+        <translation>恋愛感情</translation>
     </message>
     <message>
         <source>Annoyed</source>
@@ -16529,7 +17514,7 @@ Description: </source>
     </message>
     <message>
         <source>Cautious</source>
-        <translation type="unfinished"></translation>
+        <translation>慎重</translation>
     </message>
     <message>
         <source>Cold</source>
@@ -16537,7 +17522,7 @@ Description: </source>
     </message>
     <message>
         <source>Confident</source>
-        <translation type="unfinished"></translation>
+        <translation>自信</translation>
     </message>
     <message>
         <source>Confused</source>
@@ -16545,7 +17530,7 @@ Description: </source>
     </message>
     <message>
         <source>Contemplative</source>
-        <translation type="unfinished"></translation>
+        <translation>瞑想中</translation>
     </message>
     <message>
         <source>Contented</source>
@@ -16557,11 +17542,11 @@ Description: </source>
     </message>
     <message>
         <source>Crazy</source>
-        <translation type="unfinished"></translation>
+        <translation>夢中</translation>
     </message>
     <message>
         <source>Creative</source>
-        <translation type="unfinished"></translation>
+        <translation>創造的</translation>
     </message>
     <message>
         <source>Curious</source>
@@ -16569,7 +17554,7 @@ Description: </source>
     </message>
     <message>
         <source>Dejected</source>
-        <translation type="unfinished"></translation>
+        <translation>落胆</translation>
     </message>
     <message>
         <source>Depressed</source>
@@ -16585,7 +17570,7 @@ Description: </source>
     </message>
     <message>
         <source>Dismayed</source>
-        <translation type="unfinished"></translation>
+        <translation>失望</translation>
     </message>
     <message>
         <source>Distracted</source>
@@ -16597,7 +17582,7 @@ Description: </source>
     </message>
     <message>
         <source>Envious</source>
-        <translation type="unfinished"></translation>
+        <translation>羨望</translation>
     </message>
     <message>
         <source>Excited</source>
@@ -16625,7 +17610,7 @@ Description: </source>
     </message>
     <message>
         <source>Hopeful</source>
-        <translation type="unfinished"></translation>
+        <translation>希望</translation>
     </message>
     <message>
         <source>Hot</source>
@@ -16685,7 +17670,7 @@ Description: </source>
     </message>
     <message>
         <source>Lucky</source>
-        <translation type="unfinished"></translation>
+        <translation>幸運</translation>
     </message>
     <message>
         <source>Mean</source>
@@ -16709,7 +17694,7 @@ Description: </source>
     </message>
     <message>
         <source>Outraged</source>
-        <translation type="unfinished"></translation>
+        <translation>激怒</translation>
     </message>
     <message>
         <source>Playful</source>
@@ -16721,7 +17706,7 @@ Description: </source>
     </message>
     <message>
         <source>Relaxed</source>
-        <translation type="unfinished"></translation>
+        <translation>リラックス</translation>
     </message>
     <message>
         <source>Relieved</source>
@@ -16765,7 +17750,7 @@ Description: </source>
     </message>
     <message>
         <source>Spontaneous</source>
-        <translation type="unfinished"></translation>
+        <translation>自発的</translation>
     </message>
     <message>
         <source>Stressed</source>
@@ -16773,7 +17758,7 @@ Description: </source>
     </message>
     <message>
         <source>Strong</source>
-        <translation type="unfinished"></translation>
+        <translation>強い</translation>
     </message>
     <message>
         <source>Surprised</source>
@@ -16781,7 +17766,7 @@ Description: </source>
     </message>
     <message>
         <source>Thankful</source>
-        <translation type="unfinished"></translation>
+        <translation>感謝</translation>
     </message>
     <message>
         <source>Thirsty</source>
@@ -16789,15 +17774,15 @@ Description: </source>
     </message>
     <message>
         <source>Tired</source>
-        <translation type="unfinished"></translation>
+        <translation>疲れ</translation>
     </message>
     <message>
         <source>Else</source>
-        <translation type="unfinished"></translation>
+        <translation>その他</translation>
     </message>
     <message>
         <source>Weak</source>
-        <translation type="unfinished"></translation>
+        <translation>弱い</translation>
     </message>
     <message>
         <source>Worried</source>
@@ -16913,26 +17898,26 @@ Description: </source>
     </message>
     <message numerus="yes">
         <source>%n day(s) </source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>%n日 </numerusform>
         </translation>
     </message>
     <message numerus="yes">
         <source>%n hour(s) </source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>%n時間 </numerusform>
         </translation>
     </message>
     <message numerus="yes">
         <source>%n minute(s) </source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>%n分 </numerusform>
         </translation>
     </message>
     <message numerus="yes">
         <source>%n second(s) </source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>%n秒 </numerusform>
         </translation>
     </message>
     <message>
@@ -16942,68 +17927,70 @@ Description: </source>
     <message>
         <source>Cannot write to file %1:
 %2.</source>
-        <translation type="unfinished"></translation>
+        <translation>ファイル %1 に書き込めません:
+%2。</translation>
     </message>
     <message>
         <source>Recommended by @%1</source>
-        <translation type="unfinished"></translation>
+        <translation>@%1 による推薦</translation>
     </message>
     <message>
         <source>Reply posted.</source>
-        <translation type="unfinished"></translation>
+        <translation>返信を投稿しました。</translation>
     </message>
     <message>
         <source>New message posted.</source>
-        <translation type="unfinished"></translation>
+        <translation>新しいメッセージを投稿しました。</translation>
     </message>
     <message>
         <source> recommended your post </source>
-        <translation type="unfinished"></translation>
+        <translation> さんがあなたの投稿を推薦しました </translation>
     </message>
     <message>
         <source>Show all messages</source>
-        <translation type="unfinished"></translation>
+        <translation>全てのメッセージを表示</translation>
     </message>
     <message>
         <source>Reply</source>
-        <translation type="unfinished"></translation>
+        <translation>返信</translation>
     </message>
     <message>
         <source>Show %1&apos;s info and last 10 messages</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 の情報と最新10件のメッセージを表示</translation>
     </message>
     <message>
         <source>Subscribe</source>
-        <translation type="unfinished"></translation>
+        <translation>購読</translation>
     </message>
     <message>
         <source>Show last 10 messages with tag %1</source>
-        <translation type="unfinished"></translation>
+        <translation>タグ %1 の最新10件のメッセージを表示</translation>
     </message>
     <message>
         <source>Unsubscribe</source>
-        <translation type="unfinished"></translation>
+        <translation>購読解除</translation>
     </message>
     <message>
         <source>Encrypting message to %1 failed.
 The message was not sent.</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 へのメッセージの暗号化に失敗しました。
+メッセージは送信されませんでした。</translation>
     </message>
     <message>
         <source>plaintext</source>
-        <translation type="unfinished"></translation>
+        <translation>平文</translation>
     </message>
     <message>
         <source>encrypted</source>
-        <translation type="unfinished"></translation>
+        <translation>暗号化</translation>
     </message>
     <message>
         <source>finished</source>
-        <translation type="unfinished"></translation>
+        <translation>完了</translation>
     </message>
     <message>
         <source>unknown</source>
-        <translation type="unfinished"></translation>
+        <translation>不明</translation>
     </message>
     <message>
         <source>Psi OTR</source>
@@ -17012,28 +17999,30 @@ The message was not sent.</source>
     <message>
         <source>Failed to generate keys for account &quot;%1&quot;.
 The OTR Plugin will not work.</source>
-        <translation type="unfinished"></translation>
+        <translation>アカウント &quot;%1&quot; の鍵生成に失敗しました。
+OTR プラグインは動作しません。</translation>
     </message>
     <message>
         <source>&lt;b&gt;The following message received from %1 was &lt;i&gt;not&lt;/i&gt; encrypted:&lt;/b&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;b&gt;%1 から受信した次のメッセージは&lt;i&gt;暗号化されていません&lt;/i&gt;:&lt;/b&gt;</translation>
     </message>
     <message>
         <source>Your message was not sent. Either end your private conversation, or restart it.</source>
-        <translation type="unfinished"></translation>
+        <translation>メッセージは送信されませんでした。プライベート会話を終了するか、再開してください。</translation>
     </message>
     <message>
         <source>Received message is unreadable.</source>
-        <translation type="unfinished"></translation>
+        <translation>受信メッセージを読み取れません。</translation>
     </message>
     <message>
         <source>You have received a new fingerprint from %1:
 %2</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 から新しいフィンガープリントを受信しました:
+%2</translation>
     </message>
     <message>
         <source>All Tags</source>
-        <translation type="unfinished"></translation>
+        <translation>全てのタグ</translation>
     </message>
     <message>
         <source>Name: %1
@@ -17041,7 +18030,11 @@ Size: %2
 Date prolongate: %3
 URL: %4
 Password: %5</source>
-        <translation type="unfinished"></translation>
+        <translation>名前: %1
+サイズ: %2
+延長日: %3
+URL: %4
+パスワード: %5</translation>
     </message>
     <message>
         <source>Yes</source>
@@ -17061,11 +18054,11 @@ Password: %5</source>
     </message>
     <message>
         <source>Chat Message</source>
-        <translation type="unfinished"></translation>
+        <translation>チャットメッセージ</translation>
     </message>
     <message>
         <source>Groupchat Message</source>
-        <translation type="unfinished"></translation>
+        <translation>グループチャットメッセージ</translation>
     </message>
     <message>
         <source>Error</source>
@@ -17125,7 +18118,7 @@ Password: %5</source>
     </message>
     <message>
         <source> is typing...</source>
-        <translation type="unfinished"></translation>
+        <translation> が入力中...</translation>
     </message>
     <message>
         <source>%1 says:</source>
@@ -17133,15 +18126,15 @@ Password: %5</source>
     </message>
     <message>
         <source>Headline from %1</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 からの見出し</translation>
     </message>
     <message>
         <source>Incoming file from %1</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 からの受信ファイル</translation>
     </message>
     <message>
         <source>Incoming call from %1</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 からの着信</translation>
     </message>
     <message>
         <source>Contact becomes Available</source>
@@ -17169,11 +18162,11 @@ Password: %5</source>
     </message>
     <message>
         <source>Typing notify</source>
-        <translation type="unfinished"></translation>
+        <translation>入力通知</translation>
     </message>
     <message>
         <source>Groupchat highlight</source>
-        <translation type="unfinished"></translation>
+        <translation>グループチャットのハイライト</translation>
     </message>
     <message>
         <source>Incoming Call</source>
@@ -17181,15 +18174,15 @@ Password: %5</source>
     </message>
     <message>
         <source>[Typing notify]</source>
-        <translation type="unfinished"></translation>
+        <translation>[入力通知]</translation>
     </message>
     <message>
         <source>[Incoming Message]</source>
-        <translation type="unfinished"></translation>
+        <translation>[受信メッセージ]</translation>
     </message>
     <message>
         <source>[Incoming Headline]</source>
-        <translation type="unfinished"></translation>
+        <translation>[受信見出し]</translation>
     </message>
     <message>
         <source>[Incoming File]</source>
@@ -17197,11 +18190,11 @@ Password: %5</source>
     </message>
     <message>
         <source>[Groupchat highlight]</source>
-        <translation type="unfinished"></translation>
+        <translation>[グループチャットのハイライト]</translation>
     </message>
     <message>
         <source>[Incoming Call]</source>
-        <translation type="unfinished"></translation>
+        <translation>[着信]</translation>
     </message>
     <message>
         <source>Contact online</source>
@@ -17293,7 +18286,7 @@ Password: %5</source>
     </message>
     <message>
         <source>Leave All Conferences</source>
-        <translation type="unfinished"></translation>
+        <translation>全てのカンファレンスから退出</translation>
     </message>
     <message>
         <source>Unnamed</source>
@@ -17313,7 +18306,7 @@ Password: %5</source>
     </message>
     <message>
         <source>Activity</source>
-        <translation type="unfinished"></translation>
+        <translation>アクティビティ</translation>
     </message>
     <message>
         <source>Listening to</source>
@@ -17337,7 +18330,7 @@ Password: %5</source>
     </message>
     <message>
         <source>Time</source>
-        <translation type="unfinished"></translation>
+        <translation>時刻</translation>
     </message>
     <message>
         <source>Role: %1</source>
@@ -17377,18 +18370,21 @@ Password: %5</source>
     </message>
     <message>
         <source>This computer only</source>
-        <translation type="unfinished"></translation>
+        <translation>このコンピューターのみ</translation>
     </message>
     <message>
         <source>Except this computer</source>
-        <translation type="unfinished"></translation>
+        <translation>このコンピューター以外</translation>
     </message>
     <message>
         <source>Keys have been generated. Fingerprint for account &quot;%1&quot;:
 %2
 
 Thanks for your patience.</source>
-        <translation type="unfinished"></translation>
+        <translation>鍵が生成されました。アカウント「%1」のフィンガープリント:
+%2
+
+お待ちいただきありがとうございます。</translation>
     </message>
     <message>
         <source>%1 is now known as %2</source>
@@ -17396,23 +18392,23 @@ Thanks for your patience.</source>
     </message>
     <message>
         <source>Any Language</source>
-        <translation type="unfinished"></translation>
+        <translation>すべての言語</translation>
     </message>
     <message>
         <source>Not started</source>
-        <translation type="unfinished"></translation>
+        <translation>未開始</translation>
     </message>
     <message>
         <source>Prepare local offer</source>
-        <translation type="unfinished"></translation>
+        <translation>ローカルオファーを準備中</translation>
     </message>
     <message>
         <source>IQ unacknowledged</source>
-        <translation type="unfinished"></translation>
+        <translation>IQ未応答</translation>
     </message>
     <message>
         <source>Waiting accept</source>
-        <translation type="unfinished"></translation>
+        <translation>承諾待ち</translation>
     </message>
     <message>
         <source>Accepted</source>
@@ -17428,39 +18424,39 @@ Thanks for your patience.</source>
     </message>
     <message>
         <source>Open Files For Sharing</source>
-        <translation type="unfinished"></translation>
+        <translation>共有するファイルを開く</translation>
     </message>
     <message>
         <source>New OMEMO device has been discovered for &quot;%1&quot;.</source>
-        <translation type="unfinished"></translation>
+        <translation>「%1」の新しいOMEMOデバイスが見つかりました。</translation>
     </message>
     <message>
         <source>Do you want to trust this device and allow it to decrypt copies of your messages?</source>
-        <translation type="unfinished"></translation>
+        <translation>このデバイスを信頼し、あなたのメッセージのコピーを復号することを許可しますか？</translation>
     </message>
     <message>
         <source>Do you want to trust this device and allow it to receive the encrypted messages from you?</source>
-        <translation type="unfinished"></translation>
+        <translation>このデバイスを信頼し、あなたからの暗号化メッセージを受信することを許可しますか？</translation>
     </message>
     <message>
         <source>Device public key:</source>
-        <translation type="unfinished"></translation>
+        <translation>デバイスの公開鍵:</translation>
     </message>
     <message>
         <source>Managing of OMEMO keys</source>
-        <translation type="unfinished"></translation>
+        <translation>OMEMO鍵の管理</translation>
     </message>
     <message>
         <source>Trust</source>
-        <translation type="unfinished"></translation>
+        <translation>信頼</translation>
     </message>
     <message>
         <source>Delete selected device from list of known devices of user &quot;%1&quot;?</source>
-        <translation type="unfinished"></translation>
+        <translation>ユーザー「%1」の既知のデバイス一覧から、選択したデバイスを削除しますか？</translation>
     </message>
     <message>
         <source>Confirm action</source>
-        <translation type="unfinished"></translation>
+        <translation>操作の確認</translation>
     </message>
     <message>
         <source>Delete</source>
@@ -17472,15 +18468,15 @@ Thanks for your patience.</source>
     </message>
     <message>
         <source>verified</source>
-        <translation type="unfinished"></translation>
+        <translation>検証済み</translation>
     </message>
     <message>
         <source>Do not trust</source>
-        <translation type="unfinished"></translation>
+        <translation>信頼しない</translation>
     </message>
     <message>
         <source>Multimedia</source>
-        <translation type="unfinished"></translation>
+        <translation>マルチメディア</translation>
     </message>
     <message>
         <source>Audio and video device configuration</source>
@@ -17488,35 +18484,35 @@ Thanks for your patience.</source>
     </message>
     <message>
         <source>The OTR profile could not be loaded.</source>
-        <translation type="unfinished"></translation>
+        <translation>OTRプロファイルを読み込めませんでした。</translation>
     </message>
     <message>
         <source>Cannot initialize OTR for this account: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>このアカウントのOTRを初期化できません: %1</translation>
     </message>
     <message>
         <source>Cannot save OTR fingerprint: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>OTRフィンガープリントを保存できません: %1</translation>
     </message>
     <message>
         <source>Remote OTR protocol error.</source>
-        <translation type="unfinished"></translation>
+        <translation>リモートOTRプロトコルエラー。</translation>
     </message>
     <message>
         <source>Received message contains malformed OTR data.</source>
-        <translation type="unfinished"></translation>
+        <translation>受信メッセージに不正な形式のOTRデータが含まれています。</translation>
     </message>
     <message>
         <source>Cannot update OTR fingerprint trust: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>OTRフィンガープリントの信頼状態を更新できません: %1</translation>
     </message>
     <message>
         <source>Cannot delete OTR fingerprint: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>OTRフィンガープリントを削除できません: %1</translation>
     </message>
     <message>
         <source>Cannot delete OTR private key: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>OTR秘密鍵を削除できません: %1</translation>
     </message>
     <message>
         <source>Could not start an OTR session.</source>
@@ -17548,39 +18544,39 @@ Thanks for your patience.</source>
     </message>
     <message>
         <source>OTR</source>
-        <translation type="unfinished"></translation>
+        <translation>OTR</translation>
     </message>
     <message>
         <source>Distrusted</source>
-        <translation type="unfinished"></translation>
+        <translation>信頼不可</translation>
     </message>
     <message>
         <source>Undecided</source>
-        <translation type="unfinished"></translation>
+        <translation>未判定</translation>
     </message>
     <message>
         <source>Trusted</source>
-        <translation type="unfinished"></translation>
+        <translation>信頼済み</translation>
     </message>
     <message>
         <source>Legacy</source>
-        <translation type="unfinished"></translation>
+        <translation>レガシー</translation>
     </message>
     <message>
         <source>OMEMO 2</source>
-        <translation type="unfinished"></translation>
+        <translation>OMEMO 2</translation>
     </message>
     <message>
         <source>Legacy OMEMO</source>
-        <translation type="unfinished"></translation>
+        <translation>レガシーOMEMO</translation>
     </message>
     <message>
         <source>Unknown</source>
-        <translation type="unfinished"></translation>
+        <translation>不明</translation>
     </message>
     <message>
         <source>Save file</source>
-        <translation type="unfinished"></translation>
+        <translation>ファイルを保存</translation>
     </message>
     <message>
         <source>No download source</source>
@@ -17588,35 +18584,135 @@ Thanks for your patience.</source>
     </message>
     <message>
         <source>Transferring, end-to-end encrypted</source>
-        <translation type="unfinished"></translation>
+        <translation>エンドツーエンド暗号化で転送中</translation>
     </message>
     <message>
         <source>Finishing</source>
-        <translation type="unfinished"></translation>
+        <translation>完了処理中</translation>
     </message>
     <message>
         <source>Done</source>
-        <translation type="unfinished"></translation>
+        <translation>完了</translation>
     </message>
     <message>
         <source>Failed</source>
-        <translation type="unfinished"></translation>
+        <translation>失敗</translation>
     </message>
     <message>
         <source>Native message layout</source>
-        <translation type="unfinished"></translation>
+        <translation>ネイティブメッセージレイアウト</translation>
     </message>
     <message>
         <source>%1 invites you to a whiteboard</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 がホワイトボードに招待しています</translation>
     </message>
     <message>
         <source>Downloading: %1%</source>
-        <translation type="unfinished"></translation>
+        <translation>ダウンロード中: %1%</translation>
     </message>
     <message>
         <source>Downloading…</source>
-        <translation type="unfinished"></translation>
+        <translation>ダウンロード中…</translation>
+    </message>
+    <message>
+        <source>Local image is missing or too large</source>
+        <translation>ローカル画像が見つからないか、大きすぎます</translation>
+    </message>
+    <message>
+        <source>Cannot decode image</source>
+        <translation>画像をデコードできません</translation>
+    </message>
+    <message>
+        <source>Unsupported image dimensions</source>
+        <translation>サポートされていない画像サイズです</translation>
+    </message>
+    <message>
+        <source>Image file unavailable</source>
+        <translation>画像ファイルを利用できません</translation>
+    </message>
+    <message>
+        <source>Cannot open encrypted media</source>
+        <translation>暗号化されたメディアを開けません</translation>
+    </message>
+    <message>
+        <source>Media authentication failed</source>
+        <translation>メディアの認証に失敗しました</translation>
+    </message>
+    <message>
+        <source>Cannot verify media checksum</source>
+        <translation>メディアのチェックサムを検証できません</translation>
+    </message>
+    <message>
+        <source>Media checksum mismatch</source>
+        <translation>メディアのチェックサムが一致しません</translation>
+    </message>
+    <message>
+        <source>Legacy fingerprint (Curve25519): %1</source>
+        <translation>旧形式のフィンガープリント (Curve25519): %1</translation>
+    </message>
+    <message>
+        <source>Server capabilities unknown</source>
+        <translation>サーバーの対応機能は不明です</translation>
+    </message>
+    <message>
+        <source>Unavailable locally</source>
+        <translation>このデバイスでは利用できません</translation>
+    </message>
+    <message>
+        <source>Unavailable on this server</source>
+        <translation>このサーバーでは利用できません</translation>
+    </message>
+    <message>
+        <source>Awaiting publication</source>
+        <translation>公開待ち</translation>
+    </message>
+    <message>
+        <source>Publishing keys…</source>
+        <translation>鍵を公開中…</translation>
+    </message>
+    <message>
+        <source>Ready</source>
+        <translation>準備</translation>
+    </message>
+    <message>
+        <source>Publication failed</source>
+        <translation>公開に失敗しました</translation>
+    </message>
+    <message>
+        <source>Could not publish the exported skin directory.</source>
+        <translation>エクスポートしたスキンのフォルダーを公開できませんでした。</translation>
+    </message>
+    <message>
+        <source>Could not read skin image: %1</source>
+        <translation>スキンの画像を読み取れませんでした: %1</translation>
+    </message>
+    <message>
+        <source>Could not resolve skin image: %1</source>
+        <translation>スキンの画像のパスを特定できませんでした: %1</translation>
+    </message>
+    <message>
+        <source>Could not write %1.</source>
+        <translation>%1 に書き込めませんでした。</translation>
+    </message>
+    <message>
+        <source>Missing or unsupported skin image: %1</source>
+        <translation>スキンの画像が見つからないか、サポートされていません: %1</translation>
+    </message>
+    <message>
+        <source>The export directory already exists: %1</source>
+        <translation>エクスポート先のフォルダーはすでに存在します: %1</translation>
+    </message>
+    <message>
+        <source>The selected skin is not valid.</source>
+        <translation>選択したスキンは無効です。</translation>
+    </message>
+    <message>
+        <source>The skin contains an unsupported path reference: %1</source>
+        <translation>スキンにサポートされていないパスへの参照が含まれています: %1</translation>
+    </message>
+    <message>
+        <source>The skin package exceeds its size or file count limit.</source>
+        <translation>スキンパッケージのサイズまたはファイル数が上限を超えています。</translation>
     </message>
 </context>
 <context>
@@ -17631,11 +18727,11 @@ Thanks for your patience.</source>
     </message>
     <message>
         <source>This plugin is designed to display x-statuses of contacts using the QIP Infium jabber client.</source>
-        <translation type="unfinished"></translation>
+        <translation>このプラグインは、QIP Infium Jabberクライアントを使用しているコンタクトのXステータスを表示するためのものです。</translation>
     </message>
     <message>
         <source>&lt;a href=&quot;https://psi-im.org/wiki/doku.php?id=en:plugins#qip_x-statuses_plugin&quot;&gt;Wiki (Online)&lt;/a&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;a href=&quot;https://psi-im.org/wiki/doku.php?id=en:plugins#qip_x-statuses_plugin&quot;&gt;Wiki (オンライン)&lt;/a&gt;</translation>
     </message>
 </context>
 <context>
@@ -17650,7 +18746,7 @@ Thanks for your patience.</source>
     </message>
     <message>
         <source>Redirects all incoming messages to some jid and allows one to redirect messages back.</source>
-        <translation type="unfinished"></translation>
+        <translation>受信したすべてのメッセージを指定したJIDにリダイレクトし、そのメッセージに返信できるようにします。</translation>
     </message>
 </context>
 <context>
@@ -17720,23 +18816,26 @@ Reason: %1</source>
     <message>
         <source>celebrates birthday today!
 </source>
-        <translation type="unfinished"></translation>
+        <translation>今日が誕生日です!
+</translation>
     </message>
     <message numerus="yes">
         <source>celebrates birthday in %n day(s)
 </source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>あと%n日で誕生日です!
+</numerusform>
         </translation>
     </message>
     <message>
         <source>celebrates birthday yesterday.
 </source>
-        <translation type="unfinished"></translation>
+        <translation>昨日が誕生日でした。
+</translation>
     </message>
     <message>
         <source>Birthday Reminder</source>
-        <translation type="unfinished"></translation>
+        <translation>誕生日リマインダー</translation>
     </message>
     <message>
         <source>Choose a sound file</source>
@@ -17757,7 +18856,8 @@ Reason: %1</source>
     <message>
         <source>This plugin is designed to show reminders of upcoming birthdays.
 The first time you install this plugin, you need to log on to all of your accounts, go to the plugin settings and click &quot;Update Birthdays&quot;.The plugin will then collect the information about the birthdays of all the users in your roster, but when the &apos;Use vCards cache&apos; option isselected, the users&apos; vCards that are cached on your hard disk will be used. </source>
-        <translation type="unfinished"></translation>
+        <translation>このプラグインは、近日中の誕生日のリマインダーを表示するためのものです。
+このプラグインを初めてインストールしたときは、すべてのアカウントにログインし、プラグイン設定で「誕生日を更新」をクリックする必要があります。プラグインは名簿内のすべてのユーザーの誕生日情報を収集しますが、「vCardsキャッシュを使用」オプションが選択されている場合は、ハードディスクにキャッシュされているユーザーのvCardが使用されます。 </translation>
     </message>
 </context>
 <context>
@@ -17797,15 +18897,15 @@ The first time you install this plugin, you need to log on to all of your accoun
     </message>
     <message>
         <source>Set Mood for all active accounts</source>
-        <translation type="unfinished"></translation>
+        <translation>すべてのアクティブなアカウントの気分を設定</translation>
     </message>
     <message>
         <source>Set Activity for all active accounts</source>
-        <translation type="unfinished"></translation>
+        <translation>すべてのアクティブなアカウントのアクティビティを設定</translation>
     </message>
     <message>
         <source>Set Status for all active accounts</source>
-        <translation type="unfinished"></translation>
+        <translation>すべてのアクティブなアカウントのステータスを設定</translation>
     </message>
     <message>
         <source>Status Message</source>
@@ -17823,66 +18923,66 @@ The first time you install this plugin, you need to log on to all of your accoun
     <name>ScreenShareCapture</name>
     <message>
         <source>Choose what to share</source>
-        <translation type="unfinished"></translation>
+        <translation>共有するものを選択</translation>
     </message>
     <message>
         <source>Share a display or a single window</source>
-        <translation type="unfinished"></translation>
+        <translation>ディスプレイまたは単一のウィンドウを共有</translation>
     </message>
     <message>
         <source>Displays</source>
-        <translation type="unfinished"></translation>
+        <translation>ディスプレイ</translation>
     </message>
     <message>
         <source>Windows</source>
-        <translation type="unfinished"></translation>
+        <translation>ウィンドウ</translation>
     </message>
     <message>
         <source>Share</source>
-        <translation type="unfinished"></translation>
+        <translation>共有</translation>
     </message>
 </context>
 <context>
     <name>Screenshot</name>
     <message>
         <source>Screenshot</source>
-        <translation type="unfinished"></translation>
+        <translation>スクリーンショット</translation>
     </message>
     <message>
         <source>Copy to clipboard</source>
-        <translation type="unfinished"></translation>
+        <translation>クリップボードにコピー</translation>
     </message>
     <message>
         <source>Cancel uploading</source>
-        <translation type="unfinished"></translation>
+        <translation>アップロードをキャンセル</translation>
     </message>
     <message>
         <source>Upload to server:</source>
-        <translation type="unfinished"></translation>
+        <translation>サーバーにアップロード:</translation>
     </message>
     <message>
         <source>Upload Screenshot to selected server</source>
-        <translation type="unfinished"></translation>
+        <translation>スクリーンショットを選択したサーバーにアップロード</translation>
     </message>
     <message>
         <source>Save Screenshot to Local Drive</source>
-        <translation type="unfinished"></translation>
+        <translation>スクリーンショットをローカルドライブに保存</translation>
     </message>
     <message>
         <source>Print Screenshot</source>
-        <translation type="unfinished"></translation>
+        <translation>スクリーンショットを印刷</translation>
     </message>
     <message>
         <source>Open image from Local Drive</source>
-        <translation type="unfinished"></translation>
+        <translation>ローカルドライブから画像を開く</translation>
     </message>
     <message>
         <source>New Screenshot</source>
-        <translation type="unfinished"></translation>
+        <translation>新しいスクリーンショット</translation>
     </message>
     <message>
         <source>toolBar</source>
-        <translation type="unfinished"></translation>
+        <translation>toolBar</translation>
     </message>
     <message>
         <source>File</source>
@@ -17906,11 +19006,11 @@ The first time you install this plugin, you need to log on to all of your accoun
     </message>
     <message>
         <source>Print</source>
-        <translation type="unfinished"></translation>
+        <translation>印刷</translation>
     </message>
     <message>
         <source>Exit</source>
-        <translation type="unfinished"></translation>
+        <translation>終了</translation>
     </message>
     <message>
         <source>Proxy Settings</source>
@@ -17930,7 +19030,7 @@ The first time you install this plugin, you need to log on to all of your accoun
     </message>
     <message>
         <source>Home page</source>
-        <translation type="unfinished"></translation>
+        <translation>ホームページ</translation>
     </message>
     <message>
         <source>Upload</source>
@@ -17938,19 +19038,19 @@ The first time you install this plugin, you need to log on to all of your accoun
     </message>
     <message>
         <source>Size: %1x%2px; %3 bytes</source>
-        <translation type="unfinished"></translation>
+        <translation>サイズ: %1x%2px; %3 バイト</translation>
     </message>
     <message>
         <source>Open Image</source>
-        <translation type="unfinished"></translation>
+        <translation>画像を開く</translation>
     </message>
     <message>
         <source>Images (*.png *.gif *.jpg *.jpeg *.ico)</source>
-        <translation type="unfinished"></translation>
+        <translation>画像 (*.png *.gif *.jpg *.jpeg *.ico)</translation>
     </message>
     <message>
         <source>/%1.</source>
-        <translation type="unfinished"></translation>
+        <translation>/%1.</translation>
     </message>
     <message>
         <source>Save As</source>
@@ -17958,50 +19058,50 @@ The first time you install this plugin, you need to log on to all of your accoun
     </message>
     <message>
         <source>%1 Files (*.%2);;All Files (*)</source>
-        <translation type="unfinished"></translation>
+        <translation>%1ファイル (*.%2);;すべてのファイル (*)</translation>
     </message>
     <message>
         <source>%1.</source>
-        <translation type="unfinished">%1.</translation>
+        <translation>%1.</translation>
     </message>
     <message>
         <source>Can&apos;t parse URL (Reply URL: &lt;a href=&quot;%1&quot;&gt;%1&lt;/a&gt;)</source>
-        <translation type="unfinished"></translation>
+        <translation>URLを解析できません (返信URL: &lt;a href=&quot;%1&quot;&gt;%1&lt;/a&gt;)</translation>
     </message>
     <message>
         <source>Close Screenshot</source>
-        <translation type="unfinished"></translation>
+        <translation>スクリーンショットを閉じる</translation>
     </message>
     <message>
         <source>Are you sure?</source>
-        <translation type="unfinished"></translation>
+        <translation>よろしいですか?</translation>
     </message>
 </context>
 <context>
     <name>ScreenshotOptions</name>
     <message>
         <source>New Screenshot</source>
-        <translation type="unfinished"></translation>
+        <translation>新しいスクリーンショット</translation>
     </message>
     <message>
         <source>Capture the desktop</source>
-        <translation type="unfinished"></translation>
+        <translation>デスクトップをキャプチャ</translation>
     </message>
     <message>
         <source>Capture current window</source>
-        <translation type="unfinished"></translation>
+        <translation>現在のウィンドウをキャプチャ</translation>
     </message>
     <message>
         <source>Select capture area</source>
-        <translation type="unfinished"></translation>
+        <translation>キャプチャ範囲を選択</translation>
     </message>
     <message>
         <source>Capture after</source>
-        <translation type="unfinished"></translation>
+        <translation>キャプチャ開始まで</translation>
     </message>
     <message>
         <source>seconds</source>
-        <translation type="unfinished"></translation>
+        <translation>秒</translation>
     </message>
 </context>
 <context>
@@ -18021,13 +19121,20 @@ The plugin has the following settings:
 * Format -- the file format in which the screenshot will be stored (default: .jpg)
 * File Name -- format of the filename (default: pic-yyyyMMdd-hhmmss, where yyyyMMdd=YYYYMMDD, and hhmmss are current date in the format yearmonthday-hourminutesecond)
 The address of FTP server is specified as ftp://ftp.domain.tld/path1/path2</source>
-        <translation type="unfinished"></translation>
+        <translation>このプラグインを使用すると、スクリーンショットを撮影してハードディスクに保存したり、FTPまたはHTTPサーバーにアップロードしたりできます。
+プラグインには次の設定があります:
+* ショートカット -- スクリーンショットを撮影するホットキー (既定: Ctrl+Alt+P)
+* 形式 -- スクリーンショットの保存に使用するファイル形式 (既定: .jpg)
+* ファイル名 -- ファイル名の形式 (既定: pic-yyyyMMdd-hhmmss。yyyyMMdd=YYYYMMDD、hhmmss は現在の日時を年月日-時分秒の形式で表したものです)
+FTPサーバーのアドレスは ftp://ftp.domain.tld/path1/path2 の形式で指定します。</translation>
     </message>
     <message>
         <source>
 
 Settings for authorization on some hostings can be found here: http://code.google.com/p/qscreenshot/wiki/Authorization</source>
-        <translation type="unfinished"></translation>
+        <translation>
+
+一部のホスティングサービスの認証設定については、こちらを参照してください: http://code.google.com/p/qscreenshot/wiki/Authorization</translation>
     </message>
 </context>
 <context>
@@ -18050,7 +19157,7 @@ Settings for authorization on some hostings can be found here: http://code.googl
     </message>
     <message>
         <source>psi/search</source>
-        <translation type="unfinished"></translation>
+        <translation>psi/search</translation>
     </message>
     <message>
         <source>&amp;Stop</source>
@@ -18058,7 +19165,7 @@ Settings for authorization on some hostings can be found here: http://code.googl
     </message>
     <message>
         <source>psi/stop</source>
-        <translation type="unfinished"></translation>
+        <translation>psi/stop</translation>
     </message>
     <message>
         <source>Nickname</source>
@@ -18180,11 +19287,11 @@ Reason: %1</source>
     <name>SendButtonTemplatesEditor</name>
     <message>
         <source>Template editor</source>
-        <translation type="unfinished"></translation>
+        <translation>テンプレートエディタ</translation>
     </message>
     <message>
         <source>Templates</source>
-        <translation type="unfinished"></translation>
+        <translation>テンプレート</translation>
     </message>
     <message>
         <source>Add</source>
@@ -18208,19 +19315,19 @@ Reason: %1</source>
     </message>
     <message>
         <source>Add template string</source>
-        <translation type="unfinished"></translation>
+        <translation>テンプレート文字列を追加</translation>
     </message>
     <message>
         <source>Add template string as submenu</source>
-        <translation type="unfinished"></translation>
+        <translation>テンプレート文字列をサブメニューとして追加</translation>
     </message>
     <message>
         <source>Add separator</source>
-        <translation type="unfinished"></translation>
+        <translation>区切りを追加</translation>
     </message>
     <message>
         <source>Add separator as submenu</source>
-        <translation type="unfinished"></translation>
+        <translation>区切りをサブメニューとして追加</translation>
     </message>
     <message>
         <source>Up</source>
@@ -18232,42 +19339,42 @@ Reason: %1</source>
     </message>
     <message>
         <source>&lt;separator&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;区切り&gt;</translation>
     </message>
     <message>
         <source>Edit template</source>
-        <translation type="unfinished"></translation>
+        <translation>テンプレートを編集</translation>
     </message>
     <message>
         <source>Input new template text</source>
-        <translation type="unfinished"></translation>
+        <translation>新しいテンプレートテキストを入力</translation>
     </message>
     <message>
         <source>Save templates</source>
-        <translation type="unfinished"></translation>
+        <translation>テンプレートを保存</translation>
     </message>
     <message>
         <source>The template &quot;%1&quot; hasn&apos;t been saved!</source>
-        <translation type="unfinished"></translation>
+        <translation>テンプレート「%1」は保存されていません!</translation>
     </message>
     <message>
         <source>Continue?</source>
-        <translation type="unfinished"></translation>
+        <translation>続行しますか?</translation>
     </message>
 </context>
 <context>
     <name>SendButtonTemplatesMenu</name>
     <message>
         <source>Paste and &amp;Send</source>
-        <translation type="unfinished"></translation>
+        <translation>貼り付けて送信(&amp;S)</translation>
     </message>
     <message>
         <source>&amp;Edit Templates</source>
-        <translation type="unfinished"></translation>
+        <translation>テンプレートを編集(&amp;E)</translation>
     </message>
     <message>
         <source>Only &amp;Paste</source>
-        <translation type="unfinished"></translation>
+        <translation>貼り付けのみ(&amp;P)</translation>
     </message>
 </context>
 <context>
@@ -18297,18 +19404,18 @@ Reason: %1</source>
     </message>
     <message>
         <source>Failed to parse json.</source>
-        <translation type="unfinished"></translation>
+        <translation>JSONの解析に失敗しました。</translation>
     </message>
     <message>
         <source>Failed to parse any valid server JIDs from %1.</source>
-        <translation type="unfinished"></translation>
+        <translation>%1から有効なサーバーJIDを抽出できませんでした。</translation>
     </message>
 </context>
 <context>
     <name>Shortcuts</name>
     <message>
         <source>Action List</source>
-        <translation type="unfinished"></translation>
+        <translation>アクションリスト</translation>
     </message>
     <message>
         <source>Service Discovery</source>
@@ -18320,11 +19427,11 @@ Reason: %1</source>
     </message>
     <message>
         <source>New Message</source>
-        <translation type="unfinished"></translation>
+        <translation>新しいメッセージ</translation>
     </message>
     <message>
         <source>Join Group Chat</source>
-        <translation type="unfinished"></translation>
+        <translation>グループチャットに参加</translation>
     </message>
     <message>
         <source>Account Setup</source>
@@ -18336,7 +19443,7 @@ Reason: %1</source>
     </message>
     <message>
         <source>File Transfer</source>
-        <translation type="unfinished"></translation>
+        <translation>ファイル転送</translation>
     </message>
     <message>
         <source>Toolbars</source>
@@ -18364,7 +19471,7 @@ Reason: %1</source>
     </message>
     <message>
         <source>Enable Groups</source>
-        <translation type="unfinished"></translation>
+        <translation>グループを有効にする</translation>
     </message>
     <message>
         <source>View Groups</source>
@@ -18376,7 +19483,7 @@ Reason: %1</source>
     </message>
     <message>
         <source>Show Away Contacts</source>
-        <translation type="unfinished"></translation>
+        <translation>離席中のコンタクトを表示</translation>
     </message>
     <message>
         <source>Show Hidden Contacts</source>
@@ -18384,15 +19491,15 @@ Reason: %1</source>
     </message>
     <message>
         <source>Show Agents</source>
-        <translation type="unfinished"></translation>
+        <translation>トランスポートエージェントを表示</translation>
     </message>
     <message>
         <source>Show Self</source>
-        <translation type="unfinished"></translation>
+        <translation>自分のコンタクトを表示</translation>
     </message>
     <message>
         <source>Show Status Message</source>
-        <translation type="unfinished"></translation>
+        <translation>ステータスメッセージを表示</translation>
     </message>
     <message>
         <source>Publish Tune</source>
@@ -18400,43 +19507,43 @@ Reason: %1</source>
     </message>
     <message>
         <source>Active contacts</source>
-        <translation type="unfinished"></translation>
+        <translation>アクティブなコンタクト</translation>
     </message>
     <message>
         <source>Status All</source>
-        <translation type="unfinished"></translation>
+        <translation>すべてのアカウントのステータスを設定</translation>
     </message>
     <message>
         <source>Status Group</source>
-        <translation type="unfinished"></translation>
+        <translation>グループのステータスを設定</translation>
     </message>
     <message>
         <source>Status Chat</source>
-        <translation type="unfinished"></translation>
+        <translation>ステータスをチャットに設定</translation>
     </message>
     <message>
         <source>Status Online</source>
-        <translation type="unfinished"></translation>
+        <translation>ステータスをオンラインに設定</translation>
     </message>
     <message>
         <source>Status Away</source>
-        <translation type="unfinished"></translation>
+        <translation>ステータスを離席中に設定</translation>
     </message>
     <message>
         <source>Status XA</source>
-        <translation type="unfinished"></translation>
+        <translation>ステータスを応答不能に設定</translation>
     </message>
     <message>
         <source>Status DND</source>
-        <translation type="unfinished"></translation>
+        <translation>ステータスを妨害禁止に設定</translation>
     </message>
     <message>
         <source>Status Invisible</source>
-        <translation type="unfinished"></translation>
+        <translation>ステータスを不可視に設定</translation>
     </message>
     <message>
         <source>Status Offline</source>
-        <translation type="unfinished"></translation>
+        <translation>ステータスをオフラインに設定</translation>
     </message>
     <message>
         <source>Choose status</source>
@@ -18444,7 +19551,7 @@ Reason: %1</source>
     </message>
     <message>
         <source>Reconnect all accounts</source>
-        <translation type="unfinished"></translation>
+        <translation>すべてのアカウントを再接続</translation>
     </message>
     <message>
         <source>Set Mood</source>
@@ -18452,15 +19559,15 @@ Reason: %1</source>
     </message>
     <message>
         <source>Set Activity</source>
-        <translation type="unfinished"></translation>
+        <translation>アクティビティの設定</translation>
     </message>
     <message>
         <source>Set Geolocation</source>
-        <translation type="unfinished"></translation>
+        <translation>位置情報の設定</translation>
     </message>
     <message>
         <source>README</source>
-        <translation type="unfinished"></translation>
+        <translation>README</translation>
     </message>
     <message>
         <source>Psi Forum (Online)</source>
@@ -18468,23 +19575,23 @@ Reason: %1</source>
     </message>
     <message>
         <source>Open Help</source>
-        <translation type="unfinished"></translation>
+        <translation>ヘルプを開く</translation>
     </message>
     <message>
         <source>Open Wiki</source>
-        <translation type="unfinished"></translation>
+        <translation>Wikiを開く</translation>
     </message>
     <message>
         <source>Open Home Page</source>
-        <translation type="unfinished"></translation>
+        <translation>ホームページを開く</translation>
     </message>
     <message>
         <source>Help Psi MUC</source>
-        <translation type="unfinished"></translation>
+        <translation>Psi MUCヘルプ</translation>
     </message>
     <message>
         <source>Report Bug</source>
-        <translation type="unfinished"></translation>
+        <translation>バグを報告</translation>
     </message>
     <message>
         <source>About Psi</source>
@@ -18492,7 +19599,7 @@ Reason: %1</source>
     </message>
     <message>
         <source>About PsiMedia</source>
-        <translation type="unfinished"></translation>
+        <translation>PsiMediaについて</translation>
     </message>
     <message>
         <source>About Qt</source>
@@ -18500,23 +19607,23 @@ Reason: %1</source>
     </message>
     <message>
         <source>QCA plugin diag</source>
-        <translation type="unfinished"></translation>
+        <translation>QCAプラグインの診断</translation>
     </message>
     <message>
         <source>QCA key store diag</source>
-        <translation type="unfinished"></translation>
+        <translation>QCAキーストアの診断</translation>
     </message>
     <message>
         <source>Shortcuts in the chat dialog</source>
-        <translation type="unfinished"></translation>
+        <translation>チャットダイアログのショートカット</translation>
     </message>
     <message>
         <source>Switch to the next tab</source>
-        <translation type="unfinished"></translation>
+        <translation>次のタブに切り替え</translation>
     </message>
     <message>
         <source>Switch to the previous tab</source>
-        <translation type="unfinished"></translation>
+        <translation>前のタブに切り替え</translation>
     </message>
     <message>
         <source>Find text next</source>
@@ -18524,31 +19631,31 @@ Reason: %1</source>
     </message>
     <message>
         <source>Find text previous</source>
-        <translation type="unfinished"></translation>
+        <translation>前のテキストを検索</translation>
     </message>
     <message>
         <source>Find text</source>
-        <translation type="unfinished"></translation>
+        <translation>テキストを検索</translation>
     </message>
     <message>
         <source>Sends the message</source>
-        <translation type="unfinished"></translation>
+        <translation>メッセージを送信</translation>
     </message>
     <message>
         <source>Clear the text</source>
-        <translation type="unfinished"></translation>
+        <translation>テキストを消去</translation>
     </message>
     <message>
         <source>Change to quick command mode</source>
-        <translation type="unfinished"></translation>
+        <translation>クイックコマンドモードに切り替え</translation>
     </message>
     <message>
         <source>Show last message</source>
-        <translation type="unfinished"></translation>
+        <translation>最後のメッセージを表示</translation>
     </message>
     <message>
         <source>Show first message</source>
-        <translation type="unfinished"></translation>
+        <translation>最初のメッセージを表示</translation>
     </message>
     <message>
         <source>Show next message</source>
@@ -18556,43 +19663,43 @@ Reason: %1</source>
     </message>
     <message>
         <source>Show prev message</source>
-        <translation type="unfinished"></translation>
+        <translation>前のメッセージを表示</translation>
     </message>
     <message>
         <source>Change case of letters in the chat edit</source>
-        <translation type="unfinished"></translation>
+        <translation>チャット入力欄の文字の大文字/小文字を切り替え</translation>
     </message>
     <message>
         <source>Minimize active chat window</source>
-        <translation type="unfinished"></translation>
+        <translation>アクティブなチャットウィンドウを最小化</translation>
     </message>
     <message>
         <source>Shortcuts in the contactlist</source>
-        <translation type="unfinished"></translation>
+        <translation>コンタクトリストのショートカット</translation>
     </message>
     <message>
         <source>Assign a custom avatar to the selected contact</source>
-        <translation type="unfinished"></translation>
+        <translation>選択したコンタクトにカスタムアバターを割り当て</translation>
     </message>
     <message>
         <source>Remove custom avatar from the selected contact</source>
-        <translation type="unfinished"></translation>
+        <translation>選択したコンタクトからカスタムアバターを削除</translation>
     </message>
     <message>
         <source>Delete the selected contact</source>
-        <translation type="unfinished"></translation>
+        <translation>選択したコンタクトを削除</translation>
     </message>
     <message>
         <source>Open a chat to the selected contact</source>
-        <translation type="unfinished"></translation>
+        <translation>選択したコンタクトとのチャットを開く</translation>
     </message>
     <message>
         <source>Send a message to the selected contact</source>
-        <translation type="unfinished"></translation>
+        <translation>選択したコンタクトにメッセージを送信</translation>
     </message>
     <message>
         <source>Receive incoming event</source>
-        <translation type="unfinished"></translation>
+        <translation>着信イベントを受信</translation>
     </message>
     <message>
         <source>Rename the selected contact</source>
@@ -18600,83 +19707,91 @@ Reason: %1</source>
     </message>
     <message>
         <source>Log on to the selected transport</source>
-        <translation type="unfinished"></translation>
+        <translation>選択したトランスポートにログイン</translation>
     </message>
     <message>
         <source>Common actions</source>
-        <translation type="unfinished"></translation>
+        <translation>共通の操作</translation>
     </message>
     <message>
         <source>Scroll up</source>
-        <translation type="unfinished"></translation>
+        <translation>上にスクロール</translation>
     </message>
     <message>
         <source>Scroll down</source>
-        <translation type="unfinished"></translation>
+        <translation>下にスクロール</translation>
     </message>
     <message>
         <source>Close the current window/tab</source>
-        <translation type="unfinished"></translation>
+        <translation>現在のウィンドウ/タブを閉じる</translation>
     </message>
     <message>
         <source>Hide the current window/tab</source>
-        <translation type="unfinished"></translation>
+        <translation>現在のウィンドウ/タブを隠す</translation>
     </message>
     <message>
         <source>Open the message history</source>
-        <translation type="unfinished"></translation>
+        <translation>メッセージ履歴を開く</translation>
     </message>
     <message>
         <source>Show the user info of the contact</source>
-        <translation type="unfinished"></translation>
+        <translation>コンタクトのユーザー情報を表示</translation>
     </message>
     <message>
         <source>Shortcuts available from outside of the application</source>
-        <translation type="unfinished"></translation>
+        <translation>アプリケーション外から使用できるショートカット</translation>
     </message>
     <message>
         <source>Show/hide the application</source>
-        <translation type="unfinished"></translation>
+        <translation>アプリケーションの表示/非表示</translation>
     </message>
     <message>
         <source>Bring the application to front</source>
-        <translation type="unfinished"></translation>
+        <translation>アプリケーションを最前面に表示</translation>
     </message>
     <message>
         <source>Send new message</source>
-        <translation type="unfinished"></translation>
+        <translation>新しいメッセージを送信</translation>
     </message>
     <message>
         <source>Hide all active windows</source>
-        <translation type="unfinished"></translation>
+        <translation>すべてのアクティブウィンドウを隠す</translation>
     </message>
     <message>
         <source>Shortcuts in the message dialog</source>
-        <translation type="unfinished"></translation>
+        <translation>メッセージダイアログのショートカット</translation>
     </message>
     <message>
         <source>Send the message</source>
-        <translation type="unfinished"></translation>
+        <translation>メッセージを送信</translation>
     </message>
     <message>
         <source>Shortcuts in the status dialog</source>
-        <translation type="unfinished"></translation>
+        <translation>ステータスダイアログのショートカット</translation>
     </message>
     <message>
         <source>Set the status message</source>
-        <translation type="unfinished"></translation>
+        <translation>ステータスメッセージを設定</translation>
     </message>
     <message>
         <source>Shortcuts in the service discovery dialog</source>
-        <translation type="unfinished"></translation>
+        <translation>サービスディスカバリダイアログのショートカット</translation>
     </message>
     <message>
         <source>Shortcuts in the history dialog</source>
-        <translation type="unfinished"></translation>
+        <translation>履歴ダイアログのショートカット</translation>
     </message>
     <message>
         <source>Set chat topic</source>
-        <translation type="unfinished"></translation>
+        <translation>チャットのトピックを設定</translation>
+    </message>
+    <message>
+        <source>Cancel message correction</source>
+        <translation>メッセージの編集をキャンセル</translation>
+    </message>
+    <message>
+        <source>Edit last sent message</source>
+        <translation>最後に送信したメッセージを編集</translation>
     </message>
 </context>
 <context>
@@ -18729,11 +19844,11 @@ Reason: %1</source>
     </message>
     <message>
         <source>Update skins list</source>
-        <translation type="unfinished"></translation>
+        <translation>スキンリストを更新</translation>
     </message>
     <message>
         <source>Update</source>
-        <translation type="unfinished"></translation>
+        <translation>更新</translation>
     </message>
     <message>
         <source>Apply selected skin</source>
@@ -18745,7 +19860,7 @@ Reason: %1</source>
     </message>
     <message>
         <source>Open skin file</source>
-        <translation type="unfinished"></translation>
+        <translation>スキンファイルを開く</translation>
     </message>
     <message>
         <source>Open</source>
@@ -18769,15 +19884,15 @@ Reason: %1</source>
     </message>
     <message>
         <source>Create new skin from current settings</source>
-        <translation type="unfinished"></translation>
+        <translation>現在の設定から新しいスキンを作成</translation>
     </message>
     <message>
         <source>Create</source>
-        <translation type="unfinished"></translation>
+        <translation>作成</translation>
     </message>
     <message>
         <source>Backup skin before applying</source>
-        <translation type="unfinished"></translation>
+        <translation>適用前にスキンをバックアップ</translation>
     </message>
     <message>
         <source>Choose a skin file</source>
@@ -18785,11 +19900,11 @@ Reason: %1</source>
     </message>
     <message>
         <source>*.skn</source>
-        <translation type="unfinished"></translation>
+        <translation>*.skn</translation>
     </message>
     <message>
         <source>Create Skin</source>
-        <translation type="unfinished"></translation>
+        <translation>スキンを作成</translation>
     </message>
     <message>
         <source>Unknown error!</source>
@@ -18797,31 +19912,31 @@ Reason: %1</source>
     </message>
     <message>
         <source>Save a skin file</source>
-        <translation type="unfinished"></translation>
+        <translation>スキンファイルを保存</translation>
     </message>
     <message>
         <source>Can&apos;t save skin!</source>
-        <translation type="unfinished"></translation>
+        <translation>スキンを保存できません!</translation>
     </message>
     <message>
         <source>Apply Skin</source>
-        <translation type="unfinished"></translation>
+        <translation>スキンを適用</translation>
     </message>
     <message>
         <source>Can&apos;t save the backup skin!</source>
-        <translation type="unfinished"></translation>
+        <translation>バックアップスキンを保存できません!</translation>
     </message>
     <message>
         <source>Overwrite selected skin</source>
-        <translation type="unfinished"></translation>
+        <translation>選択したスキンを上書き</translation>
     </message>
     <message>
         <source>Are You Sure?</source>
-        <translation type="unfinished"></translation>
+        <translation>本当によろしいですか?</translation>
     </message>
     <message>
         <source>Overwrite Skin</source>
-        <translation type="unfinished"></translation>
+        <translation>スキンを上書き</translation>
     </message>
     <message>
         <source>Can&apos;t save the skin!</source>
@@ -18829,7 +19944,7 @@ Reason: %1</source>
     </message>
     <message>
         <source>Delete skin</source>
-        <translation type="unfinished"></translation>
+        <translation>スキンを削除</translation>
     </message>
     <message>
         <source>Author: </source>
@@ -18849,11 +19964,103 @@ In most cases, to be sure that the skin is applied correctly, you must perform a
 2. Restart the application
 3. Apply the same skin again
 This allows all settings (icons, toolbar layout) to be picked up correctly. </source>
-        <translation type="unfinished"></translation>
+        <translation>このプラグインは、Psi にスキンを作成、保存、適用するためのものです。
+スキンとは、カスタム設定のセットです。
+新しいスキンをダウンロードするには、PsiData ディレクトリに skins という名前のフォルダーを作成し、その中に新しいスキンを配置します。スキンファイルを直接開くこともできます。
+各スキンは個別のディレクトリに配置する必要があります。スキンファイルにスクリーンショットを追加することもできます。
+ほとんどの場合、スキンが正しく適用されることを確認するには、次の手順を実行する必要があります:
+1. スキンを適用
+2. アプリケーションを再起動
+3. 同じスキンをもう一度適用
+これにより、すべての設定 (アイコン、ツールバーのレイアウト) が正しく読み込まれます。 </translation>
     </message>
     <message>
         <source>&lt;a href=&quot;https://psi-im.org/wiki/doku.php?id=en:plugins#skins_plugin&quot;&gt;Wiki (Online)&lt;/a&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;a href=&quot;https://psi-im.org/wiki/doku.php?id=en:plugins#skins_plugin&quot;&gt;Wiki (オンライン)&lt;/a&gt;</translation>
+    </message>
+    <message>
+        <source>Name</source>
+        <translation>名称</translation>
+    </message>
+    <message>
+        <source>Author</source>
+        <translation>作者</translation>
+    </message>
+    <message>
+        <source>Version</source>
+        <translation>バージョン</translation>
+    </message>
+    <message>
+        <source>Actions</source>
+        <translation>動作</translation>
+    </message>
+    <message>
+        <source>Overwrite selected skin with the current settings</source>
+        <translation>現在の設定で選択したスキンを上書きする</translation>
+    </message>
+    <message>
+        <source>Reset CSS-related settings to default skin values</source>
+        <translation>CSS 関連の設定を既定のスキンの値に戻す</translation>
+    </message>
+    <message>
+        <source>Reset CSS Style</source>
+        <translation>CSS スタイルをリセット</translation>
+    </message>
+    <message>
+        <source>Show skin information</source>
+        <translation>スキンの情報を表示</translation>
+    </message>
+    <message>
+        <source>Apply skin</source>
+        <translation>スキンを適用</translation>
+    </message>
+    <message>
+        <source>Remove skin</source>
+        <translation>スキンを削除</translation>
+    </message>
+    <message>
+        <source>Are you sure you want to delete the skin &quot;%1&quot;? This will permanently remove the skin file.</source>
+        <translation>スキン「%1」を削除しますか？スキンのファイルは完全に削除されます。</translation>
+    </message>
+    <message>
+        <source>Are you sure you want to reset all CSS-related options to their default values?</source>
+        <translation>CSS 関連のすべての設定を既定値に戻しますか？</translation>
+    </message>
+    <message>
+        <source>Default skin is invalid!</source>
+        <translation>既定のスキンが無効です！</translation>
+    </message>
+    <message>
+        <source>Reset %1 CSS-related option(s) to default values.</source>
+        <translation>CSS 関連の設定 %1 件を既定値に戻しました。</translation>
+    </message>
+    <message>
+        <source>Do you want to apply %1 skin?</source>
+        <translation>スキン「%1」を適用しますか？</translation>
+    </message>
+    <message>
+        <source>Could not encode the skin preview.</source>
+        <translation>スキンのプレビューをエンコードできませんでした。</translation>
+    </message>
+    <message>
+        <source>Export</source>
+        <translation>書き出し</translation>
+    </message>
+    <message>
+        <source>Export Skin</source>
+        <translation>スキンをエクスポート</translation>
+    </message>
+    <message>
+        <source>Export Skin to Folder</source>
+        <translation>スキンをフォルダーにエクスポート</translation>
+    </message>
+    <message>
+        <source>Export the selected skin and its images for distribution</source>
+        <translation>選択したスキンとその画像を配布用にエクスポートする</translation>
+    </message>
+    <message>
+        <source>Skin exported to %1. Publish that directory to distribute it.</source>
+        <translation>スキンを %1 にエクスポートしました。配布するにはこのフォルダーを公開してください。</translation>
     </message>
 </context>
 <context>
@@ -18890,11 +20097,11 @@ This allows all settings (icons, toolbar layout) to be picked up correctly. </so
     </message>
     <message>
         <source>Set Status for %1</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 のステータスを設定</translation>
     </message>
     <message>
         <source>Set Status for group</source>
-        <translation type="unfinished"></translation>
+        <translation>グループのステータスを設定</translation>
     </message>
     <message>
         <source>Status:</source>
@@ -18960,15 +20167,15 @@ This allows all settings (icons, toolbar layout) to be picked up correctly. </so
     <name>StopSpam</name>
     <message>
         <source>Block stanza from </source>
-        <translation type="unfinished"></translation>
+        <translation>スタンザをブロック: </translation>
     </message>
     <message>
         <source>Stop Spam Plugin</source>
-        <translation type="unfinished"></translation>
+        <translation>スパム停止プラグイン</translation>
     </message>
     <message>
         <source> pass the test</source>
-        <translation type="unfinished"></translation>
+        <translation> テストに合格</translation>
     </message>
     <message>
         <source>Author: </source>
@@ -18998,7 +20205,25 @@ When a user has passed, the test will send a re-authorization request. It should
 The plugin keeps a log of blocked messages, which you can view through the plugin settings. The &quot;Reset&quot; button deletes the log and resets the counter of blocked messages.
 
 WARNING!!! Before registering a new transport, it is recommended to add its jid to transport exceptions. This is due to the fact that after the transport registration, authorization requests for all contacts will be sent and if the transport was not added to as an exception, the plugin will block all the requests.</source>
-        <translation type="unfinished"></translation>
+        <translation>このプラグインは、Psi ユーザーからのスパムメッセージやその他の不要な情報をブロックするためのものです。プラグインの機能は「質問 - 回答」の原則に基づいています。
+プラグインの設定では、次のことができます:
+* セキュリティ質問とその回答を定義する
+* 連絡先に対してプラグインを起動するかどうかを決めるルールのセットを定義する
+* 正しい回答の場合に送信するテキストメッセージを定義する
+* ポップアップによる通知を有効にする
+* ブロックしたメッセージを連絡先の履歴に保存することを有効にする
+* 対象となるメッセージ数を定義する
+* 送信する質問の数をリセットするまでの時間間隔を設定する
+* グループチャットでのプライベートメッセージのブロックを有効にする
+* グループチャット参加者のどのランクと役割でメッセージのブロックを無効にするかを選択する
+* ブロックを含む役割とランクの例外リストに含まれない参加者へのプライベートメッセージでデッドロックを有効にする。
+
+ルールは上から下へチェックされます。ルールが有効であれば stopspam が起動し、そうでなければ起動しません。名簿のメッセージに対してどのルールも stopspam を起動しなかった場合、プラグインを有効にするかどうかを指定できます。同じグループチャットからのプライベートメッセージの場合は、常に動作します。
+質問と回答、およびルールのリストは、通常のメッセージとグループチャットのプライベートメッセージで共通です。
+ユーザーがテストに合格すると、再認証要求が送信されます。返信メッセージには、セキュリティ質問に正しく回答したことが記載されます。
+プラグインはブロックしたメッセージのログを保持しており、プラグイン設定から表示できます。「リセット」ボタンを押すと、ログが削除され、ブロックしたメッセージのカウンターがリセットされます。
+
+警告!!! 新しいトランスポートを登録する前に、その JID をトランスポートの例外に追加することをお勧めします。これは、トランスポート登録後にすべての連絡先への認証要求が送信されるためであり、トランスポートが例外として追加されていない場合、プラグインはすべての要求をブロックします。</translation>
     </message>
 </context>
 <context>
@@ -19009,11 +20234,11 @@ WARNING!!! Before registering a new transport, it is recommended to add its jid 
     </message>
     <message>
         <source>&amp;Case sensitive</source>
-        <translation type="unfinished"></translation>
+        <translation>大文字と小文字を区別(&amp;C)</translation>
     </message>
     <message>
         <source>First page</source>
-        <translation type="unfinished"></translation>
+        <translation>最初のページ</translation>
     </message>
     <message>
         <source>Previous page</source>
@@ -19025,14 +20250,14 @@ WARNING!!! Before registering a new transport, it is recommended to add its jid 
     </message>
     <message>
         <source>Last page</source>
-        <translation type="unfinished"></translation>
+        <translation>最後のページ</translation>
     </message>
 </context>
 <context>
     <name>StorageNotesPlugin</name>
     <message>
         <source>Storage Notes</source>
-        <translation type="unfinished"></translation>
+        <translation>ストレージノート</translation>
     </message>
     <message>
         <source>Author: </source>
@@ -19046,11 +20271,13 @@ WARNING!!! Before registering a new transport, it is recommended to add its jid 
         <source>This plugin is an implementation of XEP-0049: Private XML Storage.
 The plugin is fully compatible with notes saved using Miranda IM.
 The plugin is designed to keep notes on the XMPP server with the ability to access them from anywhere using Psi or Miranda IM.</source>
-        <translation type="unfinished"></translation>
+        <translation>このプラグインは XEP-0049: Private XML Storage の実装です。
+このプラグインは Miranda IM で保存されたノートと完全に互換性があります。
+このプラグインは、Psi または Miranda IM を使用してどこからでもアクセスできるように、XMPP サーバー上にノートを保存するためのものです。</translation>
     </message>
     <message>
         <source>&lt;a href=&quot;https://psi-im.org/wiki/doku.php?id=en:plugins#storage_notes_plugin&quot;&gt;Wiki (Online)&lt;/a&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;a href=&quot;https://psi-im.org/wiki/doku.php?id=en:plugins#storage_notes_plugin&quot;&gt;Wiki (オンライン)&lt;/a&gt;</translation>
     </message>
 </context>
 <context>
@@ -19077,7 +20304,7 @@ The plugin is designed to keep notes on the XMPP server with the ability to acce
     </message>
     <message>
         <source>Hide All Tabs</source>
-        <translation type="unfinished"></translation>
+        <translation>すべてのタブを隠す</translation>
     </message>
     <message>
         <source>Detach Current Tab</source>
@@ -19109,11 +20336,11 @@ The plugin is designed to keep notes on the XMPP server with the ability to acce
     </message>
     <message>
         <source>Unpin Tab</source>
-        <translation type="unfinished"></translation>
+        <translation>タブのピン留めを解除</translation>
     </message>
     <message>
         <source>Pin Tab</source>
-        <translation type="unfinished"></translation>
+        <translation>タブをピン留め</translation>
     </message>
     <message>
         <source>%1 (Inactive)</source>
@@ -19124,7 +20351,7 @@ The plugin is designed to keep notes on the XMPP server with the ability to acce
     <name>TaskBarNotifier::Private</name>
     <message>
         <source>Quit %1 application</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 アプリケーションを終了</translation>
     </message>
 </context>
 <context>
@@ -19359,11 +20586,11 @@ Please correct and try again.</source>
     <name>TicTacToe</name>
     <message>
         <source>Opponent starts</source>
-        <translation type="unfinished"></translation>
+        <translation>相手が先手</translation>
     </message>
     <message>
         <source>You start</source>
-        <translation type="unfinished"></translation>
+        <translation>あなたが先手</translation>
     </message>
     <message>
         <source>Play!</source>
@@ -19375,27 +20602,27 @@ Please correct and try again.</source>
     </message>
     <message>
         <source>Click Play to start</source>
-        <translation type="unfinished"></translation>
+        <translation>「開始」をクリックしてスタート</translation>
     </message>
     <message>
         <source>Make your move</source>
-        <translation type="unfinished"></translation>
+        <translation>あなたの番です</translation>
     </message>
     <message>
         <source>Waiting for other player</source>
-        <translation type="unfinished"></translation>
+        <translation>相手の手を待っています</translation>
     </message>
     <message>
         <source>You won!</source>
-        <translation type="unfinished"></translation>
+        <translation>あなたの勝ちです!</translation>
     </message>
     <message>
         <source>Opponent won!</source>
-        <translation type="unfinished"></translation>
+        <translation>相手の勝ちです!</translation>
     </message>
     <message>
         <source>It&apos;s a draw</source>
-        <translation type="unfinished"></translation>
+        <translation>引き分けです</translation>
     </message>
 </context>
 <context>
@@ -19474,7 +20701,7 @@ And these work only in groupchat dialog:
     </message>
     <message>
         <source>Did you know that you can register multiple XMPP accounts with Psi? If you like to separate your work from your personal account, you can.  If you are a power user who wants to test the latest XMPP features on an unstable server, you can do that -- without running a second client to connect to your stable server.  Just click Add in the Account Setup screen.</source>
-        <translation type="unfinished"></translation>
+        <translation>Psi で複数の XMPP アカウントを登録できることを知っていますか? 仕事用と個人用のアカウントを分けたい場合にも可能です。不安定なサーバーで最新の XMPP 機能を試したいパワーユーザーも、安定したサーバーに接続するために 2 つ目のクライアントを起動することなく実行できます。アカウント設定画面で「追加」をクリックするだけです。</translation>
     </message>
     <message>
         <source>Did you know that you can use checkboxes in Account Setup dialog to enable/disable accounts? This may be useful in the case of an account that you use rarely, so it will not clutter your roster.</source>
@@ -19553,30 +20780,31 @@ We hope that you will enjoy using it as we have enjoyed making it!
     <message>
         <source>This is the last tip.
 &lt;br&gt;&lt;br&gt;If you want to contribute your own &quot;tip of the day&quot;, please publish it on the &lt;a href=&quot;https://groups.google.com/g/psi-users?pli=1&quot;&gt;Psi Forums&lt;/a&gt; (or mail it to the one of the developers), and we&apos;ll be happy to integrate it for the next release.</source>
-        <translation type="unfinished"></translation>
+        <translation>これが最後のヒントです。
+&lt;br&gt;&lt;br&gt;独自の「今日のヒント」を提供したい場合は、&lt;a href=&quot;https://groups.google.com/g/psi-users?pli=1&quot;&gt;Psiフォーラム&lt;/a&gt; で公開してください (または開発者の一人にメールで送ってください)。次のリリースに喜んで取り入れます。</translation>
     </message>
     <message>
         <source>Do you chat on third-party IM networks such as Telegram and WhatsApp?  Try enabling the &quot;transport-specific icons&quot; option.  This will allow you to quickly see at a glance which network your buddy is using.  Then you can convince him to switch to XMPP. &lt;icon name=&quot;psi/smile&quot;&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>Telegram や WhatsApp などのサードパーティ IM ネットワークでチャットしていますか? 「トランスポート固有のアイコン」オプションを有効にしてみてください。これにより、友人がどのネットワークを使用しているかをひと目で確認できます。そうすれば、XMPP への切り替えを勧めることができます。 &lt;icon name=&quot;psi/smile&quot;&gt;</translation>
     </message>
 </context>
 <context>
     <name>ToolBar</name>
     <message>
         <source>Line Width:</source>
-        <translation type="unfinished"></translation>
+        <translation>線の太さ:</translation>
     </message>
     <message>
         <source>Line width</source>
-        <translation type="unfinished"></translation>
+        <translation>線の太さ</translation>
     </message>
     <message>
         <source>Select Color</source>
-        <translation type="unfinished"></translation>
+        <translation>色を選択</translation>
     </message>
     <message>
         <source>Pen</source>
-        <translation type="unfinished"></translation>
+        <translation>ペン</translation>
     </message>
     <message>
         <source>Select</source>
@@ -19584,7 +20812,7 @@ We hope that you will enjoy using it as we have enjoyed making it!
     </message>
     <message>
         <source>Cut</source>
-        <translation type="unfinished"></translation>
+        <translation>切り取り</translation>
     </message>
     <message>
         <source>Copy</source>
@@ -19592,7 +20820,7 @@ We hope that you will enjoy using it as we have enjoyed making it!
     </message>
     <message>
         <source>Paste</source>
-        <translation type="unfinished"></translation>
+        <translation>貼り付け</translation>
     </message>
     <message>
         <source>Rotate</source>
@@ -19600,22 +20828,22 @@ We hope that you will enjoy using it as we have enjoyed making it!
     </message>
     <message>
         <source>Insert Text</source>
-        <translation type="unfinished"></translation>
+        <translation>テキストを挿入</translation>
     </message>
     <message>
         <source>Undo</source>
-        <translation type="unfinished"></translation>
+        <translation>元に戻す</translation>
     </message>
 </context>
 <context>
     <name>TranslatePlugin</name>
     <message>
         <source>from</source>
-        <translation type="unfinished"></translation>
+        <translation>から</translation>
     </message>
     <message>
         <source>to</source>
-        <translation type="unfinished"></translation>
+        <translation>へ</translation>
     </message>
     <message>
         <source>Add</source>
@@ -19627,19 +20855,19 @@ We hope that you will enjoy using it as we have enjoyed making it!
     </message>
     <message>
         <source>ShortCut:</source>
-        <translation type="unfinished"></translation>
+        <translation>ショートカット:</translation>
     </message>
     <message>
         <source>Modify</source>
-        <translation type="unfinished"></translation>
+        <translation>変更</translation>
     </message>
     <message>
         <source>Not translating &quot;Nickname:&quot;</source>
-        <translation type="unfinished"></translation>
+        <translation>「ニックネーム:」は翻訳しません</translation>
     </message>
     <message>
         <source>Restore Defaults Settings</source>
-        <translation type="unfinished"></translation>
+        <translation>デフォルト設定に戻す</translation>
     </message>
     <message>
         <source>Author: </source>
@@ -19648,7 +20876,8 @@ We hope that you will enjoy using it as we have enjoyed making it!
     <message>
         <source>This plugin allows you to convert selected text into another language.
 </source>
-        <translation type="unfinished"></translation>
+        <translation>このプラグインは、選択したテキストを別の言語に変換します。
+</translation>
     </message>
 </context>
 <context>
@@ -19662,7 +20891,7 @@ We hope that you will enjoy using it as we have enjoyed making it!
     <name>TypeAheadFindBar</name>
     <message>
         <source>&amp;Case sensitive</source>
-        <translation type="unfinished"></translation>
+        <translation>大文字と小文字を区別(&amp;C)</translation>
     </message>
     <message>
         <source>Search</source>
@@ -19674,7 +20903,7 @@ We hope that you will enjoy using it as we have enjoyed making it!
     </message>
     <message>
         <source>Find previous</source>
-        <translation type="unfinished"></translation>
+        <translation>前を検索</translation>
     </message>
 </context>
 <context>
@@ -19720,31 +20949,31 @@ We hope that you will enjoy using it as we have enjoyed making it!
     <name>UploadManager</name>
     <message>
         <source>Getting storage...</source>
-        <translation type="unfinished"></translation>
+        <translation>ストレージを取得しています...</translation>
     </message>
     <message>
         <source>Can&apos;t get storage</source>
-        <translation type="unfinished"></translation>
+        <translation>ストレージを取得できません</translation>
     </message>
     <message>
         <source>Starting upload...</source>
-        <translation type="unfinished"></translation>
+        <translation>アップロードを開始しています...</translation>
     </message>
     <message>
         <source>Error opening file!</source>
-        <translation type="unfinished"></translation>
+        <translation>ファイルを開く際にエラーが発生しました!</translation>
     </message>
     <message>
         <source>Verifying...</source>
-        <translation type="unfinished"></translation>
+        <translation>検証しています...</translation>
     </message>
     <message>
         <source>Uploaded successfully</source>
-        <translation type="unfinished"></translation>
+        <translation>アップロードに成功しました</translation>
     </message>
     <message>
         <source>Verifying failed</source>
-        <translation type="unfinished"></translation>
+        <translation>検証に失敗しました</translation>
     </message>
 </context>
 <context>
@@ -19769,7 +20998,21 @@ To work with Kaffeine player you must have player version (&gt;= 1.0), additiona
 To work with GNOME MPlayer additional configuration is not needed;
 
 To work with Parole player you need to enable MPRIS2 module/plugin.</source>
-        <translation type="unfinished"></translation>
+        <translation>このプラグインは、選択した動画プレーヤーで動画を視聴しているときにカスタムステータスを設定するためのものです。 
+注: このプラグインは Linux 系オペレーティングシステムと Windows OS で動作するように設計されています。 
+
+Linux では、プラグインは動画プレーヤーとの連携に DBUS を使用し、全画面アプリケーションの検出に X11 関数を使用します (Wayland では動作しません)。 
+Windows では、プラグインは全画面アプリケーションの検出に WinAPI 関数を使用します。 
+
+Totem プレーヤーで動作させるには、このプレーヤーで適切なプラグインを有効にする必要があります (編集\プラグイン\D-Bus);
+
+VLC プレーヤーで動作させるには、プレーヤー設定の「インターフェース\コントロールインターフェース」セクションの「詳細設定」タブで「コントロールインターフェース D-Bus」オプションを有効にする必要があります; 
+
+Kaffeine プレーヤーで動作させるには、プレーヤーのバージョン (&gt;= 1.0) が必要で、追加の設定は不要です; 
+
+GNOME MPlayer で動作させるには、追加の設定は不要です;
+
+Parole プレーヤーで動作させるには、MPRIS2 モジュール/プラグインを有効にする必要があります。</translation>
     </message>
 </context>
 <context>
@@ -19784,35 +21027,35 @@ To work with Parole player you need to enable MPRIS2 module/plugin.</source>
     </message>
     <message>
         <source>Save Changes</source>
-        <translation type="unfinished"></translation>
+        <translation>変更を保存</translation>
     </message>
     <message>
         <source>Delete Log</source>
-        <translation type="unfinished"></translation>
+        <translation>ログを削除</translation>
     </message>
     <message>
         <source>Update Log</source>
-        <translation type="unfinished"></translation>
+        <translation>ログを更新</translation>
     </message>
     <message>
         <source>Delete log file</source>
-        <translation type="unfinished"></translation>
+        <translation>ログファイルを削除</translation>
     </message>
     <message>
         <source>Are you sure?</source>
-        <translation type="unfinished"></translation>
+        <translation>本当によろしいですか?</translation>
     </message>
     <message>
         <source>Save log</source>
-        <translation type="unfinished"></translation>
+        <translation>ログを保存</translation>
     </message>
     <message>
         <source>New messages has been added to log. If you save your changes, you will lose them</source>
-        <translation type="unfinished"></translation>
+        <translation>ログに新しいメッセージが追加されました。変更を保存すると、それらのメッセージは失われます</translation>
     </message>
     <message>
         <source>Do you want to save your changes?</source>
-        <translation type="unfinished"></translation>
+        <translation>変更を保存しますか?</translation>
     </message>
 </context>
 <context>
@@ -19862,47 +21105,47 @@ To work with Parole player you need to enable MPRIS2 module/plugin.</source>
     </message>
     <message>
         <source>Save Changes</source>
-        <translation type="unfinished"></translation>
+        <translation>変更を保存</translation>
     </message>
     <message>
         <source>Delete Log</source>
-        <translation type="unfinished"></translation>
+        <translation>ログを削除</translation>
     </message>
     <message>
         <source>Update Log</source>
-        <translation type="unfinished"></translation>
+        <translation>ログを更新</translation>
     </message>
     <message>
         <source>Delete log file</source>
-        <translation type="unfinished"></translation>
+        <translation>ログファイルを削除</translation>
     </message>
     <message>
         <source>Are you sure?</source>
-        <translation type="unfinished"></translation>
+        <translation>本当によろしいですか?</translation>
     </message>
     <message>
         <source>Save log</source>
-        <translation type="unfinished"></translation>
+        <translation>ログを保存</translation>
     </message>
     <message>
         <source>New messages has been added to log. If you save your changes, you will lose them</source>
-        <translation type="unfinished"></translation>
+        <translation>ログに新しいメッセージが追加されました。変更を保存すると、それらのメッセージは失われます</translation>
     </message>
     <message>
         <source>Do you want to save your changes?</source>
-        <translation type="unfinished"></translation>
+        <translation>変更を保存しますか?</translation>
     </message>
     <message>
         <source>Check</source>
-        <translation type="unfinished"></translation>
+        <translation>チェック</translation>
     </message>
     <message>
         <source>Uncheck</source>
-        <translation type="unfinished"></translation>
+        <translation>チェックを外す</translation>
     </message>
     <message>
         <source>Invert</source>
-        <translation type="unfinished"></translation>
+        <translation>反転</translation>
     </message>
 </context>
 <context>
@@ -19971,15 +21214,15 @@ To work with Parole player you need to enable MPRIS2 module/plugin.</source>
     <name>Watcher</name>
     <message>
         <source>Empty item</source>
-        <translation type="unfinished"></translation>
+        <translation>空の項目</translation>
     </message>
     <message>
         <source> change status to </source>
-        <translation type="unfinished"></translation>
+        <translation> ステータスを変更: </translation>
     </message>
     <message>
         <source>Don&apos;t watch for JID</source>
-        <translation type="unfinished"></translation>
+        <translation>JID を監視しない</translation>
     </message>
     <message>
         <source>Choose a sound file</source>
@@ -19991,15 +21234,15 @@ To work with Parole player you need to enable MPRIS2 module/plugin.</source>
     </message>
     <message>
         <source>&lt;br&gt;Status Message: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;br&gt;ステータスメッセージ: %1</translation>
     </message>
     <message>
         <source>Watcher Plugin</source>
-        <translation type="unfinished"></translation>
+        <translation>ウォッチャープラグイン</translation>
     </message>
     <message>
         <source>Watch for JID</source>
-        <translation type="unfinished"></translation>
+        <translation>JID を監視</translation>
     </message>
     <message>
         <source>Author: </source>
@@ -20012,7 +21255,8 @@ To work with Parole player you need to enable MPRIS2 module/plugin.</source>
     <message>
         <source>This plugin is designed to monitor the status of specific roster contacts, as well as for substitution of standard sounds of incoming messages.
 On the first tab set up a list of contacts for the status of which is monitored. When the status of such contacts changes a popup window will be shown and when the status changes to online a custom sound can be played.On the second tab is configured list of items, the messages are being monitored. Each element can contain a regular expression to check for matches with JID, from which the message arrives, a list of regular expressions to check for matches with the text of an incoming message, the path to sound file which will be played in case of coincidence, as well as the setting, whether the sound is played always, even if the global sounds off. </source>
-        <translation type="unfinished"></translation>
+        <translation>このプラグインは、特定の名簿の連絡先のステータスを監視し、受信メッセージの標準サウンドを置き換えるためのものです。
+最初のタブでは、ステータスを監視する連絡先のリストを設定します。そのような連絡先のステータスが変わるとポップアップウィンドウが表示され、ステータスがオンラインに変わったときにカスタムサウンドを再生できます。2 番目のタブでは、メッセージを監視する項目のリストを設定します。各要素には、メッセージの送信元 JID との一致を確認する正規表現、受信メッセージのテキストとの一致を確認する正規表現のリスト、一致した場合に再生するサウンドファイルのパス、およびグローバルサウンドがオフでも常にサウンドを再生するかどうかの設定を含めることができます。 </translation>
     </message>
 </context>
 <context>
@@ -20221,23 +21465,23 @@ Do you still want to close the window?</source>
     </message>
     <message>
         <source>Answered on another device.</source>
-        <translation type="unfinished"></translation>
+        <translation>別のデバイスで応答しました。</translation>
     </message>
     <message>
         <source>Declined on another device.</source>
-        <translation type="unfinished"></translation>
+        <translation>別のデバイスで辞退しました。</translation>
     </message>
     <message>
         <source>The whiteboard invitation was declined.</source>
-        <translation type="unfinished"></translation>
+        <translation>ホワイトボードへの招待が辞退されました。</translation>
     </message>
     <message>
         <source>The whiteboard invitation was withdrawn.</source>
-        <translation type="unfinished"></translation>
+        <translation>ホワイトボードへの招待が取り消されました。</translation>
     </message>
     <message>
         <source>The whiteboard session has ended.</source>
-        <translation type="unfinished"></translation>
+        <translation>ホワイトボードセッションが終了しました。</translation>
     </message>
 </context>
 <context>
@@ -20256,7 +21500,7 @@ Do you still want to close the window?</source>
     </message>
     <message>
         <source>Clear the whiteboard for everyone</source>
-        <translation type="unfinished"></translation>
+        <translation>全員のホワイトボードを消去</translation>
     </message>
     <message>
         <source>Clear the whiteboard</source>
@@ -20280,11 +21524,11 @@ Do you still want to close the window?</source>
     </message>
     <message>
         <source>Import SVG</source>
-        <translation type="unfinished"></translation>
+        <translation>SVGをインポート</translation>
     </message>
     <message>
         <source>Add the drawing of an SVG file</source>
-        <translation type="unfinished"></translation>
+        <translation>SVGファイルの描画を追加</translation>
     </message>
     <message>
         <source>Thin stroke</source>
@@ -20312,23 +21556,23 @@ Do you still want to close the window?</source>
     </message>
     <message>
         <source>Draw lines</source>
-        <translation type="unfinished"></translation>
+        <translation>線を描画</translation>
     </message>
     <message>
         <source>Draw rectangles</source>
-        <translation type="unfinished"></translation>
+        <translation>四角形を描画</translation>
     </message>
     <message>
         <source>Draw ellipses</source>
-        <translation type="unfinished"></translation>
+        <translation>楕円を描画</translation>
     </message>
     <message>
         <source>Draw rhombuses</source>
-        <translation type="unfinished"></translation>
+        <translation>ひし形を描画</translation>
     </message>
     <message>
         <source>Add text</source>
-        <translation type="unfinished"></translation>
+        <translation>テキストを追加</translation>
     </message>
     <message>
         <source>Add images</source>
@@ -20340,11 +21584,11 @@ Do you still want to close the window?</source>
     </message>
     <message>
         <source>Controls</source>
-        <translation type="unfinished"></translation>
+        <translation>操作</translation>
     </message>
     <message>
         <source>Mouse and keyboard controls</source>
-        <translation type="unfinished"></translation>
+        <translation>マウスとキーボードの操作</translation>
     </message>
     <message>
         <source>Whiteboard toolbar</source>
@@ -20352,67 +21596,67 @@ Do you still want to close the window?</source>
     </message>
     <message>
         <source>Right-click or Control-click</source>
-        <translation type="unfinished"></translation>
+        <translation>右クリックまたはControlキーを押しながらクリック</translation>
     </message>
     <message>
         <source>Right-drag (two-finger click and drag on a trackpad)</source>
-        <translation type="unfinished"></translation>
+        <translation>右ドラッグ (トラックパッドでは2本指でクリックしてドラッグ)</translation>
     </message>
     <message>
         <source>Space + drag, or two-finger scroll</source>
-        <translation type="unfinished"></translation>
+        <translation>Spaceキー + ドラッグ、または2本指スクロール</translation>
     </message>
     <message>
         <source>%1 + scroll, or pinch</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 + スクロール、またはピンチ</translation>
     </message>
     <message>
         <source>Ctrl</source>
-        <translation type="unfinished"></translation>
+        <translation>Ctrl</translation>
     </message>
     <message>
         <source>Alt</source>
-        <translation type="unfinished"></translation>
+        <translation>Alt</translation>
     </message>
     <message>
         <source>Shift</source>
-        <translation type="unfinished"></translation>
+        <translation>Shift</translation>
     </message>
     <message>
         <source>Right-click</source>
-        <translation type="unfinished"></translation>
+        <translation>右クリック</translation>
     </message>
     <message>
         <source>Right-drag</source>
-        <translation type="unfinished"></translation>
+        <translation>右ドラッグ</translation>
     </message>
     <message>
         <source>Middle-drag or Space + drag; the wheel scrolls</source>
-        <translation type="unfinished"></translation>
+        <translation>中ドラッグまたはSpaceキー + ドラッグ、ホイールでスクロールします</translation>
     </message>
     <message>
         <source>%1 + wheel, or pinch on a touchpad</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 + ホイール、またはタッチパッドでピンチ</translation>
     </message>
     <message>
         <source>Drawing</source>
-        <translation type="unfinished"></translation>
+        <translation>描画</translation>
     </message>
     <message>
         <source>Draw with the current tool</source>
-        <translation type="unfinished"></translation>
+        <translation>現在のツールで描画</translation>
     </message>
     <message>
         <source>Left button</source>
-        <translation type="unfinished"></translation>
+        <translation>左ボタン</translation>
     </message>
     <message>
         <source>Straight line</source>
-        <translation type="unfinished"></translation>
+        <translation>直線</translation>
     </message>
     <message>
         <source>%1 + drag with the pen</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 + ペンでドラッグ</translation>
     </message>
     <message>
         <source>Tools</source>
@@ -20420,63 +21664,63 @@ Do you still want to close the window?</source>
     </message>
     <message>
         <source>V select, P pen, L line, R rectangle, O ellipse, D rhombus, T text, I image, E eraser</source>
-        <translation type="unfinished"></translation>
+        <translation>V 選択、P ペン、L 線、R 四角形、O 楕円、D ひし形、T テキスト、I 画像、E 消しゴム</translation>
     </message>
     <message>
         <source>Square, circle</source>
-        <translation type="unfinished"></translation>
+        <translation>正方形、円</translation>
     </message>
     <message>
         <source>%1 + drag with the rectangle or ellipse tool</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 + 四角形または楕円ツールでドラッグ</translation>
     </message>
     <message>
         <source>Stroke width and text size</source>
-        <translation type="unfinished"></translation>
+        <translation>線幅とテキストサイズ</translation>
     </message>
     <message>
         <source>Selection</source>
-        <translation type="unfinished"></translation>
+        <translation>選択</translation>
     </message>
     <message>
         <source>Select and move</source>
-        <translation type="unfinished"></translation>
+        <translation>選択と移動</translation>
     </message>
     <message>
         <source>%1 + drag an item (or the Select tool)</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 + アイテムをドラッグ (または選択ツール)</translation>
     </message>
     <message>
         <source>Select an area</source>
-        <translation type="unfinished"></translation>
+        <translation>範囲を選択</translation>
     </message>
     <message>
         <source>%1 + drag on the empty canvas</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 + 何もないキャンバス上でドラッグ</translation>
     </message>
     <message>
         <source>Add to or remove from the selection</source>
-        <translation type="unfinished"></translation>
+        <translation>選択に追加または選択から削除</translation>
     </message>
     <message>
         <source>%1 + %2 + click</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 + %2 + クリック</translation>
     </message>
     <message>
         <source>Select all / deselect</source>
-        <translation type="unfinished"></translation>
+        <translation>すべて選択 / 選択解除</translation>
     </message>
     <message>
         <source>%1 / Esc</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 / Esc</translation>
     </message>
     <message>
         <source>Move by 1 or 10 units</source>
-        <translation type="unfinished"></translation>
+        <translation>1または10単位ずつ移動</translation>
     </message>
     <message>
         <source>Arrow keys / %1 + arrow keys</source>
-        <translation type="unfinished"></translation>
+        <translation>矢印キー / %1 + 矢印キー</translation>
     </message>
     <message>
         <source>Scale</source>
@@ -20484,7 +21728,7 @@ Do you still want to close the window?</source>
     </message>
     <message>
         <source>%1 + %2 + drag the selection, or + and −</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 + %2 + 選択範囲をドラッグ、または + と −</translation>
     </message>
     <message>
         <source>Rotate</source>
@@ -20492,11 +21736,11 @@ Do you still want to close the window?</source>
     </message>
     <message>
         <source>%1, %2 + wheel, or , and . (15°), &lt; and &gt; (1°)</source>
-        <translation type="unfinished"></translation>
+        <translation>%1、%2 + ホイール、または , と . (15°)、&lt; と &gt; (1°)</translation>
     </message>
     <message>
         <source>Duplicate</source>
-        <translation type="unfinished"></translation>
+        <translation>複製</translation>
     </message>
     <message>
         <source>Delete</source>
@@ -20504,35 +21748,35 @@ Do you still want to close the window?</source>
     </message>
     <message>
         <source>Delete or Backspace</source>
-        <translation type="unfinished"></translation>
+        <translation>DeleteキーまたはBackspaceキー</translation>
     </message>
     <message>
         <source>Group / ungroup</source>
-        <translation type="unfinished"></translation>
+        <translation>グループ化 / グループ解除</translation>
     </message>
     <message>
         <source>%1 / %2</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 / %2</translation>
     </message>
     <message>
         <source>Bring forward / send backward</source>
-        <translation type="unfinished"></translation>
+        <translation>前面へ移動 / 背面へ移動</translation>
     </message>
     <message>
         <source>Page Up / Page Down</source>
-        <translation type="unfinished"></translation>
+        <translation>Page Up / Page Down</translation>
     </message>
     <message>
         <source>Bring to front / send to back</source>
-        <translation type="unfinished"></translation>
+        <translation>最前面へ移動 / 最背面へ移動</translation>
     </message>
     <message>
         <source>Home / End</source>
-        <translation type="unfinished"></translation>
+        <translation>Home / End</translation>
     </message>
     <message>
         <source>Item menu</source>
-        <translation type="unfinished"></translation>
+        <translation>アイテムメニュー</translation>
     </message>
     <message>
         <source>View</source>
@@ -20540,35 +21784,35 @@ Do you still want to close the window?</source>
     </message>
     <message>
         <source>Zoom</source>
-        <translation type="unfinished"></translation>
+        <translation>ズーム</translation>
     </message>
     <message>
         <source>%1, %2 / %3</source>
-        <translation type="unfinished"></translation>
+        <translation>%1、%2 / %3</translation>
     </message>
     <message>
         <source>Fit the canvas</source>
-        <translation type="unfinished"></translation>
+        <translation>キャンバスに合わせる</translation>
     </message>
     <message>
         <source>Pan a zoomed canvas</source>
-        <translation type="unfinished"></translation>
+        <translation>拡大したキャンバスをパン</translation>
     </message>
     <message>
         <source>Images</source>
-        <translation type="unfinished"></translation>
+        <translation>画像</translation>
     </message>
     <message>
         <source>Insert</source>
-        <translation type="unfinished"></translation>
+        <translation>挿入</translation>
     </message>
     <message>
         <source>Drop image files on the canvas, paste with %1, or click with the image tool</source>
-        <translation type="unfinished"></translation>
+        <translation>画像ファイルをキャンバスにドロップ、%1で貼り付け、または画像ツールでクリック</translation>
     </message>
     <message>
         <source>Whiteboard Controls</source>
-        <translation type="unfinished"></translation>
+        <translation>ホワイトボードの操作</translation>
     </message>
     <message>
         <source>Set new width:</source>
@@ -20588,7 +21832,7 @@ Do you still want to close the window?</source>
     </message>
     <message>
         <source>Save Whiteboard</source>
-        <translation type="unfinished"></translation>
+        <translation>ホワイトボードを保存</translation>
     </message>
     <message>
         <source>Scalable Vector Graphics (*.svg)</source>
@@ -20596,7 +21840,7 @@ Do you still want to close the window?</source>
     </message>
     <message>
         <source>The file is not an SVG document.</source>
-        <translation type="unfinished"></translation>
+        <translation>このファイルはSVGドキュメントではありません。</translation>
     </message>
 </context>
 <context>
@@ -20607,11 +21851,11 @@ Do you still want to close the window?</source>
     </message>
     <message>
         <source>Images (*.png *.jpg *.jpeg *.gif *.bmp *.webp)</source>
-        <translation type="unfinished"></translation>
+        <translation>画像 (*.png *.jpg *.jpeg *.gif *.bmp *.webp)</translation>
     </message>
     <message>
         <source>Add text</source>
-        <translation type="unfinished"></translation>
+        <translation>テキストを追加</translation>
     </message>
     <message>
         <source>Text:</source>
@@ -20666,27 +21910,27 @@ Do you still want to close the window?</source>
     </message>
     <message>
         <source>SM</source>
-        <translation type="unfinished"></translation>
+        <translation>SM</translation>
     </message>
     <message>
         <source>XMPP Console</source>
-        <translation type="unfinished"></translation>
+        <translation>XMPPコンソール</translation>
     </message>
     <message>
         <source>&lt;message&gt; stanza used to send information to other XMPP entities without requiring a response.</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;message&gt;スタンザは、応答を必要とせずに他のXMPPエンティティに情報を送信するために使用されます。</translation>
     </message>
     <message>
         <source>&lt;presence&gt; stanza used for status of other clients and components. It&apos;s a multi-cast so extensions use it to broadcast own things to contacts, such as capabilities, music choice, or location.</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;presence&gt;スタンザは、他のクライアントやコンポーネントの状態に使用されます。マルチキャストであるため、拡張機能は機能、音楽の選択、位置情報などをコンタクトにブロードキャストするために使用します。</translation>
     </message>
     <message>
         <source>&lt;iq&gt; (info/query) stanza used for requesting and modifying information.</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;iq&gt; (info/query) スタンザは、情報の要求と変更に使用されます。</translation>
     </message>
     <message>
         <source>&lt;a&gt; (ack) and &lt;r&gt; (request ack) stanzas used to acknowledge successful receipt of a stanza.</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;a&gt; (ack) と &lt;r&gt; (request ack) スタンザは、スタンザの受信成功を確認するために使用されます。</translation>
     </message>
 </context>
 <context>
@@ -20736,7 +21980,7 @@ Do you still want to close the window?</source>
     </message>
     <message>
         <source>Query version</source>
-        <translation type="unfinished"></translation>
+        <translation>バージョン問い合わせ</translation>
     </message>
     <message>
         <source>Add to roster</source>
@@ -20744,7 +21988,7 @@ Do you still want to close the window?</source>
     </message>
     <message>
         <source>Message Carbons</source>
-        <translation type="unfinished"></translation>
+        <translation>メッセージカーボン</translation>
     </message>
     <message>
         <source>vCard</source>
@@ -20755,7 +21999,7 @@ Do you still want to close the window?</source>
     <name>XMPP::JT_Message</name>
     <message>
         <source>Unable to serialize message stanza</source>
-        <translation type="unfinished"></translation>
+        <translation>メッセージスタンザをシリアライズできません</translation>
     </message>
 </context>
 <context>
@@ -20766,85 +22010,85 @@ Do you still want to close the window?</source>
     </message>
     <message>
         <source>No vCard available</source>
-        <translation type="unfinished"></translation>
+        <translation>利用可能なvCardがありません</translation>
     </message>
 </context>
 <context>
     <name>XMPP::LinkLocalService</name>
     <message>
         <source>The serverless name is too long for DNS-SD.</source>
-        <translation type="unfinished"></translation>
+        <translation>サーバーレス名がDNS-SDには長すぎます。</translation>
     </message>
     <message>
         <source>Cannot publish the serverless address on this network.</source>
-        <translation type="unfinished"></translation>
+        <translation>このネットワークではサーバーレスアドレスを公開できません。</translation>
     </message>
     <message>
         <source>Cannot announce serverless presence.</source>
-        <translation type="unfinished"></translation>
+        <translation>サーバーレスのプレゼンスを通知できません。</translation>
     </message>
     <message>
         <source>Cannot find the peer&apos;s TCP service.</source>
-        <translation type="unfinished"></translation>
+        <translation>ピアのTCPサービスが見つかりません。</translation>
     </message>
     <message>
         <source>Cannot bind to the selected network interface.</source>
-        <translation type="unfinished"></translation>
+        <translation>選択したネットワークインターフェースにバインドできません。</translation>
     </message>
     <message>
         <source>Too many serverless connections.</source>
-        <translation type="unfinished"></translation>
+        <translation>サーバーレス接続が多すぎます。</translation>
     </message>
     <message>
         <source>The peer&apos;s TCP connection failed.</source>
-        <translation type="unfinished"></translation>
+        <translation>ピアのTCP接続に失敗しました。</translation>
     </message>
     <message>
         <source>Serverless peer lookup timed out.</source>
-        <translation type="unfinished"></translation>
+        <translation>サーバーレスピアの検索がタイムアウトしました。</translation>
     </message>
     <message>
         <source>Invalid serverless user@machine identity.</source>
-        <translation type="unfinished"></translation>
+        <translation>無効なサーバーレスのuser@machine識別子です。</translation>
     </message>
     <message>
         <source>Cannot start serverless messaging on the selected network interface or port.</source>
-        <translation type="unfinished"></translation>
+        <translation>選択したネットワークインターフェースまたはポートでサーバーレスメッセージングを開始できません。</translation>
     </message>
     <message>
         <source>Serverless discovery failed.</source>
-        <translation type="unfinished"></translation>
+        <translation>サーバーレス検出に失敗しました。</translation>
     </message>
     <message>
         <source>This Iris build does not include JDNS serverless discovery.</source>
-        <translation type="unfinished"></translation>
+        <translation>このIrisビルドにはJDNSサーバーレス検出が含まれていません。</translation>
     </message>
     <message>
         <source>This user is no longer visible on the local network.</source>
-        <translation type="unfinished"></translation>
+        <translation>このユーザーはローカルネットワーク上で表示されなくなりました。</translation>
     </message>
     <message>
         <source>Too many pending serverless messages or connections.</source>
-        <translation type="unfinished"></translation>
+        <translation>保留中のサーバーレスメッセージまたは接続が多すぎます。</translation>
     </message>
 </context>
 <context>
     <name>XMPP::RemoteNameProvider</name>
     <message>
         <source>The connection to the DNS server was refused</source>
-        <translation type="unfinished"></translation>
+        <translation>DNSサーバーへの接続が拒否されました</translation>
     </message>
     <message>
         <source>The DNS server host was not found</source>
-        <translation type="unfinished"></translation>
+        <translation>DNSサーバーのホストが見つかりませんでした</translation>
     </message>
     <message>
         <source>Could not connect to the proxy</source>
-        <translation type="unfinished"></translation>
+        <translation>プロキシーに接続できませんでした</translation>
     </message>
     <message>
         <source>The proxy refused the connection to the DNS server</source>
-        <translation type="unfinished"></translation>
+        <translation>プロキシーがDNSサーバーへの接続を拒否しました</translation>
     </message>
     <message>
         <source>Proxy authentication failed</source>
@@ -20852,55 +22096,55 @@ Do you still want to close the window?</source>
     </message>
     <message>
         <source>The connection to the DNS server failed</source>
-        <translation type="unfinished"></translation>
+        <translation>DNSサーバーへの接続に失敗しました</translation>
     </message>
     <message>
         <source>Invalid DNS server address</source>
-        <translation type="unfinished"></translation>
+        <translation>DNSサーバーアドレスが無効です</translation>
     </message>
     <message>
         <source>The DNS resolver failed to start</source>
-        <translation type="unfinished"></translation>
+        <translation>DNSリゾルバーの起動に失敗しました</translation>
     </message>
     <message>
         <source>Could not start the DNS lookup</source>
-        <translation type="unfinished"></translation>
+        <translation>DNSルックアップを開始できませんでした</translation>
     </message>
     <message>
         <source>DNS server %1 did not answer in time</source>
-        <translation type="unfinished"></translation>
+        <translation>DNSサーバー %1 が時間内に応答しませんでした</translation>
     </message>
     <message>
         <source>Unsupported proxy type for DNS</source>
-        <translation type="unfinished"></translation>
+        <translation>DNSでサポートされていないプロキシータイプです</translation>
     </message>
     <message>
         <source>The connection to DNS server %1 was lost</source>
-        <translation type="unfinished"></translation>
+        <translation>DNSサーバー %1 への接続が失われました</translation>
     </message>
     <message>
         <source>TLS is not available for DNS over HTTPS</source>
-        <translation type="unfinished"></translation>
+        <translation>DNS over HTTPSではTLSを利用できません</translation>
     </message>
     <message>
         <source>The certificate of DNS server %1 is not valid</source>
-        <translation type="unfinished"></translation>
+        <translation>DNSサーバー %1 の証明書が無効です</translation>
     </message>
     <message>
         <source>TLS with DNS server %1 failed</source>
-        <translation type="unfinished"></translation>
+        <translation>DNSサーバー %1 とのTLSに失敗しました</translation>
     </message>
     <message>
         <source>Invalid HTTP reply from DNS server %1</source>
-        <translation type="unfinished"></translation>
+        <translation>DNSサーバー %1 から無効なHTTP応答がありました</translation>
     </message>
     <message>
         <source>DNS server %1 answered with HTTP status %2</source>
-        <translation type="unfinished"></translation>
+        <translation>DNSサーバー %1 がHTTPステータス %2 で応答しました</translation>
     </message>
     <message>
         <source>Remote DNS is not available: Iris was built without JDNS</source>
-        <translation type="unfinished"></translation>
+        <translation>リモートDNSを利用できません: IrisはJDNSなしでビルドされています</translation>
     </message>
 </context>
 <context>
@@ -21079,7 +22323,7 @@ Do you still want to close the window?</source>
     </message>
     <message>
         <source>The sender has violated some service policy.</source>
-        <translation type="unfinished"></translation>
+        <translation>送信者が何らかのサービスポリシーに違反しました。</translation>
     </message>
 </context>
 <context>
@@ -21090,7 +22334,7 @@ Do you still want to close the window?</source>
     </message>
     <message>
         <source>Request timed out</source>
-        <translation type="unfinished"></translation>
+        <translation>リクエストがタイムアウトしました</translation>
     </message>
 </context>
 <context>
@@ -21101,7 +22345,7 @@ Do you still want to close the window?</source>
     </message>
     <message>
         <source>XMPP Console</source>
-        <translation type="unfinished"></translation>
+        <translation>XMPPコンソール</translation>
     </message>
 </context>
 <context>
@@ -21136,7 +22380,7 @@ Do you still want to close the window?</source>
     </message>
     <message>
         <source>You have entered malformed XML input.</source>
-        <translation type="unfinished"></translation>
+        <translation>不正なXMLを入力しました。</translation>
     </message>
 </context>
 <context>
@@ -21147,59 +22391,59 @@ Do you still want to close the window?</source>
     </message>
     <message>
         <source>Select Sounds:</source>
-        <translation type="unfinished"></translation>
+        <translation>サウンドを選択:</translation>
     </message>
     <message>
         <source>Game started:</source>
-        <translation type="unfinished"></translation>
+        <translation>ゲーム開始:</translation>
     </message>
     <message>
         <source>Game finished:</source>
-        <translation type="unfinished"></translation>
+        <translation>ゲーム終了:</translation>
     </message>
     <message>
         <source>Your turn:</source>
-        <translation type="unfinished"></translation>
+        <translation>あなたの番:</translation>
     </message>
     <message>
         <source>Error message:</source>
-        <translation type="unfinished"></translation>
+        <translation>エラーメッセージ:</translation>
     </message>
     <message>
         <source>If checked, the sound will always enabled (or disabled)</source>
-        <translation type="unfinished"></translation>
+        <translation>チェックすると、サウンドは常に有効 (または無効) になります</translation>
     </message>
     <message>
         <source>Override default sound settings</source>
-        <translation type="unfinished"></translation>
+        <translation>既定のサウンド設定を上書き</translation>
     </message>
     <message>
         <source>Disable invitations if status is DND</source>
-        <translation type="unfinished"></translation>
+        <translation>ステータスがDNDの場合は招待を無効にする</translation>
     </message>
     <message>
         <source>Disable invitations from groupchat</source>
-        <translation type="unfinished"></translation>
+        <translation>グループチャットからの招待を無効にする</translation>
     </message>
     <message>
         <source>Save window height and width</source>
-        <translation type="unfinished"></translation>
+        <translation>ウィンドウの高さと幅を保存</translation>
     </message>
     <message>
         <source>Save window position</source>
-        <translation type="unfinished"></translation>
+        <translation>ウィンドウの位置を保存</translation>
     </message>
     <message>
         <source>Disable invitations from conference</source>
-        <translation type="unfinished"></translation>
+        <translation>カンファレンスからの招待を無効にする</translation>
     </message>
     <message>
         <source>&lt;a href=&quot;https://psi-im.org/wiki/doku.php?id=en:plugins#battleship_game_plugin&quot;&gt;Wiki (online)&lt;/a&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;a href=&quot;https://psi-im.org/wiki/doku.php?id=en:plugins#battleship_game_plugin&quot;&gt;Wiki (オンライン)&lt;/a&gt;</translation>
     </message>
     <message>
         <source>&lt;a href=&quot;https://psi-im.org/wiki/doku.php?id=en:plugins#gomoku_game_plugin&quot;&gt;Wiki (online)&lt;/a&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;a href=&quot;https://psi-im.org/wiki/doku.php?id=en:plugins#gomoku_game_plugin&quot;&gt;Wiki (オンライン)&lt;/a&gt;</translation>
     </message>
 </context>
 <context>
@@ -21225,27 +22469,27 @@ Do you still want to close the window?</source>
     </message>
     <message>
         <source>Trust</source>
-        <translation type="unfinished"></translation>
+        <translation>信頼</translation>
     </message>
     <message>
         <source>Fingerprint</source>
-        <translation type="unfinished"></translation>
+        <translation>フィンガープリント</translation>
     </message>
     <message>
         <source>trusted</source>
-        <translation type="unfinished"></translation>
+        <translation>信頼済み</translation>
     </message>
     <message>
         <source>untrusted</source>
-        <translation type="unfinished"></translation>
+        <translation>未信頼</translation>
     </message>
     <message>
         <source>Do not trust</source>
-        <translation type="unfinished"></translation>
+        <translation>信頼しない</translation>
     </message>
     <message>
         <source>not decided</source>
-        <translation type="unfinished"></translation>
+        <translation>未決定</translation>
     </message>
     <message>
         <source>User</source>
@@ -21253,11 +22497,11 @@ Do you still want to close the window?</source>
     </message>
     <message>
         <source>Device ID</source>
-        <translation type="unfinished"></translation>
+        <translation>デバイスID</translation>
     </message>
     <message>
         <source>Copy fingerprint</source>
-        <translation type="unfinished"></translation>
+        <translation>フィンガープリントをコピー</translation>
     </message>
 </context>
 <context>
@@ -21268,27 +22512,27 @@ Do you still want to close the window?</source>
     </message>
     <message>
         <source>Device ID</source>
-        <translation type="unfinished"></translation>
+        <translation>デバイスID</translation>
     </message>
     <message>
         <source>Current device</source>
-        <translation type="unfinished"></translation>
+        <translation>現在のデバイス</translation>
     </message>
     <message>
         <source>Fingerprint: </source>
-        <translation type="unfinished"></translation>
+        <translation>フィンガープリント: </translation>
     </message>
     <message>
         <source>Delete all OMEMO data for current device</source>
-        <translation type="unfinished"></translation>
+        <translation>現在のデバイスのOMEMOデータをすべて削除</translation>
     </message>
     <message>
         <source>Other devices</source>
-        <translation type="unfinished"></translation>
+        <translation>その他のデバイス</translation>
     </message>
     <message>
         <source>Fingerprint</source>
-        <translation type="unfinished"></translation>
+        <translation>フィンガープリント</translation>
     </message>
     <message>
         <source>Deleting of all OMEMO data for current device will cause to a number of consequences:
@@ -21298,113 +22542,119 @@ Do you still want to close the window?</source>
 4) You will need to verify keys for all devices of your contacts again.
 5) Your contacts will need to verify new device before you start receive messages from them.
 </source>
-        <translation type="unfinished"></translation>
+        <translation>現在のデバイスのOMEMOデータをすべて削除すると、いくつかの影響があります:
+1) 開始済みのOMEMOセッションはすべて失われます。
+2) サーバー側に保存されている現在のデバイスの暗号化履歴にアクセスできなくなります。
+3) 新しいデバイスIDとキーペアが生成されます。
+4) コンタクトのすべてのデバイスのキーを再度検証する必要があります。
+5) コンタクトからのメッセージを受信する前に、コンタクトが新しいデバイスを検証する必要があります。
+</translation>
     </message>
     <message>
         <source>Delete current device?</source>
-        <translation type="unfinished"></translation>
+        <translation>現在のデバイスを削除しますか?</translation>
     </message>
     <message>
         <source>After deleting of device from list of available devices it stops receiving offline messages from your contacts until it will become online and your contacts mark it as trusted.</source>
-        <translation type="unfinished"></translation>
+        <translation>利用可能なデバイスのリストからデバイスを削除すると、そのデバイスがオンラインになり、コンタクトが信頼済みとしてマークするまで、コンタクトからのオフラインメッセージを受信しなくなります。</translation>
     </message>
     <message>
         <source>Delete selected device?</source>
-        <translation type="unfinished"></translation>
+        <translation>選択したデバイスを削除しますか?</translation>
     </message>
     <message>
         <source>Copy fingerprint</source>
-        <translation type="unfinished"></translation>
+        <translation>フィンガープリントをコピー</translation>
     </message>
 </context>
 <context>
     <name>psiomemo::OMEMO</name>
     <message>
         <source>The following message is from an untrusted device:</source>
-        <translation type="unfinished"></translation>
+        <translation>次のメッセージは未信頼のデバイスからのものです:</translation>
     </message>
     <message>
         <source>[UNTRUSTED]: </source>
-        <translation type="unfinished"></translation>
+        <translation>[未信頼]: </translation>
     </message>
     <message>
         <source>Unable to build any sessions, the message was not sent</source>
-        <translation type="unfinished"></translation>
+        <translation>セッションを構築できないため、メッセージは送信されませんでした</translation>
     </message>
     <message>
         <source>%1 does not seem to support OMEMO, disabling for the entire group!</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 はOMEMOをサポートしていないようです。グループ全体で無効にします!</translation>
     </message>
     <message>
         <source>You received a message encrypted with OMEMO but your client doesn&apos;t support OMEMO or its support is currently disabled.</source>
-        <translation type="unfinished"></translation>
+        <translation>OMEMOで暗号化されたメッセージを受信しましたが、お使いのクライアントはOMEMOをサポートしていないか、サポートが現在無効になっています。</translation>
     </message>
 </context>
 <context>
     <name>psiomemo::OMEMOPlugin</name>
     <message>
         <source>Credits: </source>
-        <translation type="unfinished"></translation>
+        <translation>クレジット: </translation>
     </message>
     <message>
         <source>Enable OMEMO encryption</source>
-        <translation type="unfinished"></translation>
+        <translation>OMEMO暗号化を有効にする</translation>
     </message>
     <message>
         <source>OMEMO encryption is not available for this group</source>
-        <translation type="unfinished"></translation>
+        <translation>このグループではOMEMO暗号化を利用できません</translation>
     </message>
     <message>
         <source>OMEMO encryption is not available for this contact</source>
-        <translation type="unfinished"></translation>
+        <translation>このコンタクトではOMEMO暗号化を利用できません</translation>
     </message>
     <message>
         <source>Fingerprint for account &quot;%1&quot;: %2</source>
-        <translation type="unfinished"></translation>
+        <translation>アカウント「%1」の指紋: %2</translation>
     </message>
     <message>
         <source>Disable OMEMO encryption</source>
-        <translation type="unfinished"></translation>
+        <translation>OMEMO暗号化を無効にする</translation>
     </message>
     <message>
         <source>Show own &amp;fingerprint</source>
-        <translation type="unfinished"></translation>
+        <translation>自分の指紋を表示(&amp;f)</translation>
     </message>
     <message>
         <source>OMEMO encryption</source>
-        <translation type="unfinished"></translation>
+        <translation>OMEMO暗号化</translation>
     </message>
     <message>
         <source>Manage contact fingerprints</source>
-        <translation type="unfinished"></translation>
+        <translation>コンタクトの指紋を管理</translation>
     </message>
     <message>
         <source>OMEMO is an end-to-end encryption protocol that leverages the Double Ratchet encryption scheme to provide multi-end to multi-end encryption, allowing messages to be synchronized securely across multiple clients, even if some of them are offline.</source>
-        <translation type="unfinished"></translation>
+        <translation>OMEMOは、Double Ratchet暗号化方式を利用してマルチエンドツーエンド暗号化を実現するエンドツーエンド暗号化プロトコルです。一部のクライアントがオフラインであっても、複数のクライアント間でメッセージを安全に同期できます。</translation>
     </message>
     <message>
         <source>In comparison with OTR, the OMEMO protocol offers multi-users encrypted chat, safe message synchronization between user&apos;s devices, offline messages queuing, forward secrecy and file transfer.</source>
-        <translation type="unfinished"></translation>
+        <translation>OTRと比較して、OMEMOプロトコルはマルチユーザーの暗号化チャット、ユーザーのデバイス間の安全なメッセージ同期、オフラインメッセージのキューイング、前方秘匿性、ファイル転送を提供します。</translation>
     </message>
     <message>
         <source>OMEMO provides the following guarantees:</source>
-        <translation type="unfinished"></translation>
+        <translation>OMEMOは次の保証を提供します:</translation>
     </message>
     <message>
         <source>Confidentiality</source>
-        <translation type="unfinished"></translation>
+        <translation>機密性</translation>
     </message>
     <message>
         <source>Nobody else except sender and receiver is able to read the content of a message.</source>
-        <translation type="unfinished"></translation>
+        <translation>送信者と受信者以外は、メッセージの内容を読むことができません。</translation>
     </message>
     <message>
         <source>Perfect forward secrecy</source>
-        <translation type="unfinished"></translation>
+        <translation>完全前方秘匿性</translation>
     </message>
     <message>
         <source>Compromised key material does not compromise previous or future message exchanges.</source>
-        <translation type="unfinished"></translation>
+        <translation>鍵素材が漏洩しても、過去や将来のメッセージ交換は危殆化しません。</translation>
     </message>
     <message>
         <source>Authentication</source>
@@ -21412,51 +22662,51 @@ Do you still want to close the window?</source>
     </message>
     <message>
         <source>Every peer is able to authenticate the sender or receiver of a message.</source>
-        <translation type="unfinished"></translation>
+        <translation>各ピアは、メッセージの送信者または受信者を認証できます。</translation>
     </message>
     <message>
         <source>Immutability</source>
-        <translation type="unfinished"></translation>
+        <translation>不変性</translation>
     </message>
     <message>
         <source>Every peer can ensure that a message was not changed by any intermediate node.</source>
-        <translation type="unfinished"></translation>
+        <translation>各ピアは、メッセージが中間ノードによって変更されていないことを確認できます。</translation>
     </message>
     <message>
         <source>No participant can prove who created a specific message.</source>
-        <translation type="unfinished"></translation>
+        <translation>どの参加者も、特定のメッセージを作成したのが誰であるかを証明できません。</translation>
     </message>
     <message>
         <source>Asynchronicity</source>
-        <translation type="unfinished"></translation>
+        <translation>非同期性</translation>
     </message>
     <message>
         <source>The usability of the protocol does not depend on the online status of any participant.</source>
-        <translation type="unfinished"></translation>
+        <translation>プロトコルの使いやすさは、参加者のオンライン状態に左右されません。</translation>
     </message>
     <message>
         <source>OMEMO is not intended to protect against the following use cases:</source>
-        <translation type="unfinished"></translation>
+        <translation>OMEMOは、次のユースケースに対する保護を目的としていません:</translation>
     </message>
     <message>
         <source>* An attacker has permanent access to your device. (Temporary access is covered by perfect forward secrecy.)</source>
-        <translation type="unfinished"></translation>
+        <translation>* 攻撃者がデバイスに恒久的にアクセスできる場合（一時的なアクセスは完全前方秘匿性で保護されます）。</translation>
     </message>
     <message>
         <source>* You lost your device and an attacker can read messages on your notification screen.</source>
-        <translation type="unfinished"></translation>
+        <translation>* デバイスを紛失し、攻撃者が通知画面でメッセージを読める場合。</translation>
     </message>
     <message>
         <source>* Any kind of denial-of-service attack.</source>
-        <translation type="unfinished"></translation>
+        <translation>* あらゆる種類のサービス拒否攻撃。</translation>
     </message>
     <message>
         <source>* etc.</source>
-        <translation type="unfinished"></translation>
+        <translation>* など。</translation>
     </message>
     <message>
         <source>Plausible deniability</source>
-        <translation type="unfinished"></translation>
+        <translation>もっともらしい否認</translation>
     </message>
 </context>
 <context>
@@ -21479,66 +22729,66 @@ Do you still want to close the window?</source>
     </message>
     <message>
         <source>Automatically mark new own devices as trusted</source>
-        <translation type="unfinished"></translation>
+        <translation>新しい自分のデバイスを自動的に信頼済みにする</translation>
     </message>
     <message>
         <source>Automatically mark new interlocutors devices as trusted</source>
-        <translation type="unfinished"></translation>
+        <translation>新しい相手のデバイスを自動的に信頼済みにする</translation>
     </message>
 </context>
 <context>
     <name>psiotr::AuthenticationDialog</name>
     <message>
         <source>Authenticate %1</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 を認証</translation>
     </message>
     <message>
         <source>To authenticate via question and answer, ask a question whose answer is only known to you and %1.</source>
-        <translation type="unfinished"></translation>
+        <translation>質問と回答で認証するには、あなたと %1 だけが答えを知っている質問をしてください。</translation>
     </message>
     <message>
         <source>To authenticate via shared secret, enter a secret only known to you and %1.</source>
-        <translation type="unfinished"></translation>
+        <translation>共有シークレットで認証するには、あなたと %1 だけが知っているシークレットを入力してください。</translation>
     </message>
     <message>
         <source>To authenticate manually, exchange your fingerprints over an authenticated channel and compare each other&apos;s fingerprint with the one listed beneath.</source>
-        <translation type="unfinished"></translation>
+        <translation>手動で認証するには、認証済みのチャネルでフィンガープリントを交換し、下に表示されているフィンガープリントと比較してください。</translation>
     </message>
     <message>
         <source>Authenticate to %1</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 による認証</translation>
     </message>
     <message>
         <source>%1 wants to authenticate you. To authenticate, answer the question asked below.</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 があなたを認証しようとしています。認証するには、以下に表示される質問に答えてください。</translation>
     </message>
     <message>
         <source>%1 wants to authenticate you. To authenticate, enter your shared secret below.</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 があなたを認証しようとしています。認証するには、以下に共有シークレットを入力してください。</translation>
     </message>
     <message>
         <source>Question and answer</source>
-        <translation type="unfinished"></translation>
+        <translation>質問と回答</translation>
     </message>
     <message>
         <source>Shared secret</source>
-        <translation type="unfinished"></translation>
+        <translation>共有シークレット</translation>
     </message>
     <message>
         <source>Fingerprint verification</source>
-        <translation type="unfinished"></translation>
+        <translation>フィンガープリントの検証</translation>
     </message>
     <message>
         <source>&amp;Question:</source>
-        <translation type="unfinished"></translation>
+        <translation>質問(&amp;Q):</translation>
     </message>
     <message>
         <source>A&amp;nswer:</source>
-        <translation type="unfinished"></translation>
+        <translation>回答(&amp;N):</translation>
     </message>
     <message>
         <source>&amp;Shared Secret:</source>
-        <translation type="unfinished"></translation>
+        <translation>共有シークレット(&amp;S):</translation>
     </message>
     <message>
         <source>&amp;Cancel</source>
@@ -21546,23 +22796,23 @@ Do you still want to close the window?</source>
     </message>
     <message>
         <source>&amp;Authenticate</source>
-        <translation type="unfinished"></translation>
+        <translation>認証(&amp;A)</translation>
     </message>
     <message>
         <source>This contact is already authenticated.</source>
-        <translation type="unfinished"></translation>
+        <translation>このコンタクトはすでに認証されています。</translation>
     </message>
     <message>
         <source>No private key for account &quot;%1&quot;</source>
-        <translation type="unfinished"></translation>
+        <translation>アカウント「%1」の秘密鍵がありません</translation>
     </message>
     <message>
         <source>Your fingerprint:</source>
-        <translation type="unfinished"></translation>
+        <translation>あなたのフィンガープリント:</translation>
     </message>
     <message>
         <source>%1&apos;s fingerprint:</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 のフィンガープリント:</translation>
     </message>
     <message>
         <source>Account: </source>
@@ -21574,11 +22824,11 @@ Do you still want to close the window?</source>
     </message>
     <message>
         <source>Fingerprint: </source>
-        <translation type="unfinished"></translation>
+        <translation>フィンガープリント: </translation>
     </message>
     <message>
         <source>Have you verified that this is in fact the correct fingerprint?</source>
-        <translation type="unfinished"></translation>
+        <translation>これが実際に正しいフィンガープリントであることを確認しましたか？</translation>
     </message>
     <message>
         <source>Psi OTR</source>
@@ -21586,11 +22836,11 @@ Do you still want to close the window?</source>
     </message>
     <message>
         <source>%1 has canceled the authentication process.</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 が認証プロセスをキャンセルしました。</translation>
     </message>
     <message>
         <source>An error occurred during the authentication process.</source>
-        <translation type="unfinished"></translation>
+        <translation>認証プロセス中にエラーが発生しました。</translation>
     </message>
     <message>
         <source>Authentication successful.</source>
@@ -21600,15 +22850,17 @@ Do you still want to close the window?</source>
         <source>You have been successfully authenticated.
 
 You should authenticate %1 as well by asking your own question.</source>
-        <translation type="unfinished"></translation>
+        <translation>認証に成功しました。
+
+あなたも独自の質問をして、%1 を認証してください。</translation>
     </message>
     <message>
         <source>Authentication failed.</source>
-        <translation type="unfinished"></translation>
+        <translation>認証に失敗しました。</translation>
     </message>
     <message>
         <source>Confirm action</source>
-        <translation type="unfinished"></translation>
+        <translation>操作の確認</translation>
     </message>
 </context>
 <context>
@@ -21630,34 +22882,38 @@ You should authenticate %1 as well by asking your own question.</source>
     <name>psiotr::ConfigOtrWidget</name>
     <message>
         <source>Disable private messaging</source>
-        <translation type="unfinished"></translation>
+        <translation>プライベートメッセージングを無効にする</translation>
     </message>
     <message>
         <source>Manually start private messaging</source>
-        <translation type="unfinished"></translation>
+        <translation>プライベートメッセージングを手動で開始する</translation>
     </message>
     <message>
         <source>Automatically start private messaging</source>
-        <translation type="unfinished"></translation>
+        <translation>プライベートメッセージングを自動的に開始する</translation>
     </message>
     <message>
         <source>Require private messaging</source>
-        <translation type="unfinished"></translation>
+        <translation>プライベートメッセージングを必須にする</translation>
     </message>
     <message>
         <source>End session when contact goes offline</source>
-        <translation type="unfinished"></translation>
+        <translation>コンタクトがオフラインになったらセッションを終了する</translation>
     </message>
     <message>
         <source>OTR encryption policy</source>
         <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>OTR policy for all accounts</source>
+        <translation>すべてのアカウントの OTR ポリシー</translation>
     </message>
 </context>
 <context>
     <name>psiotr::FingerprintWidget</name>
     <message>
         <source>Verify fingerprint</source>
-        <translation type="unfinished"></translation>
+        <translation>フィンガープリントを検証</translation>
     </message>
     <message>
         <source>Account</source>
@@ -21669,11 +22925,11 @@ You should authenticate %1 as well by asking your own question.</source>
     </message>
     <message>
         <source>Fingerprint</source>
-        <translation type="unfinished"></translation>
+        <translation>フィンガープリント</translation>
     </message>
     <message>
         <source>Verified</source>
-        <translation type="unfinished"></translation>
+        <translation>検証済み</translation>
     </message>
     <message>
         <source>Status</source>
@@ -21689,7 +22945,7 @@ You should authenticate %1 as well by asking your own question.</source>
     </message>
     <message>
         <source>Fingerprint: </source>
-        <translation type="unfinished"></translation>
+        <translation>フィンガープリント: </translation>
     </message>
     <message>
         <source>Psi OTR</source>
@@ -21697,7 +22953,7 @@ You should authenticate %1 as well by asking your own question.</source>
     </message>
     <message>
         <source>Have you verified that this is in fact the correct fingerprint?</source>
-        <translation type="unfinished"></translation>
+        <translation>これが実際に正しいフィンガープリントであることを確認しましたか？</translation>
     </message>
     <message>
         <source>Delete</source>
@@ -21705,15 +22961,15 @@ You should authenticate %1 as well by asking your own question.</source>
     </message>
     <message>
         <source>Copy fingerprint</source>
-        <translation type="unfinished"></translation>
+        <translation>フィンガープリントをコピー</translation>
     </message>
     <message>
         <source>Trust</source>
-        <translation type="unfinished"></translation>
+        <translation>信頼</translation>
     </message>
     <message>
         <source>Do not trust</source>
-        <translation type="unfinished"></translation>
+        <translation>信頼しない</translation>
     </message>
     <message>
         <source>Are you sure you want to delete the following key?</source>
@@ -21721,14 +22977,14 @@ You should authenticate %1 as well by asking your own question.</source>
     </message>
     <message>
         <source>Confirm action</source>
-        <translation type="unfinished"></translation>
+        <translation>操作の確認</translation>
     </message>
 </context>
 <context>
     <name>psiotr::PrivKeyWidget</name>
     <message>
         <source>Generate new key</source>
-        <translation type="unfinished"></translation>
+        <translation>新しい鍵を生成</translation>
     </message>
     <message>
         <source>Account</source>
@@ -21736,7 +22992,7 @@ You should authenticate %1 as well by asking your own question.</source>
     </message>
     <message>
         <source>Fingerprint</source>
-        <translation type="unfinished"></translation>
+        <translation>フィンガープリント</translation>
     </message>
     <message>
         <source>Are you sure you want to delete the following key?</source>
@@ -21764,62 +23020,78 @@ You should authenticate %1 as well by asking your own question.</source>
     </message>
     <message>
         <source>Copy fingerprint</source>
-        <translation type="unfinished"></translation>
+        <translation>フィンガープリントをコピー</translation>
     </message>
     <message>
         <source>Confirm action</source>
-        <translation type="unfinished"></translation>
+        <translation>操作の確認</translation>
+    </message>
+    <message>
+        <source>Delete the OTR key for %1?
+
+Fingerprint: %2</source>
+        <translation>%1 の OTR 鍵を削除しますか？
+
+フィンガープリント: %2</translation>
+    </message>
+    <message>
+        <source>Replace the OTR key for %1?
+
+Fingerprint: %2</source>
+        <translation>%1 の OTR 鍵を置き換えますか？
+
+フィンガープリント: %2</translation>
     </message>
 </context>
 <context>
     <name>psiotr::PsiOtrClosure</name>
     <message>
         <source>No active encrypted session</source>
-        <translation type="unfinished"></translation>
+        <translation>アクティブな暗号化セッションがありません</translation>
     </message>
     <message>
         <source>No private key for account &quot;%1&quot;</source>
-        <translation type="unfinished"></translation>
+        <translation>アカウント「%1」の秘密鍵がありません</translation>
     </message>
     <message>
         <source>unverified</source>
-        <translation type="unfinished"></translation>
+        <translation>未検証</translation>
     </message>
     <message>
         <source>OTR Messaging [%1]</source>
-        <translation type="unfinished"></translation>
+        <translation>OTRメッセージング [%1]</translation>
     </message>
     <message>
         <source>Refre&amp;sh private conversation</source>
-        <translation type="unfinished"></translation>
+        <translation>プライベート会話を更新(&amp;S)</translation>
     </message>
     <message>
         <source>&amp;Start private conversation</source>
-        <translation type="unfinished"></translation>
+        <translation>プライベート会話を開始(&amp;S)</translation>
     </message>
     <message>
         <source>&amp;End private conversation</source>
-        <translation type="unfinished"></translation>
+        <translation>プライベート会話を終了(&amp;E)</translation>
     </message>
     <message>
         <source>&amp;Authenticate contact</source>
-        <translation type="unfinished"></translation>
+        <translation>コンタクトを認証(&amp;A)</translation>
     </message>
     <message>
         <source>Show secure session &amp;ID</source>
-        <translation type="unfinished"></translation>
+        <translation>安全なセッションIDを表示(&amp;I)</translation>
     </message>
     <message>
         <source>Show own &amp;fingerprint</source>
-        <translation type="unfinished"></translation>
+        <translation>自分の指紋を表示(&amp;f)</translation>
     </message>
     <message>
         <source>Session ID between account &quot;%1&quot; and %2: %3</source>
-        <translation type="unfinished"></translation>
+        <translation>アカウント「%1」と %2 のセッションID: %3</translation>
     </message>
     <message>
         <source>Fingerprint for account &quot;%1&quot;: %2</source>
-        <translation type="unfinished"></translation>
+        <translation>アカウント「%1」の指紋: %2</translation>
     </message>
 </context>
 <context>
@@ -21834,7 +23106,7 @@ You should authenticate %1 as well by asking your own question.</source>
     </message>
     <message>
         <source>No one else can read your instant messages.</source>
-        <translation type="unfinished"></translation>
+        <translation>あなたのインスタントメッセージを読める人は他にいません。</translation>
     </message>
     <message>
         <source>Authentication</source>
@@ -21842,19 +23114,19 @@ You should authenticate %1 as well by asking your own question.</source>
     </message>
     <message>
         <source>You are assured the correspondent is who you think it is.</source>
-        <translation type="unfinished"></translation>
+        <translation>相手が思っている通りの人物であることが保証されます。</translation>
     </message>
     <message>
         <source>Deniability</source>
-        <translation type="unfinished"></translation>
+        <translation>否認可能性</translation>
     </message>
     <message>
         <source>Perfect forward secrecy</source>
-        <translation type="unfinished"></translation>
+        <translation>完全前方秘匿性</translation>
     </message>
     <message>
         <source>If you lose control of your private keys, no previous conversation is compromised.</source>
-        <translation type="unfinished"></translation>
+        <translation>秘密鍵を管理できなくなっても、過去の会話が危殆化することはありません。</translation>
     </message>
     <message>
         <source>Psi OTR</source>
@@ -21862,107 +23134,107 @@ You should authenticate %1 as well by asking your own question.</source>
     </message>
     <message>
         <source>Attempting to refresh the private conversation</source>
-        <translation type="unfinished"></translation>
+        <translation>プライベート会話を更新しています</translation>
     </message>
     <message>
         <source>Attempting to start a private conversation</source>
-        <translation type="unfinished"></translation>
+        <translation>プライベート会話を開始しています</translation>
     </message>
     <message>
         <source>Private conversation started</source>
-        <translation type="unfinished"></translation>
+        <translation>プライベート会話を開始しました</translation>
     </message>
     <message>
         <source>Unverified conversation started</source>
-        <translation type="unfinished"></translation>
+        <translation>未検証の会話を開始しました</translation>
     </message>
     <message>
         <source>Private conversation lost</source>
-        <translation type="unfinished"></translation>
+        <translation>プライベート会話が失われました</translation>
     </message>
     <message>
         <source>Private conversation closed</source>
-        <translation type="unfinished"></translation>
+        <translation>プライベート会話を終了しました</translation>
     </message>
     <message>
         <source>%1 has ended the private conversation with you; you should do the same.</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 がプライベート会話を終了しました。あなたも同様に終了してください。</translation>
     </message>
     <message>
         <source>Private conversation refreshed</source>
-        <translation type="unfinished"></translation>
+        <translation>プライベート会話を更新しました</translation>
     </message>
     <message>
         <source>Unverified conversation refreshed</source>
-        <translation type="unfinished"></translation>
+        <translation>未検証の会話を更新しました</translation>
     </message>
     <message>
         <source>Contact authenticated</source>
-        <translation type="unfinished"></translation>
+        <translation>コンタクトを認証しました</translation>
     </message>
     <message>
         <source>Contact not authenticated</source>
-        <translation type="unfinished"></translation>
+        <translation>コンタクトは認証されていません</translation>
     </message>
     <message>
         <source>OTR Plugin: event from %1</source>
-        <translation type="unfinished"></translation>
+        <translation>OTRプラグイン: %1 からのイベント</translation>
     </message>
     <message>
         <source>Confirm action</source>
-        <translation type="unfinished"></translation>
+        <translation>操作の確認</translation>
     </message>
     <message>
         <source>For further information, see &amp;lt;&lt;a href=&quot;https://otr.cypherpunks.ca/&quot;&gt;https://otr.cypherpunks.ca/&lt;/a&gt;&amp;gt;.</source>
-        <translation type="unfinished"></translation>
+        <translation>詳細については、&amp;lt;&lt;a href=&quot;https://otr.cypherpunks.ca/&quot;&gt;https://otr.cypherpunks.ca/&lt;/a&gt;&amp;gt; をご覧ください。</translation>
     </message>
     <message>
         <source>Off-the-Record Messaging (OTR) is a cryptographic protocol that provides encryption for instant messaging conversations. In addition to authentication and encryption, OTR provides forward secrecy and malleable encryption.</source>
-        <translation type="unfinished"></translation>
+        <translation>Off-the-Record Messaging（OTR）は、インスタントメッセージの会話を暗号化する暗号プロトコルです。認証と暗号化に加えて、OTRは前方秘匿性と可鍛性暗号化を提供します。</translation>
     </message>
     <message>
         <source>OTR features:</source>
-        <translation type="unfinished"></translation>
+        <translation>OTRの機能:</translation>
     </message>
     <message>
         <source>* Fast and easy update of encryption keys.</source>
-        <translation type="unfinished"></translation>
+        <translation>* 暗号化鍵を迅速かつ簡単に更新できます。</translation>
     </message>
     <message>
         <source>* Simple and convenient authentication of interlocutor without necessity of comparing public key fingerprints through an outside communication channel.</source>
-        <translation type="unfinished"></translation>
+        <translation>* 外部の通信チャネルを使って公開鍵のフィンガープリントを比較する必要のない、シンプルで便利な相手の認証。</translation>
     </message>
     <message>
         <source>OTR limitations:</source>
-        <translation type="unfinished"></translation>
+        <translation>OTRの制限:</translation>
     </message>
     <message>
         <source>* No support of offline messages.</source>
-        <translation type="unfinished"></translation>
+        <translation>* オフラインメッセージはサポートされていません。</translation>
     </message>
     <message>
         <source>* No support of carbon copies to other XMPP resources.</source>
-        <translation type="unfinished"></translation>
+        <translation>* 他のXMPPリソースへのカーボンコピーはサポートされていません。</translation>
     </message>
     <message>
         <source>* No support of multi-user chats.</source>
-        <translation type="unfinished"></translation>
+        <translation>* マルチユーザーチャットはサポートされていません。</translation>
     </message>
     <message>
         <source>* No support of file transfer.</source>
-        <translation type="unfinished"></translation>
+        <translation>* ファイル転送はサポートされていません。</translation>
     </message>
     <message>
         <source>OTR provides the following guarantees:</source>
-        <translation type="unfinished"></translation>
+        <translation>OTRは次の保証を提供します:</translation>
     </message>
     <message>
         <source>The messages you send do not have digital signatures that are checkable by a third party. Anyone can forge messages after a conversation to make them look like they came from you. However, during a conversation, your correspondent is assured the messages (s)he sees are authentic and unmodified.</source>
-        <translation type="unfinished"></translation>
+        <translation>送信するメッセージには、第三者が検証できるデジタル署名が付いていません。会話が終わった後は、誰でもメッセージを偽造してあなたからのものに見せかけることができます。ただし、会話中は、相手が見るメッセージが本物であり、改変されていないことが保証されます。</translation>
     </message>
     <message>
         <source>In comparison with OpenPGP and OMEMO, the OTR protocol does not depend on XMPP specific structures which allows one to use it for protecting conversations via XMPP transports (to Telegram, Skype, VK, QQ and other networks).</source>
-        <translation type="unfinished"></translation>
+        <translation>OpenPGPやOMEMOと比較して、OTRプロトコルはXMPP固有の構造に依存しないため、XMPPトランスポート経由の会話（Telegram、Skype、VK、QQ、その他のネットワーク）の保護に使用できます。</translation>
     </message>
 </context>
 <context>
@@ -21981,18 +23253,18 @@ You should authenticate %1 as well by asking your own question.</source>
     </message>
     <message>
         <source>Remember</source>
-        <translation type="unfinished"></translation>
+        <translation>記憶する</translation>
     </message>
     <message>
         <source>Captcha:</source>
-        <translation type="unfinished"></translation>
+        <translation>CAPTCHA:</translation>
     </message>
 </context>
 <context>
     <name>screenshotplugin::GrepShortcutKeyDialog</name>
     <message>
         <source>New Shortcut</source>
-        <translation type="unfinished"></translation>
+        <translation>新しいショートカット</translation>
     </message>
     <message>
         <source>Cancel</source>
@@ -22007,11 +23279,11 @@ You should authenticate %1 as well by asking your own question.</source>
     <name>settings</name>
     <message>
         <source>settings</source>
-        <translation type="unfinished"></translation>
+        <translation>設定</translation>
     </message>
     <message>
         <source>Edit JIDs</source>
-        <translation type="unfinished"></translation>
+        <translation>JIDを編集</translation>
     </message>
     <message>
         <source>bold</source>
@@ -22031,79 +23303,80 @@ You should authenticate %1 as well by asking your own question.</source>
     </message>
     <message>
         <source>@username</source>
-        <translation type="unfinished"></translation>
+        <translation>@ユーザー名</translation>
     </message>
     <message>
         <source>*tag</source>
-        <translation type="unfinished"></translation>
+        <translation>*タグ</translation>
     </message>
     <message>
         <source>#message id</source>
-        <translation type="unfinished"></translation>
+        <translation>#メッセージID</translation>
     </message>
     <message>
         <source>&gt;quote</source>
-        <translation type="unfinished"></translation>
+        <translation>&gt;引用</translation>
     </message>
     <message>
         <source>Use message Id as resource</source>
-        <translation type="unfinished"></translation>
+        <translation>メッセージIDをリソースとして使用する</translation>
     </message>
     <message>
         <source>Show Photo</source>
-        <translation type="unfinished"></translation>
+        <translation>写真を表示</translation>
     </message>
     <message>
         <source>Show Avatars</source>
-        <translation type="unfinished"></translation>
+        <translation>アバターを表示</translation>
     </message>
     <message>
         <source>Replaces message id with a link
 to this message in juick@conference.jabber.ru</source>
-        <translation type="unfinished"></translation>
+        <translation>メッセージIDを、juick@conference.jabber.ru の
+このメッセージへのリンクに置き換えます</translation>
     </message>
     <message>
         <source>Clear avatar cache</source>
-        <translation type="unfinished"></translation>
+        <translation>アバターキャッシュをクリア</translation>
     </message>
     <message>
         <source>https://link</source>
-        <translation type="unfinished"></translation>
+        <translation>https://link</translation>
     </message>
     <message>
         <source>&lt;a href=&quot;https://psi-im.org/wiki/doku.php?id=en:plugins#juick_plugin&quot;&gt;Wiki (Online)&lt;/a&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;a href=&quot;https://psi-im.org/wiki/doku.php?id=en:plugins#juick_plugin&quot;&gt;Wiki（オンライン）&lt;/a&gt;</translation>
     </message>
 </context>
 <context>
     <name>uploadDialog</name>
     <message>
         <source>File: </source>
-        <translation type="unfinished"></translation>
+        <translation>ファイル: </translation>
     </message>
     <message>
         <source>Progress: </source>
-        <translation type="unfinished"></translation>
+        <translation>進捗: </translation>
     </message>
     <message>
         <source>Elapsed time: </source>
-        <translation type="unfinished"></translation>
+        <translation>経過時間: </translation>
     </message>
     <message>
         <source>Speed: </source>
-        <translation type="unfinished"></translation>
+        <translation>速度: </translation>
     </message>
     <message>
         <source> kb/sec</source>
-        <translation type="unfinished"></translation>
+        <translation> kb/秒</translation>
     </message>
     <message>
         <source>Upload completed. Waiting for verification.</source>
-        <translation type="unfinished"></translation>
+        <translation>アップロードが完了しました。検証を待っています。</translation>
     </message>
     <message>
         <source>Done</source>
-        <translation type="unfinished"></translation>
+        <translation>完了</translation>
     </message>
     <message>
         <source>Close</source>
@@ -22111,38 +23384,38 @@ to this message in juick@conference.jabber.ru</source>
     </message>
     <message>
         <source>Link: &lt;a href=&quot;%1&quot;&gt;%2&lt;/a&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>リンク: &lt;a href=&quot;%1&quot;&gt;%2&lt;/a&gt;</translation>
     </message>
 </context>
 <context>
     <name>uploadDialogClass</name>
     <message>
         <source>Uploading...</source>
-        <translation type="unfinished"></translation>
+        <translation>アップロード中...</translation>
     </message>
     <message>
         <source>Upload started.</source>
-        <translation type="unfinished"></translation>
+        <translation>アップロードを開始しました。</translation>
     </message>
     <message>
         <source>File: </source>
-        <translation type="unfinished"></translation>
+        <translation>ファイル: </translation>
     </message>
     <message>
         <source>Progress:</source>
-        <translation type="unfinished"></translation>
+        <translation>進捗:</translation>
     </message>
     <message>
         <source>Elapsed time:</source>
-        <translation type="unfinished"></translation>
+        <translation>経過時間:</translation>
     </message>
     <message>
         <source>Speed:</source>
-        <translation type="unfinished"></translation>
+        <translation>速度:</translation>
     </message>
     <message>
         <source>Link: </source>
-        <translation type="unfinished"></translation>
+        <translation>リンク: </translation>
     </message>
     <message>
         <source>Cancel</source>
@@ -22157,7 +23430,7 @@ to this message in juick@conference.jabber.ru</source>
     </message>
     <message>
         <source>Nick:</source>
-        <translation type="unfinished"></translation>
+        <translation>ニックネーム:</translation>
     </message>
     <message>
         <source>Birthday:</source>
@@ -22180,15 +23453,15 @@ to this message in juick@conference.jabber.ru</source>
     <name>yandexnarodManage</name>
     <message>
         <source>Yandex.Narod file manager</source>
-        <translation type="unfinished"></translation>
+        <translation>Yandex.Narod ファイルマネージャー</translation>
     </message>
     <message>
         <source>Delete file(s)</source>
-        <translation type="unfinished"></translation>
+        <translation>ファイルを削除</translation>
     </message>
     <message>
         <source>Are you sure?</source>
-        <translation type="unfinished"></translation>
+        <translation>本当に実行しますか？</translation>
     </message>
     <message>
         <source>Set password</source>
@@ -22200,11 +23473,11 @@ to this message in juick@conference.jabber.ru</source>
     </message>
     <message>
         <source>Copy URL</source>
-        <translation type="unfinished"></translation>
+        <translation>URLをコピー</translation>
     </message>
     <message>
         <source>Prolongate</source>
-        <translation type="unfinished"></translation>
+        <translation>保存期間を延長</translation>
     </message>
 </context>
 <context>
@@ -22215,7 +23488,7 @@ to this message in juick@conference.jabber.ru</source>
     </message>
     <message>
         <source>Get Filelist</source>
-        <translation type="unfinished"></translation>
+        <translation>ファイル一覧を取得</translation>
     </message>
     <message>
         <source>Upload File</source>
@@ -22223,28 +23496,29 @@ to this message in juick@conference.jabber.ru</source>
     </message>
     <message>
         <source>Actions:</source>
-        <translation type="unfinished"></translation>
+        <translation>操作:</translation>
     </message>
     <message>
         <source>Copy URL</source>
-        <translation type="unfinished"></translation>
+        <translation>URLをコピー</translation>
     </message>
     <message>
         <source>Prolongate</source>
-        <translation type="unfinished"></translation>
+        <translation>保存期間を延長</translation>
     </message>
     <message>
         <source>Delete File(s)</source>
-        <translation type="unfinished"></translation>
+        <translation>ファイルを削除</translation>
     </message>
     <message>
         <source>line1
 line2</source>
-        <translation type="unfinished"></translation>
+        <translation>行1
+行2</translation>
     </message>
     <message>
         <source>Files list:</source>
-        <translation type="unfinished"></translation>
+        <translation>ファイル一覧:</translation>
     </message>
     <message>
         <source>New Item</source>
@@ -22267,38 +23541,41 @@ line2</source>
     <name>yandexnarodNetMan</name>
     <message>
         <source>Downloading filelist...</source>
-        <translation type="unfinished"></translation>
+        <translation>ファイル一覧をダウンロード中...</translation>
     </message>
     <message>
         <source>Deleting files...</source>
-        <translation type="unfinished"></translation>
+        <translation>ファイルを削除中...</translation>
     </message>
     <message>
         <source>Prolongate files...</source>
-        <translation type="unfinished"></translation>
+        <translation>ファイルの保存期間を延長中...</translation>
     </message>
     <message>
         <source>Cookies are obsolete!
 Reathorization...</source>
-        <translation type="unfinished"></translation>
+        <translation>Cookieの有効期限が切れました！
+再認証中...</translation>
     </message>
     <message>
         <source>Can&apos;t get files!
 Try remove cookies.</source>
-        <translation type="unfinished"></translation>
+        <translation>ファイルを取得できません！
+Cookieを削除してみてください。</translation>
     </message>
     <message>
         <source>Filelist downloaded
 (%1 files)</source>
-        <translation type="unfinished"></translation>
+        <translation>ファイル一覧をダウンロードしました
+(%1 ファイル)</translation>
     </message>
     <message>
         <source>File(s) deleted</source>
-        <translation type="unfinished"></translation>
+        <translation>ファイルを削除しました</translation>
     </message>
     <message>
         <source>File(s) prolongated</source>
-        <translation type="unfinished"></translation>
+        <translation>ファイルの保存期間を延長しました</translation>
     </message>
     <message>
         <source>Password is set</source>
@@ -22313,11 +23590,11 @@ Try remove cookies.</source>
     <name>yandexnarodPlugin</name>
     <message>
         <source>Open Yandex Narod Manager</source>
-        <translation type="unfinished"></translation>
+        <translation>Yandex Narodマネージャーを開く</translation>
     </message>
     <message>
         <source>Send file via Yandex Narod</source>
-        <translation type="unfinished"></translation>
+        <translation>Yandex Narodでファイルを送信</translation>
     </message>
     <message>
         <source>File sent to %1</source>
@@ -22374,11 +23651,15 @@ http://qutim.org/forum/viewtopic.php?f=62&amp;t=711
 p, li { white-space: pre-wrap; }
 &lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;Sans&apos;; font-size:10pt; font-weight:400; font-style:normal;&quot;&gt;
 &lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:&apos;Verdana&apos;; font-size:8pt;&quot;&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
+&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
+p, li { white-space: pre-wrap; }
+&lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:&apos;Sans&apos;; font-size:10pt; font-weight:400; font-style:normal;&quot;&gt;
+&lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:&apos;Verdana&apos;; font-size:8pt;&quot;&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <source>%N - file name; %U - file URL; %S - file size</source>
-        <translation type="unfinished"></translation>
+        <translation>%N - ファイル名、%U - ファイルのURL、%S - ファイルサイズ</translation>
     </message>
     <message>
         <source>Clear Cookies</source>
@@ -22390,7 +23671,1669 @@ p, li { white-space: pre-wrap; }
     </message>
     <message>
         <source>&lt;a href=&quot;https://psi-im.org/wiki/doku.php?id=en:plugins#yandex_narod_plugin&quot;&gt;wiki (online)&lt;/a&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;a href=&quot;https://psi-im.org/wiki/doku.php?id=en:plugins#yandex_narod_plugin&quot;&gt;wiki (オンライン)&lt;/a&gt;</translation>
+    </message>
+</context>
+<context>
+    <name>CertItemPrivateLoaderPrivate</name>
+    <message>
+        <source>Error</source>
+        <translation>エラー</translation>
+    </message>
+    <message>
+        <source>Error accessing private key.
+Reason: %1</source>
+        <translation>秘密鍵にアクセスできませんでした。
+理由: %1</translation>
+    </message>
+</context>
+<context>
+    <name>CertItemStore</name>
+    <message>
+        <source>(not usable)</source>
+        <translation>(使用不可)</translation>
+    </message>
+</context>
+<context>
+    <name>CertItemStorePrivate</name>
+    <message>
+        <source>Incorrect passphrase.</source>
+        <translation>パスフレーズが正しくありません。</translation>
+    </message>
+    <message>
+        <source>Unable to open or read file.</source>
+        <translation>ファイルを開けないか、読み取れません。</translation>
+    </message>
+    <message>
+        <source>Unable to decode format.</source>
+        <translation>この形式をデコードできません。</translation>
+    </message>
+    <message>
+        <source>Error</source>
+        <translation>エラー</translation>
+    </message>
+    <message>
+        <source>Error importing certificate and private key.
+Reason: %1</source>
+        <translation>証明書と秘密鍵をインポートできませんでした。
+理由: %1</translation>
+    </message>
+</context>
+<context>
+    <name>CertView</name>
+    <message>
+        <source>View Certificate</source>
+        <translation>証明書を表示</translation>
+    </message>
+</context>
+<context>
+    <name>CertViewDlg</name>
+    <message>
+        <source>Common Name (CN)</source>
+        <translation>コモンネーム (CN)</translation>
+    </message>
+    <message>
+        <source>Email Address</source>
+        <translation>メールアドレス</translation>
+    </message>
+    <message>
+        <source>PKCS#9 Email Address</source>
+        <translation>PKCS#9 メールアドレス</translation>
+    </message>
+    <message>
+        <source>Organization (O)</source>
+        <translation>組織名 (O)</translation>
+    </message>
+    <message>
+        <source>Organizational Unit (OU)</source>
+        <translation>組織単位名 (OU)</translation>
+    </message>
+    <message>
+        <source>Locality (L)</source>
+        <translation>市区町村名 (L)</translation>
+    </message>
+    <message>
+        <source>State (ST)</source>
+        <translation>都道府県名 (ST)</translation>
+    </message>
+    <message>
+        <source>Country Code (C)</source>
+        <translation>国コード (C)</translation>
+    </message>
+    <message>
+        <source>Incorporation Locality</source>
+        <translation>法人登記地の市区町村</translation>
+    </message>
+    <message>
+        <source>Incorporation State</source>
+        <translation>法人登記地の州・都道府県</translation>
+    </message>
+    <message>
+        <source>Incorporation Country</source>
+        <translation>法人登記国</translation>
+    </message>
+    <message>
+        <source>URI</source>
+        <translation>URI</translation>
+    </message>
+    <message>
+        <source>Domain Name</source>
+        <translation>ドメイン名</translation>
+    </message>
+    <message>
+        <source>IP Adddress</source>
+        <translation>IP アドレス</translation>
+    </message>
+    <message>
+        <source>XMPP Address (JID)</source>
+        <translation>XMPP アドレス (JID)</translation>
+    </message>
+    <message>
+        <source>%1: %2</source>
+        <translation>%1: %2</translation>
+    </message>
+    <message>
+        <source>Serial Number: %1</source>
+        <translation>シリアル番号: %1</translation>
+    </message>
+    <message>
+        <source>Subject</source>
+        <translation>サブジェクト</translation>
+    </message>
+    <message>
+        <source>Issuer</source>
+        <translation>発行者</translation>
+    </message>
+    <message>
+        <source>Validity</source>
+        <translation>有効期間</translation>
+    </message>
+    <message>
+        <source>Not before: %1</source>
+        <translation>有効期間の開始: %1</translation>
+    </message>
+    <message>
+        <source>Not after:  %1</source>
+        <translation>有効期間の終了: %1</translation>
+    </message>
+</context>
+<context>
+    <name>ChatMediaViewerSource</name>
+    <message>
+        <source>Account closed</source>
+        <translation>アカウントが閉じられました</translation>
+    </message>
+    <message>
+        <source>Chat media history unavailable</source>
+        <translation>チャットのメディア履歴を利用できません</translation>
+    </message>
+    <message>
+        <source>Cannot read chat media</source>
+        <translation>チャットのメディアを読み取れません</translation>
+    </message>
+    <message>
+        <source>This media is not in locally indexed chat history</source>
+        <translation>このメディアはデバイス上のチャット履歴の索引にありません</translation>
+    </message>
+    <message>
+        <source>This file is no longer in the loaded chat messages</source>
+        <translation>読み込み済みのチャットメッセージにこのファイルはもうありません</translation>
+    </message>
+    <message>
+        <source>Media source unavailable</source>
+        <translation>メディアの取得元を利用できません</translation>
+    </message>
+    <message>
+        <source>Image exceeds the requested size limit</source>
+        <translation>画像が指定のサイズ上限を超えています</translation>
+    </message>
+</context>
+<context>
+    <name>FileSharingDeviceOpener</name>
+    <message>
+        <source>Copy link</source>
+        <translation>リンクをコピー</translation>
+    </message>
+    <message>
+        <source>Copy video link</source>
+        <translation>動画のリンクをコピー</translation>
+    </message>
+    <message>
+        <source>Download the complete file before playing it.</source>
+        <translation>ファイル全体をダウンロードしてから再生してください。</translation>
+    </message>
+</context>
+<context>
+    <name>FileSharingItem</name>
+    <message>
+        <source>The file is unavailable for sharing</source>
+        <translation>このファイルは共有できません</translation>
+    </message>
+    <message>
+        <source>The file is already being published</source>
+        <translation>このファイルはすでに公開処理中です</translation>
+    </message>
+    <message>
+        <source>The file has no usable content metadata</source>
+        <translation>ファイルの内容を示す有効なメタデータがありません</translation>
+    </message>
+    <message>
+        <source>No usable file source</source>
+        <translation>利用可能なファイルの取得元がありません</translation>
+    </message>
+</context>
+<context>
+    <name>ImageViewer</name>
+    <message>
+        <source>All files (*)</source>
+        <translation>全てのファイル(*)</translation>
+    </message>
+    <message>
+        <source>Error</source>
+        <translation>エラー</translation>
+    </message>
+</context>
+<context>
+    <name>KeySelect</name>
+    <message>
+        <source>Storage Device Browser</source>
+        <translation>ストレージデバイスの参照</translation>
+    </message>
+    <message>
+        <source>Select an identity from a storage device below:</source>
+        <translation>以下のストレージデバイスから使用する ID を選択してください:</translation>
+    </message>
+</context>
+<context>
+    <name>KeySelectDlg::Private</name>
+    <message>
+        <source>&amp;View</source>
+        <translation>表示(&amp;V)</translation>
+    </message>
+    <message>
+        <source>Looking for devices...</source>
+        <translation>デバイスを検索中...</translation>
+    </message>
+</context>
+<context>
+    <name>KeyStoreModel</name>
+    <message>
+        <source>(not available)</source>
+        <translation>(利用不可)</translation>
+    </message>
+</context>
+<context>
+    <name>MUCItemsTask</name>
+    <message>
+        <source>Invalid MUC affiliation response</source>
+        <translation>グループチャットの所属情報に対する応答が無効です</translation>
+    </message>
+    <message>
+        <source>Unexpected affiliation in MUC response</source>
+        <translation>グループチャットの応答に予期しない所属区分が含まれています</translation>
+    </message>
+</context>
+<context>
+    <name>MediaViewer</name>
+    <message>
+        <source>Image</source>
+        <translation>画像</translation>
+    </message>
+    <message>
+        <source>Images</source>
+        <translation>画像</translation>
+    </message>
+    <message>
+        <source>Audio and video</source>
+        <translation>音声と動画</translation>
+    </message>
+    <message>
+        <source>Other files</source>
+        <translation>その他のファイル</translation>
+    </message>
+    <message>
+        <source>Downloaded</source>
+        <translation>ダウンロード済み</translation>
+    </message>
+    <message>
+        <source>Partially downloaded</source>
+        <translation>一部ダウンロード済み</translation>
+    </message>
+    <message>
+        <source>Remote</source>
+        <translation>リモート</translation>
+    </message>
+    <message>
+        <source>Previous</source>
+        <translation>前へ</translation>
+    </message>
+    <message>
+        <source>Next</source>
+        <translation>次へ</translation>
+    </message>
+    <message>
+        <source>Retry loading this item (including download if needed)</source>
+        <translation>この項目の読み込みを再試行します（必要に応じてダウンロードします）</translation>
+    </message>
+    <message>
+        <source>Rotate clockwise</source>
+        <translation>右に回転</translation>
+    </message>
+    <message>
+        <source>Copy image</source>
+        <translation>画像をコピー</translation>
+    </message>
+    <message>
+        <source>Save as…</source>
+        <translation>名前を付けて保存…</translation>
+    </message>
+    <message>
+        <source>Full screen</source>
+        <translation>全画面表示</translation>
+    </message>
+    <message>
+        <source>Exit full screen</source>
+        <translation>全画面表示を終了</translation>
+    </message>
+    <message>
+        <source>Media</source>
+        <translation>メディア</translation>
+    </message>
+    <message>
+        <source>Loading… %1%</source>
+        <translation>読み込み中… %1%</translation>
+    </message>
+    <message>
+        <source>Loading…</source>
+        <translation>読み込み中…</translation>
+    </message>
+    <message>
+        <source>All files (*)</source>
+        <translation>全てのファイル(*)</translation>
+    </message>
+    <message>
+        <source>Images (%1);;All files (*)</source>
+        <translation>画像 (%1);;すべてのファイル (*)</translation>
+    </message>
+    <message>
+        <source>Save image</source>
+        <translation>画像を保存</translation>
+    </message>
+    <message>
+        <source>Error</source>
+        <translation>エラー</translation>
+    </message>
+    <message>
+        <source>Could not save the image.</source>
+        <translation>画像を保存できませんでした。</translation>
+    </message>
+    <message>
+        <source>Show in folder</source>
+        <translation>フォルダーに表示</translation>
+    </message>
+    <message>
+        <source>Save as...</source>
+        <translation>名前を付けて保存...</translation>
+    </message>
+</context>
+<context>
+    <name>ModuleListModel</name>
+    <message>
+        <source>Module name cannot be blank.</source>
+        <translation>モジュール名は空にできません。</translation>
+    </message>
+    <message>
+        <source>There is already a module with this name.</source>
+        <translation>同じ名前のモジュールがすでにあります。</translation>
+    </message>
+</context>
+<context>
+    <name>OpenPgpEncryptionProvider</name>
+    <message>
+        <source>OpenPGP (OX)</source>
+        <translation>OpenPGP (OX)</translation>
+    </message>
+    <message>
+        <source>OpenPGP</source>
+        <translation>OpenPGP</translation>
+    </message>
+</context>
+<context>
+    <name>OpenPgpSession</name>
+    <message>
+        <source>Legacy OpenPGP protects only the body</source>
+        <translation>従来の OpenPGP では本文のみが保護されます</translation>
+    </message>
+    <message>
+        <source>OpenPGP requires a single direct message body</source>
+        <translation>OpenPGP には本文が 1 つだけのダイレクトメッセージが必要です</translation>
+    </message>
+    <message>
+        <source>Assign an OpenPGP key to this contact first</source>
+        <translation>先にこのコンタクトに OpenPGP 鍵を割り当ててください</translation>
+    </message>
+    <message>
+        <source>OpenPGP encryption failed</source>
+        <translation>OpenPGP による暗号化に失敗しました</translation>
+    </message>
+    <message>
+        <source>This message is encrypted with OpenPGP.</source>
+        <translation>このメッセージは OpenPGP で暗号化されています。</translation>
+    </message>
+    <message>
+        <source>Invalid OpenPGP message</source>
+        <translation>無効な OpenPGP メッセージです</translation>
+    </message>
+    <message>
+        <source>OpenPGP decryption failed</source>
+        <translation>OpenPGP による復号に失敗しました</translation>
+    </message>
+    <message>
+        <source>The peer does not support full-content OpenPGP</source>
+        <translation>相手はメッセージ全体を保護する OpenPGP に対応していません</translation>
+    </message>
+    <message>
+        <source>Assign OpenPGP keys before sharing encrypted content</source>
+        <translation>暗号化したコンテンツを共有する前に OpenPGP 鍵を割り当ててください</translation>
+    </message>
+    <message>
+        <source>OpenPGP signing and encryption failed</source>
+        <translation>OpenPGP による署名と暗号化に失敗しました</translation>
+    </message>
+    <message>
+        <source>Invalid signed OpenPGP message</source>
+        <translation>OpenPGP で署名されたメッセージが無効です</translation>
+    </message>
+    <message>
+        <source>OpenPGP signature verification failed</source>
+        <translation>OpenPGP 署名の検証に失敗しました</translation>
+    </message>
+    <message>
+        <source>Invalid OpenPGP signcrypt payload or recipient</source>
+        <translation>OpenPGP で署名・暗号化されたデータまたは宛先が無効です</translation>
+    </message>
+    <message>
+        <source>The signing key does not match the assigned OpenPGP key and XMPP user ID</source>
+        <translation>署名鍵が割り当て済みの OpenPGP 鍵および XMPP ユーザー ID と一致しません</translation>
+    </message>
+</context>
+<context>
+    <name>Operation</name>
+    <message>
+        <source>Validated</source>
+        <translation>検証済み</translation>
+    </message>
+    <message>
+        <source>Root CA is marked to reject the specified purpose</source>
+        <translation>ルート認証局は指定された用途を拒否するよう設定されています</translation>
+    </message>
+    <message>
+        <source>Certificate not trusted for the required purpose</source>
+        <translation>この証明書は要求された用途では信頼されていません</translation>
+    </message>
+    <message>
+        <source>Invalid signature</source>
+        <translation>署名が無効です</translation>
+    </message>
+    <message>
+        <source>Invalid CA certificate</source>
+        <translation>認証局の証明書が無効です</translation>
+    </message>
+    <message>
+        <source>Invalid certificate purpose</source>
+        <translation>証明書の用途が無効です</translation>
+    </message>
+    <message>
+        <source>Certificate is self-signed</source>
+        <translation>自己署名された証明書です</translation>
+    </message>
+    <message>
+        <source>Certificate has been revoked</source>
+        <translation>証明書は失効しています</translation>
+    </message>
+    <message>
+        <source>Maximum certificate chain length exceeded</source>
+        <translation>証明書チェーンの長さが上限を超えています</translation>
+    </message>
+    <message>
+        <source>Certificate has expired</source>
+        <translation>証明書の有効期限が切れています</translation>
+    </message>
+    <message>
+        <source>CA has expired</source>
+        <translation>認証局の証明書の有効期限が切れています</translation>
+    </message>
+    <message>
+        <source>General certificate validation error</source>
+        <translation>証明書の検証中にエラーが発生しました</translation>
+    </message>
+    <message>
+        <source>Invalid passphrase.</source>
+        <translation>パスフレーズが無効です。</translation>
+    </message>
+    <message>
+        <source>Bad input format.</source>
+        <translation>入力形式が正しくありません。</translation>
+    </message>
+    <message>
+        <source>Signer key is expired.</source>
+        <translation>署名者の鍵の有効期限が切れています。</translation>
+    </message>
+    <message>
+        <source>Signer key is invalid.</source>
+        <translation>署名者の鍵が無効です。</translation>
+    </message>
+    <message>
+        <source>Encrypting key is expired.</source>
+        <translation>暗号化鍵の有効期限が切れています。</translation>
+    </message>
+    <message>
+        <source>Encrypting key is untrusted.</source>
+        <translation>暗号化鍵は信頼されていません。</translation>
+    </message>
+    <message>
+        <source>Encrypting key is invalid.</source>
+        <translation>暗号化鍵が無効です。</translation>
+    </message>
+    <message>
+        <source>Card was needed but not found.</source>
+        <translation>必要なカードが見つかりませんでした。</translation>
+    </message>
+    <message>
+        <source>Certificate and private key don&apos;t match.</source>
+        <translation>証明書と秘密鍵が一致しません。</translation>
+    </message>
+    <message>
+        <source>General error.</source>
+        <translation>エラーが発生しました。</translation>
+    </message>
+    <message>
+        <source>Invalid key: %1</source>
+        <translation>無効な鍵: %1</translation>
+    </message>
+    <message>
+        <source>Key not found</source>
+        <translation>鍵が見つかりません</translation>
+    </message>
+    <message>
+        <source>Unknown</source>
+        <translation>不明</translation>
+    </message>
+</context>
+<context>
+    <name>Pkcs11Config</name>
+    <message>
+        <source>PKCS#11 Module Configuration</source>
+        <translation>PKCS#11 モジュールの設定</translation>
+    </message>
+    <message>
+        <source>General</source>
+        <translation>一般</translation>
+    </message>
+    <message>
+        <source>Allow Loading of Root CAs</source>
+        <translation>ルート認証局の読み込みを許可する</translation>
+    </message>
+    <message>
+        <source>Allow Protected Authentication</source>
+        <translation>保護された認証を許可する</translation>
+    </message>
+    <message>
+        <source>Log Level:</source>
+        <translation>ログレベル:</translation>
+    </message>
+    <message>
+        <source>Remember PIN</source>
+        <translation>PIN を記憶する</translation>
+    </message>
+    <message>
+        <source>Until Session Ends</source>
+        <translation>セッションが終了するまで</translation>
+    </message>
+    <message>
+        <source>For a Time (in Seconds):</source>
+        <translation>指定した時間 (秒):</translation>
+    </message>
+    <message>
+        <source>PKCS#11 Modules</source>
+        <translation>PKCS#11 モジュール</translation>
+    </message>
+    <message>
+        <source>&amp;New</source>
+        <translation>新規(&amp;N)</translation>
+    </message>
+    <message>
+        <source>Rem&amp;ove</source>
+        <translation>削除(&amp;O)</translation>
+    </message>
+    <message>
+        <source>File</source>
+        <translation>ファイル</translation>
+    </message>
+    <message>
+        <source>Module File:</source>
+        <translation>モジュールファイル:</translation>
+    </message>
+    <message>
+        <source>Browse For Module File...</source>
+        <translation>モジュールファイルを参照...</translation>
+    </message>
+    <message>
+        <source>Slot Events</source>
+        <translation>スロットイベント</translation>
+    </message>
+    <message>
+        <source>Method:</source>
+        <translation>方式:</translation>
+    </message>
+    <message>
+        <source>Determine Automatically</source>
+        <translation>自動判定</translation>
+    </message>
+    <message>
+        <source>Trigger</source>
+        <translation>トリガー</translation>
+    </message>
+    <message>
+        <source>Polling</source>
+        <translation>ポーリング</translation>
+    </message>
+    <message>
+        <source>Polling Interval</source>
+        <translation>ポーリング間隔</translation>
+    </message>
+    <message>
+        <source>No Preference, Use Internal Default</source>
+        <translation>指定なし（内部の既定値を使用）</translation>
+    </message>
+    <message>
+        <source>Custom (in Seconds):</source>
+        <translation>カスタム (秒):</translation>
+    </message>
+    <message>
+        <source>Advanced</source>
+        <translation>高度な設定</translation>
+    </message>
+    <message>
+        <source>Certificates Stored As Private Objects</source>
+        <translation>証明書を非公開オブジェクトとして保存する</translation>
+    </message>
+    <message>
+        <source>Private Key Modes</source>
+        <translation>秘密鍵の使用モード</translation>
+    </message>
+    <message>
+        <source>Sign</source>
+        <translation>署名</translation>
+    </message>
+    <message>
+        <source>Unwrap</source>
+        <translation>鍵のラップ解除</translation>
+    </message>
+    <message>
+        <source>Decrypt</source>
+        <translation>復号</translation>
+    </message>
+    <message>
+        <source>Sign Recover</source>
+        <translation>メッセージ復元型署名</translation>
+    </message>
+</context>
+<context>
+    <name>Pkcs11ConfigDlg::Private</name>
+    <message>
+        <source>Module Configuration</source>
+        <translation>モジュールの設定</translation>
+    </message>
+    <message>
+        <source>New Module</source>
+        <translation>新しいモジュール</translation>
+    </message>
+    <message>
+        <source>New Module (%1)</source>
+        <translation>新しいモジュール (%1)</translation>
+    </message>
+    <message>
+        <source>Select PKCS#11 Module</source>
+        <translation>PKCS#11 モジュールを選択</translation>
+    </message>
+    <message>
+        <source>PKCS#11 Modules (*.*)</source>
+        <translation>PKCS#11 モジュール (*.*)</translation>
+    </message>
+</context>
+<context>
+    <name>Prompter</name>
+    <message>
+        <source>password</source>
+        <translation>パスワード</translation>
+    </message>
+    <message>
+        <source>passphrase</source>
+        <translation>パスフレーズ</translation>
+    </message>
+    <message>
+        <source>PIN</source>
+        <translation>PIN</translation>
+    </message>
+    <message>
+        <source>the &apos;%1&apos; token</source>
+        <translation>トークン「%1」</translation>
+    </message>
+    <message>
+        <source>Enter %1 for %2</source>
+        <translation>%2 の%1を入力してください</translation>
+    </message>
+    <message>
+        <source>Enter %1 for %2:</source>
+        <translation>%2 の%1を入力してください:</translation>
+    </message>
+    <message>
+        <source>Enter %1:</source>
+        <translation>%1を入力してください:</translation>
+    </message>
+    <message>
+        <source>Please make %1 (of %2) available</source>
+        <translation>%2 の %1 を使用できるようにしてください</translation>
+    </message>
+    <message>
+        <source>Please insert the &apos;%1&apos; token</source>
+        <translation>トークン「%1」を挿入してください</translation>
+    </message>
+    <message>
+        <source>%1 and click OK.</source>
+        <translation>%1。その後、［OK］をクリックしてください。</translation>
+    </message>
+</context>
+<context>
+    <name>Prompter::Private</name>
+    <message>
+        <source>Prompt</source>
+        <translation>入力のお願い</translation>
+    </message>
+</context>
+<context>
+    <name>PsiRtt::Controller</name>
+    <message>
+        <source>Share text while typing (RTT)</source>
+        <translation>入力中のテキストを共有する (RTT)</translation>
+    </message>
+    <message>
+        <source>Live text sharing is off. You can enable it at any time.</source>
+        <translation>リアルタイムのテキスト共有はオフです。いつでもオンにできます。</translation>
+    </message>
+    <message>
+        <source>Sharing live text. The contact chooses separately whether to share back.</source>
+        <translation>テキストをリアルタイムで共有しています。相手が自分の入力内容を共有するかどうかは、相手が別途選択します。</translation>
+    </message>
+    <message>
+        <source>Sharing enabled; waiting for the account to connect.</source>
+        <translation>共有はオンです。アカウントの接続を待っています。</translation>
+    </message>
+    <message>
+        <source>Sharing enabled; the selected encryption method must protect extension content.</source>
+        <translation>共有はオンです。選択した暗号化方式で拡張機能の内容を保護する必要があります。</translation>
+    </message>
+    <message>
+        <source>Live text delivery paused. Check encryption and trust, then switch sharing off and on to retry.</source>
+        <translation>リアルタイムのテキスト送信を一時停止しました。暗号化と信頼の設定を確認し、共有をいったんオフにしてからオンに戻してください。</translation>
+    </message>
+    <message>
+        <source>Sharing enabled; sending paused in this conversation mode.</source>
+        <translation>共有はオンですが、このチャットモードでは送信を一時停止しています。</translation>
+    </message>
+    <message>
+        <source>Sharing enabled; waiting for the contact&apos;s active device.</source>
+        <translation>共有はオンです。相手のアクティブなデバイスを待っています。</translation>
+    </message>
+    <message>
+        <source>Sharing enabled; waiting for the contact&apos;s live text support.</source>
+        <translation>共有はオンです。相手側でリアルタイムテキストが利用可能になるのを待っています。</translation>
+    </message>
+    <message>
+        <source>When enabled, the other participant can read unfinished text.</source>
+        <translation>オンにすると、書き終える前のテキストを相手が読めるようになります。</translation>
+    </message>
+    <message>
+        <source> (waiting for refresh)</source>
+        <translation> (更新待ち)</translation>
+    </message>
+</context>
+<context>
+    <name>SignOperation</name>
+    <message>
+        <source>Error during sign operation.
+Reason: %1</source>
+        <translation>署名中にエラーが発生しました。
+理由: %1</translation>
+    </message>
+</context>
+<context>
+    <name>VerifyOperation</name>
+    <message>
+        <source>Error during verify operation.
+Reason: %1</source>
+        <translation>検証中にエラーが発生しました。
+理由: %1</translation>
+    </message>
+    <message>
+        <source>Verification failed!
+Reason: %1</source>
+        <translation>検証に失敗しました！
+理由: %1</translation>
+    </message>
+</context>
+<context>
+    <name>XMPP::EncryptionManager</name>
+    <message>
+        <source>The selected encryption method is unavailable.</source>
+        <translation>選択した暗号化方式を利用できません。</translation>
+    </message>
+</context>
+<context>
+    <name>XMPP::OmemoEncryption</name>
+    <message>
+        <source>No OMEMO profile is ready. Check the account&apos;s OMEMO setup.</source>
+        <translation>使用できる OMEMO プロファイルがありません。アカウントの OMEMO 設定を確認してください。</translation>
+    </message>
+    <message>
+        <source>No ready OMEMO profile is shared with the recipient.</source>
+        <translation>受信者と共通で使用できる OMEMO プロファイルがありません。</translation>
+    </message>
+</context>
+<context>
+    <name>psiotr::OtrEncryptionProvider</name>
+    <message>
+        <source>The OTR session ended</source>
+        <translation>OTR セッションが終了しました</translation>
+    </message>
+    <message>
+        <source>OTR negotiation was cancelled</source>
+        <translation>OTR のネゴシエーションがキャンセルされました</translation>
+    </message>
+    <message>
+        <source>Could not encrypt the message with OTR</source>
+        <translation>OTRでメッセージを暗号化できませんでした</translation>
+    </message>
+    <message>
+        <source>OTR is disabled</source>
+        <translation>OTR は無効です</translation>
+    </message>
+    <message>
+        <source>The OTR account is unavailable</source>
+        <translation>OTR アカウントを利用できません</translation>
+    </message>
+    <message>
+        <source>The peer did not establish an OTR session</source>
+        <translation>相手が OTR セッションを確立しませんでした</translation>
+    </message>
+    <message>
+        <source>Could not start the OTR session</source>
+        <translation>OTR セッションを開始できませんでした</translation>
+    </message>
+    <message>
+        <source>Authenticate contact</source>
+        <translation>コンタクトを認証</translation>
+    </message>
+    <message>
+        <source>Could not encrypt the RTT packet with OTR</source>
+        <translation>RTT パケットを OTR で暗号化できませんでした</translation>
+    </message>
+    <message>
+        <source>Missing encrypted body fallback</source>
+        <translation>暗号化された本文の代替テキストがありません</translation>
+    </message>
+    <message>
+        <source>OTR can encrypt only a single direct message text body</source>
+        <translation>OTR で暗号化できるのはダイレクトメッセージのテキスト本文 1 つだけです</translation>
+    </message>
+    <message>
+        <source>OTR full-content delivery requires a compatible secure RTT peer</source>
+        <translation>OTR で内容全体を送信するには、相手が安全な RTT に対応している必要があります</translation>
+    </message>
+    <message>
+        <source>OTR requires a direct message for the selected endpoint</source>
+        <translation>OTR では選択した接続先へのダイレクトメッセージが必要です</translation>
+    </message>
+    <message>
+        <source>OTR requires the session&apos;s selected recipient</source>
+        <translation>OTR ではセッションで選択した宛先を使用する必要があります</translation>
+    </message>
+    <message>
+        <source>Show own fingerprint</source>
+        <translation>自分のフィンガープリントを表示</translation>
+    </message>
+    <message>
+        <source>Show secure session ID</source>
+        <translation>安全なセッションの ID を表示</translation>
+    </message>
+    <message>
+        <source>The message sender does not match the OTR session</source>
+        <translation>メッセージの送信者が OTR セッションの相手と一致しません</translation>
+    </message>
+    <message>
+        <source>The stanza was not a valid OTR message</source>
+        <translation>このスタンザは有効なOTRメッセージではありませんでした</translation>
+    </message>
+</context>
+<context>
+    <name>psiotr::OtrEncryptionProvider::Session</name>
+    <message>
+        <source>OTR requires the session&apos;s selected recipient</source>
+        <translation>OTR ではセッションで選択した宛先を使用する必要があります</translation>
+    </message>
+    <message>
+        <source>OTR requires a direct message for the selected endpoint</source>
+        <translation>OTR では選択した接続先へのダイレクトメッセージが必要です</translation>
+    </message>
+    <message>
+        <source>OTR full-content delivery requires a compatible secure RTT peer</source>
+        <translation>OTR で内容全体を送信するには、相手が安全な RTT に対応している必要があります</translation>
+    </message>
+    <message>
+        <source>Could not encrypt the RTT packet with OTR</source>
+        <translation>RTT パケットを OTR で暗号化できませんでした</translation>
+    </message>
+    <message>
+        <source>Missing encrypted body fallback</source>
+        <translation>暗号化された本文の代替テキストがありません</translation>
+    </message>
+    <message>
+        <source>OTR can encrypt only a single direct message text body</source>
+        <translation>OTR で暗号化できるのはダイレクトメッセージのテキスト本文 1 つだけです</translation>
+    </message>
+    <message>
+        <source>OTR is disabled</source>
+        <translation>OTR は無効です</translation>
+    </message>
+    <message>
+        <source>The message sender does not match the OTR session</source>
+        <translation>メッセージの送信者が OTR セッションの相手と一致しません</translation>
+    </message>
+    <message>
+        <source>The stanza was not a valid OTR message</source>
+        <translation>このスタンザは有効なOTRメッセージではありませんでした</translation>
+    </message>
+</context>
+<context>
+    <name>CapabilitiesDialog</name>
+    <message>
+        <source>%1 (%2)</source>
+        <translation>%1 (%2)</translation>
+    </message>
+    <message>
+        <source>%1 (notifications)</source>
+        <translation>%1 (通知)</translation>
+    </message>
+    <message numerus="yes">
+        <source>%n advertised feature(s)</source>
+        <translation>
+            <numerusform>通知された機能: %n 件</numerusform>
+        </translation>
+    </message>
+    <message>
+        <source>Abuse reporting</source>
+        <translation>不正行為の報告</translation>
+    </message>
+    <message>
+        <source>Account: %1</source>
+        <translation>アカウント: %1</translation>
+    </message>
+    <message>
+        <source>Ad-hoc commands</source>
+        <translation>アドホックコマンド</translation>
+    </message>
+    <message>
+        <source>Attention requests</source>
+        <translation>注意を引くリクエスト</translation>
+    </message>
+    <message>
+        <source>Avatar conversion</source>
+        <translation>アバターの変換</translation>
+    </message>
+    <message>
+        <source>Avatar data</source>
+        <translation>アバターデータ</translation>
+    </message>
+    <message>
+        <source>Avatar metadata</source>
+        <translation>アバターのメタデータ</translation>
+    </message>
+    <message>
+        <source>Bits of binary</source>
+        <translation>バイナリデータ (BoB)</translation>
+    </message>
+    <message>
+        <source>Bookmarks</source>
+        <translation>ブックマーク</translation>
+    </message>
+    <message>
+        <source>Client capabilities</source>
+        <translation>クライアントの対応機能</translation>
+    </message>
+    <message>
+        <source>Client resource</source>
+        <translation>クライアントのリソース</translation>
+    </message>
+    <message>
+        <source>Contact blocking</source>
+        <translation>コンタクトのブロック</translation>
+    </message>
+    <message>
+        <source>Copy namespaces</source>
+        <translation>名前空間をコピー</translation>
+    </message>
+    <message>
+        <source>Cryptographic hashes</source>
+        <translation>暗号学的ハッシュ</translation>
+    </message>
+    <message>
+        <source>Data forms</source>
+        <translation>データフォーム</translation>
+    </message>
+    <message>
+        <source>Delayed delivery</source>
+        <translation>遅延配信</translation>
+    </message>
+    <message>
+        <source>Delivery receipts</source>
+        <translation>配信確認</translation>
+    </message>
+    <message>
+        <source>Direct room invitations</source>
+        <translation>ルームへの直接招待</translation>
+    </message>
+    <message>
+        <source>Displayed markers</source>
+        <translation>既読マーカー</translation>
+    </message>
+    <message>
+        <source>Displayed-state synchronization</source>
+        <translation>既読状態の同期</translation>
+    </message>
+    <message>
+        <source>Encrypted Jingle transport</source>
+        <translation>暗号化された Jingle トランスポート</translation>
+    </message>
+    <message>
+        <source>Entity capabilities</source>
+        <translation>エンティティの対応機能</translation>
+    </message>
+    <message>
+        <source>Entity capabilities 2</source>
+        <translation>エンティティの対応機能 2</translation>
+    </message>
+    <message>
+        <source>Entity time</source>
+        <translation>エンティティの時刻</translation>
+    </message>
+    <message>
+        <source>Explicit encryption indication</source>
+        <translation>暗号化の明示</translation>
+    </message>
+    <message>
+        <source>External service discovery</source>
+        <translation>外部サービスの検出</translation>
+    </message>
+    <message>
+        <source>Feature</source>
+        <translation>機能</translation>
+    </message>
+    <message>
+        <source>Filter by name, XEP or namespace</source>
+        <translation>名前、XEP、名前空間で絞り込み</translation>
+    </message>
+    <message>
+        <source>Formatted XHTML messages</source>
+        <translation>XHTML で書式設定したメッセージ</translation>
+    </message>
+    <message>
+        <source>Geolocation</source>
+        <translation>位置情報</translation>
+    </message>
+    <message>
+        <source>HTTP file upload</source>
+        <translation>HTTP ファイルアップロード</translation>
+    </message>
+    <message>
+        <source>Idle indication</source>
+        <translation>アイドル状態の表示</translation>
+    </message>
+    <message>
+        <source>In-band bytestreams</source>
+        <translation>インバンドバイトストリーム</translation>
+    </message>
+    <message>
+        <source>In-band registration</source>
+        <translation>インバンド登録</translation>
+    </message>
+    <message>
+        <source>Jingle DTLS security</source>
+        <translation>Jingle の DTLS 保護</translation>
+    </message>
+    <message>
+        <source>Jingle ICE-UDP transport</source>
+        <translation>Jingle の ICE-UDP トランスポート</translation>
+    </message>
+    <message>
+        <source>Jingle RTP media</source>
+        <translation>Jingle の RTP メディア</translation>
+    </message>
+    <message>
+        <source>Jingle SOCKS5 transport</source>
+        <translation>Jingle の SOCKS5 トランスポート</translation>
+    </message>
+    <message>
+        <source>Jingle audio calls</source>
+        <translation>Jingle 音声通話</translation>
+    </message>
+    <message>
+        <source>Jingle call setup</source>
+        <translation>Jingle 通話の確立</translation>
+    </message>
+    <message>
+        <source>Jingle file transfer</source>
+        <translation>Jingle ファイル転送</translation>
+    </message>
+    <message>
+        <source>Jingle in-band transport</source>
+        <translation>Jingle のインバンドトランスポート</translation>
+    </message>
+    <message>
+        <source>Jingle sessions</source>
+        <translation>Jingle セッション</translation>
+    </message>
+    <message>
+        <source>Jingle video calls</source>
+        <translation>Jingle ビデオ通話</translation>
+    </message>
+    <message>
+        <source>Last activity</source>
+        <translation>最後のアクティビティ</translation>
+    </message>
+    <message>
+        <source>Legacy OMEMO</source>
+        <translation>レガシーOMEMO</translation>
+    </message>
+    <message>
+        <source>Legacy OMEMO device list</source>
+        <translation>従来の OMEMO デバイス一覧</translation>
+    </message>
+    <message>
+        <source>Legacy OpenPGP encryption</source>
+        <translation>従来の OpenPGP 暗号化</translation>
+    </message>
+    <message>
+        <source>Legacy bookmarks</source>
+        <translation>旧形式のブックマーク</translation>
+    </message>
+    <message>
+        <source>Message archive</source>
+        <translation>メッセージアーカイブ</translation>
+    </message>
+    <message>
+        <source>Message carbons</source>
+        <translation>デバイス間でのメッセージの複製</translation>
+    </message>
+    <message>
+        <source>Message corrections</source>
+        <translation>メッセージの訂正</translation>
+    </message>
+    <message>
+        <source>Message fallback indication</source>
+        <translation>メッセージの代替内容の明示</translation>
+    </message>
+    <message>
+        <source>Message reactions</source>
+        <translation>メッセージへのリアクション</translation>
+    </message>
+    <message>
+        <source>Message references</source>
+        <translation>メッセージ内の参照</translation>
+    </message>
+    <message>
+        <source>Message replies</source>
+        <translation>メッセージへの返信</translation>
+    </message>
+    <message>
+        <source>Message retraction</source>
+        <translation>メッセージの送信取り消し</translation>
+    </message>
+    <message>
+        <source>Message retraction (earlier version)</source>
+        <translation>メッセージの送信取り消し（旧版）</translation>
+    </message>
+    <message>
+        <source>Message styling</source>
+        <translation>メッセージの書式設定</translation>
+    </message>
+    <message>
+        <source>Microblogging</source>
+        <translation>マイクロブログ</translation>
+    </message>
+    <message>
+        <source>Multi-user Jingle</source>
+        <translation>複数ユーザー向け Jingle</translation>
+    </message>
+    <message>
+        <source>Multi-user chat</source>
+        <translation>グループチャット</translation>
+    </message>
+    <message>
+        <source>Namespace</source>
+        <translation>名前空間</translation>
+    </message>
+    <message>
+        <source>No features advertised.</source>
+        <translation>通知された機能はありません。</translation>
+    </message>
+    <message>
+        <source>No verified capabilities available in the cache.</source>
+        <translation>キャッシュに検証済みの機能情報がありません。</translation>
+    </message>
+    <message>
+        <source>No verified response yet. Use Refresh to try again.</source>
+        <translation>検証済みの応答はまだありません。［更新］を押して再試行してください。</translation>
+    </message>
+    <message>
+        <source>OMEMO 2</source>
+        <translation>OMEMO 2</translation>
+    </message>
+    <message>
+        <source>OMEMO device list</source>
+        <translation>OMEMO デバイス一覧</translation>
+    </message>
+    <message>
+        <source>OMEMO-encrypted Jingle transport</source>
+        <translation>OMEMO で暗号化された Jingle トランスポート</translation>
+    </message>
+    <message>
+        <source>Off-the-record encryption</source>
+        <translation>オフレコ暗号化 (OTR)</translation>
+    </message>
+    <message>
+        <source>Open XEP</source>
+        <translation>XEP を開く</translation>
+    </message>
+    <message>
+        <source>OpenPGP for XMPP</source>
+        <translation>XMPP 用 OpenPGP</translation>
+    </message>
+    <message>
+        <source>OpenPGP instant messaging</source>
+        <translation>OpenPGP インスタントメッセージ</translation>
+    </message>
+    <message>
+        <source>Out-of-band links</source>
+        <translation>アウトオブバンドリンク</translation>
+    </message>
+    <message>
+        <source>Out-of-band transfer</source>
+        <translation>アウトオブバンド転送</translation>
+    </message>
+    <message>
+        <source>Ping</source>
+        <translation>Pingを送信</translation>
+    </message>
+    <message>
+        <source>Publish options</source>
+        <translation>公開オプション</translation>
+    </message>
+    <message>
+        <source>Publish-subscribe</source>
+        <translation>公開・購読</translation>
+    </message>
+    <message>
+        <source>Real-time text</source>
+        <translation>リアルタイムテキスト</translation>
+    </message>
+    <message>
+        <source>Refresh</source>
+        <translation>更新</translation>
+    </message>
+    <message>
+        <source>Requesting capabilities...</source>
+        <translation>対応機能を問い合わせ中...</translation>
+    </message>
+    <message>
+        <source>Result set management</source>
+        <translation>検索結果セットの管理</translation>
+    </message>
+    <message>
+        <source>Roster exchange</source>
+        <translation>名簿の交換</translation>
+    </message>
+    <message>
+        <source>SOCKS5 bytestreams</source>
+        <translation>SOCKS5 バイトストリーム</translation>
+    </message>
+    <message>
+        <source>Security labels</source>
+        <translation>セキュリティラベル</translation>
+    </message>
+    <message>
+        <source>Service information</source>
+        <translation>サービス情報</translation>
+    </message>
+    <message>
+        <source>Service items</source>
+        <translation>サービス項目</translation>
+    </message>
+    <message>
+        <source>Software version</source>
+        <translation>ソフトウェアのバージョン</translation>
+    </message>
+    <message>
+        <source>Specification</source>
+        <translation>仕様</translation>
+    </message>
+    <message>
+        <source>Stable stanza IDs</source>
+        <translation>永続的なスタンザ ID</translation>
+    </message>
+    <message>
+        <source>Stanza forwarding</source>
+        <translation>スタンザの転送</translation>
+    </message>
+    <message>
+        <source>Stanza headers</source>
+        <translation>スタンザヘッダー</translation>
+    </message>
+    <message>
+        <source>Stateless file sharing</source>
+        <translation>ステートレスなファイル共有</translation>
+    </message>
+    <message>
+        <source>Stateless media sharing</source>
+        <translation>ステートレスなメディア共有</translation>
+    </message>
+    <message>
+        <source>Stream management</source>
+        <translation>ストリーム管理</translation>
+    </message>
+    <message>
+        <source>Subscription ID header</source>
+        <translation>購読 ID ヘッダー</translation>
+    </message>
+    <message>
+        <source>The account is no longer available.</source>
+        <translation>このアカウントはもう利用できません。</translation>
+    </message>
+    <message>
+        <source>The capabilities announcement changed. Use Refresh to try again.</source>
+        <translation>通知された機能情報が変わりました。［更新］を押して再試行してください。</translation>
+    </message>
+    <message>
+        <source>Typing and chat states</source>
+        <translation>入力中の表示とチャット状態</translation>
+    </message>
+    <message>
+        <source>Unknown feature</source>
+        <translation>不明な機能</translation>
+    </message>
+    <message>
+        <source>User activity</source>
+        <translation>ユーザーの活動</translation>
+    </message>
+    <message>
+        <source>User mood</source>
+        <translation>ユーザーの気分</translation>
+    </message>
+    <message>
+        <source>User nickname</source>
+        <translation>ユーザーのニックネーム</translation>
+    </message>
+    <message>
+        <source>User search</source>
+        <translation>ユーザー検索</translation>
+    </message>
+    <message>
+        <source>User tune</source>
+        <translation>ユーザーが聴いている曲</translation>
+    </message>
+    <message>
+        <source>Verified capabilities. Advertised features do not prove protocol compliance.</source>
+        <translation>機能情報を検証しました。機能の通知はプロトコルへの準拠を保証するものではありません。</translation>
+    </message>
+    <message>
+        <source>vCard 4 profile</source>
+        <translation>vCard 4 プロファイル</translation>
+    </message>
+    <message>
+        <source>vCard profile</source>
+        <translation>vCard プロファイル</translation>
+    </message>
+</context>
+<context>
+    <name>ClientCapabilitiesPlugin</name>
+    <message>
+        <source>Client capabilities...</source>
+        <translation>クライアントの対応機能...</translation>
+    </message>
+</context>
+<context>
+    <name>PsiUpdater::SidebarUpdateBanner</name>
+    <message>
+        <source>
+Downloading %1%</source>
+        <translation>
+ダウンロード中 %1%</translation>
+    </message>
+    <message>
+        <source>
+Downloading...</source>
+        <translation>
+ダウンロード中...</translation>
+    </message>
+    <message>
+        <source>
+Preparing update...</source>
+        <translation>
+アップデートを準備中...</translation>
+    </message>
+    <message>
+        <source>Install Psi update</source>
+        <translation>Psi のアップデートをインストール</translation>
+    </message>
+    <message>
+        <source>Psi update %1</source>
+        <translation>Psi のアップデート %1</translation>
+    </message>
+    <message>
+        <source>Psi update %1
+%2</source>
+        <translation>Psi のアップデート %1
+%2</translation>
+    </message>
+    <message>
+        <source>Restart after download</source>
+        <translation>ダウンロード後に再起動</translation>
+    </message>
+    <message>
+        <source>Restart when ready</source>
+        <translation>準備ができたら再起動</translation>
+    </message>
+    <message>
+        <source>Update Psi
+Restart to install</source>
+        <translation>Psi を更新
+再起動してインストール</translation>
+    </message>
+    <message>
+        <source>Update available</source>
+        <translation>アップデートがあります</translation>
+    </message>
+    <message>
+        <source>Update available
+Retry download</source>
+        <translation>アップデートがあります
+ダウンロードを再試行</translation>
+    </message>
+</context>
+<context>
+    <name>PsiUpdater::WindowsUpdateController</name>
+    <message>
+        <source>An update check or download is already in progress.</source>
+        <translation>アップデートの確認またはダウンロードがすでに進行中です。</translation>
+    </message>
+    <message>
+        <source>An update is currently being installed.</source>
+        <translation>アップデートをインストール中です。</translation>
+    </message>
+    <message>
+        <source>Cannot create update staging directory</source>
+        <translation>アップデートの準備用フォルダーを作成できません</translation>
+    </message>
+    <message>
+        <source>Cannot finalize verified update ZIP: %1</source>
+        <translation>検証済みのアップデート用 ZIP ファイルの処理を完了できません: %1</translation>
+    </message>
+    <message>
+        <source>Cannot preserve prepared update state</source>
+        <translation>準備したアップデートの状態を保存できません</translation>
+    </message>
+    <message>
+        <source>Cannot remove interrupted package download</source>
+        <translation>ダウンロードが中断されたパッケージを削除できません</translation>
+    </message>
+    <message>
+        <source>Cannot replace previously downloaded ZIP: %1</source>
+        <translation>以前にダウンロードした ZIP ファイルを置き換えられません: %1</translation>
+    </message>
+    <message>
+        <source>Cannot write downloaded update ZIP: %1</source>
+        <translation>ダウンロードしたアップデート用 ZIP ファイルを書き込めません: %1</translation>
+    </message>
+    <message>
+        <source>Cannot write downloaded update package</source>
+        <translation>ダウンロードした更新パッケージを書き込めません</translation>
+    </message>
+    <message>
+        <source>Could not fetch update metadata from %1 (HTTP %2): %3</source>
+        <translation>%1 からアップデートのメタデータを取得できませんでした (HTTP %2): %3</translation>
+    </message>
+    <message>
+        <source>Could not launch version switcher</source>
+        <translation>バージョン切り替えツールを起動できませんでした</translation>
+    </message>
+    <message>
+        <source>Downloaded ZIP SHA-256 mismatch: expected %1, received %2.</source>
+        <translation>ダウンロードした ZIP ファイルの SHA-256 が一致しません。期待値: %1、受信値: %2。</translation>
+    </message>
+    <message>
+        <source>Empty update manifest</source>
+        <translation>アップデートのマニフェストが空です</translation>
+    </message>
+    <message>
+        <source>Incomplete update download: received %1 of %2 bytes.</source>
+        <translation>アップデートのダウンロードが未完了です。%2 バイト中 %1 バイトを受信しました。</translation>
+    </message>
+    <message>
+        <source>Invalid update manifest JSON</source>
+        <translation>アップデートのマニフェストの JSON が無効です</translation>
+    </message>
+    <message>
+        <source>Missing installed version pointer</source>
+        <translation>インストール済みバージョンへの参照がありません</translation>
+    </message>
+    <message>
+        <source>No safe update URL is configured</source>
+        <translation>安全なアップデート用 URL が設定されていません</translation>
+    </message>
+    <message>
+        <source>No updates available.
+Installed version: %1
+Latest published version: %2</source>
+        <translation>アップデートはありません。
+インストール済みのバージョン: %1
+公開されている最新バージョン: %2</translation>
+    </message>
+    <message>
+        <source>Prepared update helper has disappeared</source>
+        <translation>準備していた更新用ヘルパーが見つかりません</translation>
+    </message>
+    <message>
+        <source>Public updates must use the trusted GitHub release namespace</source>
+        <translation>公開アップデートには信頼済みの GitHub リリース名前空間を使用する必要があります</translation>
+    </message>
+    <message>
+        <source>Unsupported or unsafe update manifest</source>
+        <translation>アップデートのマニフェストが未対応の形式か、安全ではありません</translation>
+    </message>
+    <message>
+        <source>Update download failed (HTTP %1): %2</source>
+        <translation>アップデートのダウンロードに失敗しました (HTTP %1): %2</translation>
+    </message>
+    <message>
+        <source>Update manifest signature verification failed</source>
+        <translation>アップデートのマニフェストの署名検証に失敗しました</translation>
+    </message>
+    <message>
+        <source>Update metadata exceeds the size limit.</source>
+        <translation>アップデートのメタデータがサイズ上限を超えています。</translation>
+    </message>
+    <message>
+        <source>Update server %1 did not respond within %2 seconds. Check your connection, proxy or firewall.</source>
+        <translation>更新サーバー %1 から %2 秒以内に応答がありませんでした。接続、プロキシ、ファイアウォールを確認してください。</translation>
+    </message>
+    <message>
+        <source>Updates are unavailable for this installation. Launch Psi via PsiLauncher.exe from a versioned installation. Windows Store builds and legacy installations cannot self-update.</source>
+        <translation>このインストール形式ではアップデートを利用できません。バージョンごとにフォルダーが分かれたインストール先から PsiLauncher.exe で Psi を起動してください。Windows ストア版と旧形式のインストールでは自動更新できません。</translation>
+    </message>
+</context>
+<context>
+    <name>SkinDownload</name>
+    <message>
+        <source>A skin package file exceeds its declared size.</source>
+        <translation>スキンパッケージ内のファイルが宣言されたサイズを超えています。</translation>
+    </message>
+    <message>
+        <source>Could not install the skin in %1.</source>
+        <translation>%1 にスキンをインストールできませんでした。</translation>
+    </message>
+    <message>
+        <source>Could not prepare the skin installation.</source>
+        <translation>スキンのインストールを準備できませんでした。</translation>
+    </message>
+    <message>
+        <source>Could not write skin package file: %1</source>
+        <translation>スキンパッケージのファイルを書き込めませんでした: %1</translation>
+    </message>
+    <message>
+        <source>Skin package file failed its integrity check: %1</source>
+        <translation>スキンパッケージ内のファイルの整合性を確認できませんでした: %1</translation>
+    </message>
+    <message>
+        <source>The destination skin directory already exists: %1</source>
+        <translation>スキンのインストール先フォルダーはすでに存在します: %1</translation>
+    </message>
+    <message>
+        <source>The downloaded skin is not valid.</source>
+        <translation>ダウンロードしたスキンは無効です。</translation>
+    </message>
+    <message>
+        <source>The skin package manifest is invalid.</source>
+        <translation>スキンパッケージのマニフェストが無効です。</translation>
+    </message>
+</context>
+<context>
+    <name>XMPP::JT_Roster</name>
+    <message>
+        <source>Invalid roster delimiter result</source>
+        <translation>名簿の区切り文字の取得結果が無効です</translation>
+    </message>
+</context>
+<context>
+    <name>AvatarFactory</name>
+    <message>
+        <source>Could not load the image.</source>
+        <translation>画像を読み込めませんでした。</translation>
+    </message>
+    <message>
+        <source>Could not encode the image.</source>
+        <translation>画像をエンコードできませんでした。</translation>
+    </message>
+</context>
+<context>
+    <name>VCardRequest</name>
+    <message>
+        <source>Disconnected before the vCard could be retrieved.</source>
+        <translation>vCard を取得する前に接続が切れました。</translation>
+    </message>
+</context>
+<context>
+    <name>SeasonalSnowPlugin</name>
+    <message>
+        <source>Snowflake size</source>
+        <translation>雪の結晶の大きさ</translation>
+    </message>
+    <message>
+        <source>Snow intensity</source>
+        <translation>雪の強さ</translation>
+    </message>
+    <message>
+        <source>Frame rate</source>
+        <translation>フレームレート</translation>
+    </message>
+    <message>
+        <source>Turn off snow (right-click for presets)</source>
+        <translation>雪をオフにする（右クリックでプリセットを表示）</translation>
+    </message>
+    <message>
+        <source>Turn on snow (right-click for presets)</source>
+        <translation>雪をオンにする（右クリックでプリセットを表示）</translation>
+    </message>
+    <message>
+        <source>Off</source>
+        <translation>オフ</translation>
+    </message>
+    <message>
+        <source>Light snow</source>
+        <translation>小雪</translation>
+    </message>
+    <message>
+        <source>Heavy snow</source>
+        <translation>大雪</translation>
     </message>
 </context>
 </TS>
