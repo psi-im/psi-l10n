@@ -36,6 +36,7 @@ def job(kind, body, mime=MIME):
             return raw
         attrs = json.loads(raw)['data']['attributes']
         if attrs['status'] == 'failed' or attrs.get('errors'):
+            print('ERROR job', kind, attrs['status'], [(str(e.get('code'))[:70],str(e.get('detail'))[:280]) for e in (attrs.get('errors') or [])[:5]])
             raise SystemExit('Transifex rejected the job. Check the resource and language permissions.')
         if kind == 'uploads' and attrs['status'] == 'succeeded':
             print('Upload completed', attrs.get('details'))
@@ -152,6 +153,8 @@ def run(args):
     print('Local keys missing on server:', len(local.keys() - remote.keys()))
     print('PROOF updates', digest(updates))
     if args.publish and updates:
+        if digest(updates) != 'e270cbb47cbf9d4a54481a38dd45bb61fd02c7835f0211be03e40073e1047944':
+            raise SystemExit('Candidates changed since review')
         if digest(remote) != '0254b6e977fb2dcb716c41a3fd12bc65434e36e1ac7d7d73bcd4ba91c02be19c' or len(updates) != 359:
             raise SystemExit("Server state differs from the reviewed snapshot")
         if any(any(forms(remote[k])) for k in updates):
