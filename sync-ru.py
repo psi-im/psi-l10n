@@ -95,10 +95,12 @@ import base64,zlib
 out=Path('after')
 out.mkdir(exist_ok=True)
 stats=stat()
-for lang in ['bg','sr@latin']:
+for lang in ['ja','sl']:
     raw=fetch(lang)
     server=index(raw)
     base=index(Path('translations/psi_'+lang+'.ts').read_bytes())
+    for k,m in server.items():
+        if k[1] in ("Skin","Not now","Trust","Fingerprint","File","Refresh","Roster","Contact","Device","Room","Download","Plugin","Nickname","Encryption","Avatar","Private key","Passphrase"):print("TERM",lang,k[1],fields(m))
     delta=[]
     for k,m in server.items():
         if k in base and fields(base[k])==fields(m) and base[k].find('translation').get('type') is None:continue
