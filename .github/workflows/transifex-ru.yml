@@ -23,7 +23,7 @@ jobs:
       - name: Sync and verify
         env:
           TX_TOKEN: ${{ secrets.TX_TOKEN }}
-        run: python3 sync-ru.py translations/psi_ru.ts ${{ (github.event_name == 'push' || inputs.publish) && '--publish' || '' }}
+        run: python3 sync-ru.py translations/psi_ru.ts ${{ inputs.publish && '--publish' || '' }}
       - uses: actions/upload-artifact@v4
         if: always()
         with:

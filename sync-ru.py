@@ -149,6 +149,8 @@ def run(args):
         raise SystemExit('No matching Transifex keys')
     delta = prepare(remote, local)
     updates = entries(delta)
+    if len(updates) < 10:
+        for k,m in updates.items(): report('pending',k,m)
     print('Server entries:', len(remote), 'empty matches to fill:', len(updates))
     print('Local keys missing on server:', len(local.keys() - remote.keys()))
     print('PROOF updates', digest(updates))
