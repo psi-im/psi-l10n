@@ -115,6 +115,16 @@ def prepare(server, local):
 def run(args):
     local_root = ET.parse(args.catalog).getroot()
     local = entries(local_root)
+    # The server still has two strings from the original viewer.
+    viewer = ET.SubElement(local_root, 'context')
+    ET.SubElement(viewer, 'name').text = 'ImageViewer'
+    for source, translation in [('All files (*)', 'Все файлы (*)'), ('Error', 'Ошибка')]:
+        key = ('ImageViewer', source, '', 'no')
+        if key not in local:
+            msg = ET.SubElement(viewer, 'message')
+            ET.SubElement(msg, 'source').text = source
+            ET.SubElement(msg, 'translation').text = translation
+            local[key] = msg
     snapshot = pull()
     ET.ElementTree(snapshot).write('before_ru.ts', encoding='utf-8', xml_declaration=True)
     remote = entries(snapshot)
@@ -142,11 +152,18 @@ def run(args):
     print('Local keys missing on server:', len(local.keys() - remote.keys()))
     print('PROOF updates', digest(updates))
     if args.publish and updates:
+        if digest(remote) != '0254b6e977fb2dcb716c41a3fd12bc65434e36e1ac7d7d73bcd4ba91c02be19c' or len(updates) != 359:
+            raise SystemExit("Server state differs from the reviewed snapshot")
+        if any(any(forms(remote[k])) for k in updates):
+            raise SystemExit("Refusing to replace a non-empty translation")
         fresh = entries(pull())
         if remote.keys() != fresh.keys() or any(forms(m) != forms(fresh[k]) for k,m in remote.items()):
             raise SystemExit('Translations changed during preparation. Run again.')
         upload(ET.tostring(delta, encoding='utf-8', xml_declaration=True))
         after = entries(pull())
+        print('AUDIT remaining empty', sum(not any(forms(m)) for m in after.values()))
+        print('AUDIT prior changes', sum(any(forms(m)) and (k not in after or forms(m)!=forms(after[k])) for k,m in remote.items()))
+        print('AUDIT unconfirmed', sum(k not in after or forms(m)!=forms(after[k]) for k,m in updates.items()))
         expected = {k:forms(m) for k,m in remote.items() if any(forms(m))}
         expected.update({k:forms(m) for k,m in updates.items()})
         if any(k not in after or forms(after[k]) != values for k,values in expected.items()):
@@ -158,6 +175,8 @@ def run(args):
         msg = remote[key]
         tr = msg.find('translation')
         if not forms(msg) or not all(forms(msg)) or tr.get('type') or forms(msg) == forms(local[key]):
+            continue
+        if key[3] == 'yes' and len(forms(msg)) == 4 and forms(msg)[:3] == forms(local[key]):
             continue
         target = local[key]
         target.remove(target.find('translation'))
