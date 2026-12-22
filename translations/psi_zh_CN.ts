@@ -296,47 +296,47 @@ https://github.com/psi-plus/psi-plus-l10n&lt;/a&gt; for further details!</source
     </message>
     <message>
         <source>Developer and Plugins Author</source>
-        <translation type="unfinished"></translation>
+        <translation>开发者和插件作者</translation>
     </message>
     <message>
         <source>Developer and Language Coordinator</source>
-        <translation type="unfinished"></translation>
+        <translation>开发者和语言协调员</translation>
     </message>
     <message>
         <source>Past Developer and Plugins Author</source>
-        <translation type="unfinished"></translation>
+        <translation>前开发者和插件作者</translation>
     </message>
     <message>
         <source>Past Psi+ Developer</source>
-        <translation type="unfinished"></translation>
+        <translation>前 Psi+ 开发者</translation>
     </message>
     <message>
         <source>Past Psi+ Developer and Designer</source>
-        <translation type="unfinished"></translation>
+        <translation>前 Psi+ 开发者和设计师</translation>
     </message>
     <message>
         <source>Past Psi+ Developer and Ubuntu Packager</source>
-        <translation type="unfinished"></translation>
+        <translation>前 Psi+ 开发者和 Ubuntu 打包者</translation>
     </message>
     <message>
         <source>Russian Translator</source>
-        <translation type="unfinished"></translation>
+        <translation>俄语翻译</translation>
     </message>
     <message>
         <source>Past Psi+ Ubuntu Packager</source>
-        <translation type="unfinished"></translation>
+        <translation>前 Psi+ Ubuntu 打包者</translation>
     </message>
     <message>
         <source>Past Psi+ Mandriva Linux Packager</source>
-        <translation type="unfinished"></translation>
+        <translation>前 Psi+ Mandriva Linux 打包者</translation>
     </message>
     <message>
         <source>Past Psi+ Designer</source>
-        <translation type="unfinished"></translation>
+        <translation>前 Psi+ 设计师</translation>
     </message>
     <message>
         <source>Psimedia Developer</source>
-        <translation type="unfinished"></translation>
+        <translation>Psimedia 开发者</translation>
     </message>
 </context>
 <context>
@@ -700,7 +700,7 @@ When you enable this option you will not be able to find your password in config
     </message>
     <message>
         <source>SRV lookup:</source>
-        <translation type="unfinished"></translation>
+        <translation>SRV 查询：</translation>
     </message>
 </context>
 <context>
@@ -915,19 +915,19 @@ When you enable this option you will not be able to find your password in config
     </message>
     <message>
         <source>Check this option to use an encrypted SSL connection to the XMPP server.  You may use this option if your server supports it and a QCA provider with TLS support is installed. For more information, check the Psi homepage.</source>
-        <translation type="unfinished"></translation>
+        <translation>勾选此选项可使用到 XMPP 服务器的加密 SSL 连接。如果您的服务器支持且已安装支持 TLS 的 QCA 提供程序，则可以使用此选项。如需了解更多信息，请访问 Psi 主页。</translation>
     </message>
     <message>
         <source>Where the SRV records of the server are looked up when connecting through the proxy: locally, or with the DNS server set in the proxy settings, so that no DNS query leaves this computer.</source>
-        <translation type="unfinished"></translation>
+        <translation>通过代理连接时在何处查找服务器的 SRV 记录：本地，或使用代理设置中指定的 DNS 服务器，从而使 DNS 查询不会离开本机。</translation>
     </message>
     <message>
         <source>Local</source>
-        <translation type="unfinished"></translation>
+        <translation>本地</translation>
     </message>
     <message>
         <source>Remote, with the DNS server of the proxy</source>
-        <translation type="unfinished"></translation>
+        <translation>远程，使用代理的 DNS 服务器</translation>
     </message>
 </context>
 <context>
@@ -1709,27 +1709,27 @@ JID 的例外列表有两种操作模式：
     <name>AvCallManagerPrivate</name>
     <message>
         <source>The Jingle offer did not match the incoming call proposal.</source>
-        <translation type="unfinished"></translation>
+        <translation>Jingle 提议与来电请求不匹配。</translation>
     </message>
     <message>
         <source>Call answered on another device.</source>
-        <translation type="unfinished"></translation>
+        <translation>通话已在另一台设备上接听。</translation>
     </message>
     <message>
         <source>Call declined on another device.</source>
-        <translation type="unfinished"></translation>
+        <translation>通话已在另一台设备上拒接。</translation>
     </message>
     <message>
         <source>Call was declined.</source>
-        <translation type="unfinished"></translation>
+        <translation>通话已被拒接。</translation>
     </message>
     <message>
         <source>Call was cancelled.</source>
-        <translation type="unfinished"></translation>
+        <translation>通话已取消。</translation>
     </message>
     <message>
         <source>Call was finished.</source>
-        <translation type="unfinished"></translation>
+        <translation>通话已结束。</translation>
     </message>
 </context>
 <context>
@@ -1774,83 +1774,83 @@ JID 的例外列表有两种操作模式：
     </message>
     <message>
         <source>The requested media type is not supported by the current media backend.</source>
-        <translation type="unfinished"></translation>
+        <translation>当前媒体后端不支持所请求的媒体类型。</translation>
     </message>
     <message>
         <source>The contact has no device to call.</source>
-        <translation type="unfinished"></translation>
+        <translation>该联系人没有可呼叫的设备。</translation>
     </message>
     <message>
         <source>Unable to send the call proposal.</source>
-        <translation type="unfinished"></translation>
+        <translation>无法发送通话提议。</translation>
     </message>
     <message>
         <source>Unable to create a Jingle call session.</source>
-        <translation type="unfinished"></translation>
+        <translation>无法创建 Jingle 通话会话。</translation>
     </message>
     <message>
         <source>Unable to create the requested RTP media.</source>
-        <translation type="unfinished"></translation>
+        <translation>无法创建所请求的 RTP 媒体。</translation>
     </message>
     <message>
         <source>Unable to initialize the media backend.</source>
-        <translation type="unfinished"></translation>
+        <translation>无法初始化媒体后端。</translation>
     </message>
     <message>
         <source>No offered RTP media type was accepted.</source>
-        <translation type="unfinished"></translation>
+        <translation>没有接受任何提供的 RTP 媒体类型。</translation>
     </message>
     <message>
         <source>Unable to accept the incoming call proposal.</source>
-        <translation type="unfinished"></translation>
+        <translation>无法接受来电请求。</translation>
     </message>
     <message>
         <source>A media file was selected as call input but no file is configured.</source>
-        <translation type="unfinished"></translation>
+        <translation>已选择媒体文件作为通话输入，但未配置任何文件。</translation>
     </message>
     <message>
         <source>No microphone is available.</source>
-        <translation type="unfinished"></translation>
+        <translation>没有可用的麦克风。</translation>
     </message>
     <message>
         <source>Unable to add a microphone to this session.</source>
-        <translation type="unfinished"></translation>
+        <translation>无法向此会话添加麦克风。</translation>
     </message>
     <message>
         <source>No camera is available.</source>
-        <translation type="unfinished"></translation>
+        <translation>没有可用的摄像头。</translation>
     </message>
     <message>
         <source>Wait for screen sharing to connect before enabling the camera.</source>
-        <translation type="unfinished"></translation>
+        <translation>请等待屏幕共享连接后再启用摄像头。</translation>
     </message>
     <message>
         <source>Unable to add a camera to this call.</source>
-        <translation type="unfinished"></translation>
+        <translation>无法向此通话添加摄像头。</translation>
     </message>
     <message>
         <source>Wait for the camera to connect before sharing your screen.</source>
-        <translation type="unfinished"></translation>
+        <translation>请等待摄像头连接后再共享您的屏幕。</translation>
     </message>
     <message>
         <source>The media backend cannot add screen sharing to this call.</source>
-        <translation type="unfinished"></translation>
+        <translation>媒体后端无法向此通话添加屏幕共享。</translation>
     </message>
     <message>
         <source>The peer did not accept any usable RTP media.</source>
-        <translation type="unfinished"></translation>
+        <translation>对方未接受任何可用的 RTP 媒体。</translation>
     </message>
     <message>
         <source>Screen sharing was declined or could not connect.</source>
-        <translation type="unfinished"></translation>
+        <translation>屏幕共享已被拒绝或无法连接。</translation>
     </message>
     <message>
         <source>Call was terminated.</source>
-        <translation type="unfinished"></translation>
+        <translation>通话已终止。</translation>
     </message>
     <message>
         <source>Call was rejected or negotiation failed.</source>
-        <translation type="unfinished"></translation>
+        <translation>通话被拒绝或协商失败。</translation>
     </message>
 </context>
 <context>
@@ -1931,7 +1931,9 @@ This is a paper board game where you try to sink the opponent&apos;s ships.To in
         <source>Play Battleship with your friends.
 This is a paper board game where you try to sink the opponent&apos;s ships.
 To invite a friend for a game, you can use contact menu item or the button on the toolbar in a chat window.</source>
-        <translation type="unfinished"></translation>
+        <translation>与朋友一起玩战舰游戏。
+这是一款纸面棋盘游戏，您要设法击沉对手的舰船。
+要邀请朋友游戏，可以使用联系人菜单项或聊天窗口工具栏上的按钮。</translation>
     </message>
 </context>
 <context>
@@ -1980,6 +1982,14 @@ To invite a friend for a game, you can use contact menu item or the button on th
         <source>Name:</source>
         <translation>名称：</translation>
     </message>
+    <message>
+        <source>Keep local message history</source>
+        <translation>保留本地消息历史记录</translation>
+    </message>
+    <message>
+        <source>Store this room\&apos;s messages on this device when account history logging is enabled.</source>
+        <translation>启用账号历史记录功能后，将此群聊的消息存储在此设备上。</translation>
+    </message>
 </context>
 <context>
     <name>BookmarkManageDlg</name>
@@ -2013,11 +2023,11 @@ To invite a friend for a game, you can use contact menu item or the button on th
     </message>
     <message>
         <source>Bookmark error</source>
-        <translation type="unfinished"></translation>
+        <translation>书签错误</translation>
     </message>
     <message>
         <source>The bookmark changes could not be submitted.</source>
-        <translation type="unfinished"></translation>
+        <translation>无法提交书签更改。</translation>
     </message>
 </context>
 <context>
@@ -2055,79 +2065,79 @@ To invite a friend for a game, you can use contact menu item or the button on th
     <name>CallDlg</name>
     <message>
         <source>Call</source>
-        <translation type="unfinished"></translation>
+        <translation>通话</translation>
     </message>
     <message>
         <source>Whiteboard</source>
-        <translation type="unfinished"></translation>
+        <translation>白板</translation>
     </message>
     <message>
         <source>%1 — %2</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 — %2</translation>
     </message>
     <message>
         <source>Call failed</source>
-        <translation type="unfinished"></translation>
+        <translation>通话失败</translation>
     </message>
     <message>
         <source>The contact cannot be called.</source>
-        <translation type="unfinished"></translation>
+        <translation>无法呼叫该联系人。</translation>
     </message>
     <message>
         <source>Unable to accept the whiteboard invitation.</source>
-        <translation type="unfinished"></translation>
+        <translation>无法接受白板邀请。</translation>
     </message>
     <message>
         <source>The contact does not support whiteboards.</source>
-        <translation type="unfinished"></translation>
+        <translation>该联系人不支持白板。</translation>
     </message>
     <message>
         <source>Unable to send the whiteboard invitation.</source>
-        <translation type="unfinished"></translation>
+        <translation>无法发送白板邀请。</translation>
     </message>
     <message>
         <source>Unable to create a whiteboard.</source>
-        <translation type="unfinished"></translation>
+        <translation>无法创建白板。</translation>
     </message>
     <message>
         <source>The invitation was declined or failed</source>
-        <translation type="unfinished"></translation>
+        <translation>邀请已被拒绝或失败</translation>
     </message>
     <message>
         <source>Audio and video are not available.</source>
-        <translation type="unfinished"></translation>
+        <translation>音频和视频不可用。</translation>
     </message>
     <message>
         <source>Call error</source>
-        <translation type="unfinished"></translation>
+        <translation>通话错误</translation>
     </message>
     <message>
         <source>Unable to add a whiteboard to this call.</source>
-        <translation type="unfinished"></translation>
+        <translation>无法向此通话添加白板。</translation>
     </message>
     <message>
         <source>End-to-end encrypted with OMEMO; the whiteboard goes through the server</source>
-        <translation type="unfinished"></translation>
+        <translation>使用 OMEMO 进行端到端加密；白板通过服务器传输</translation>
     </message>
     <message>
         <source>End-to-end encrypted, verified with OMEMO</source>
-        <translation type="unfinished"></translation>
+        <translation>端到端加密，已通过 OMEMO 验证</translation>
     </message>
     <message>
         <source>Encrypted, but the contact&apos;s OMEMO device is not trusted</source>
-        <translation type="unfinished"></translation>
+        <translation>已加密，但联系人的 OMEMO 设备不受信任</translation>
     </message>
     <message>
         <source>Not end-to-end encrypted: the whiteboard goes through the server</source>
-        <translation type="unfinished"></translation>
+        <translation>非端到端加密：白板通过服务器传输</translation>
     </message>
     <message>
         <source>Encrypted, not verified end-to-end</source>
-        <translation type="unfinished"></translation>
+        <translation>已加密，未进行端到端验证</translation>
     </message>
     <message>
         <source>Refused: the encryption could not be verified with a trusted OMEMO device of the contact. See Options &gt; Security.</source>
-        <translation type="unfinished"></translation>
+        <translation>已拒绝：无法通过联系人受信任的 OMEMO 设备验证加密。请参阅 选项 &gt; 安全。</translation>
     </message>
 </context>
 <context>
@@ -2201,7 +2211,7 @@ To invite a friend for a game, you can use contact menu item or the button on th
     <name>CallStage</name>
     <message>
         <source>Show %1 on the main stage</source>
-        <translation type="unfinished"></translation>
+        <translation>在主舞台显示 %1</translation>
     </message>
 </context>
 <context>
@@ -2209,43 +2219,44 @@ To invite a friend for a game, you can use contact menu item or the button on th
     <message>
         <source>Audio call
 Turn on your camera or share your screen</source>
-        <translation type="unfinished"></translation>
+        <translation>语音通话
+开启摄像头或共享屏幕</translation>
     </message>
     <message>
         <source>Shared screen</source>
-        <translation type="unfinished"></translation>
+        <translation>共享屏幕</translation>
     </message>
     <message>
         <source>Camera</source>
-        <translation type="unfinished"></translation>
+        <translation>摄像头</translation>
     </message>
     <message>
         <source>Choose microphone</source>
-        <translation type="unfinished"></translation>
+        <translation>选择麦克风</translation>
     </message>
     <message>
         <source>Choose camera</source>
-        <translation type="unfinished"></translation>
+        <translation>选择摄像头</translation>
     </message>
     <message>
         <source>HD · 2 Mbps</source>
-        <translation type="unfinished"></translation>
+        <translation>高清 · 2 Mbps</translation>
     </message>
     <message>
         <source>Balanced · 1 Mbps</source>
-        <translation type="unfinished"></translation>
+        <translation>均衡 · 1 Mbps</translation>
     </message>
     <message>
         <source>Low bandwidth · 400 kbps</source>
-        <translation type="unfinished"></translation>
+        <translation>低带宽 · 400 kbps</translation>
     </message>
     <message>
         <source>Video quality</source>
-        <translation type="unfinished"></translation>
+        <translation>视频质量</translation>
     </message>
     <message>
         <source>Call</source>
-        <translation type="unfinished"></translation>
+        <translation>通话</translation>
     </message>
     <message>
         <source>Close</source>
@@ -2253,51 +2264,51 @@ Turn on your camera or share your screen</source>
     </message>
     <message>
         <source>Close call window</source>
-        <translation type="unfinished"></translation>
+        <translation>关闭通话窗口</translation>
     </message>
     <message>
         <source>Mute microphone</source>
-        <translation type="unfinished"></translation>
+        <translation>麦克风静音</translation>
     </message>
     <message>
         <source>Unmute microphone</source>
-        <translation type="unfinished"></translation>
+        <translation>取消麦克风静音</translation>
     </message>
     <message>
         <source>Turn camera off</source>
-        <translation type="unfinished"></translation>
+        <translation>关闭摄像头</translation>
     </message>
     <message>
         <source>Turn camera on</source>
-        <translation type="unfinished"></translation>
+        <translation>开启摄像头</translation>
     </message>
     <message>
         <source>Cancel screen selection</source>
-        <translation type="unfinished"></translation>
+        <translation>取消屏幕选择</translation>
     </message>
     <message>
         <source>Cancel selected screen: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>取消选中的屏幕：%1</translation>
     </message>
     <message>
         <source>Stop sharing: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>停止共享：%1</translation>
     </message>
     <message>
         <source>Share a display or window</source>
-        <translation type="unfinished"></translation>
+        <translation>共享显示器或窗口</translation>
     </message>
     <message>
         <source>Hide whiteboard</source>
-        <translation type="unfinished"></translation>
+        <translation>隐藏白板</translation>
     </message>
     <message>
         <source>Show whiteboard</source>
-        <translation type="unfinished"></translation>
+        <translation>显示白板</translation>
     </message>
     <message>
         <source>End call (%1 elapsed)</source>
-        <translation type="unfinished"></translation>
+        <translation>结束通话（已进行 %1）</translation>
     </message>
     <message>
         <source>Cancel</source>
@@ -2305,47 +2316,47 @@ Turn on your camera or share your screen</source>
     </message>
     <message>
         <source>Cancel call</source>
-        <translation type="unfinished"></translation>
+        <translation>取消通话</translation>
     </message>
     <message>
         <source>Selecting screen…</source>
-        <translation type="unfinished"></translation>
+        <translation>正在选择屏幕…</translation>
     </message>
     <message>
         <source>Screen selected: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>已选择屏幕：%1</translation>
     </message>
     <message>
         <source>Connecting screen…</source>
-        <translation type="unfinished"></translation>
+        <translation>正在连接屏幕…</translation>
     </message>
     <message>
         <source>Sharing: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>正在共享：%1</translation>
     </message>
     <message>
         <source>Connected</source>
-        <translation type="unfinished"></translation>
+        <translation>已连接</translation>
     </message>
     <message>
         <source>Connected · waiting for video</source>
-        <translation type="unfinished"></translation>
+        <translation>已连接 · 正在等待视频</translation>
     </message>
     <message>
         <source>Join whiteboard</source>
-        <translation type="unfinished"></translation>
+        <translation>加入白板</translation>
     </message>
     <message>
         <source>Invite</source>
-        <translation type="unfinished"></translation>
+        <translation>邀请</translation>
     </message>
     <message>
         <source>Accept call</source>
-        <translation type="unfinished"></translation>
+        <translation>接听通话</translation>
     </message>
     <message>
         <source>Session ended</source>
-        <translation type="unfinished"></translation>
+        <translation>会话已结束</translation>
     </message>
     <message>
         <source>Call ended</source>
@@ -2353,23 +2364,23 @@ Turn on your camera or share your screen</source>
     </message>
     <message>
         <source>Whiteboard</source>
-        <translation type="unfinished"></translation>
+        <translation>白板</translation>
     </message>
     <message>
         <source>Calls are not available with this contact</source>
-        <translation type="unfinished"></translation>
+        <translation>无法与此联系人通话</translation>
     </message>
     <message>
         <source>No devices available</source>
-        <translation type="unfinished"></translation>
+        <translation>没有可用的设备</translation>
     </message>
     <message>
         <source>System default (%1)</source>
-        <translation type="unfinished"></translation>
+        <translation>系统默认（%1）</translation>
     </message>
     <message>
         <source>Device unavailable; using %1</source>
-        <translation type="unfinished"></translation>
+        <translation>设备不可用；正在使用 %1</translation>
     </message>
 </context>
 <context>
@@ -2669,6 +2680,10 @@ Do you still want to close the window?</source>
         <source>%1 encryption is enabled</source>
         <translation>已启用 %1 加密</translation>
     </message>
+    <message>
+        <source>Message NOT sent: %1</source>
+        <translation>消息未发送：%1</translation>
+    </message>
 </context>
 <context>
     <name>ChatEdit</name>
@@ -2701,63 +2716,63 @@ Do you still want to close the window?</source>
     </message>
     <message>
         <source>Reply to %1</source>
-        <translation type="unfinished"></translation>
+        <translation>回复 %1</translation>
     </message>
 </context>
 <context>
     <name>ChatTimestamp</name>
     <message>
         <source>just now</source>
-        <translation type="unfinished"></translation>
+        <translation>刚刚</translation>
     </message>
     <message>
         <source>1 minute ago</source>
-        <translation type="unfinished"></translation>
+        <translation>1 分钟前</translation>
     </message>
     <message numerus="yes">
         <source>%n minutes ago</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>%n 分钟前</numerusform>
         </translation>
     </message>
     <message>
         <source>1 hour ago</source>
-        <translation type="unfinished"></translation>
+        <translation>1 小时前</translation>
     </message>
     <message numerus="yes">
         <source>%n hours ago</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>%n 小时前</numerusform>
         </translation>
     </message>
     <message>
         <source>1 day ago</source>
-        <translation type="unfinished"></translation>
+        <translation>1 天前</translation>
     </message>
     <message numerus="yes">
         <source>%n days ago</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>%n 天前</numerusform>
         </translation>
     </message>
     <message>
         <source>1 month ago</source>
-        <translation type="unfinished"></translation>
+        <translation>1 个月前</translation>
     </message>
     <message numerus="yes">
         <source>%n months ago</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>%n 个月前</numerusform>
         </translation>
     </message>
     <message>
         <source>1 year ago</source>
-        <translation type="unfinished"></translation>
+        <translation>1 年前</translation>
     </message>
     <message numerus="yes">
         <source>%n years ago</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>%n 年前</numerusform>
         </translation>
     </message>
 </context>
@@ -3278,83 +3293,83 @@ You can specify the version of the client and OS or to select them from the pres
     <name>CodeBlockWidget</name>
     <message>
         <source>Choose syntax highlighting language</source>
-        <translation type="unfinished"></translation>
+        <translation>选择语法高亮语言</translation>
     </message>
     <message>
         <source>Code language</source>
-        <translation type="unfinished"></translation>
+        <translation>代码语言</translation>
     </message>
     <message>
         <source>Copy code</source>
-        <translation type="unfinished"></translation>
+        <translation>复制代码</translation>
     </message>
     <message>
         <source>Word wrap</source>
-        <translation type="unfinished"></translation>
+        <translation>自动换行</translation>
     </message>
     <message>
         <source>Wrap long lines</source>
-        <translation type="unfinished"></translation>
+        <translation>长行换行</translation>
     </message>
     <message>
         <source>Disable word wrap</source>
-        <translation type="unfinished"></translation>
+        <translation>禁用自动换行</translation>
     </message>
     <message>
         <source>Open code in window</source>
-        <translation type="unfinished"></translation>
+        <translation>在窗口中打开代码</translation>
     </message>
     <message>
         <source>Open code in a separate window</source>
-        <translation type="unfinished"></translation>
+        <translation>在单独窗口中打开代码</translation>
     </message>
     <message>
         <source>Format</source>
-        <translation type="unfinished"></translation>
+        <translation>格式化</translation>
     </message>
     <message>
         <source>Format JSON or XML for reading</source>
-        <translation type="unfinished"></translation>
+        <translation>格式化 JSON 或 XML 以便阅读</translation>
     </message>
     <message>
         <source>Run</source>
-        <translation type="unfinished"></translation>
+        <translation>运行</translation>
     </message>
     <message>
         <source>Run received code?</source>
-        <translation type="unfinished"></translation>
+        <translation>运行收到的代码？</translation>
     </message>
     <message>
         <source>Executing code from a message can read, modify or delete local data. Only continue if you have reviewed the code and trust its source.</source>
-        <translation type="unfinished"></translation>
+        <translation>执行消息中的代码可能会读取、修改或删除本地数据。仅在您已审查代码并信任其来源时才继续。</translation>
     </message>
     <message>
         <source>I understand and accept the risk of running code from an unverified source.</source>
-        <translation type="unfinished"></translation>
+        <translation>我理解并接受运行来自未验证来源的代码的风险。</translation>
     </message>
     <message>
         <source>Plain text</source>
-        <translation type="unfinished"></translation>
+        <translation>纯文本</translation>
     </message>
     <message>
         <source>Syntax highlighting: %1. Click to choose another language.</source>
-        <translation type="unfinished"></translation>
+        <translation>语法高亮：%1。点击选择其他语言。</translation>
     </message>
     <message>
         <source>Format for reading (toggle original)</source>
-        <translation type="unfinished"></translation>
+        <translation>格式化以便阅读（切换原始内容）</translation>
     </message>
     <message>
         <source>Format available for valid JSON or XML, up to 2 MiB</source>
-        <translation type="unfinished"></translation>
+        <translation>格式化适用于有效的 JSON 或 XML，最大 2 MiB</translation>
     </message>
     <message>
         <source>Original</source>
-        <translation type="unfinished"></translation>
+        <translation>原始内容</translation>
     </message>
     <message>
         <source>Code</source>
-        <translation type="unfinished"></translation>
+        <translation>代码</translation>
     </message>
 </context>
 <context>
@@ -3541,7 +3556,7 @@ Note: To work correctly, the the Groupchat Toolbar must be enabled.</source>
     </message>
     <message>
         <source>Blocked Contacts...</source>
-        <translation type="unfinished"></translation>
+        <translation>已屏蔽的联系人…</translation>
     </message>
     <message>
         <source>Blocked Contacts</source>
@@ -3549,11 +3564,11 @@ Note: To work correctly, the the Groupchat Toolbar must be enabled.</source>
     </message>
     <message>
         <source>Server blocklist (XEP-0191)</source>
-        <translation type="unfinished"></translation>
+        <translation>服务器屏蔽列表 (XEP-0191)</translation>
     </message>
     <message>
         <source>Block JID...</source>
-        <translation type="unfinished"></translation>
+        <translation>屏蔽 JID…</translation>
     </message>
     <message>
         <source>Unblock</source>
@@ -3561,11 +3576,11 @@ Note: To work correctly, the the Groupchat Toolbar must be enabled.</source>
     </message>
     <message>
         <source>Block JID</source>
-        <translation type="unfinished"></translation>
+        <translation>屏蔽 JID</translation>
     </message>
     <message>
         <source>XMPP address:</source>
-        <translation type="unfinished"></translation>
+        <translation>XMPP 地址：</translation>
     </message>
 </context>
 <context>
@@ -3900,11 +3915,11 @@ Proceed?</source>
     <name>DesktopUtil</name>
     <message>
         <source>Choose another player…</source>
-        <translation type="unfinished"></translation>
+        <translation>选择其他播放器…</translation>
     </message>
     <message>
         <source>External media player</source>
-        <translation type="unfinished"></translation>
+        <translation>外部媒体播放器</translation>
     </message>
     <message>
         <source>Player:</source>
@@ -3912,11 +3927,11 @@ Proceed?</source>
     </message>
     <message>
         <source>Choose media player executable</source>
-        <translation type="unfinished"></translation>
+        <translation>选择媒体播放器可执行文件</translation>
     </message>
     <message>
         <source>Could not start the media player. Choose another player and try again.</source>
-        <translation type="unfinished"></translation>
+        <translation>无法启动媒体播放器。请选择其他播放器并重试。</translation>
     </message>
 </context>
 <context>
@@ -4178,7 +4193,11 @@ Proceed?</source>
     <name>EDBSqLite</name>
     <message>
         <source>Unable to decrypt archived message</source>
-        <translation type="unfinished"></translation>
+        <translation>无法解密已归档的消息</translation>
+    </message>
+    <message>
+        <source>This message was not encrypted for your device</source>
+        <translation>此消息未针对您的设备进行加密</translation>
     </message>
 </context>
 <context>
@@ -5328,12 +5347,28 @@ that outgoing TCP connections are allowed.</source>
         <source>requires compliant client</source>
         <translation>需要兼容的客户端</translation>
     </message>
+    <message>
+        <source>Require encrypted file transfer</source>
+        <translation>要求加密文件传输</translation>
+    </message>
+    <message>
+        <source>Require an encrypted file source. In an encrypted chat, HTTP uploads remain encrypted even when this option is unchecked.</source>
+        <translation>要求加密文件源。在加密聊天中，HTTP 上传保持加密，即使未勾选此选项。</translation>
+    </message>
+    <message>
+        <source>The file is unavailable for sharing</source>
+        <translation>该文件不可共享</translation>
+    </message>
 </context>
 <context>
     <name>FileShareDownloader</name>
     <message>
         <source>The file is larger than the automatic download limit</source>
-        <translation type="unfinished"></translation>
+        <translation>文件大小超过自动下载限制</translation>
+    </message>
+    <message>
+        <source>Media exceeds the requested size limit</source>
+        <translation>媒体超出了请求的大小限制</translation>
     </message>
 </context>
 <context>
@@ -5353,55 +5388,75 @@ that outgoing TCP connections are allowed.</source>
         <source>Failed to publish on HttpUpload service</source>
         <translation type="vanished">无法在 HttpUpload 服务上发布</translation>
     </message>
+    <message>
+        <source>The file is unavailable for sharing</source>
+        <translation>该文件不可共享</translation>
+    </message>
+    <message>
+        <source>The file is already being published</source>
+        <translation>该文件已在发布中</translation>
+    </message>
+    <message>
+        <source>The file has no usable content metadata</source>
+        <translation>该文件没有可用的内容元数据</translation>
+    </message>
+    <message>
+        <source>No usable file source</source>
+        <translation>没有可用的文件源</translation>
+    </message>
 </context>
 <context>
     <name>FileSharingMediaSave</name>
     <message>
         <source>Download source disappeared</source>
-        <translation type="unfinished"></translation>
+        <translation>下载源已消失</translation>
     </message>
     <message>
         <source>Download failed</source>
-        <translation type="unfinished"></translation>
+        <translation>下载失败</translation>
     </message>
     <message>
         <source>Download cancelled</source>
-        <translation type="unfinished"></translation>
+        <translation>下载已取消</translation>
     </message>
     <message>
         <source>Unexpected media size</source>
-        <translation type="unfinished"></translation>
+        <translation>媒体大小异常</translation>
     </message>
     <message>
         <source>Cannot read media data</source>
-        <translation type="unfinished"></translation>
+        <translation>无法读取媒体数据</translation>
     </message>
     <message>
         <source>Media download ended before validation</source>
-        <translation type="unfinished"></translation>
+        <translation>媒体下载在验证前结束</translation>
     </message>
     <message>
         <source>Incomplete media download</source>
-        <translation type="unfinished"></translation>
+        <translation>媒体下载不完整</translation>
+    </message>
+    <message>
+        <source>Cannot start file download</source>
+        <translation>无法开始文件下载</translation>
     </message>
 </context>
 <context>
     <name>FileSharingPublication</name>
     <message>
         <source>Published in the private PubSub catalog</source>
-        <translation type="unfinished"></translation>
+        <translation>已发布到私有 PubSub 目录</translation>
     </message>
     <message>
         <source>PubSub publication failed: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>PubSub 发布失败：%1</translation>
     </message>
     <message>
         <source>Reusing an HTTP upload after checking its availability</source>
-        <translation type="unfinished"></translation>
+        <translation>检查可用性后复用 HTTP 上传</translation>
     </message>
     <message>
         <source>Could not open the file for HTTP upload</source>
-        <translation type="unfinished"></translation>
+        <translation>无法打开用于 HTTP 上传的文件</translation>
     </message>
     <message>
         <source>Published on HttpUpload service</source>
@@ -5410,6 +5465,42 @@ that outgoing TCP connections are allowed.</source>
     <message>
         <source>Failed to publish on HttpUpload service: %1</source>
         <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>The account is unavailable</source>
+        <translation>该账号不可用</translation>
+    </message>
+    <message>
+        <source>HTTP upload service is unavailable</source>
+        <translation>HTTP 上传服务不可用</translation>
+    </message>
+    <message>
+        <source>Encrypted file publication is unavailable</source>
+        <translation>加密文件发布不可用</translation>
+    </message>
+    <message>
+        <source>The file is too large for encrypted HTTP upload</source>
+        <translation>文件太大，无法进行加密 HTTP 上传</translation>
+    </message>
+    <message>
+        <source>Cannot read the file for encrypted upload</source>
+        <translation>无法读取加密上传的文件</translation>
+    </message>
+    <message>
+        <source>HTTP upload did not finish</source>
+        <translation>HTTP 上传未完成</translation>
+    </message>
+    <message>
+        <source>HTTP upload failed: %1</source>
+        <translation>HTTP 上传失败：%1</translation>
+    </message>
+    <message>
+        <source>Encrypted file sharing requires an HTTPS download URL</source>
+        <translation>加密文件分享需要 HTTPS 下载 URL</translation>
+    </message>
+    <message>
+        <source>The encrypted HTTP URL is invalid</source>
+        <translation>加密的 HTTP URL 无效</translation>
     </message>
 </context>
 <context>
@@ -5669,6 +5760,14 @@ Reason: %3</source>
     <message>
         <source>&lt;a href=&quot;https://psi-im.org/wiki/doku.php?id=en:plugins#content_downloader_plugin&quot;&gt;Wiki (Online)&lt;/a&gt;</source>
         <translation>&lt;a href=&quot;https://psi-im.org/wiki/doku.php?id=en:plugins#content_downloader_plugin&quot;&gt;维基（在线）&lt;/a&gt;</translation>
+    </message>
+    <message>
+        <source>Install Skin</source>
+        <translation>安装皮肤</translation>
+    </message>
+    <message>
+        <source>Invalid content preview.</source>
+        <translation>内容预览无效。</translation>
     </message>
 </context>
 <context>
@@ -6038,19 +6137,19 @@ Reason: %1</source>
     </message>
     <message>
         <source>%1 is not in the room</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 不在群聊中</translation>
     </message>
     <message>
         <source>Insert nickname</source>
-        <translation type="unfinished"></translation>
+        <translation>插入昵称</translation>
     </message>
     <message>
         <source>Copy nickname</source>
-        <translation type="unfinished"></translation>
+        <translation>复制昵称</translation>
     </message>
     <message>
         <source>Copy last known address</source>
-        <translation type="unfinished"></translation>
+        <translation>复制最后已知地址</translation>
     </message>
     <message>
         <source>User Info</source>
@@ -6058,27 +6157,115 @@ Reason: %1</source>
     </message>
     <message>
         <source>Open Chat Window</source>
-        <translation type="unfinished"></translation>
+        <translation>打开聊天窗口</translation>
     </message>
     <message>
         <source>This archive cannot position messages by index. Older history remains available by scrolling.</source>
-        <translation type="unfinished"></translation>
+        <translation>此归档无法按索引定位消息。较早的历史记录仍可通过滚动查看。</translation>
     </message>
     <message>
         <source>Hide participants</source>
-        <translation type="unfinished"></translation>
+        <translation>隐藏参与者</translation>
     </message>
     <message>
         <source>Show participants</source>
-        <translation type="unfinished"></translation>
+        <translation>显示参与者</translation>
     </message>
     <message>
         <source>Account is offline</source>
-        <translation type="unfinished"></translation>
+        <translation>账号已离线</translation>
     </message>
     <message>
         <source>Archive response omitted the requested index</source>
-        <translation type="unfinished"></translation>
+        <translation>归档响应未包含所请求的索引</translation>
+    </message>
+    <message>
+        <source>Could not retract a message as moderator: %1</source>
+        <translation>无法以主持人身份撤回消息：%1</translation>
+    </message>
+    <message>
+        <source>Could not decrypt %1 message from %2: %3</source>
+        <translation>无法解密来自 %2 的 %1 消息：%3</translation>
+    </message>
+    <message>
+        <source>Encryption</source>
+        <translation>加密</translation>
+    </message>
+    <message>
+        <source>The room topic was not sent: no active XMPP stream.</source>
+        <translation>群聊主题未发送：没有活动的 XMPP 流。</translation>
+    </message>
+    <message>
+        <source>Keep local message history</source>
+        <translation>保留本地消息历史记录</translation>
+    </message>
+    <message>
+        <source>Store this room&apos;s messages on this device when account history logging is enabled.</source>
+        <translation>当开启账户历史记录时，在这台设备上存储这个房间的消息。</translation>
+    </message>
+    <message>
+        <source>Cannot share files: the selected room encryption method is unavailable.</source>
+        <translation>无法共享文件：所选的房间加密方式不可用。</translation>
+    </message>
+    <message>
+        <source>Encryption changed while uploading the file. Its key was not sent.</source>
+        <translation>上传文件时加密发生变化。其密钥未发送。</translation>
+    </message>
+    <message>
+        <source>Select encryption method</source>
+        <translation>选择加密方法</translation>
+    </message>
+    <message>
+        <source>Encrypted file was uploaded, but the room is not ready for secure delivery. Its key was not sent.</source>
+        <translation>加密文件未上传，但该房间未准备好进行安全传输。未发送其密钥。</translation>
+    </message>
+    <message>
+        <source>Room membership or encryption policy changed</source>
+        <translation>群聊成员资格或加密策略已更改</translation>
+    </message>
+    <message>
+        <source>The room is not connected</source>
+        <translation>该群聊未连接</translation>
+    </message>
+    <message>
+        <source>Encryption: %1</source>
+        <translation>加密：%1</translation>
+    </message>
+    <message>
+        <source>Encryption: %1 (%2)</source>
+        <translation>加密：%1（%2）</translation>
+    </message>
+    <message>
+        <source>Encrypted message was NOT sent: %1</source>
+        <translation>加密消息未发送：%1</translation>
+    </message>
+    <message>
+        <source>The room encryption selection changed</source>
+        <translation>该群聊的加密选择已更改</translation>
+    </message>
+    <message>
+        <source>The room has no known member JIDs</source>
+        <translation>该群聊没有已知的成员 JID</translation>
+    </message>
+    <message>
+        <source>Encrypted message was NOT sent: the room encryption policy changed</source>
+        <translation>加密消息未发送：该群聊加密策略已更改</translation>
+    </message>
+    <message>
+        <source>Encrypted message was NOT sent: no active XMPP stream</source>
+        <translation>加密消息未发送：无活跃的 XMPP 串流</translation>
+    </message>
+    <message>
+        <source>Encrypted message was NOT sent: the room encryption session is unavailable</source>
+        <translation>加密消息未发送：该群聊加密会话不可用</translation>
+    </message>
+    <message>
+        <source>Encrypted messages cannot be read by the following absent members because they have no published encryption devices: %1</source>
+        <translation>加密消息无法被下列不存在的成员读取，因为这些人没有已公布的加密设备：%1</translation>
+    </message>
+    <message>
+        <source>Plugins</source>
+        <translation>插件</translation>
     </message>
 </context>
 <context>
@@ -6093,7 +6280,15 @@ Reason: %1</source>
     </message>
     <message>
         <source>Room membership lost; attempting to rejoin.</source>
-        <translation type="unfinished"></translation>
+        <translation>群聊成员资格丢失；正在尝试重新加入。</translation>
+    </message>
+    <message>
+        <source>Room Topic</source>
+        <translation>群聊主题</translation>
+    </message>
+    <message>
+        <source>The room topic is not end-to-end encrypted. Send it anyway?</source>
+        <translation>群聊主题非端到端加密。仍要发送吗？</translation>
     </message>
 </context>
 <context>
@@ -6867,7 +7062,7 @@ To invite a friend for a game, you can use contact menu item or the button on th
     </message>
     <message>
         <source>Hide participants</source>
-        <translation type="unfinished"></translation>
+        <translation>隐藏参与者</translation>
     </message>
 </context>
 <context>
@@ -6941,6 +7136,10 @@ To invite a friend for a game, you can use contact menu item or the button on th
         <source>Any Script</source>
         <translation>任何脚本</translation>
     </message>
+    <message>
+        <source>The room topic is not end-to-end encrypted.</source>
+        <translation>该群聊主题未进行端到端加密。</translation>
+    </message>
 </context>
 <context>
     <name>HTMLTextMenu</name>
@@ -7001,7 +7200,7 @@ To invite a friend for a game, you can use contact menu item or the button on th
     </message>
     <message>
         <source>Group chats</source>
-        <translation type="unfinished"></translation>
+        <translation>群聊</translation>
     </message>
 </context>
 <context>
@@ -7122,6 +7321,106 @@ To invite a friend for a game, you can use contact menu item or the button on th
         <source>No matches were found</source>
         <translation>未找到匹配项</translation>
     </message>
+    <message>
+        <source>Back to results</source>
+        <translation>返回结果</translation>
+    </message>
+    <message>
+        <source>Continue scanning</source>
+        <translation>继续扫描</translation>
+    </message>
+    <message>
+        <source>Cancel request</source>
+        <translation>取消请求</translation>
+    </message>
+    <message>
+        <source>Local history</source>
+        <translation>本地历史记录</translation>
+    </message>
+    <message>
+        <source>Server archive</source>
+        <translation>服务器归档</translation>
+    </message>
+    <message>
+        <source>Scan server archive</source>
+        <translation>扫描服务器归档</translation>
+    </message>
+    <message>
+        <source>Server archive uses advertised full-text search when available. Scan reads bounded MAM pages and matches readable messages locally.</source>
+        <translation>宣告的全文搜索可用时，服务器搜索使用这样的搜索。扫描读取有边界的 MAM 页面并在本地匹配可读取的消息。</translation>
+    </message>
+    <message>
+        <source>Request cancelled</source>
+        <translation>请求已取消</translation>
+    </message>
+    <message>
+        <source>Local history changed. Refresh to search again.</source>
+        <translation>本地历史记录已更改。请刷新以再次搜索。</translation>
+    </message>
+    <message>
+        <source>Account is offline. Local history is still available.</source>
+        <translation>账号已离线。本地历史记录仍然可用。</translation>
+    </message>
+    <message>
+        <source>Server archive is unavailable while offline or for this selection.</source>
+        <translation>离线时服务器存档不可用或所选内容的服务器存档不可用。</translation>
+    </message>
+    <message>
+        <source>Could not discover archive capabilities: %1</source>
+        <translation>无法发现归档功能：%1</translation>
+    </message>
+    <message>
+        <source>This archive does not advertise MAM.</source>
+        <translation>此归档未宣告 MAM。</translation>
+    </message>
+    <message>
+        <source>Archive pagination did not advance</source>
+        <translation>归档分页未推进</translation>
+    </message>
+    <message>
+        <source>Loading server archive…</source>
+        <translation>正在加载服务器归档…</translation>
+    </message>
+    <message>
+        <source>Message context</source>
+        <translation>消息上下文</translation>
+    </message>
+    <message>
+        <source>%1 results loaded</source>
+        <translation>已加载 %1 个结果</translation>
+    </message>
+    <message>
+        <source>%1 messages loaded</source>
+        <translation>已加载 %1 条消息</translation>
+    </message>
+    <message>
+        <source>Around %1.</source>
+        <translation>大约 %1。</translation>
+    </message>
+    <message>
+        <source>Server full-text search cannot search encrypted message bodies.</source>
+        <translation>服务器全文搜索无法搜索加密的消息正文。</translation>
+    </message>
+    <message>
+        <source>Matching readable messages locally, one bounded archive page at a time.</source>
+        <translation>本地匹配可读的消息，一次一个有边界的存档页面</translation>
+    </message>
+    <message>
+        <source>Some encrypted messages have no available plaintext and were not searched.</source>
+        <translation>一些加密消息无可用的纯文本，未被搜索</translation>
+    </message>
+    <message>
+        <source>No new visible messages in this batch. Scroll or continue scanning.</source>
+        <translation>这一批次中无新的可见消息。滚动或继续扫描。</translation>
+    </message>
+    <message>
+        <source>Scroll to load more.</source>
+        <translation>滚动以加载更多内容。</translation>
+    </message>
+    <message>
+        <source>End of this search.</source>
+        <translation>此搜索结束。</translation>
+    </message>
 </context>
 <context>
     <name>HistoryImport</name>
@@ -7165,23 +7464,23 @@ Continue?</source>
     </message>
     <message>
         <source>Upgrade history</source>
-        <translation type="unfinished"></translation>
+        <translation>升级历史记录</translation>
     </message>
     <message>
         <source>The history database needs to be upgraded. This can take some time for a large history. Psi will continue starting after the upgrade finishes. Continue?</source>
-        <translation type="unfinished"></translation>
+        <translation>历史记录数据库需要升级。历史记录较多时可能需要一些时间。升级完成后 Psi 将继续启动。是否继续？</translation>
     </message>
     <message>
         <source>Upgrading history…</source>
-        <translation type="unfinished"></translation>
+        <translation>正在升级历史记录…</translation>
     </message>
     <message>
         <source>Upgrading history (record %1)…</source>
-        <translation type="unfinished"></translation>
+        <translation>正在升级历史记录（记录 %1）…</translation>
     </message>
     <message>
         <source>The history upgrade failed. Changes were rolled back; Psi cannot continue.</source>
-        <translation type="unfinished"></translation>
+        <translation>历史记录升级失败。更改已回滚；Psi 无法继续。</translation>
     </message>
 </context>
 <context>
@@ -7221,15 +7520,15 @@ You can select or deselect a contact for history removal from the context menu o
     <name>HistorySync</name>
     <message>
         <source>Account is offline</source>
-        <translation type="unfinished"></translation>
+        <translation>账号已离线</translation>
     </message>
     <message>
         <source>Archive catch-up repeated a cursor</source>
-        <translation type="unfinished"></translation>
+        <translation>归档补取重复了游标</translation>
     </message>
     <message>
         <source>Archive response omitted the requested index</source>
-        <translation type="unfinished"></translation>
+        <translation>归档响应未包含所请求的索引</translation>
     </message>
     <message>
         <source>Unable to decrypt archived message</source>
@@ -7237,19 +7536,55 @@ You can select or deselect a contact for history removal from the context menu o
     </message>
     <message>
         <source>Invalid archive page</source>
-        <translation type="unfinished"></translation>
+        <translation>归档页面无效</translation>
     </message>
     <message>
         <source>Could not repair cached archive page</source>
-        <translation type="unfinished"></translation>
+        <translation>无法修复已缓存的归档页面</translation>
     </message>
     <message>
         <source>Archive catch-up did not advance</source>
-        <translation type="unfinished"></translation>
+        <translation>归档补取未推进</translation>
     </message>
     <message>
         <source>Could not persist archive page</source>
-        <translation type="unfinished"></translation>
+        <translation>无法持久化归档页面</translation>
+    </message>
+    <message>
+        <source>Could not read cached archive page</source>
+        <translation>无法读取已缓存的归档页面</translation>
+    </message>
+    <message>
+        <source>Could not read cached archive message</source>
+        <translation>无法读取已缓存的归档消息</translation>
+    </message>
+    <message>
+        <source>Invalid archive message</source>
+        <translation>归档消息无效</translation>
+    </message>
+    <message>
+        <source>Invalid archive conversation</source>
+        <translation>归档对话无效</translation>
+    </message>
+    <message>
+        <source>Could not check locally deleted messages</source>
+        <translation>无法检查本地已删除的消息</translation>
+    </message>
+    <message>
+        <source>Cached archive positions changed</source>
+        <translation>已缓存的归档位置已更改</translation>
+    </message>
+    <message>
+        <source>Server archive is unavailable while offline</source>
+        <translation>离线时服务器归档不可用</translation>
+    </message>
+    <message>
+        <source>Could not read local message plaintext</source>
+        <translation>无法读取本地消息明文</translation>
+    </message>
+    <message>
+        <source>Could not persist archive search results</source>
+        <translation>无法将归档搜索结果持久化</translation>
     </message>
 </context>
 <context>
@@ -7972,6 +8307,18 @@ Note: To work correctly, the option options.ui.chat.central-toolbar  must be set
         <source>Status</source>
         <translation>状态</translation>
     </message>
+    <message>
+        <source>Female</source>
+        <translation>女</translation>
+    </message>
+    <message>
+        <source>Gender:</source>
+        <translation>性别：</translation>
+    </message>
+    <message>
+        <source>Male</source>
+        <translation>男</translation>
+    </message>
 </context>
 <context>
     <name>InfoDlg</name>
@@ -8145,6 +8492,70 @@ Reason: %1</source>
     <message>
         <source>Details</source>
         <translation>详情</translation>
+    </message>
+    <message>
+        <source>Device</source>
+        <translation>设备</translation>
+    </message>
+    <message>
+        <source>ID</source>
+        <translation>ID</translation>
+    </message>
+    <message>
+        <source>Profile</source>
+        <translation>配置文件</translation>
+    </message>
+    <message>
+        <source>Trust</source>
+        <translation>信任</translation>
+    </message>
+    <message>
+        <source>Fingerprint</source>
+        <translation>指纹</translation>
+    </message>
+    <message>
+        <source>Do not trust</source>
+        <translation>不信任</translation>
+    </message>
+    <message>
+        <source>Copy fingerprint</source>
+        <translation>复制指纹</translation>
+    </message>
+    <message>
+        <source>Copy legacy fingerprint</source>
+        <translation>复制旧指纹</translation>
+    </message>
+    <message>
+        <source>OMEMO</source>
+        <translation>OMEMO</translation>
+    </message>
+    <message>
+        <source>Could not save the trust decision.</source>
+        <translation>无法保存信任决定。</translation>
+    </message>
+    <message>
+        <source>This device</source>
+        <translation>此设备</translation>
+    </message>
+    <message>
+        <source>Local</source>
+        <translation>本地</translation>
+    </message>
+    <message>
+        <source>Own key</source>
+        <translation>自有密钥</translation>
+    </message>
+    <message>
+        <source>Unnamed device</source>
+        <translation>未命名的设备</translation>
+    </message>
+    <message>
+        <source> (inactive)</source>
+        <translation>（不活动）</translation>
+    </message>
+    <message>
+        <source>Legacy OMEMO</source>
+        <translation>旧版 OMEMO</translation>
     </message>
 </context>
 <context>
@@ -8386,7 +8797,11 @@ to play battleship. He wants to play %2.</source>
     </message>
     <message>
         <source>Jingle file transfer is disabled</source>
-        <translation type="unfinished"></translation>
+        <translation>Jingle 文件传输已禁用</translation>
+    </message>
+    <message>
+        <source>Jingle download failed: %1</source>
+        <translation>Jingle 下载失败：%1</translation>
     </message>
 </context>
 <context>
@@ -8846,6 +9261,26 @@ Reason: %1</source>
         <source>Failed to perform operation: </source>
         <translation>无法执行操作：</translation>
     </message>
+    <message>
+        <source>Room membership discovery is unavailable</source>
+        <translation>群聊成员资格发现不可用</translation>
+    </message>
+    <message>
+        <source>Could not retrieve the MUC membership list</source>
+        <translation>无法检索群聊成员列表</translation>
+    </message>
+    <message>
+        <source>A MUC affiliation entry has no real JID</source>
+        <translation>群聊从属关系条目没有真实 JID</translation>
+    </message>
+    <message>
+        <source>Conflicting MUC affiliations for %1</source>
+        <translation>%1 的群聊从属关系冲突</translation>
+    </message>
+    <message>
+        <source>The MUC membership snapshot is no longer valid</source>
+        <translation>群聊成员资格快照不再有效</translation>
+    </message>
 </context>
 <context>
     <name>MUCReasonsEditor</name>
@@ -9012,6 +9447,164 @@ Incoming event(s) from:</source>
         <source>Enable Sounds</source>
         <translation>启用声音</translation>
     </message>
+    <message>
+        <source>CMS Signer</source>
+        <translation>CMS 签名者</translation>
+    </message>
+    <message>
+        <source>Keyring</source>
+        <translation>密钥环</translation>
+    </message>
+    <message>
+        <source>Authorities</source>
+        <translation>授权</translation>
+    </message>
+    <message>
+        <source>Text:</source>
+        <translation>文本：</translation>
+    </message>
+    <message>
+        <source>Signature:</source>
+        <translation>签名：</translation>
+    </message>
+    <message>
+        <source>&amp;Sign</source>
+        <translation>签名(&amp;S)</translation>
+    </message>
+    <message>
+        <source>&amp;Verify</source>
+        <translation>验证(&amp;V)</translation>
+    </message>
+    <message>
+        <source>&amp;File</source>
+        <translation>文件(&amp;F)</translation>
+    </message>
+    <message>
+        <source>Load Identity From &amp;File...</source>
+        <translation>从文件加载身份(&amp;F)…</translation>
+    </message>
+    <message>
+        <source>Load Identity From &amp;Storage Device...</source>
+        <translation>从存储设备加载身份(&amp;S)…</translation>
+    </message>
+    <message>
+        <source>&amp;Quit</source>
+        <translation>退出(&amp;Q)</translation>
+    </message>
+    <message>
+        <source>About CMS Signer</source>
+        <translation>关于 CMS 签名者</translation>
+    </message>
+    <message>
+        <source>Configure &amp;PKCS#11 Modules...</source>
+        <translation>配置 PKCS#11 模块(&amp;P)…</translation>
+    </message>
+    <message>
+        <source>Load &amp;Authority...</source>
+        <translation>加载授权(&amp;A)…</translation>
+    </message>
+    <message>
+        <source>&amp;View</source>
+        <translation>查看(&amp;V)</translation>
+    </message>
+    <message>
+        <source>Re&amp;name</source>
+        <translation>重命名(&amp;N)</translation>
+    </message>
+    <message>
+        <source>Rem&amp;ove</source>
+        <translation>移除(&amp;O)</translation>
+    </message>
+    <message>
+        <source>Open File</source>
+        <translation>打开文件</translation>
+    </message>
+    <message>
+        <source>X.509 Identities (*.p12 *.pfx)</source>
+        <translation>X.509 身份 (*.p12 *.pfx)</translation>
+    </message>
+    <message>
+        <source>X.509 Certificates (*.pem *.crt)</source>
+        <translation>X.509 证书 (*.pem *.crt)</translation>
+    </message>
+    <message>
+        <source>Error</source>
+        <translation>错误</translation>
+    </message>
+    <message>
+        <source>Error opening certificate file.</source>
+        <translation>打开证书文件时出错。</translation>
+    </message>
+    <message>
+        <source>User added</source>
+        <translation>用户已添加</translation>
+    </message>
+    <message>
+        <source>This signature was made by a previously unknown user, and so the user has now been added to the keyring as &quot;%1&quot;.</source>
+        <translation>此签名是由以前未知的用户创建的，因此该用户现在已作为“%1”添加到密钥环中。</translation>
+    </message>
+    <message>
+        <source>No provider available supporting standard PKCS#11 configuration.</source>
+        <translation>没有可用的提供程序支持标准 PKCS#11 配置。</translation>
+    </message>
+    <message>
+        <source>CMS Signer version %1 by Justin Karneges</source>
+        <translation>Justin Karneges 的 CMS 签名者版本 %1</translation>
+    </message>
+    <message>
+        <source>A simple tool for creating and verifying digital signatures.</source>
+        <translation>创建和验证数字签名的简单工具。</translation>
+    </message>
+    <message>
+        <source>Using QCA version %1</source>
+        <translation>使用 QCA 版本 %1</translation>
+    </message>
+    <message>
+        <source>Icons by Jason Kim</source>
+        <translation>Jason Kim 的图标</translation>
+    </message>
+    <message>
+        <source>Verify</source>
+        <translation>验证</translation>
+    </message>
+    <message>
+        <source>Signature verified successfully.</source>
+        <translation>签名验证成功。</translation>
+    </message>
+    <message>
+        <source>Self-signed certificate</source>
+        <translation>自签名证书</translation>
+    </message>
+    <message>
+        <source>&lt;qt&gt;The signature is made by an unknown user, and the certificate is self-signed.&lt;br&gt;
+&lt;br&gt;
+&lt;nobr&gt;Common Name: %1&lt;/nobr&gt;&lt;br&gt;
+&lt;nobr&gt;SHA1 Fingerprint: %2&lt;/nobr&gt;&lt;br&gt;
+&lt;br&gt;
+Trust the certificate?&lt;/qt&gt;</source>
+        <translation>&lt;qt&gt;该签名由未知用户生成，证书是自签署的&lt;br&gt;
+&lt;br&gt;
+&lt;/nobr&gt;通用名: %1&lt;/nobr&gt;&lt;br&gt;
+&lt;nobr&gt;SHA1 指纹: %2&lt;/nobr&gt;&lt;br&gt;
+&lt;br&gt;
+信任该证书吗？&lt;/qt&gt;</translation>
+    </message>
+    <message>
+        <source>No support for CMS is available.  Please install an appropriate QCA plugin, such as qca-ossl.</source>
+        <translation> CMS 的支持不可用。请安装恰当的 QCA 插件，比如 qca-ossl。</translation>
+    </message>
+    <message>
+        <source>About PsiMedia</source>
+        <translation>关于 PsiMedia</translation>
+    </message>
+    <message>
+        <source>Check for updates</source>
+        <translation>检查更新</translation>
+    </message>
+    <message>
+        <source>Update Psi</source>
+        <translation>更新 Psi</translation>
+    </message>
 </context>
 <context>
     <name>MainWindow</name>
@@ -9074,27 +9667,27 @@ Russia, Tambov, 2005 (denis@silversoft.net)</source>
     </message>
     <message>
         <source>Add reaction</source>
-        <translation type="unfinished"></translation>
+        <translation>添加回应</translation>
     </message>
     <message>
         <source>More actions</source>
-        <translation type="unfinished"></translation>
+        <translation>更多操作</translation>
     </message>
     <message>
         <source>Retract message</source>
-        <translation type="unfinished"></translation>
+        <translation>撤回消息</translation>
     </message>
     <message>
         <source>Archive response omitted the requested index</source>
-        <translation type="unfinished"></translation>
+        <translation>归档响应未包含所请求的索引</translation>
     </message>
     <message>
         <source>Select message</source>
-        <translation type="unfinished"></translation>
+        <translation>选择消息</translation>
     </message>
     <message>
         <source>Me</source>
-        <translation type="unfinished"></translation>
+        <translation>我</translation>
     </message>
     <message>
         <source>Message</source>
@@ -9102,23 +9695,23 @@ Russia, Tambov, 2005 (denis@silversoft.net)</source>
     </message>
     <message>
         <source>Read</source>
-        <translation type="unfinished"></translation>
+        <translation>已读</translation>
     </message>
     <message>
         <source>Delivered</source>
-        <translation type="unfinished"></translation>
+        <translation>已送达</translation>
     </message>
     <message>
         <source>Not encrypted</source>
-        <translation type="unfinished"></translation>
+        <translation>未加密</translation>
     </message>
     <message>
         <source>Encrypted</source>
-        <translation type="unfinished"></translation>
+        <translation>已加密</translation>
     </message>
     <message>
         <source>Encrypted with %1</source>
-        <translation type="unfinished"></translation>
+        <translation>已使用 %1 加密</translation>
     </message>
     <message>
         <source>The message was corrected</source>
@@ -9130,24 +9723,25 @@ Russia, Tambov, 2005 (denis@silversoft.net)</source>
     </message>
     <message>
         <source>Received</source>
-        <translation type="unfinished"></translation>
+        <translation>已接收</translation>
     </message>
     <message>
         <source>Sent</source>
-        <translation type="unfinished"></translation>
+        <translation>已发送</translation>
     </message>
     <message>
         <source>Unknown size</source>
-        <translation type="unfinished"></translation>
+        <translation>大小未知</translation>
     </message>
     <message>
         <source>Type: %1
 Size: %2</source>
-        <translation type="unfinished"></translation>
+        <translation>类型：%1
+大小：%2</translation>
     </message>
     <message>
         <source>Download file</source>
-        <translation type="unfinished"></translation>
+        <translation>下载文件</translation>
     </message>
     <message>
         <source>Open file</source>
@@ -9155,11 +9749,11 @@ Size: %2</source>
     </message>
     <message>
         <source>Show in file manager</source>
-        <translation type="unfinished"></translation>
+        <translation>在文件管理器中显示</translation>
     </message>
     <message>
         <source>Copy file path</source>
-        <translation type="unfinished"></translation>
+        <translation>复制文件路径</translation>
     </message>
     <message>
         <source>Open in browser</source>
@@ -9167,23 +9761,23 @@ Size: %2</source>
     </message>
     <message>
         <source>Cancel download</source>
-        <translation type="unfinished"></translation>
+        <translation>取消下载</translation>
     </message>
     <message>
         <source>Could not create a temporary directory</source>
-        <translation type="unfinished"></translation>
+        <translation>无法创建临时目录</translation>
     </message>
     <message>
         <source>Contact</source>
-        <translation type="unfinished"></translation>
+        <translation>联系人</translation>
     </message>
     <message>
         <source>Message retracted</source>
-        <translation type="unfinished"></translation>
+        <translation>消息已撤回</translation>
     </message>
     <message>
         <source>Referenced message is not available locally</source>
-        <translation type="unfinished"></translation>
+        <translation>引用的消息在本地不可用</translation>
     </message>
     <message>
         <source>Quote</source>
@@ -9191,11 +9785,11 @@ Size: %2</source>
     </message>
     <message>
         <source>The message has no reply identifier assigned by its sender or room.</source>
-        <translation type="unfinished"></translation>
+        <translation>该消息没有由发送者或群聊分配的回复标识符。</translation>
     </message>
     <message>
         <source>Edit message</source>
-        <translation type="unfinished"></translation>
+        <translation>编辑消息</translation>
     </message>
     <message>
         <source>Forward</source>
@@ -9203,27 +9797,87 @@ Size: %2</source>
     </message>
     <message>
         <source>Copy image</source>
-        <translation type="unfinished"></translation>
+        <translation>复制图片</translation>
     </message>
     <message>
         <source>View image</source>
-        <translation type="unfinished"></translation>
+        <translation>查看图片</translation>
     </message>
     <message>
         <source>Copy image link</source>
-        <translation type="unfinished"></translation>
+        <translation>复制图片链接</translation>
     </message>
     <message>
         <source>Open link</source>
-        <translation type="unfinished"></translation>
+        <translation>打开链接</translation>
     </message>
     <message>
         <source>Copy link address</source>
-        <translation type="unfinished"></translation>
+        <translation>复制链接地址</translation>
     </message>
     <message>
         <source>%1 selected</source>
-        <translation type="unfinished"></translation>
+        <translation>已选择 %1</translation>
+    </message>
+    <message>
+        <source>Delete locally</source>
+        <translation>本地删除</translation>
+    </message>
+    <message>
+        <source>Remove this message from this device. Cached files are kept.</source>
+        <translation>从此设备移除此消息。已缓存的文件将保留。</translation>
+    </message>
+    <message>
+        <source>Remove selected messages from this device. Cached files are kept.</source>
+        <translation>从这台设备删除所选的消息。已缓存文件将被保留。</translation>
+    </message>
+    <message>
+        <source>Retract</source>
+        <translation>撤回</translation>
+    </message>
+    <message>
+        <source>Request retraction for eligible selected messages.</source>
+        <translation>请求撤回符合条件的选定消息。</translation>
+    </message>
+    <message>
+        <source>Typing</source>
+        <translation>正在输入</translation>
+    </message>
+    <message>
+        <source>Waiting for refresh</source>
+        <translation>正在等待刷新</translation>
+    </message>
+    <message>
+        <source>Preview image</source>
+        <translation>预览图片</translation>
+    </message>
+    <message>
+        <source>Copy file link</source>
+        <translation>复制文件链接</translation>
+    </message>
+    <message>
+        <source>Copy selected messages</source>
+        <translation>复制所选消息</translation>
+    </message>
+    <message>
+        <source>Retract messages</source>
+        <translation>撤回消息</translation>
+    </message>
+    <message>
+        <source>Only eligible messages will be retracted. Other selected messages are left unchanged.</source>
+        <translation>仅符合条件的消息会被撤回。不会改动其他选中的消息。</translation>
+    </message>
+    <message>
+        <source>Clear selection</source>
+        <translation>清除选择</translation>
+    </message>
+    <message>
+        <source>Show surrounding messages</source>
+        <translation>显示周围的消息</translation>
+    </message>
+    <message>
+        <source>Some messages could not be loaded from local history.</source>
+        <translation>部分消息无法从本地历史记录中加载。</translation>
     </message>
 </context>
 <context>
@@ -9237,11 +9891,11 @@ Size: %2</source>
     <name>Mattermost::OverlayScrollBarManager</name>
     <message>
         <source>Scroll to top</source>
-        <translation type="unfinished"></translation>
+        <translation>滚动到顶部</translation>
     </message>
     <message>
         <source>Scroll to bottom</source>
-        <translation type="unfinished"></translation>
+        <translation>滚动到底部</translation>
     </message>
 </context>
 <context>
@@ -9263,15 +9917,15 @@ Size: %2</source>
     <name>MessagePreview</name>
     <message>
         <source>Cancel reply</source>
-        <translation type="unfinished"></translation>
+        <translation>取消回复</translation>
     </message>
     <message>
         <source>Show less</source>
-        <translation type="unfinished"></translation>
+        <translation>显示更少</translation>
     </message>
     <message>
         <source>Show more…</source>
-        <translation type="unfinished"></translation>
+        <translation>显示更多…</translation>
     </message>
 </context>
 <context>
@@ -9537,32 +10191,44 @@ Details: %1</source>
         <source>Unexpected HTTP status</source>
         <translation>意外 HTTP 状态</translation>
     </message>
+    <message>
+        <source>Media exceeds the requested size limit</source>
+        <translation>媒体超出了请求的大小限制</translation>
+    </message>
+    <message>
+        <source>Cannot store encrypted media</source>
+        <translation>无法存储加密媒体</translation>
+    </message>
+    <message>
+        <source>Cannot retain authenticated media</source>
+        <translation>无法保留经过身份验证的媒体</translation>
+    </message>
 </context>
 <context>
     <name>NativeChatThemes</name>
     <message>
         <source>Bubble</source>
-        <translation type="unfinished"></translation>
+        <translation>气泡</translation>
     </message>
     <message>
         <source>Speech bubbles, your messages on the right</source>
-        <translation type="unfinished"></translation>
+        <translation>气泡样式，您的消息显示在右侧</translation>
     </message>
     <message>
         <source>Classic</source>
-        <translation type="unfinished"></translation>
+        <translation>经典</translation>
     </message>
     <message>
         <source>Compact text layout</source>
-        <translation type="unfinished"></translation>
+        <translation>紧凑文本布局</translation>
     </message>
     <message>
         <source>Modern</source>
-        <translation type="unfinished"></translation>
+        <translation>现代</translation>
     </message>
     <message>
         <source>Avatars and message headers</source>
-        <translation type="unfinished"></translation>
+        <translation>头像和消息标题</translation>
     </message>
 </context>
 <context>
@@ -9577,7 +10243,7 @@ Details: %1</source>
     </message>
     <message>
         <source>Choose the native message layout</source>
-        <translation type="unfinished"></translation>
+        <translation>选择原生消息布局</translation>
     </message>
 </context>
 <context>
@@ -10055,23 +10721,23 @@ Reason: %1.</source>
     </message>
     <message>
         <source>Desktop palette:</source>
-        <translation type="unfinished"></translation>
+        <translation>桌面调色板：</translation>
     </message>
     <message>
         <source>Muted color for quoted text and the vertical quote line.</source>
-        <translation type="unfinished"></translation>
+        <translation>引用文本和垂直引用线的柔和颜色。</translation>
     </message>
     <message>
         <source>Quoted messages:</source>
-        <translation type="unfinished"></translation>
+        <translation>引用消息：</translation>
     </message>
     <message>
         <source>Chat background</source>
-        <translation type="unfinished"></translation>
+        <translation>聊天背景</translation>
     </message>
     <message>
         <source>Chat text</source>
-        <translation type="unfinished"></translation>
+        <translation>聊天文本</translation>
     </message>
 </context>
 <context>
@@ -10298,7 +10964,7 @@ Reason: %1.</source>
     </message>
     <message>
         <source>Message time format (all themes)</source>
-        <translation type="unfinished"></translation>
+        <translation>消息时间格式（所有主题）</translation>
     </message>
 </context>
 <context>
@@ -10479,19 +11145,47 @@ Reason: %1.</source>
     </message>
     <message>
         <source>Download automatically in chats:</source>
-        <translation type="unfinished"></translation>
+        <translation>在聊天中自动下载：</translation>
     </message>
     <message>
         <source>Download automatically in group chats:</source>
-        <translation type="unfinished"></translation>
+        <translation>在群聊中自动下载：</translation>
     </message>
     <message>
         <source>Display received messages in deprecated XHTML-IM formatting (XEP-0071)</source>
-        <translation type="unfinished"></translation>
+        <translation>以已弃用的 XHTML-IM 格式显示接收到的消息（XEP-0071）</translation>
     </message>
     <message>
         <source>Send messages in deprecated XHTML-IM formatting (XEP-0071)</source>
-        <translation type="unfinished"></translation>
+        <translation>以已弃用的 XHTML-IM 格式发送消息（XEP-0071）</translation>
+    </message>
+    <message>
+        <source>Show media previews in chats</source>
+        <translation>在聊天中显示媒体预览</translation>
+    </message>
+    <message>
+        <source>Show media previews in group chats</source>
+        <translation>在群聊中显示媒体预览</translation>
+    </message>
+    <message>
+        <source>Incomplete shared files</source>
+        <translation>共享文件不完整</translation>
+    </message>
+    <message>
+        <source>Delete after inactivity:</source>
+        <translation>不活动后删除：</translation>
+    </message>
+    <message>
+        <source> days</source>
+        <translation> 天</translation>
+    </message>
+    <message>
+        <source>Delete now</source>
+        <translation>立即删除</translation>
+    </message>
+    <message>
+        <source>Delete inactive incomplete files. Files being played or downloaded are kept.</source>
+        <translation>删除不活跃的不完整文件。将保留正在播放或已下载的文件。</translation>
     </message>
 </context>
 <context>
@@ -10937,11 +11631,11 @@ Reason: %1.</source>
     </message>
     <message>
         <source>Incoming call (repeated):</source>
-        <translation type="unfinished"></translation>
+        <translation>来电（重复）：</translation>
     </message>
     <message>
         <source>Calling (repeated):</source>
-        <translation type="unfinished"></translation>
+        <translation>正在呼叫（重复）：</translation>
     </message>
 </context>
 <context>
@@ -12100,15 +12794,15 @@ is online and then press &quot;Update Birthdays&quot; button. It takes some time
     </message>
     <message>
         <source>Light desktop</source>
-        <translation type="unfinished"></translation>
+        <translation>浅色桌面</translation>
     </message>
     <message>
         <source>Dark desktop</source>
-        <translation type="unfinished"></translation>
+        <translation>深色桌面</translation>
     </message>
     <message>
         <source>Edit each palette independently. Psi automatically uses the palette matching the desktop theme.</source>
-        <translation type="unfinished"></translation>
+        <translation>分别编辑每个调色板。Psi 会自动使用与桌面主题匹配的调色板。</translation>
     </message>
 </context>
 <context>
@@ -12278,15 +12972,15 @@ is online and then press &quot;Update Birthdays&quot; button. It takes some time
     </message>
     <message>
         <source>Time (HH:mm)</source>
-        <translation type="unfinished"></translation>
+        <translation>时间（HH:mm）</translation>
     </message>
     <message>
         <source>Relative (5 minutes ago)</source>
-        <translation type="unfinished"></translation>
+        <translation>相对时间（5 分钟前）</translation>
     </message>
     <message>
         <source>Use one timestamp format in chats, group chats and reply previews, regardless of the message theme.</source>
-        <translation type="unfinished"></translation>
+        <translation>在聊天、群聊和回复预览中使用统一的时间戳格式，无论消息主题如何。</translation>
     </message>
 </context>
 <context>
@@ -12513,11 +13207,11 @@ is online and then press &quot;Update Birthdays&quot; button. It takes some time
     </message>
     <message>
         <source>Never, only when asked</source>
-        <translation type="unfinished"></translation>
+        <translation>从不，仅在询问时</translation>
     </message>
     <message>
         <source>Up to %1</source>
-        <translation type="unfinished"></translation>
+        <translation>不超过 %1</translation>
     </message>
     <message>
         <source>Pictures, voice messages and other media from contacts in your roster, and from your own other devices, are downloaded and shown right away up to this size. Larger files and files from anyone else are downloaded only when you ask.</source>
@@ -12525,7 +13219,7 @@ is online and then press &quot;Update Birthdays&quot; button. It takes some time
     </message>
     <message>
         <source>Media in group chats is downloaded and shown right away up to this size, whoever sent it. Larger files are downloaded only when you ask.</source>
-        <translation type="unfinished"></translation>
+        <translation>群聊中的媒体，无论由谁发送，在此大小以内都会立即下载并显示。更大的文件仅在您要求时下载。</translation>
     </message>
     <message>
         <source>If enabled, Psi will display incoming messages formatted in the style specified by the contact by using the deprecated XHTML-IM (XEP-0071)</source>
@@ -12534,6 +13228,50 @@ is online and then press &quot;Update Birthdays&quot; button. It takes some time
     <message>
         <source>If enabled, Psi will send outcoming formatted messages with additional XHTML-IM (XEP-0071). Note: it&apos;s deprecated badly supported.</source>
         <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Deleting incomplete files…</source>
+        <translation>正在删除不完整的文件…</translation>
+    </message>
+    <message>
+        <source>Freed %1. Files in use were kept.</source>
+        <translation>已释放 %1。使用中的文件被保留。</translation>
+    </message>
+    <message>
+        <source>Show images and inline audio and video players. When disabled, media is shown as file cards and downloaded only on request.</source>
+        <translation>显示图片和内联音频和视频播放器。禁用后，媒体文件显示为文件卡片，仅按请求下载。</translation>
+    </message>
+    <message>
+        <source>Pictures, voice messages and other media from contacts in your roster, and from your other devices, are downloaded and shown right away up to this size. Larger files and files from anyone else are downloaded only when you ask.</source>
+        <translation>程序会立即下载并显示最多这个大小的图片、语音消息和其他媒体文件（来自联系人列表中的联系人以及来自其他设备）。更大的文件和来自其他任何人的文件只有在你请求时才会下载。</translation>
+    </message>
+    <message>
+        <source>Show the number of characters in your message. This can be useful when using an SMS transport.</source>
+        <translation>显示消息中的字符数。这在使用短信传输时非常有用。</translation>
+    </message>
+    <message>
+        <source>If enabled, Psi will display incoming messages using the contact&apos;s formatting, provided through the deprecated XHTML-IM extension (XEP-0071).</source>
+        <translation>如启用，Psi 会以联系人的格式展示传入消息，通过已废弃的 XHTML-IM 扩展(XEP-0071) 提供。</translation>
+    </message>
+    <message>
+        <source>If enabled, Psi will include formatting in outgoing messages using XHTML-IM (XEP-0071). This extension is deprecated and poorly supported.</source>
+        <translation>如启用，Psi 会使用 XHTML-IM (XEP-0071) 在传出消息中包含格式。此扩展已废弃，支持度不佳。</translation>
+    </message>
+    <message>
+        <source>Close tab</source>
+        <translation>关闭标签页</translation>
+    </message>
+    <message>
+        <source>Detach tab</source>
+        <translation>将标签页移到新窗口</translation>
+    </message>
+    <message>
+        <source>Do nothing</source>
+        <translation>不执行任何操作</translation>
+    </message>
+    <message>
+        <source>Hide tab</source>
+        <translation>隐藏标签页</translation>
     </message>
 </context>
 <context>
@@ -12836,50 +13574,70 @@ is online and then press &quot;Update Birthdays&quot; button. It takes some time
     </message>
     <message>
         <source>Calls, whiteboards and files</source>
-        <translation type="unfinished"></translation>
+        <translation>通话、白板和文件</translation>
     </message>
     <message>
         <source>With contacts whose chat uses OMEMO: only with encryption verified by OMEMO</source>
-        <translation type="unfinished"></translation>
+        <translation>对于聊天使用 OMEMO 的联系人：仅使用经 OMEMO 验证的加密</translation>
     </message>
     <message>
         <source>The encryption keys of a call or whiteboard are confirmed with a trusted OMEMO device of the contact, and files are encrypted end to end (JET-OMEMO). Sessions that cannot be protected are refused instead of running unprotected. Contacts whose chat is not encrypted with OMEMO are not affected. Files to OMEMO contacts are encrypted whenever the contact supports it, also without this option.</source>
-        <translation type="unfinished"></translation>
+        <translation>通话或白板的加密密钥会通过联系人受信任的 OMEMO 设备进行确认，文件则进行端到端加密（JET-OMEMO）。无法受到保护的会话将被拒绝，而不是在未受保护的情况下运行。聊天未使用 OMEMO 加密的联系人不受影响。发往 OMEMO 联系人的文件，只要对方支持就会加密，即使未启用此选项也是如此。</translation>
+    </message>
+    <message>
+        <source>Published profiles:</source>
+        <translation>已发布的配置文件：</translation>
+    </message>
+    <message>
+        <source>Psi will verify this account&apos;s OMEMO 2 device list and bundles. A broken bundle for this device will be republished. Devices with no published bundle in either profile will be removed from the device lists and will stop receiving new encrypted messages.</source>
+        <translation>Psi 会验证此账户的 OMEMO 2 设备列表和捆绑。此设备损坏的捆绑将被重新发布。将从设备列表中删除两个配置文件中均无已发布捆绑的设备，这样的设备不会再收到新的加密消息。</translation>
+    </message>
+    <message>
+        <source>Manage OMEMO devices and publication</source>
+        <translation>管理 OMEMO 设备和发布</translation>
+    </message>
+    <message>
+        <source>%1 — %2</source>
+        <translation>%1 — %2</translation>
+    </message>
+    <message>
+        <source>No encryption settings are available for this account.</source>
+        <translation>此账号没有可用的加密设置。</translation>
     </message>
 </context>
 <context>
     <name>OptionsTabServerless</name>
     <message>
         <source>Serverless</source>
-        <translation type="unfinished"></translation>
+        <translation>无服务器</translation>
     </message>
     <message>
         <source>Chat on the local network without a server</source>
-        <translation type="unfinished"></translation>
+        <translation>在本地网络上无需服务器进行聊天</translation>
     </message>
     <message>
         <source>Discover and chat with people on the selected local network using Bonjour / XEP-0174. Messages currently use unencrypted, unauthenticated connections. Enable this only on a network you trust.</source>
-        <translation type="unfinished"></translation>
+        <translation>使用 Bonjour / XEP-0174 发现所选本地网络上的人并与之聊天。消息目前使用未加密、未认证的连接。请仅在您信任的网络上启用此功能。</translation>
     </message>
     <message>
         <source>Enable serverless messaging</source>
-        <translation type="unfinished"></translation>
+        <translation>启用无服务器消息</translation>
     </message>
     <message>
         <source>Serverless messaging is unavailable: this Iris build does not include JDNS support.</source>
-        <translation type="unfinished"></translation>
+        <translation>无服务器消息不可用：此 Iris 版本不包含 JDNS 支持。</translation>
     </message>
     <message>
         <source>Local network account</source>
-        <translation type="unfinished"></translation>
+        <translation>本地网络账号</translation>
     </message>
     <message>
         <source>Display name:</source>
-        <translation type="unfinished"></translation>
+        <translation>显示名称：</translation>
     </message>
     <message>
         <source>Local address:</source>
-        <translation type="unfinished"></translation>
+        <translation>本地地址：</translation>
     </message>
     <message>
         <source>Refresh</source>
@@ -12887,7 +13645,7 @@ is online and then press &quot;Update Birthdays&quot; button. It takes some time
     </message>
     <message>
         <source>Network interface:</source>
-        <translation type="unfinished"></translation>
+        <translation>网络接口：</translation>
     </message>
     <message>
         <source>Automatic</source>
@@ -12895,15 +13653,15 @@ is online and then press &quot;Update Birthdays&quot; button. It takes some time
     </message>
     <message>
         <source>Leave Automatic unless a firewall requires a fixed TCP listening port.</source>
-        <translation type="unfinished"></translation>
+        <translation>保留“自动”，除非防火墙要求固定的 TCP 监听端口。</translation>
     </message>
     <message>
         <source>Listening port:</source>
-        <translation type="unfinished"></translation>
+        <translation>监听端口：</translation>
     </message>
     <message>
         <source>Connect automatically when Psi starts</source>
-        <translation type="unfinished"></translation>
+        <translation>Psi 启动时自动连接</translation>
     </message>
     <message>
         <source>Status:</source>
@@ -12911,7 +13669,7 @@ is online and then press &quot;Update Birthdays&quot; button. It takes some time
     </message>
     <message>
         <source>Automatic (active local network)</source>
-        <translation type="unfinished"></translation>
+        <translation>自动（活动的本地网络）</translation>
     </message>
     <message>
         <source>%1 (%2)</source>
@@ -12919,11 +13677,11 @@ is online and then press &quot;Update Birthdays&quot; button. It takes some time
     </message>
     <message>
         <source>%1 (unavailable)</source>
-        <translation type="unfinished"></translation>
+        <translation>%1（不可用）</translation>
     </message>
     <message>
         <source>Assigned when enabled</source>
-        <translation type="unfinished"></translation>
+        <translation>启用时分配</translation>
     </message>
     <message>
         <source>Disabled</source>
@@ -12931,11 +13689,11 @@ is online and then press &quot;Update Birthdays&quot; button. It takes some time
     </message>
     <message>
         <source>Online on the local network</source>
-        <translation type="unfinished"></translation>
+        <translation>在本地网络上在线</translation>
     </message>
     <message>
         <source>Announcing on the local network…</source>
-        <translation type="unfinished"></translation>
+        <translation>正在本地网络上通告…</translation>
     </message>
     <message>
         <source>Offline</source>
@@ -12943,7 +13701,7 @@ is online and then press &quot;Update Birthdays&quot; button. It takes some time
     </message>
     <message>
         <source>Local network</source>
-        <translation type="unfinished"></translation>
+        <translation>本地网络</translation>
     </message>
 </context>
 <context>
@@ -13170,7 +13928,7 @@ is online and then press &quot;Update Birthdays&quot; button. It takes some time
     </message>
     <message>
         <source>Server accounts</source>
-        <translation type="unfinished"></translation>
+        <translation>服务器账号</translation>
     </message>
 </context>
 <context>
@@ -13646,6 +14404,10 @@ Please enter your passphrase below:</source>
         <source>This plugin has no user configurable options</source>
         <translation>本插件没有用户可配置的选项</translation>
     </message>
+    <message>
+        <source>The plugin message was not sent without encryption.</source>
+        <translation>未发送插件消息，因为该消息不能以未加密的方式发送。</translation>
+    </message>
 </context>
 <context>
     <name>PluginWindow</name>
@@ -14103,7 +14865,7 @@ Please enter your passphrase below:</source>
     <name>ProfileItemDelegate</name>
     <message>
         <source>Delete profile</source>
-        <translation type="unfinished"></translation>
+        <translation>删除配置文件</translation>
     </message>
 </context>
 <context>
@@ -14315,31 +15077,31 @@ Check the &lt;i&gt;Enable Emoticons&lt;/i&gt; checkbox if you&apos;d like text s
     </message>
     <message>
         <source>Profiles</source>
-        <translation type="unfinished"></translation>
+        <translation>配置文件</translation>
     </message>
     <message>
         <source>New profile</source>
-        <translation type="unfinished"></translation>
+        <translation>新建配置文件</translation>
     </message>
     <message>
         <source>Add profile</source>
-        <translation type="unfinished"></translation>
+        <translation>添加配置文件</translation>
     </message>
     <message>
         <source>Startup and language</source>
-        <translation type="unfinished"></translation>
+        <translation>启动和语言</translation>
     </message>
     <message>
         <source>&amp;Automatically open this profile on startup</source>
-        <translation type="unfinished"></translation>
+        <translation>启动时自动打开此配置文件(&amp;A)</translation>
     </message>
     <message>
         <source>The last opened profile will be used.</source>
-        <translation type="unfinished"></translation>
+        <translation>将使用最后打开的配置文件。</translation>
     </message>
     <message>
         <source>Application language:</source>
-        <translation type="unfinished"></translation>
+        <translation>应用程序语言：</translation>
     </message>
 </context>
 <context>
@@ -14358,35 +15120,35 @@ Check the &lt;i&gt;Enable Emoticons&lt;/i&gt; checkbox if you&apos;d like text s
     </message>
     <message>
         <source>Double-click or press F2 to rename a profile. Press Delete to remove it.</source>
-        <translation type="unfinished"></translation>
+        <translation>双击或按 F2 重命名配置文件。按 Delete 删除配置文件。</translation>
     </message>
     <message>
         <source>Choose the application language. This setting applies to all profiles.</source>
-        <translation type="unfinished"></translation>
+        <translation>选择应用程序语言。此设置应用于所有配置文件。</translation>
     </message>
     <message>
         <source>Open the selected profile automatically the next time Psi starts.</source>
-        <translation type="unfinished"></translation>
+        <translation>下次启动 Psi 时自动打开选定的配置文件。</translation>
     </message>
     <message>
         <source>Unable to create this profile. Check folder permissions.</source>
-        <translation type="unfinished"></translation>
+        <translation>无法创建此配置文件。请检查文件夹权限。</translation>
     </message>
     <message>
         <source>Profile created, but its default options could not be saved.</source>
-        <translation type="unfinished"></translation>
+        <translation>配置文件已创建，但无法保存其默认选项。</translation>
     </message>
     <message>
         <source>Profile names may contain only letters and numbers.</source>
-        <translation type="unfinished"></translation>
+        <translation>配置文件名称只能包含字母和数字。</translation>
     </message>
     <message>
         <source>A profile with this name already exists.</source>
-        <translation type="unfinished"></translation>
+        <translation>此名称的配置文件已存在。</translation>
     </message>
     <message>
         <source>Unable to rename the profile. Check folder permissions.</source>
-        <translation type="unfinished"></translation>
+        <translation>无法重命名配置文件。请检查文件夹权限。</translation>
     </message>
     <message>
         <source>Delete Profile</source>
@@ -14396,11 +15158,13 @@ Check the &lt;i&gt;Enable Emoticons&lt;/i&gt; checkbox if you&apos;d like text s
         <source>Delete profile &quot;%1&quot;?
 
 All of its message history, settings, and cached files will be deleted.</source>
-        <translation type="unfinished"></translation>
+        <translation>删除配置文件“%1”？
+
+其所有消息历史记录、设置和缓存文件都将被删除。</translation>
     </message>
     <message>
         <source>Unable to delete the profile completely. Check folder permissions.</source>
-        <translation type="unfinished"></translation>
+        <translation>无法彻底删除配置文件。请检查文件夹权限。</translation>
     </message>
 </context>
 <context>
@@ -14455,23 +15219,23 @@ All of its message history, settings, and cached files will be deleted.</source>
     </message>
     <message>
         <source>DNS through the proxy</source>
-        <translation type="unfinished"></translation>
+        <translation>通过代理解析 DNS</translation>
     </message>
     <message>
         <source>Remote DNS:</source>
-        <translation type="unfinished"></translation>
+        <translation>远程 DNS：</translation>
     </message>
     <message>
         <source>DoH URL:</source>
-        <translation type="unfinished"></translation>
+        <translation>DoH URL：</translation>
     </message>
     <message>
         <source>DNS server:</source>
-        <translation type="unfinished"></translation>
+        <translation>DNS 服务器：</translation>
     </message>
     <message>
         <source>Test DNS...</source>
-        <translation type="unfinished"></translation>
+        <translation>测试 DNS…</translation>
     </message>
 </context>
 <context>
@@ -14513,15 +15277,15 @@ All of its message history, settings, and cached files will be deleted.</source>
     </message>
     <message>
         <source>DNS over HTTPS</source>
-        <translation type="unfinished"></translation>
+        <translation>DNS over HTTPS</translation>
     </message>
     <message>
         <source>DNS over TCP</source>
-        <translation type="unfinished"></translation>
+        <translation>DNS over TCP</translation>
     </message>
     <message>
         <source>A DNS server reached through this proxy. Accounts that use the proxy can look up their server with it (remote SRV lookup), so that no DNS query leaves this computer.</source>
-        <translation type="unfinished"></translation>
+        <translation>通过此代理访问的 DNS 服务器。使用该代理的账户可以通过它查找其服务器（远程 SRV 查找），这样 DNS 查询就不会离开这台计算机。</translation>
     </message>
 </context>
 <context>
@@ -14532,31 +15296,31 @@ All of its message history, settings, and cached files will be deleted.</source>
     </message>
     <message>
         <source>Test proxy DNS</source>
-        <translation type="unfinished"></translation>
+        <translation>测试代理 DNS</translation>
     </message>
     <message>
         <source>Invalid proxy host or port.</source>
-        <translation type="unfinished"></translation>
+        <translation>代理主机或端口无效。</translation>
     </message>
     <message>
         <source>Invalid DNS server address.</source>
-        <translation type="unfinished"></translation>
+        <translation>DNS 服务器地址无效。</translation>
     </message>
     <message>
         <source>XMPP domain to look up:</source>
-        <translation type="unfinished"></translation>
+        <translation>要查找的 XMPP 域：</translation>
     </message>
     <message>
         <source>No XMPP server was found.</source>
-        <translation type="unfinished"></translation>
+        <translation>未找到 XMPP 服务器。</translation>
     </message>
     <message>
         <source>No SRV, the domain:</source>
-        <translation type="unfinished"></translation>
+        <translation>无 SRV，域：</translation>
     </message>
     <message>
         <source>SRV %1:</source>
-        <translation type="unfinished"></translation>
+        <translation>SRV %1：</translation>
     </message>
 </context>
 <context>
@@ -14960,11 +15724,11 @@ Reason: %1.</source>
     </message>
     <message>
         <source>Bookmark synchronization failed</source>
-        <translation type="unfinished"></translation>
+        <translation>书签同步失败</translation>
     </message>
     <message>
         <source>Serverless delivery failed</source>
-        <translation type="unfinished"></translation>
+        <translation>无服务器投递失败</translation>
     </message>
     <message>
         <source>Unsupported</source>
@@ -14972,7 +15736,27 @@ Reason: %1.</source>
     </message>
     <message>
         <source>Group chat whiteboards are not supported yet.</source>
-        <translation type="unfinished"></translation>
+        <translation>尚不支持群聊白板。</translation>
+    </message>
+    <message>
+        <source>No authenticated real JID for historical MUC sender %1</source>
+        <translation>过往的 MUC 发送方 %1 没有经身份认证的真实 JID</translation>
+    </message>
+    <message>
+        <source>Could not read cached room message</source>
+        <translation>无法读取已缓存的群聊消息</translation>
+    </message>
+    <message>
+        <source>Cannot create a room history decryption session</source>
+        <translation>无法创建群聊历史记录解密会话</translation>
+    </message>
+    <message>
+        <source>The encrypted file key was not sent without encryption.</source>
+        <translation>未经加密不发送加密文件的密钥。</translation>
+    </message>
+    <message>
+        <source>Message NOT sent: %1</source>
+        <translation>消息未发送：%1</translation>
     </message>
 </context>
 <context>
@@ -15525,6 +16309,14 @@ Reason: %1.</source>
         <source>Encryption</source>
         <translation>加密</translation>
     </message>
+    <message>
+        <source>About PsiMedia</source>
+        <translation>关于 PsiMedia</translation>
+    </message>
+    <message>
+        <source>About Psi&amp;Media</source>
+        <translation>关于 PsiMedia(&amp;M)</translation>
+    </message>
 </context>
 <context>
     <name>PsiChatDlg</name>
@@ -15696,15 +16488,15 @@ Reason: %1.</source>
     </message>
     <message>
         <source>Account is offline</source>
-        <translation type="unfinished"></translation>
+        <translation>账户离线</translation>
     </message>
     <message>
         <source>Archive response omitted the requested index</source>
-        <translation type="unfinished"></translation>
+        <translation>存档响应省略了请求的索引</translation>
     </message>
     <message>
         <source>This archive cannot position messages by index. Older history remains available by scrolling.</source>
-        <translation type="unfinished"></translation>
+        <translation>此存档无法按索引定位消息。较早的历史记录仍可通过滚动查看。</translation>
     </message>
     <message>
         <source>Voice Call</source>
@@ -15712,11 +16504,51 @@ Reason: %1.</source>
     </message>
     <message>
         <source>Whiteboard</source>
-        <translation type="unfinished"></translation>
+        <translation>白板</translation>
     </message>
     <message>
         <source>Whiteboard only</source>
-        <translation type="unfinished"></translation>
+        <translation>仅白板</translation>
+    </message>
+    <message>
+        <source>Delete locally</source>
+        <translation>本地删除</translation>
+    </message>
+    <message>
+        <source>Could not delete this message locally. Refresh history and try again.</source>
+        <translation>无法在本地删除此消息。请刷新历史记录后重试。</translation>
+    </message>
+    <message>
+        <source>Cannot share files: the selected encryption method is unavailable.</source>
+        <translation>无法分享文件：所选加密方法不可用。</translation>
+    </message>
+    <message>
+        <source>Encryption changed while uploading the file. Its key was not sent.</source>
+        <translation>上传文件时加密发生变化。其密钥未发送。</translation>
+    </message>
+    <message>
+        <source>Select encryption method</source>
+        <translation>选择加密方法</translation>
+    </message>
+    <message>
+        <source>The encrypted file was uploaded, but secure delivery is unavailable. Its key was not sent.</source>
+        <translation>上传了加密的文件，但安全传输不可用。其密钥未被发送。</translation>
+    </message>
+    <message>
+        <source>The chat changed while sending the file. Remaining messages were not sent.</source>
+        <translation>发送文件时聊天发生变化，未发送剩余消息</translation>
+    </message>
+    <message>
+        <source>Devices and fingerprints…</source>
+        <translation>设备和指纹…</translation>
+    </message>
+    <message>
+        <source>OMEMO</source>
+        <translation>OMEMO</translation>
+    </message>
+    <message>
+        <source>OpenPGP</source>
+        <translation>OpenPGP</translation>
     </message>
 </context>
 <context>
@@ -16170,11 +17002,11 @@ Migration is possible with Psi-0.15</source>
     </message>
     <message>
         <source>Call &amp;To</source>
-        <translation type="unfinished"></translation>
+        <translation>呼叫至(&amp;T)</translation>
     </message>
     <message>
         <source>&amp;Whiteboard</source>
-        <translation type="unfinished"></translation>
+        <translation>白板(&amp;W)</translation>
     </message>
 </context>
 <context>
@@ -16193,7 +17025,7 @@ Migration is possible with Psi-0.15</source>
     </message>
     <message>
         <source>Decline</source>
-        <translation type="unfinished"></translation>
+        <translation>拒绝</translation>
     </message>
 </context>
 <context>
@@ -16324,6 +17156,74 @@ Migration is possible with Psi-0.15</source>
 This device&apos;s identity key is already trusted. Only its encryption session needs to be repaired.</source>
         <translation type="unfinished"></translation>
     </message>
+    <message>
+        <source>Review OMEMO devices — %1</source>
+        <translation>检查 OMEMO 设备 — %1</translation>
+    </message>
+    <message>
+        <source>Review new identity keys and session repair requests. Newly discovered devices are added to this list while it is open.</source>
+        <translation>检查新的身份密钥和会话修复请求。新发现设备在此列表开放时被添加</translation>
+    </message>
+    <message>
+        <source>Action</source>
+        <translation>操作</translation>
+    </message>
+    <message>
+        <source>Trust / approve selected verifies the checked identities and authorizes session repair only for rows marked for repair. Repair cannot recover the missed message. Not now leaves unresolved identities unchanged.</source>
+        <translation>信任/批准所选项验证勾选的身份并只授权标记为修复的行的会话修复。修复无法恢复缺失的消息。“不是现在”不更改未解决的身份。</translation>
+    </message>
+    <message>
+        <source>Trust / approve selected</source>
+        <translation>已选择信任/批准</translation>
+    </message>
+    <message>
+        <source>Verify identity</source>
+        <translation>验证身份</translation>
+    </message>
+    <message>
+        <source>Could not decrypt a message: the encryption session with this device may need repair (%1)</source>
+        <translation>无法解密消息：此设备的加密会话可能需要修复 (%1)</translation>
+    </message>
+    <message>
+        <source>The selected encryption method does not support groupchat</source>
+        <translation>所选的加密方法不支持群聊</translation>
+    </message>
+    <message>
+        <source>Checking room encryption requirements</source>
+        <translation>检查群聊加密要求</translation>
+    </message>
+    <message>
+        <source>This encryption method requires a members-only room</source>
+        <translation>此加密方法需要仅限成员的群聊</translation>
+    </message>
+    <message>
+        <source>This encryption method requires a non-anonymous room</source>
+        <translation>此加密方法需要非匿名群聊</translation>
+    </message>
+    <message>
+        <source>This account&apos;s server cannot publish OMEMO 2 keys for groupchat</source>
+        <translation>此账户的服务器无法发布群聊的 OMEMO 2 密钥</translation>
+    </message>
+    <message>
+        <source>The OMEMO 2 profile is not ready for groupchat</source>
+        <translation>该 OMEMO 2 配置文件还无法进行群聊</translation>
+    </message>
+    <message>
+        <source>No encryption</source>
+        <translation>无加密</translation>
+    </message>
+    <message>
+        <source>%1 (unavailable)</source>
+        <translation>%1（不可用）</translation>
+    </message>
+    <message>
+        <source>The selected encryption method is unavailable.</source>
+        <translation>所选加密方法不可用。</translation>
+    </message>
+    <message>
+        <source>Extra</source>
+        <translation>更多</translation>
+    </message>
 </context>
 <context>
     <name>PsiGroupChatBrowseWindow</name>
@@ -16398,7 +17298,7 @@ Would you like to activate that session now?</source>
     <name>PsiMedia::ScreenCapture</name>
     <message>
         <source>The media backend does not support screen sharing.</source>
-        <translation type="unfinished"></translation>
+        <translation>媒体后端不支持屏幕共享。</translation>
     </message>
 </context>
 <context>
@@ -16614,11 +17514,11 @@ Would you like to activate that session now?</source>
     </message>
     <message>
         <source>invites you to a whiteboard</source>
-        <translation type="unfinished"></translation>
+        <translation>邀请您加入白板</translation>
     </message>
     <message>
         <source>is calling you</source>
-        <translation type="unfinished"></translation>
+        <translation>正在呼叫您</translation>
     </message>
 </context>
 <context>
@@ -16629,7 +17529,7 @@ Would you like to activate that session now?</source>
     </message>
     <message>
         <source>Decline</source>
-        <translation type="unfinished"></translation>
+        <translation>拒绝</translation>
     </message>
 </context>
 <context>
@@ -16643,11 +17543,11 @@ Would you like to activate that session now?</source>
     <name>PsiTextView</name>
     <message>
         <source>unknown size</source>
-        <translation type="unfinished"></translation>
+        <translation>未知大小</translation>
     </message>
     <message>
         <source>Shared media is downloading (%1, %2)</source>
-        <translation type="unfinished"></translation>
+        <translation>共享媒体正在下载（%1，%2）</translation>
     </message>
 </context>
 <context>
@@ -18400,7 +19300,7 @@ Thanks for your patience.</source>
     </message>
     <message>
         <source>Save file</source>
-        <translation type="unfinished"></translation>
+        <translation>保存文件</translation>
     </message>
     <message>
         <source>No download source</source>
@@ -18408,11 +19308,11 @@ Thanks for your patience.</source>
     </message>
     <message>
         <source>Transferring, end-to-end encrypted</source>
-        <translation type="unfinished"></translation>
+        <translation>正在传输，端到端加密</translation>
     </message>
     <message>
         <source>Finishing</source>
-        <translation type="unfinished"></translation>
+        <translation>正在完成</translation>
     </message>
     <message>
         <source>Done</source>
@@ -18420,23 +19320,123 @@ Thanks for your patience.</source>
     </message>
     <message>
         <source>Failed</source>
-        <translation type="unfinished"></translation>
+        <translation>失败</translation>
     </message>
     <message>
         <source>Native message layout</source>
-        <translation type="unfinished"></translation>
+        <translation>原生消息布局</translation>
     </message>
     <message>
         <source>%1 invites you to a whiteboard</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 邀请您加入白板</translation>
     </message>
     <message>
         <source>Downloading: %1%</source>
-        <translation type="unfinished"></translation>
+        <translation>正在下载：%1%</translation>
     </message>
     <message>
         <source>Downloading…</source>
-        <translation type="unfinished"></translation>
+        <translation>正在下载…</translation>
+    </message>
+    <message>
+        <source>Local image is missing or too large</source>
+        <translation>本地图片缺失或太大</translation>
+    </message>
+    <message>
+        <source>Cannot decode image</source>
+        <translation>无法解码图片</translation>
+    </message>
+    <message>
+        <source>Unsupported image dimensions</source>
+        <translation>不支持的图片尺寸</translation>
+    </message>
+    <message>
+        <source>Image file unavailable</source>
+        <translation>图片文件不可用</translation>
+    </message>
+    <message>
+        <source>Cannot open encrypted media</source>
+        <translation>无法打开加密媒体</translation>
+    </message>
+    <message>
+        <source>Media authentication failed</source>
+        <translation>媒体身份验证失败</translation>
+    </message>
+    <message>
+        <source>Cannot verify media checksum</source>
+        <translation>无法验证媒体校验和</translation>
+    </message>
+    <message>
+        <source>Media checksum mismatch</source>
+        <translation>媒体校验和不匹配</translation>
+    </message>
+    <message>
+        <source>Legacy fingerprint (Curve25519): %1</source>
+        <translation>旧指纹（Curve25519）：%1</translation>
+    </message>
+    <message>
+        <source>Server capabilities unknown</source>
+        <translation>服务器功能未知</translation>
+    </message>
+    <message>
+        <source>Unavailable locally</source>
+        <translation>本地不可用</translation>
+    </message>
+    <message>
+        <source>Unavailable on this server</source>
+        <translation>此服务器上不可用</translation>
+    </message>
+    <message>
+        <source>Awaiting publication</source>
+        <translation>正在等待发布</translation>
+    </message>
+    <message>
+        <source>Publishing keys…</source>
+        <translation>正在发布密钥…</translation>
+    </message>
+    <message>
+        <source>Ready</source>
+        <translation>就绪</translation>
+    </message>
+    <message>
+        <source>Publication failed</source>
+        <translation>发布失败</translation>
+    </message>
+    <message>
+        <source>Could not publish the exported skin directory.</source>
+        <translation>无法发布导出的皮肤目录。</translation>
+    </message>
+    <message>
+        <source>Could not read skin image: %1</source>
+        <translation>无法读取皮肤图片：%1</translation>
+    </message>
+    <message>
+        <source>Could not resolve skin image: %1</source>
+        <translation>无法确定皮肤图片的路径：%1</translation>
+    </message>
+    <message>
+        <source>Could not write %1.</source>
+        <translation>无法写入 %1。</translation>
+    </message>
+    <message>
+        <source>Missing or unsupported skin image: %1</source>
+        <translation>皮肤图片不存在或不受支持：%1</translation>
+    </message>
+    <message>
+        <source>The export directory already exists: %1</source>
+        <translation>导出目录已存在：%1</translation>
+    </message>
+    <message>
+        <source>The selected skin is not valid.</source>
+        <translation>所选皮肤无效。</translation>
+    </message>
+    <message>
+        <source>The skin contains an unsupported path reference: %1</source>
+        <translation>皮肤中包含不受支持的路径引用：%1</translation>
+    </message>
+    <message>
+        <source>The skin package exceeds its size or file count limit.</source>
+        <translation>皮肤包超出了大小或文件数量限制。</translation>
     </message>
 </context>
 <context>
@@ -18660,19 +19660,19 @@ The first time you install this plugin, you need to log on to all of your accoun
     <name>ScreenShareCapture</name>
     <message>
         <source>Choose what to share</source>
-        <translation type="unfinished"></translation>
+        <translation>选择要分享的内容</translation>
     </message>
     <message>
         <source>Share a display or a single window</source>
-        <translation type="unfinished"></translation>
+        <translation>分享显示器或单个窗口</translation>
     </message>
     <message>
         <source>Displays</source>
-        <translation type="unfinished"></translation>
+        <translation>显示器</translation>
     </message>
     <message>
         <source>Windows</source>
-        <translation type="unfinished"></translation>
+        <translation>窗口</translation>
     </message>
     <message>
         <source>Share</source>
@@ -19535,6 +20535,14 @@ Reason: %1</source>
         <source>Set chat topic</source>
         <translation>设置聊天主题</translation>
     </message>
+    <message>
+        <source>Cancel message correction</source>
+        <translation>取消更正消息</translation>
+    </message>
+    <message>
+        <source>Edit last sent message</source>
+        <translation>编辑上一条已发送的消息</translation>
+    </message>
 </context>
 <context>
     <name>ShowChangeLogForm</name>
@@ -19734,6 +20742,90 @@ This allows all settings (icons, toolbar layout) to be picked up correctly. </so
     <message>
         <source>&lt;a href=&quot;https://psi-im.org/wiki/doku.php?id=en:plugins#skins_plugin&quot;&gt;Wiki (Online)&lt;/a&gt;</source>
         <translation>&lt;a href=&quot;https://psi-im.org/wiki/doku.php?id=en:plugins#skins_plugin&quot;&gt;维基（在线）&lt;/a&gt;</translation>
+    </message>
+    <message>
+        <source>Name</source>
+        <translation>名称</translation>
+    </message>
+    <message>
+        <source>Author</source>
+        <translation>作者</translation>
+    </message>
+    <message>
+        <source>Version</source>
+        <translation>版本</translation>
+    </message>
+    <message>
+        <source>Actions</source>
+        <translation>操作</translation>
+    </message>
+    <message>
+        <source>Overwrite selected skin with the current settings</source>
+        <translation>用当前设置覆盖所选的皮肤</translation>
+    </message>
+    <message>
+        <source>Reset CSS-related settings to default skin values</source>
+        <translation>重置 CSS 相关设置为默认皮肤值</translation>
+    </message>
+    <message>
+        <source>Reset CSS Style</source>
+        <translation>重置 CSS 样式</translation>
+    </message>
+    <message>
+        <source>Show skin information</source>
+        <translation>显示皮肤信息</translation>
+    </message>
+    <message>
+        <source>Apply skin</source>
+        <translation>应用皮肤</translation>
+    </message>
+    <message>
+        <source>Remove skin</source>
+        <translation>删除皮肤</translation>
+    </message>
+    <message>
+        <source>Are you sure you want to delete the skin &quot;%1&quot;? This will permanently remove the skin file.</source>
+        <translation>确定要删除“%1&quot;皮肤吗？ 这会永久删除该皮肤文件。</translation>
+    </message>
+    <message>
+        <source>Are you sure you want to reset all CSS-related options to their default values?</source>
+        <translation>确定要重置所有 CSS 相关选项为默认值吗？</translation>
+    </message>
+    <message>
+        <source>Default skin is invalid!</source>
+        <translation>默认皮肤无效！</translation>
+    </message>
+    <message>
+        <source>Reset %1 CSS-related option(s) to default values.</source>
+        <translation>重置 %1 个 CSS 相关的选项为默认值。</translation>
+    </message>
+    <message>
+        <source>Do you want to apply %1 skin?</source>
+        <translation>是否要应用 %1 皮肤？</translation>
+    </message>
+    <message>
+        <source>Could not encode the skin preview.</source>
+        <translation>无法编码皮肤预览图。</translation>
+    </message>
+    <message>
+        <source>Export</source>
+        <translation>导出</translation>
+    </message>
+    <message>
+        <source>Export Skin</source>
+        <translation>导出皮肤</translation>
+    </message>
+    <message>
+        <source>Export Skin to Folder</source>
+        <translation>将皮肤导出到文件夹</translation>
+    </message>
+    <message>
+        <source>Export the selected skin and its images for distribution</source>
+        <translation>导出所选皮肤及其图片以供分发</translation>
+    </message>
+    <message>
+        <source>Skin exported to %1. Publish that directory to distribute it.</source>
+        <translation>皮肤已导出到 %1。发布该目录即可分发皮肤。</translation>
     </message>
 </context>
 <context>
@@ -21221,23 +22313,23 @@ Do you still want to close the window?</source>
     </message>
     <message>
         <source>Answered on another device.</source>
-        <translation type="unfinished"></translation>
+        <translation>已在另一台设备上接听。</translation>
     </message>
     <message>
         <source>Declined on another device.</source>
-        <translation type="unfinished"></translation>
+        <translation>已在另一台设备上拒绝。</translation>
     </message>
     <message>
         <source>The whiteboard invitation was declined.</source>
-        <translation type="unfinished"></translation>
+        <translation>白板邀请已被拒绝。</translation>
     </message>
     <message>
         <source>The whiteboard invitation was withdrawn.</source>
-        <translation type="unfinished"></translation>
+        <translation>白板邀请已被撤回。</translation>
     </message>
     <message>
         <source>The whiteboard session has ended.</source>
-        <translation type="unfinished"></translation>
+        <translation>白板会话已结束。</translation>
     </message>
 </context>
 <context>
@@ -21256,7 +22348,7 @@ Do you still want to close the window?</source>
     </message>
     <message>
         <source>Clear the whiteboard for everyone</source>
-        <translation type="unfinished"></translation>
+        <translation>为所有人清除白板</translation>
     </message>
     <message>
         <source>Clear the whiteboard</source>
@@ -21280,11 +22372,11 @@ Do you still want to close the window?</source>
     </message>
     <message>
         <source>Import SVG</source>
-        <translation type="unfinished"></translation>
+        <translation>导入 SVG</translation>
     </message>
     <message>
         <source>Add the drawing of an SVG file</source>
-        <translation type="unfinished"></translation>
+        <translation>添加 SVG 文件的绘图</translation>
     </message>
     <message>
         <source>Thin stroke</source>
@@ -21312,23 +22404,23 @@ Do you still want to close the window?</source>
     </message>
     <message>
         <source>Draw lines</source>
-        <translation type="unfinished"></translation>
+        <translation>绘制直线</translation>
     </message>
     <message>
         <source>Draw rectangles</source>
-        <translation type="unfinished"></translation>
+        <translation>绘制矩形</translation>
     </message>
     <message>
         <source>Draw ellipses</source>
-        <translation type="unfinished"></translation>
+        <translation>绘制椭圆</translation>
     </message>
     <message>
         <source>Draw rhombuses</source>
-        <translation type="unfinished"></translation>
+        <translation>绘制菱形</translation>
     </message>
     <message>
         <source>Add text</source>
-        <translation type="unfinished"></translation>
+        <translation>添加文本</translation>
     </message>
     <message>
         <source>Add images</source>
@@ -21340,11 +22432,11 @@ Do you still want to close the window?</source>
     </message>
     <message>
         <source>Controls</source>
-        <translation type="unfinished"></translation>
+        <translation>控制</translation>
     </message>
     <message>
         <source>Mouse and keyboard controls</source>
-        <translation type="unfinished"></translation>
+        <translation>鼠标和键盘控制</translation>
     </message>
     <message>
         <source>Whiteboard toolbar</source>
@@ -21352,67 +22444,67 @@ Do you still want to close the window?</source>
     </message>
     <message>
         <source>Right-click or Control-click</source>
-        <translation type="unfinished"></translation>
+        <translation>右键单击或 Control 单击</translation>
     </message>
     <message>
         <source>Right-drag (two-finger click and drag on a trackpad)</source>
-        <translation type="unfinished"></translation>
+        <translation>右键拖动（在触控板上双指单击并拖动）</translation>
     </message>
     <message>
         <source>Space + drag, or two-finger scroll</source>
-        <translation type="unfinished"></translation>
+        <translation>空格 + 拖动，或双指滚动</translation>
     </message>
     <message>
         <source>%1 + scroll, or pinch</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 + 滚动，或捏合</translation>
     </message>
     <message>
         <source>Ctrl</source>
-        <translation type="unfinished"></translation>
+        <translation>Ctrl</translation>
     </message>
     <message>
         <source>Alt</source>
-        <translation type="unfinished"></translation>
+        <translation>Alt</translation>
     </message>
     <message>
         <source>Shift</source>
-        <translation type="unfinished"></translation>
+        <translation>Shift</translation>
     </message>
     <message>
         <source>Right-click</source>
-        <translation type="unfinished"></translation>
+        <translation>右键单击</translation>
     </message>
     <message>
         <source>Right-drag</source>
-        <translation type="unfinished"></translation>
+        <translation>右键拖动</translation>
     </message>
     <message>
         <source>Middle-drag or Space + drag; the wheel scrolls</source>
-        <translation type="unfinished"></translation>
+        <translation>中键拖动或空格 + 拖动；滚轮可滚动</translation>
     </message>
     <message>
         <source>%1 + wheel, or pinch on a touchpad</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 + 滚轮，或在触控板上捏合</translation>
     </message>
     <message>
         <source>Drawing</source>
-        <translation type="unfinished"></translation>
+        <translation>绘图</translation>
     </message>
     <message>
         <source>Draw with the current tool</source>
-        <translation type="unfinished"></translation>
+        <translation>使用当前工具绘制</translation>
     </message>
     <message>
         <source>Left button</source>
-        <translation type="unfinished"></translation>
+        <translation>左键</translation>
     </message>
     <message>
         <source>Straight line</source>
-        <translation type="unfinished"></translation>
+        <translation>直线</translation>
     </message>
     <message>
         <source>%1 + drag with the pen</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 + 用画笔拖动</translation>
     </message>
     <message>
         <source>Tools</source>
@@ -21420,63 +22512,63 @@ Do you still want to close the window?</source>
     </message>
     <message>
         <source>V select, P pen, L line, R rectangle, O ellipse, D rhombus, T text, I image, E eraser</source>
-        <translation type="unfinished"></translation>
+        <translation>V 选择，P 画笔，L 直线，R 矩形，O 椭圆，D 菱形，T 文本，I 图片，E 橡皮擦</translation>
     </message>
     <message>
         <source>Square, circle</source>
-        <translation type="unfinished"></translation>
+        <translation>正方形、圆形</translation>
     </message>
     <message>
         <source>%1 + drag with the rectangle or ellipse tool</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 + 用矩形或椭圆工具拖动</translation>
     </message>
     <message>
         <source>Stroke width and text size</source>
-        <translation type="unfinished"></translation>
+        <translation>笔划宽度和文本大小</translation>
     </message>
     <message>
         <source>Selection</source>
-        <translation type="unfinished"></translation>
+        <translation>选择</translation>
     </message>
     <message>
         <source>Select and move</source>
-        <translation type="unfinished"></translation>
+        <translation>选择和移动</translation>
     </message>
     <message>
         <source>%1 + drag an item (or the Select tool)</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 + 拖动项目（或使用选择工具）</translation>
     </message>
     <message>
         <source>Select an area</source>
-        <translation type="unfinished"></translation>
+        <translation>选择区域</translation>
     </message>
     <message>
         <source>%1 + drag on the empty canvas</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 + 在空白画布上拖动</translation>
     </message>
     <message>
         <source>Add to or remove from the selection</source>
-        <translation type="unfinished"></translation>
+        <translation>添加或移除所选内容</translation>
     </message>
     <message>
         <source>%1 + %2 + click</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 + %2 + 单击</translation>
     </message>
     <message>
         <source>Select all / deselect</source>
-        <translation type="unfinished"></translation>
+        <translation>全选 / 取消选择</translation>
     </message>
     <message>
         <source>%1 / Esc</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 / Esc</translation>
     </message>
     <message>
         <source>Move by 1 or 10 units</source>
-        <translation type="unfinished"></translation>
+        <translation>移动 1 或 10 个单位</translation>
     </message>
     <message>
         <source>Arrow keys / %1 + arrow keys</source>
-        <translation type="unfinished"></translation>
+        <translation>方向键 / %1 + 方向键</translation>
     </message>
     <message>
         <source>Scale</source>
@@ -21484,7 +22576,7 @@ Do you still want to close the window?</source>
     </message>
     <message>
         <source>%1 + %2 + drag the selection, or + and −</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 + %2 + 拖动所选内容，或 + 和 −</translation>
     </message>
     <message>
         <source>Rotate</source>
@@ -21492,11 +22584,11 @@ Do you still want to close the window?</source>
     </message>
     <message>
         <source>%1, %2 + wheel, or , and . (15°), &lt; and &gt; (1°)</source>
-        <translation type="unfinished"></translation>
+        <translation>%1、%2 + 滚轮，或 , 和 .（15°）、&lt; 和 &gt;（1°）</translation>
     </message>
     <message>
         <source>Duplicate</source>
-        <translation type="unfinished"></translation>
+        <translation>创建副本</translation>
     </message>
     <message>
         <source>Delete</source>
@@ -21504,35 +22596,35 @@ Do you still want to close the window?</source>
     </message>
     <message>
         <source>Delete or Backspace</source>
-        <translation type="unfinished"></translation>
+        <translation>Delete 或 Backspace</translation>
     </message>
     <message>
         <source>Group / ungroup</source>
-        <translation type="unfinished"></translation>
+        <translation>组合 / 取消组合</translation>
     </message>
     <message>
         <source>%1 / %2</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 / %2</translation>
     </message>
     <message>
         <source>Bring forward / send backward</source>
-        <translation type="unfinished"></translation>
+        <translation>上移一层 / 下移一层</translation>
     </message>
     <message>
         <source>Page Up / Page Down</source>
-        <translation type="unfinished"></translation>
+        <translation>Page Up / Page Down</translation>
     </message>
     <message>
         <source>Bring to front / send to back</source>
-        <translation type="unfinished"></translation>
+        <translation>置于顶层 / 置于底层</translation>
     </message>
     <message>
         <source>Home / End</source>
-        <translation type="unfinished"></translation>
+        <translation>Home / End</translation>
     </message>
     <message>
         <source>Item menu</source>
-        <translation type="unfinished"></translation>
+        <translation>项目菜单</translation>
     </message>
     <message>
         <source>View</source>
@@ -21540,35 +22632,35 @@ Do you still want to close the window?</source>
     </message>
     <message>
         <source>Zoom</source>
-        <translation type="unfinished"></translation>
+        <translation>缩放</translation>
     </message>
     <message>
         <source>%1, %2 / %3</source>
-        <translation type="unfinished"></translation>
+        <translation>%1、%2 / %3</translation>
     </message>
     <message>
         <source>Fit the canvas</source>
-        <translation type="unfinished"></translation>
+        <translation>适应画布</translation>
     </message>
     <message>
         <source>Pan a zoomed canvas</source>
-        <translation type="unfinished"></translation>
+        <translation>平移缩放后的画布</translation>
     </message>
     <message>
         <source>Images</source>
-        <translation type="unfinished"></translation>
+        <translation>图片</translation>
     </message>
     <message>
         <source>Insert</source>
-        <translation type="unfinished"></translation>
+        <translation>插入</translation>
     </message>
     <message>
         <source>Drop image files on the canvas, paste with %1, or click with the image tool</source>
-        <translation type="unfinished"></translation>
+        <translation>将图片文件拖放到画布上，使用 %1 粘贴，或使用图片工具单击</translation>
     </message>
     <message>
         <source>Whiteboard Controls</source>
-        <translation type="unfinished"></translation>
+        <translation>白板控制</translation>
     </message>
     <message>
         <source>Set new width:</source>
@@ -21588,7 +22680,7 @@ Do you still want to close the window?</source>
     </message>
     <message>
         <source>Save Whiteboard</source>
-        <translation type="unfinished"></translation>
+        <translation>保存白板</translation>
     </message>
     <message>
         <source>Scalable Vector Graphics (*.svg)</source>
@@ -21596,7 +22688,7 @@ Do you still want to close the window?</source>
     </message>
     <message>
         <source>The file is not an SVG document.</source>
-        <translation type="unfinished"></translation>
+        <translation>该文件不是 SVG 文档。</translation>
     </message>
 </context>
 <context>
@@ -21607,11 +22699,11 @@ Do you still want to close the window?</source>
     </message>
     <message>
         <source>Images (*.png *.jpg *.jpeg *.gif *.bmp *.webp)</source>
-        <translation type="unfinished"></translation>
+        <translation>图片 (*.png *.jpg *.jpeg *.gif *.bmp *.webp)</translation>
     </message>
     <message>
         <source>Add text</source>
-        <translation type="unfinished"></translation>
+        <translation>添加文本</translation>
     </message>
     <message>
         <source>Text:</source>
@@ -21755,7 +22847,7 @@ Do you still want to close the window?</source>
     <name>XMPP::JT_Message</name>
     <message>
         <source>Unable to serialize message stanza</source>
-        <translation type="unfinished"></translation>
+        <translation>无法序列化消息节</translation>
     </message>
 </context>
 <context>
@@ -21773,78 +22865,78 @@ Do you still want to close the window?</source>
     <name>XMPP::LinkLocalService</name>
     <message>
         <source>The serverless name is too long for DNS-SD.</source>
-        <translation type="unfinished"></translation>
+        <translation>无服务器名称对于 DNS-SD 来说太长。</translation>
     </message>
     <message>
         <source>Cannot publish the serverless address on this network.</source>
-        <translation type="unfinished"></translation>
+        <translation>无法在此网络上发布无服务器地址。</translation>
     </message>
     <message>
         <source>Cannot announce serverless presence.</source>
-        <translation type="unfinished"></translation>
+        <translation>无法发布无服务器状态。</translation>
     </message>
     <message>
         <source>Cannot find the peer&apos;s TCP service.</source>
-        <translation type="unfinished"></translation>
+        <translation>找不到对等方的 TCP 服务。</translation>
     </message>
     <message>
         <source>Cannot bind to the selected network interface.</source>
-        <translation type="unfinished"></translation>
+        <translation>无法绑定到选定的网络接口。</translation>
     </message>
     <message>
         <source>Too many serverless connections.</source>
-        <translation type="unfinished"></translation>
+        <translation>无服务器连接过多。</translation>
     </message>
     <message>
         <source>The peer&apos;s TCP connection failed.</source>
-        <translation type="unfinished"></translation>
+        <translation>对等方的 TCP 连接失败。</translation>
     </message>
     <message>
         <source>Serverless peer lookup timed out.</source>
-        <translation type="unfinished"></translation>
+        <translation>无服务器对等方查找超时。</translation>
     </message>
     <message>
         <source>Invalid serverless user@machine identity.</source>
-        <translation type="unfinished"></translation>
+        <translation>无效的无服务器 user@machine 身份。</translation>
     </message>
     <message>
         <source>Cannot start serverless messaging on the selected network interface or port.</source>
-        <translation type="unfinished"></translation>
+        <translation>无法在选定的网络接口或端口上启动无服务器消息传递。</translation>
     </message>
     <message>
         <source>Serverless discovery failed.</source>
-        <translation type="unfinished"></translation>
+        <translation>无服务器发现失败。</translation>
     </message>
     <message>
         <source>This Iris build does not include JDNS serverless discovery.</source>
-        <translation type="unfinished"></translation>
+        <translation>此 Iris 版本不包含 JDNS 无服务器发现功能。</translation>
     </message>
     <message>
         <source>This user is no longer visible on the local network.</source>
-        <translation type="unfinished"></translation>
+        <translation>此用户已不再在本地网络上可见。</translation>
     </message>
     <message>
         <source>Too many pending serverless messages or connections.</source>
-        <translation type="unfinished"></translation>
+        <translation>待处理的无服务器消息或连接过多。</translation>
     </message>
 </context>
 <context>
     <name>XMPP::RemoteNameProvider</name>
     <message>
         <source>The connection to the DNS server was refused</source>
-        <translation type="unfinished"></translation>
+        <translation>到 DNS 服务器的连接被拒绝</translation>
     </message>
     <message>
         <source>The DNS server host was not found</source>
-        <translation type="unfinished"></translation>
+        <translation>未找到 DNS 服务器主机</translation>
     </message>
     <message>
         <source>Could not connect to the proxy</source>
-        <translation type="unfinished"></translation>
+        <translation>无法连接到代理</translation>
     </message>
     <message>
         <source>The proxy refused the connection to the DNS server</source>
-        <translation type="unfinished"></translation>
+        <translation>代理拒绝了到 DNS 服务器的连接</translation>
     </message>
     <message>
         <source>Proxy authentication failed</source>
@@ -21852,55 +22944,55 @@ Do you still want to close the window?</source>
     </message>
     <message>
         <source>The connection to the DNS server failed</source>
-        <translation type="unfinished"></translation>
+        <translation>到 DNS 服务器的连接失败</translation>
     </message>
     <message>
         <source>Invalid DNS server address</source>
-        <translation type="unfinished"></translation>
+        <translation>DNS 服务器地址无效</translation>
     </message>
     <message>
         <source>The DNS resolver failed to start</source>
-        <translation type="unfinished"></translation>
+        <translation>DNS 解析器启动失败</translation>
     </message>
     <message>
         <source>Could not start the DNS lookup</source>
-        <translation type="unfinished"></translation>
+        <translation>无法启动 DNS 查询</translation>
     </message>
     <message>
         <source>DNS server %1 did not answer in time</source>
-        <translation type="unfinished"></translation>
+        <translation>DNS 服务器 %1 未及时应答</translation>
     </message>
     <message>
         <source>Unsupported proxy type for DNS</source>
-        <translation type="unfinished"></translation>
+        <translation>DNS 不支持此代理类型</translation>
     </message>
     <message>
         <source>The connection to DNS server %1 was lost</source>
-        <translation type="unfinished"></translation>
+        <translation>到 DNS 服务器 %1 的连接已丢失</translation>
     </message>
     <message>
         <source>TLS is not available for DNS over HTTPS</source>
-        <translation type="unfinished"></translation>
+        <translation>DNS over HTTPS 不支持 TLS</translation>
     </message>
     <message>
         <source>The certificate of DNS server %1 is not valid</source>
-        <translation type="unfinished"></translation>
+        <translation>DNS 服务器 %1 的证书无效</translation>
     </message>
     <message>
         <source>TLS with DNS server %1 failed</source>
-        <translation type="unfinished"></translation>
+        <translation>与 DNS 服务器 %1 的 TLS 连接失败</translation>
     </message>
     <message>
         <source>Invalid HTTP reply from DNS server %1</source>
-        <translation type="unfinished"></translation>
+        <translation>来自 DNS 服务器 %1 的 HTTP 回复无效</translation>
     </message>
     <message>
         <source>DNS server %1 answered with HTTP status %2</source>
-        <translation type="unfinished"></translation>
+        <translation>DNS 服务器 %1 返回了 HTTP 状态 %2</translation>
     </message>
     <message>
         <source>Remote DNS is not available: Iris was built without JDNS</source>
-        <translation type="unfinished"></translation>
+        <translation>远程 DNS 不可用：Iris 在构建时未包含 JDNS</translation>
     </message>
 </context>
 <context>
@@ -22728,6 +23820,10 @@ You should authenticate %1 as well by asking your own question.</source>
         <source>OTR encryption policy</source>
         <translation>OTR 加密策略</translation>
     </message>
+    <message>
+        <source>OTR policy for all accounts</source>
+        <translation>所有账号的 OTR 策略</translation>
+    </message>
 </context>
 <context>
     <name>psiotr::FingerprintWidget</name>
@@ -22857,6 +23953,22 @@ You should authenticate %1 as well by asking your own question.</source>
     <message>
         <source>Confirm action</source>
         <translation>确认操作</translation>
+    </message>
+    <message>
+        <source>Delete the OTR key for %1?
+
+Fingerprint: %2</source>
+        <translation>删除 %1 的 OTR 密钥？
+
+指纹：%2</translation>
+    </message>
+    <message>
+        <source>Replace the OTR key for %1?
+
+Fingerprint: %2</source>
+        <translation>替换 %1 的 OTR 密钥？
+
+指纹：%2</translation>
     </message>
 </context>
 <context>
@@ -23512,6 +24624,1596 @@ p, li { white-space: pre-wrap; }
     <message>
         <source>&lt;a href=&quot;https://psi-im.org/wiki/doku.php?id=en:plugins#yandex_narod_plugin&quot;&gt;wiki (online)&lt;/a&gt;</source>
         <translation>&lt;a href=&quot;https://psi-im.org/wiki/doku.php?id=en:plugins#yandex_narod_plugin&quot;&gt;维基（在线）&lt;/a&gt;</translation>
+    </message>
+</context>
+<context>
+    <name>CertItemPrivateLoaderPrivate</name>
+    <message>
+        <source>Error</source>
+        <translation>错误</translation>
+    </message>
+    <message>
+        <source>Error accessing private key.
+Reason: %1</source>
+        <translation>访问私钥时出错。
+原因：%1</translation>
+    </message>
+</context>
+<context>
+    <name>CertItemStore</name>
+    <message>
+        <source>(not usable)</source>
+        <translation>（不可用）</translation>
+    </message>
+</context>
+<context>
+    <name>CertItemStorePrivate</name>
+    <message>
+        <source>Incorrect passphrase.</source>
+        <translation>密码短语不正确。</translation>
+    </message>
+    <message>
+        <source>Unable to open or read file.</source>
+        <translation>无法打开或读取文件。</translation>
+    </message>
+    <message>
+        <source>Unable to decode format.</source>
+        <translation>无法解码格式。</translation>
+    </message>
+    <message>
+        <source>Error</source>
+        <translation>错误</translation>
+    </message>
+    <message>
+        <source>Error importing certificate and private key.
+Reason: %1</source>
+        <translation>导入证书和私钥时出错。
+原因：%1</translation>
+    </message>
+</context>
+<context>
+    <name>CertView</name>
+    <message>
+        <source>View Certificate</source>
+        <translation>查看证书</translation>
+    </message>
+</context>
+<context>
+    <name>CertViewDlg</name>
+    <message>
+        <source>Common Name (CN)</source>
+        <translation>通用名称（CN）</translation>
+    </message>
+    <message>
+        <source>Email Address</source>
+        <translation>电子邮件地址</translation>
+    </message>
+    <message>
+        <source>PKCS#9 Email Address</source>
+        <translation>PKCS#9 电子邮件地址</translation>
+    </message>
+    <message>
+        <source>Organization (O)</source>
+        <translation>组织（O）</translation>
+    </message>
+    <message>
+        <source>Organizational Unit (OU)</source>
+        <translation>组织单位（OU）</translation>
+    </message>
+    <message>
+        <source>Locality (L)</source>
+        <translation>地市（L）</translation>
+    </message>
+    <message>
+        <source>State (ST)</source>
+        <translation>州/省（ST）</translation>
+    </message>
+    <message>
+        <source>Country Code (C)</source>
+        <translation>国家/地区代码（C）</translation>
+    </message>
+    <message>
+        <source>Incorporation Locality</source>
+        <translation>注册地市</translation>
+    </message>
+    <message>
+        <source>Incorporation State</source>
+        <translation>注册州/省</translation>
+    </message>
+    <message>
+        <source>Incorporation Country</source>
+        <translation>注册国家/地区</translation>
+    </message>
+    <message>
+        <source>URI</source>
+        <translation>URI</translation>
+    </message>
+    <message>
+        <source>Domain Name</source>
+        <translation>域名</translation>
+    </message>
+    <message>
+        <source>IP Adddress</source>
+        <translation>IP 地址</translation>
+    </message>
+    <message>
+        <source>XMPP Address (JID)</source>
+        <translation>XMPP 地址（JID）</translation>
+    </message>
+    <message>
+        <source>%1: %2</source>
+        <translation>%1：%2</translation>
+    </message>
+    <message>
+        <source>Serial Number: %1</source>
+        <translation>序列号：%1</translation>
+    </message>
+    <message>
+        <source>Subject</source>
+        <translation>主题</translation>
+    </message>
+    <message>
+        <source>Issuer</source>
+        <translation>颁发者</translation>
+    </message>
+    <message>
+        <source>Validity</source>
+        <translation>有效期</translation>
+    </message>
+    <message>
+        <source>Not before: %1</source>
+        <translation>不早于：%1</translation>
+    </message>
+    <message>
+        <source>Not after:  %1</source>
+        <translation>不晚于：%1</translation>
+    </message>
+</context>
+<context>
+    <name>ChatMediaViewerSource</name>
+    <message>
+        <source>Account closed</source>
+        <translation>账号已关闭</translation>
+    </message>
+    <message>
+        <source>Chat media history unavailable</source>
+        <translation>聊天媒体历史记录不可用</translation>
+    </message>
+    <message>
+        <source>Cannot read chat media</source>
+        <translation>无法读取聊天媒体</translation>
+    </message>
+    <message>
+        <source>This media is not in locally indexed chat history</source>
+        <translation>此媒体不在本地索引的聊天历史记录中</translation>
+    </message>
+    <message>
+        <source>This file is no longer in the loaded chat messages</source>
+        <translation>此文件已不在加载的聊天消息中</translation>
+    </message>
+    <message>
+        <source>Media source unavailable</source>
+        <translation>媒体来源不可用</translation>
+    </message>
+    <message>
+        <source>Image exceeds the requested size limit</source>
+        <translation>图片超出了请求的大小限制</translation>
+    </message>
+</context>
+<context>
+    <name>FileSharingDeviceOpener</name>
+    <message>
+        <source>Copy link</source>
+        <translation>复制链接</translation>
+    </message>
+    <message>
+        <source>Copy video link</source>
+        <translation>复制视频链接</translation>
+    </message>
+    <message>
+        <source>Download the complete file before playing it.</source>
+        <translation>在播放之前下载完整的文件。</translation>
+    </message>
+</context>
+<context>
+    <name>ImageViewer</name>
+    <message>
+        <source>All files (*)</source>
+        <translation>所有文件 (*)</translation>
+    </message>
+    <message>
+        <source>Error</source>
+        <translation>错误</translation>
+    </message>
+</context>
+<context>
+    <name>KeySelect</name>
+    <message>
+        <source>Storage Device Browser</source>
+        <translation>存储设备浏览器</translation>
+    </message>
+    <message>
+        <source>Select an identity from a storage device below:</source>
+        <translation>从下方存储设备选择一个身份：</translation>
+    </message>
+</context>
+<context>
+    <name>KeySelectDlg::Private</name>
+    <message>
+        <source>&amp;View</source>
+        <translation>查看(&amp;V)</translation>
+    </message>
+    <message>
+        <source>Looking for devices...</source>
+        <translation>正在查找设备…</translation>
+    </message>
+</context>
+<context>
+    <name>KeyStoreModel</name>
+    <message>
+        <source>(not available)</source>
+        <translation>（不可用）</translation>
+    </message>
+</context>
+<context>
+    <name>MUCItemsTask</name>
+    <message>
+        <source>Invalid MUC affiliation response</source>
+        <translation>群聊从属关系响应无效</translation>
+    </message>
+    <message>
+        <source>Unexpected affiliation in MUC response</source>
+        <translation>群聊响应中出现意外从属关系</translation>
+    </message>
+</context>
+<context>
+    <name>MediaViewer</name>
+    <message>
+        <source>Image</source>
+        <translation>图片</translation>
+    </message>
+    <message>
+        <source>Images</source>
+        <translation>图片</translation>
+    </message>
+    <message>
+        <source>Audio and video</source>
+        <translation>音频和视频</translation>
+    </message>
+    <message>
+        <source>Other files</source>
+        <translation>其他文件</translation>
+    </message>
+    <message>
+        <source>Downloaded</source>
+        <translation>已下载</translation>
+    </message>
+    <message>
+        <source>Partially downloaded</source>
+        <translation>部分下载</translation>
+    </message>
+    <message>
+        <source>Remote</source>
+        <translation>远程</translation>
+    </message>
+    <message>
+        <source>Previous</source>
+        <translation>上一个</translation>
+    </message>
+    <message>
+        <source>Next</source>
+        <translation>下一个</translation>
+    </message>
+    <message>
+        <source>Retry loading this item (including download if needed)</source>
+        <translation>重试加载此项目（如需要包括下载）</translation>
+    </message>
+    <message>
+        <source>Rotate clockwise</source>
+        <translation>顺时针旋转</translation>
+    </message>
+    <message>
+        <source>Copy image</source>
+        <translation>复制图片</translation>
+    </message>
+    <message>
+        <source>Save as…</source>
+        <translation>另存为…</translation>
+    </message>
+    <message>
+        <source>Full screen</source>
+        <translation>全屏</translation>
+    </message>
+    <message>
+        <source>Exit full screen</source>
+        <translation>退出全屏</translation>
+    </message>
+    <message>
+        <source>Media</source>
+        <translation>媒体</translation>
+    </message>
+    <message>
+        <source>Loading… %1%</source>
+        <translation>正在加载… %1%</translation>
+    </message>
+    <message>
+        <source>Loading…</source>
+        <translation>正在加载…</translation>
+    </message>
+    <message>
+        <source>All files (*)</source>
+        <translation>所有文件 (*)</translation>
+    </message>
+    <message>
+        <source>Images (%1);;All files (*)</source>
+        <translation>图片 (%1);;所有文件 (*)</translation>
+    </message>
+    <message>
+        <source>Save image</source>
+        <translation>保存图片</translation>
+    </message>
+    <message>
+        <source>Error</source>
+        <translation>错误</translation>
+    </message>
+    <message>
+        <source>Could not save the image.</source>
+        <translation>无法保存图片。</translation>
+    </message>
+    <message>
+        <source>Show in folder</source>
+        <translation>在文件夹中显示</translation>
+    </message>
+    <message>
+        <source>Save as...</source>
+        <translation>另存为…</translation>
+    </message>
+</context>
+<context>
+    <name>ModuleListModel</name>
+    <message>
+        <source>Module name cannot be blank.</source>
+        <translation>模块名称不能为空。</translation>
+    </message>
+    <message>
+        <source>There is already a module with this name.</source>
+        <translation>已经有一个具有此名称的模块。</translation>
+    </message>
+</context>
+<context>
+    <name>OpenPgpEncryptionProvider</name>
+    <message>
+        <source>OpenPGP (OX)</source>
+        <translation>OpenPGP (OX)</translation>
+    </message>
+    <message>
+        <source>OpenPGP</source>
+        <translation>OpenPGP</translation>
+    </message>
+</context>
+<context>
+    <name>OpenPgpSession</name>
+    <message>
+        <source>Legacy OpenPGP protects only the body</source>
+        <translation>旧版 OpenPGP 仅保护正文</translation>
+    </message>
+    <message>
+        <source>OpenPGP requires a single direct message body</source>
+        <translation>OpenPGP 要求单一的直接消息正文</translation>
+    </message>
+    <message>
+        <source>Assign an OpenPGP key to this contact first</source>
+        <translation>首先为此联系人分配 OpenPGP 密钥</translation>
+    </message>
+    <message>
+        <source>OpenPGP encryption failed</source>
+        <translation>OpenPGP 加密失败</translation>
+    </message>
+    <message>
+        <source>This message is encrypted with OpenPGP.</source>
+        <translation>此消息使用 OpenPGP 加密。</translation>
+    </message>
+    <message>
+        <source>Invalid OpenPGP message</source>
+        <translation>OpenPGP 消息无效</translation>
+    </message>
+    <message>
+        <source>OpenPGP decryption failed</source>
+        <translation>OpenPGP 解密失败</translation>
+    </message>
+    <message>
+        <source>The peer does not support full-content OpenPGP</source>
+        <translation>对方不支持完整内容的 OpenPGP</translation>
+    </message>
+    <message>
+        <source>Assign OpenPGP keys before sharing encrypted content</source>
+        <translation>在分享加密内容之前分配 OpenPGP 密钥</translation>
+    </message>
+    <message>
+        <source>OpenPGP signing and encryption failed</source>
+        <translation>OpenPGP 签名和加密失败</translation>
+    </message>
+    <message>
+        <source>Invalid signed OpenPGP message</source>
+        <translation>已签名的 OpenPGP 消息无效</translation>
+    </message>
+    <message>
+        <source>OpenPGP signature verification failed</source>
+        <translation>OpenPGP 签名验证失败</translation>
+    </message>
+    <message>
+        <source>Invalid OpenPGP signcrypt payload or recipient</source>
+        <translation>OpenPGP 签名有效负载或接收者无效</translation>
+    </message>
+    <message>
+        <source>The signing key does not match the assigned OpenPGP key and XMPP user ID</source>
+        <translation>签名密钥与所分配的 OpenPGP 密钥及 XMPP 用户 ID 不匹配</translation>
+    </message>
+</context>
+<context>
+    <name>Operation</name>
+    <message>
+        <source>Validated</source>
+        <translation>已验证</translation>
+    </message>
+    <message>
+        <source>Root CA is marked to reject the specified purpose</source>
+        <translation>根 CA 被标记为拒绝指定用途</translation>
+    </message>
+    <message>
+        <source>Certificate not trusted for the required purpose</source>
+        <translation>证书对于所需用途而言不受信任</translation>
+    </message>
+    <message>
+        <source>Invalid signature</source>
+        <translation>签名无效</translation>
+    </message>
+    <message>
+        <source>Invalid CA certificate</source>
+        <translation>CA 证书无效</translation>
+    </message>
+    <message>
+        <source>Invalid certificate purpose</source>
+        <translation>证书用途无效</translation>
+    </message>
+    <message>
+        <source>Certificate is self-signed</source>
+        <translation>证书是自签名的</translation>
+    </message>
+    <message>
+        <source>Certificate has been revoked</source>
+        <translation>证书已被吊销</translation>
+    </message>
+    <message>
+        <source>Maximum certificate chain length exceeded</source>
+        <translation>超过最大证书链长度</translation>
+    </message>
+    <message>
+        <source>Certificate has expired</source>
+        <translation>证书已过期</translation>
+    </message>
+    <message>
+        <source>CA has expired</source>
+        <translation>CA 已过期</translation>
+    </message>
+    <message>
+        <source>General certificate validation error</source>
+        <translation>常规证书验证错误</translation>
+    </message>
+    <message>
+        <source>Invalid passphrase.</source>
+        <translation>密码短语无效。</translation>
+    </message>
+    <message>
+        <source>Bad input format.</source>
+        <translation>输入格式错误。</translation>
+    </message>
+    <message>
+        <source>Signer key is expired.</source>
+        <translation>签名者密钥已过期。</translation>
+    </message>
+    <message>
+        <source>Signer key is invalid.</source>
+        <translation>签名者密钥无效。</translation>
+    </message>
+    <message>
+        <source>Encrypting key is expired.</source>
+        <translation>加密密钥已过期。</translation>
+    </message>
+    <message>
+        <source>Encrypting key is untrusted.</source>
+        <translation>加密密钥不受信任。</translation>
+    </message>
+    <message>
+        <source>Encrypting key is invalid.</source>
+        <translation>加密密钥无效。</translation>
+    </message>
+    <message>
+        <source>Card was needed but not found.</source>
+        <translation>需要卡片但未找到。</translation>
+    </message>
+    <message>
+        <source>Certificate and private key don&apos;t match.</source>
+        <translation>证书和私钥不匹配。</translation>
+    </message>
+    <message>
+        <source>General error.</source>
+        <translation>常规错误。</translation>
+    </message>
+    <message>
+        <source>Invalid key: %1</source>
+        <translation>密钥无效：%1</translation>
+    </message>
+    <message>
+        <source>Key not found</source>
+        <translation>未找到密钥</translation>
+    </message>
+    <message>
+        <source>Unknown</source>
+        <translation>未知</translation>
+    </message>
+</context>
+<context>
+    <name>Pkcs11Config</name>
+    <message>
+        <source>PKCS#11 Module Configuration</source>
+        <translation>PKCS#11 模块配置</translation>
+    </message>
+    <message>
+        <source>General</source>
+        <translation>常规</translation>
+    </message>
+    <message>
+        <source>Allow Loading of Root CAs</source>
+        <translation>允许加载根 CA</translation>
+    </message>
+    <message>
+        <source>Allow Protected Authentication</source>
+        <translation>允许受保护的身份验证</translation>
+    </message>
+    <message>
+        <source>Log Level:</source>
+        <translation>日志级别：</translation>
+    </message>
+    <message>
+        <source>Remember PIN</source>
+        <translation>记住 PIN 码</translation>
+    </message>
+    <message>
+        <source>Until Session Ends</source>
+        <translation>直到会话结束</translation>
+    </message>
+    <message>
+        <source>For a Time (in Seconds):</source>
+        <translation>一段时间（秒）：</translation>
+    </message>
+    <message>
+        <source>PKCS#11 Modules</source>
+        <translation>PKCS#11 模块</translation>
+    </message>
+    <message>
+        <source>&amp;New</source>
+        <translation>新建(&amp;N)</translation>
+    </message>
+    <message>
+        <source>Rem&amp;ove</source>
+        <translation>移除(&amp;O)</translation>
+    </message>
+    <message>
+        <source>File</source>
+        <translation>文件</translation>
+    </message>
+    <message>
+        <source>Module File:</source>
+        <translation>模块文件：</translation>
+    </message>
+    <message>
+        <source>Browse For Module File...</source>
+        <translation>浏览模块文件…</translation>
+    </message>
+    <message>
+        <source>Slot Events</source>
+        <translation>插槽事件</translation>
+    </message>
+    <message>
+        <source>Method:</source>
+        <translation>方法：</translation>
+    </message>
+    <message>
+        <source>Determine Automatically</source>
+        <translation>自动确定</translation>
+    </message>
+    <message>
+        <source>Trigger</source>
+        <translation>触发</translation>
+    </message>
+    <message>
+        <source>Polling</source>
+        <translation>轮询</translation>
+    </message>
+    <message>
+        <source>Polling Interval</source>
+        <translation>轮询间隔</translation>
+    </message>
+    <message>
+        <source>No Preference, Use Internal Default</source>
+        <translation>无首选项，使用内部默认值</translation>
+    </message>
+    <message>
+        <source>Custom (in Seconds):</source>
+        <translation>自定义（秒）：</translation>
+    </message>
+    <message>
+        <source>Advanced</source>
+        <translation>高级</translation>
+    </message>
+    <message>
+        <source>Certificates Stored As Private Objects</source>
+        <translation>证书存储为私有对象</translation>
+    </message>
+    <message>
+        <source>Private Key Modes</source>
+        <translation>私钥模式</translation>
+    </message>
+    <message>
+        <source>Sign</source>
+        <translation>签名</translation>
+    </message>
+    <message>
+        <source>Unwrap</source>
+        <translation>解包</translation>
+    </message>
+    <message>
+        <source>Decrypt</source>
+        <translation>解密</translation>
+    </message>
+    <message>
+        <source>Sign Recover</source>
+        <translation>签名恢复</translation>
+    </message>
+</context>
+<context>
+    <name>Pkcs11ConfigDlg::Private</name>
+    <message>
+        <source>Module Configuration</source>
+        <translation>模块配置</translation>
+    </message>
+    <message>
+        <source>New Module</source>
+        <translation>新模块</translation>
+    </message>
+    <message>
+        <source>New Module (%1)</source>
+        <translation>新模块（%1）</translation>
+    </message>
+    <message>
+        <source>Select PKCS#11 Module</source>
+        <translation>选择 PKCS#11 模块</translation>
+    </message>
+    <message>
+        <source>PKCS#11 Modules (*.*)</source>
+        <translation>PKCS#11 模块 (*.*)</translation>
+    </message>
+</context>
+<context>
+    <name>Prompter</name>
+    <message>
+        <source>password</source>
+        <translation>密码</translation>
+    </message>
+    <message>
+        <source>passphrase</source>
+        <translation>密码短语</translation>
+    </message>
+    <message>
+        <source>PIN</source>
+        <translation>PIN 码</translation>
+    </message>
+    <message>
+        <source>the &apos;%1&apos; token</source>
+        <translation>“%1”令牌</translation>
+    </message>
+    <message>
+        <source>Enter %1 for %2</source>
+        <translation>为 %2 输入 %1</translation>
+    </message>
+    <message>
+        <source>Enter %1 for %2:</source>
+        <translation>为 %2 输入 %1：</translation>
+    </message>
+    <message>
+        <source>Enter %1:</source>
+        <translation>输入 %1：</translation>
+    </message>
+    <message>
+        <source>Please make %1 (of %2) available</source>
+        <translation>请使 %1（共 %2 个）可用</translation>
+    </message>
+    <message>
+        <source>Please insert the &apos;%1&apos; token</source>
+        <translation>请插入“%1”令牌</translation>
+    </message>
+    <message>
+        <source>%1 and click OK.</source>
+        <translation>%1，然后点击确定。</translation>
+    </message>
+</context>
+<context>
+    <name>Prompter::Private</name>
+    <message>
+        <source>Prompt</source>
+        <translation>提示</translation>
+    </message>
+</context>
+<context>
+    <name>PsiRtt::Controller</name>
+    <message>
+        <source>Share text while typing (RTT)</source>
+        <translation>输入时分享文本（RTT）</translation>
+    </message>
+    <message>
+        <source>Live text sharing is off. You can enable it at any time.</source>
+        <translation>实时文本分享处于关闭状态。可随时启用。</translation>
+    </message>
+    <message>
+        <source>Sharing live text. The contact chooses separately whether to share back.</source>
+        <translation>向联系人分享实时文本。联系人单独选择是否向你分享。</translation>
+    </message>
+    <message>
+        <source>Sharing enabled; waiting for the account to connect.</source>
+        <translation>启用了分享；正等待账户连接</translation>
+    </message>
+    <message>
+        <source>Sharing enabled; the selected encryption method must protect extension content.</source>
+        <translation>已启用分享；所选加密方法必须保护扩展内容</translation>
+    </message>
+    <message>
+        <source>Live text delivery paused. Check encryption and trust, then switch sharing off and on to retry.</source>
+        <translation>实时文本传输暂停。检查加密和信任，然后关闭/开启共享以重试</translation>
+    </message>
+    <message>
+        <source>Sharing enabled; sending paused in this conversation mode.</source>
+        <translation>已启用分享；发送在此对话模式下暂停。</translation>
+    </message>
+    <message>
+        <source>Sharing enabled; waiting for the contact&apos;s active device.</source>
+        <translation>已启用分享；正等待联系人的活跃设备。</translation>
+    </message>
+    <message>
+        <source>Sharing enabled; waiting for the contact&apos;s live text support.</source>
+        <translation>已启用分享；正等待联系人的实时文本支持。</translation>
+    </message>
+    <message>
+        <source>When enabled, the other participant can read unfinished text.</source>
+        <translation>启用后，其他参与者可读取未完成的文本。</translation>
+    </message>
+    <message>
+        <source> (waiting for refresh)</source>
+        <translation>（正在等待刷新）</translation>
+    </message>
+</context>
+<context>
+    <name>SignOperation</name>
+    <message>
+        <source>Error during sign operation.
+Reason: %1</source>
+        <translation>签名操作时出错。
+原因：%1</translation>
+    </message>
+</context>
+<context>
+    <name>VerifyOperation</name>
+    <message>
+        <source>Error during verify operation.
+Reason: %1</source>
+        <translation>验证操作时出错。
+原因：%1</translation>
+    </message>
+    <message>
+        <source>Verification failed!
+Reason: %1</source>
+        <translation>验证失败！
+原因：%1</translation>
+    </message>
+</context>
+<context>
+    <name>XMPP::EncryptionManager</name>
+    <message>
+        <source>The selected encryption method is unavailable.</source>
+        <translation>所选加密方法不可用。</translation>
+    </message>
+</context>
+<context>
+    <name>XMPP::OmemoEncryption</name>
+    <message>
+        <source>No OMEMO profile is ready. Check the account&apos;s OMEMO setup.</source>
+        <translation>无 OMEMO 配置已就绪。检查该账户的 OMEMO 设置。</translation>
+    </message>
+    <message>
+        <source>No ready OMEMO profile is shared with the recipient.</source>
+        <translation>没有与该收件人分享已就绪的 OMEMO 配置文件。</translation>
+    </message>
+</context>
+<context>
+    <name>psiotr::OtrEncryptionProvider</name>
+    <message>
+        <source>The OTR session ended</source>
+        <translation>OTR 会话已结束</translation>
+    </message>
+    <message>
+        <source>OTR negotiation was cancelled</source>
+        <translation>OTR 协商被取消</translation>
+    </message>
+    <message>
+        <source>Could not encrypt the message with OTR</source>
+        <translation>无法使用 OTR 加密消息</translation>
+    </message>
+    <message>
+        <source>OTR is disabled</source>
+        <translation>OTR 已禁用</translation>
+    </message>
+    <message>
+        <source>The OTR account is unavailable</source>
+        <translation>OTR 账号不可用</translation>
+    </message>
+    <message>
+        <source>The peer did not establish an OTR session</source>
+        <translation>对等方未建立 OTR 会话</translation>
+    </message>
+    <message>
+        <source>Could not start the OTR session</source>
+        <translation>无法启动 OTR 会话</translation>
+    </message>
+    <message>
+        <source>Authenticate contact</source>
+        <translation>验证联系人身份</translation>
+    </message>
+    <message>
+        <source>Could not encrypt the RTT packet with OTR</source>
+        <translation>无法用 OTR 加密 RTT 包</translation>
+    </message>
+    <message>
+        <source>Missing encrypted body fallback</source>
+        <translation>缺少加密正文回退</translation>
+    </message>
+    <message>
+        <source>OTR can encrypt only a single direct message text body</source>
+        <translation>OTR 只能加密单条私信文本正文</translation>
+    </message>
+    <message>
+        <source>OTR full-content delivery requires a compatible secure RTT peer</source>
+        <translation>OTR 完整内容传输需要兼容的安全 RTT peer</translation>
+    </message>
+    <message>
+        <source>OTR requires a direct message for the selected endpoint</source>
+        <translation>OTR 需要所选端点的私信</translation>
+    </message>
+    <message>
+        <source>OTR requires the session&apos;s selected recipient</source>
+        <translation>OTR 需要会话选定的接收者</translation>
+    </message>
+    <message>
+        <source>Show own fingerprint</source>
+        <translation>显示自己的指纹</translation>
+    </message>
+    <message>
+        <source>Show secure session ID</source>
+        <translation>显示安全会话 ID</translation>
+    </message>
+    <message>
+        <source>The message sender does not match the OTR session</source>
+        <translation>消息发送者不匹配 OTR 会话</translation>
+    </message>
+    <message>
+        <source>The stanza was not a valid OTR message</source>
+        <translation>该文本段不是有效的 OTR 消息</translation>
+    </message>
+</context>
+<context>
+    <name>psiotr::OtrEncryptionProvider::Session</name>
+    <message>
+        <source>OTR requires the session&apos;s selected recipient</source>
+        <translation>OTR 需要会话选定的接收者</translation>
+    </message>
+    <message>
+        <source>OTR requires a direct message for the selected endpoint</source>
+        <translation>OTR 需要所选端点的私信</translation>
+    </message>
+    <message>
+        <source>OTR full-content delivery requires a compatible secure RTT peer</source>
+        <translation>OTR 完整内容传输需要兼容的安全 RTT peer</translation>
+    </message>
+    <message>
+        <source>Could not encrypt the RTT packet with OTR</source>
+        <translation>无法用 OTR 加密 RTT 包</translation>
+    </message>
+    <message>
+        <source>Missing encrypted body fallback</source>
+        <translation>缺少加密正文回退</translation>
+    </message>
+    <message>
+        <source>OTR can encrypt only a single direct message text body</source>
+        <translation>OTR 只能加密单条私信文本正文</translation>
+    </message>
+    <message>
+        <source>OTR is disabled</source>
+        <translation>OTR 已禁用</translation>
+    </message>
+    <message>
+        <source>The message sender does not match the OTR session</source>
+        <translation>消息发送者不匹配 OTR 会话</translation>
+    </message>
+    <message>
+        <source>The stanza was not a valid OTR message</source>
+        <translation>该文本段不是有效的 OTR 消息</translation>
+    </message>
+</context>
+<context>
+    <name>CapabilitiesDialog</name>
+    <message>
+        <source>%1 (%2)</source>
+        <translation>%1 (%2)</translation>
+    </message>
+    <message>
+        <source>%1 (notifications)</source>
+        <translation>%1（通知）</translation>
+    </message>
+    <message numerus="yes">
+        <source>%n advertised feature(s)</source>
+        <translation>
+            <numerusform>声明支持 %n 项功能</numerusform>
+        </translation>
+    </message>
+    <message>
+        <source>Abuse reporting</source>
+        <translation>举报滥用行为</translation>
+    </message>
+    <message>
+        <source>Account: %1</source>
+        <translation>账号：%1</translation>
+    </message>
+    <message>
+        <source>Ad-hoc commands</source>
+        <translation>即席命令</translation>
+    </message>
+    <message>
+        <source>Attention requests</source>
+        <translation>请求关注</translation>
+    </message>
+    <message>
+        <source>Avatar conversion</source>
+        <translation>头像转换</translation>
+    </message>
+    <message>
+        <source>Avatar data</source>
+        <translation>头像数据</translation>
+    </message>
+    <message>
+        <source>Avatar metadata</source>
+        <translation>头像元数据</translation>
+    </message>
+    <message>
+        <source>Bits of binary</source>
+        <translation>二进制数据块</translation>
+    </message>
+    <message>
+        <source>Bookmarks</source>
+        <translation>书签</translation>
+    </message>
+    <message>
+        <source>Client capabilities</source>
+        <translation>客户端功能</translation>
+    </message>
+    <message>
+        <source>Client resource</source>
+        <translation>客户端资源</translation>
+    </message>
+    <message>
+        <source>Contact blocking</source>
+        <translation>屏蔽联系人</translation>
+    </message>
+    <message>
+        <source>Copy namespaces</source>
+        <translation>复制命名空间</translation>
+    </message>
+    <message>
+        <source>Cryptographic hashes</source>
+        <translation>密码学哈希</translation>
+    </message>
+    <message>
+        <source>Data forms</source>
+        <translation>数据表单</translation>
+    </message>
+    <message>
+        <source>Delayed delivery</source>
+        <translation>延迟投递</translation>
+    </message>
+    <message>
+        <source>Delivery receipts</source>
+        <translation>送达回执</translation>
+    </message>
+    <message>
+        <source>Direct room invitations</source>
+        <translation>直接邀请加入群聊</translation>
+    </message>
+    <message>
+        <source>Displayed markers</source>
+        <translation>已读标记</translation>
+    </message>
+    <message>
+        <source>Displayed-state synchronization</source>
+        <translation>已读状态同步</translation>
+    </message>
+    <message>
+        <source>Encrypted Jingle transport</source>
+        <translation>加密的 Jingle 传输</translation>
+    </message>
+    <message>
+        <source>Entity capabilities</source>
+        <translation>实体能力</translation>
+    </message>
+    <message>
+        <source>Entity capabilities 2</source>
+        <translation>实体能力 2</translation>
+    </message>
+    <message>
+        <source>Entity time</source>
+        <translation>实体本地时间</translation>
+    </message>
+    <message>
+        <source>Explicit encryption indication</source>
+        <translation>显式加密标识</translation>
+    </message>
+    <message>
+        <source>External service discovery</source>
+        <translation>外部服务发现</translation>
+    </message>
+    <message>
+        <source>Feature</source>
+        <translation>功能</translation>
+    </message>
+    <message>
+        <source>Filter by name, XEP or namespace</source>
+        <translation>按名称、XEP 或命名空间筛选</translation>
+    </message>
+    <message>
+        <source>Formatted XHTML messages</source>
+        <translation>带格式的 XHTML 消息</translation>
+    </message>
+    <message>
+        <source>Geolocation</source>
+        <translation>地理位置</translation>
+    </message>
+    <message>
+        <source>HTTP file upload</source>
+        <translation>通过 HTTP 上传文件</translation>
+    </message>
+    <message>
+        <source>Idle indication</source>
+        <translation>空闲状态指示</translation>
+    </message>
+    <message>
+        <source>In-band bytestreams</source>
+        <translation>带内字节流</translation>
+    </message>
+    <message>
+        <source>In-band registration</source>
+        <translation>带内注册</translation>
+    </message>
+    <message>
+        <source>Jingle DTLS security</source>
+        <translation>Jingle DTLS 安全保护</translation>
+    </message>
+    <message>
+        <source>Jingle ICE-UDP transport</source>
+        <translation>Jingle ICE-UDP 传输</translation>
+    </message>
+    <message>
+        <source>Jingle RTP media</source>
+        <translation>Jingle RTP 媒体</translation>
+    </message>
+    <message>
+        <source>Jingle SOCKS5 transport</source>
+        <translation>Jingle SOCKS5 传输</translation>
+    </message>
+    <message>
+        <source>Jingle audio calls</source>
+        <translation>Jingle 语音通话</translation>
+    </message>
+    <message>
+        <source>Jingle call setup</source>
+        <translation>建立 Jingle 通话</translation>
+    </message>
+    <message>
+        <source>Jingle file transfer</source>
+        <translation>Jingle 文件传输</translation>
+    </message>
+    <message>
+        <source>Jingle in-band transport</source>
+        <translation>Jingle 带内传输</translation>
+    </message>
+    <message>
+        <source>Jingle sessions</source>
+        <translation>Jingle 会话</translation>
+    </message>
+    <message>
+        <source>Jingle video calls</source>
+        <translation>Jingle 视频通话</translation>
+    </message>
+    <message>
+        <source>Last activity</source>
+        <translation>上次活动时间</translation>
+    </message>
+    <message>
+        <source>Legacy OMEMO</source>
+        <translation>旧版 OMEMO</translation>
+    </message>
+    <message>
+        <source>Legacy OMEMO device list</source>
+        <translation>旧版 OMEMO 设备列表</translation>
+    </message>
+    <message>
+        <source>Legacy OpenPGP encryption</source>
+        <translation>旧版 OpenPGP 加密</translation>
+    </message>
+    <message>
+        <source>Legacy bookmarks</source>
+        <translation>旧版书签</translation>
+    </message>
+    <message>
+        <source>Message archive</source>
+        <translation>消息归档</translation>
+    </message>
+    <message>
+        <source>Message carbons</source>
+        <translation>多设备消息副本</translation>
+    </message>
+    <message>
+        <source>Message corrections</source>
+        <translation>消息更正</translation>
+    </message>
+    <message>
+        <source>Message fallback indication</source>
+        <translation>消息回退内容标识</translation>
+    </message>
+    <message>
+        <source>Message reactions</source>
+        <translation>消息回应</translation>
+    </message>
+    <message>
+        <source>Message references</source>
+        <translation>消息引用</translation>
+    </message>
+    <message>
+        <source>Message replies</source>
+        <translation>消息回复</translation>
+    </message>
+    <message>
+        <source>Message retraction</source>
+        <translation>消息撤回</translation>
+    </message>
+    <message>
+        <source>Message retraction (earlier version)</source>
+        <translation>消息撤回（早期版本）</translation>
+    </message>
+    <message>
+        <source>Message styling</source>
+        <translation>消息样式</translation>
+    </message>
+    <message>
+        <source>Microblogging</source>
+        <translation>微博</translation>
+    </message>
+    <message>
+        <source>Multi-user Jingle</source>
+        <translation>多人 Jingle 会话</translation>
+    </message>
+    <message>
+        <source>Multi-user chat</source>
+        <translation>群聊</translation>
+    </message>
+    <message>
+        <source>Namespace</source>
+        <translation>命名空间</translation>
+    </message>
+    <message>
+        <source>No features advertised.</source>
+        <translation>客户端未声明支持任何功能。</translation>
+    </message>
+    <message>
+        <source>No verified capabilities available in the cache.</source>
+        <translation>缓存中没有已验证的功能信息。</translation>
+    </message>
+    <message>
+        <source>No verified response yet. Use Refresh to try again.</source>
+        <translation>尚未收到经过验证的响应。请点击“刷新”重试。</translation>
+    </message>
+    <message>
+        <source>OMEMO 2</source>
+        <translation>OMEMO 2</translation>
+    </message>
+    <message>
+        <source>OMEMO device list</source>
+        <translation>OMEMO 设备列表</translation>
+    </message>
+    <message>
+        <source>OMEMO-encrypted Jingle transport</source>
+        <translation>使用 OMEMO 加密的 Jingle 传输</translation>
+    </message>
+    <message>
+        <source>Off-the-record encryption</source>
+        <translation>OTR 加密</translation>
+    </message>
+    <message>
+        <source>Open XEP</source>
+        <translation>打开 XEP</translation>
+    </message>
+    <message>
+        <source>OpenPGP for XMPP</source>
+        <translation>用于 XMPP 的 OpenPGP</translation>
+    </message>
+    <message>
+        <source>OpenPGP instant messaging</source>
+        <translation>OpenPGP 即时消息</translation>
+    </message>
+    <message>
+        <source>Out-of-band links</source>
+        <translation>带外链接</translation>
+    </message>
+    <message>
+        <source>Out-of-band transfer</source>
+        <translation>带外传输</translation>
+    </message>
+    <message>
+        <source>Ping</source>
+        <translation>Ping</translation>
+    </message>
+    <message>
+        <source>Publish options</source>
+        <translation>发布选项</translation>
+    </message>
+    <message>
+        <source>Publish-subscribe</source>
+        <translation>发布与订阅</translation>
+    </message>
+    <message>
+        <source>Real-time text</source>
+        <translation>实时文本</translation>
+    </message>
+    <message>
+        <source>Refresh</source>
+        <translation>刷新</translation>
+    </message>
+    <message>
+        <source>Requesting capabilities...</source>
+        <translation>正在查询客户端功能…</translation>
+    </message>
+    <message>
+        <source>Result set management</source>
+        <translation>结果集管理</translation>
+    </message>
+    <message>
+        <source>Roster exchange</source>
+        <translation>联系人列表交换</translation>
+    </message>
+    <message>
+        <source>SOCKS5 bytestreams</source>
+        <translation>SOCKS5 字节流</translation>
+    </message>
+    <message>
+        <source>Security labels</source>
+        <translation>安全标签</translation>
+    </message>
+    <message>
+        <source>Service information</source>
+        <translation>服务信息</translation>
+    </message>
+    <message>
+        <source>Service items</source>
+        <translation>服务项目</translation>
+    </message>
+    <message>
+        <source>Software version</source>
+        <translation>软件版本</translation>
+    </message>
+    <message>
+        <source>Specification</source>
+        <translation>规范</translation>
+    </message>
+    <message>
+        <source>Stable stanza IDs</source>
+        <translation>稳定的节标识符</translation>
+    </message>
+    <message>
+        <source>Stanza forwarding</source>
+        <translation>节转发</translation>
+    </message>
+    <message>
+        <source>Stanza headers</source>
+        <translation>节头</translation>
+    </message>
+    <message>
+        <source>Stateless file sharing</source>
+        <translation>无状态文件共享</translation>
+    </message>
+    <message>
+        <source>Stateless media sharing</source>
+        <translation>无状态媒体共享</translation>
+    </message>
+    <message>
+        <source>Stream management</source>
+        <translation>流管理</translation>
+    </message>
+    <message>
+        <source>Subscription ID header</source>
+        <translation>订阅 ID 头</translation>
+    </message>
+    <message>
+        <source>The account is no longer available.</source>
+        <translation>此账号已不可用。</translation>
+    </message>
+    <message>
+        <source>The capabilities announcement changed. Use Refresh to try again.</source>
+        <translation>客户端声明的功能已更改。请点击“刷新”重试。</translation>
+    </message>
+    <message>
+        <source>Typing and chat states</source>
+        <translation>正在输入及其他聊天状态</translation>
+    </message>
+    <message>
+        <source>Unknown feature</source>
+        <translation>未知功能</translation>
+    </message>
+    <message>
+        <source>User activity</source>
+        <translation>用户活动</translation>
+    </message>
+    <message>
+        <source>User mood</source>
+        <translation>用户心情</translation>
+    </message>
+    <message>
+        <source>User nickname</source>
+        <translation>用户昵称</translation>
+    </message>
+    <message>
+        <source>User search</source>
+        <translation>用户搜索</translation>
+    </message>
+    <message>
+        <source>User tune</source>
+        <translation>用户正在听的音乐</translation>
+    </message>
+    <message>
+        <source>Verified capabilities. Advertised features do not prove protocol compliance.</source>
+        <translation>已验证功能信息。声明支持某项功能并不保证其实现符合协议规范。</translation>
+    </message>
+    <message>
+        <source>vCard 4 profile</source>
+        <translation>vCard 4 个人资料</translation>
+    </message>
+    <message>
+        <source>vCard profile</source>
+        <translation>vCard 个人资料</translation>
+    </message>
+</context>
+<context>
+    <name>ClientCapabilitiesPlugin</name>
+    <message>
+        <source>Client capabilities...</source>
+        <translation>客户端功能…</translation>
+    </message>
+</context>
+<context>
+    <name>PsiUpdater::SidebarUpdateBanner</name>
+    <message>
+        <source>
+Downloading %1%</source>
+        <translation>
+正在下载 %1%</translation>
+    </message>
+    <message>
+        <source>
+Downloading...</source>
+        <translation>
+正在下载…</translation>
+    </message>
+    <message>
+        <source>
+Preparing update...</source>
+        <translation>
+正在准备更新…</translation>
+    </message>
+    <message>
+        <source>Install Psi update</source>
+        <translation>安装 Psi 更新</translation>
+    </message>
+    <message>
+        <source>Psi update %1</source>
+        <translation>Psi 更新 %1</translation>
+    </message>
+    <message>
+        <source>Psi update %1
+%2</source>
+        <translation>Psi 更新 %1
+%2</translation>
+    </message>
+    <message>
+        <source>Restart after download</source>
+        <translation>下载后重启</translation>
+    </message>
+    <message>
+        <source>Restart when ready</source>
+        <translation>准备就绪后重启</translation>
+    </message>
+    <message>
+        <source>Update Psi
+Restart to install</source>
+        <translation>更新 Psi
+重启以安装</translation>
+    </message>
+    <message>
+        <source>Update available</source>
+        <translation>有可用更新</translation>
+    </message>
+    <message>
+        <source>Update available
+Retry download</source>
+        <translation>有可用更新
+重新下载</translation>
+    </message>
+</context>
+<context>
+    <name>PsiUpdater::WindowsUpdateController</name>
+    <message>
+        <source>An update check or download is already in progress.</source>
+        <translation>正在检查或下载更新。</translation>
+    </message>
+    <message>
+        <source>An update is currently being installed.</source>
+        <translation>正在安装更新。</translation>
+    </message>
+    <message>
+        <source>Cannot create update staging directory</source>
+        <translation>无法创建更新暂存目录</translation>
+    </message>
+    <message>
+        <source>Cannot finalize verified update ZIP: %1</source>
+        <translation>无法完成已验证的更新 ZIP 文件的准备工作：%1</translation>
+    </message>
+    <message>
+        <source>Cannot preserve prepared update state</source>
+        <translation>无法保存已准备好的更新状态</translation>
+    </message>
+    <message>
+        <source>Cannot remove interrupted package download</source>
+        <translation>无法删除未下载完的更新包</translation>
+    </message>
+    <message>
+        <source>Cannot replace previously downloaded ZIP: %1</source>
+        <translation>无法替换之前下载的 ZIP 文件：%1</translation>
+    </message>
+    <message>
+        <source>Cannot write downloaded update ZIP: %1</source>
+        <translation>无法写入下载的更新 ZIP 文件：%1</translation>
+    </message>
+    <message>
+        <source>Cannot write downloaded update package</source>
+        <translation>无法写入下载的更新包</translation>
+    </message>
+    <message>
+        <source>Could not fetch update metadata from %1 (HTTP %2): %3</source>
+        <translation>无法从 %1 获取更新元数据（HTTP %2）：%3</translation>
+    </message>
+    <message>
+        <source>Could not launch version switcher</source>
+        <translation>无法启动版本切换工具</translation>
+    </message>
+    <message>
+        <source>Downloaded ZIP SHA-256 mismatch: expected %1, received %2.</source>
+        <translation>下载的 ZIP 文件的 SHA-256 不匹配。预期为 %1，实际为 %2。</translation>
+    </message>
+    <message>
+        <source>Empty update manifest</source>
+        <translation>更新清单为空</translation>
+    </message>
+    <message>
+        <source>Incomplete update download: received %1 of %2 bytes.</source>
+        <translation>更新下载不完整。已收到 %1 字节，共 %2 字节。</translation>
+    </message>
+    <message>
+        <source>Invalid update manifest JSON</source>
+        <translation>更新清单的 JSON 格式无效</translation>
+    </message>
+    <message>
+        <source>Missing installed version pointer</source>
+        <translation>缺少指向已安装版本的指针</translation>
+    </message>
+    <message>
+        <source>No safe update URL is configured</source>
+        <translation>未配置安全的更新地址</translation>
+    </message>
+    <message>
+        <source>No updates available.
+Installed version: %1
+Latest published version: %2</source>
+        <translation>没有可用更新。
+已安装版本：%1
+最新发布版本：%2</translation>
+    </message>
+    <message>
+        <source>Prepared update helper has disappeared</source>
+        <translation>找不到已准备好的更新辅助程序</translation>
+    </message>
+    <message>
+        <source>Public updates must use the trusted GitHub release namespace</source>
+        <translation>公开更新必须使用受信任的 GitHub 发布命名空间</translation>
+    </message>
+    <message>
+        <source>Unsupported or unsafe update manifest</source>
+        <translation>更新清单不受支持或不安全</translation>
+    </message>
+    <message>
+        <source>Update download failed (HTTP %1): %2</source>
+        <translation>更新下载失败（HTTP %1）：%2</translation>
+    </message>
+    <message>
+        <source>Update manifest signature verification failed</source>
+        <translation>更新清单签名验证失败</translation>
+    </message>
+    <message>
+        <source>Update metadata exceeds the size limit.</source>
+        <translation>更新元数据超出大小限制。</translation>
+    </message>
+    <message>
+        <source>Update server %1 did not respond within %2 seconds. Check your connection, proxy or firewall.</source>
+        <translation>更新服务器 %1 未在 %2 秒内响应。请检查网络连接、代理或防火墙。</translation>
+    </message>
+    <message>
+        <source>Updates are unavailable for this installation. Launch Psi via PsiLauncher.exe from a versioned installation. Windows Store builds and legacy installations cannot self-update.</source>
+        <translation>当前安装方式不支持更新。请通过版本化安装目录中的 PsiLauncher.exe 启动 Psi。Windows 商店版和旧式安装均不支持自行更新。</translation>
+    </message>
+</context>
+<context>
+    <name>SkinDownload</name>
+    <message>
+        <source>A skin package file exceeds its declared size.</source>
+        <translation>皮肤包中的文件超出了声明的大小。</translation>
+    </message>
+    <message>
+        <source>Could not install the skin in %1.</source>
+        <translation>无法将皮肤安装到 %1。</translation>
+    </message>
+    <message>
+        <source>Could not prepare the skin installation.</source>
+        <translation>无法准备安装皮肤。</translation>
+    </message>
+    <message>
+        <source>Could not write skin package file: %1</source>
+        <translation>无法写入皮肤包中的文件：%1</translation>
+    </message>
+    <message>
+        <source>Skin package file failed its integrity check: %1</source>
+        <translation>皮肤包中的文件未通过完整性检查：%1</translation>
+    </message>
+    <message>
+        <source>The destination skin directory already exists: %1</source>
+        <translation>目标皮肤目录已存在：%1</translation>
+    </message>
+    <message>
+        <source>The downloaded skin is not valid.</source>
+        <translation>下载的皮肤无效。</translation>
+    </message>
+    <message>
+        <source>The skin package manifest is invalid.</source>
+        <translation>皮肤包清单无效。</translation>
+    </message>
+</context>
+<context>
+    <name>XMPP::JT_Roster</name>
+    <message>
+        <source>Invalid roster delimiter result</source>
+        <translation>返回的联系人列表分隔符无效</translation>
     </message>
 </context>
 </TS>

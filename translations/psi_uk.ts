@@ -1946,7 +1946,9 @@ This is a paper board game where you try to sink the opponent&apos;s ships.To in
         <source>Play Battleship with your friends.
 This is a paper board game where you try to sink the opponent&apos;s ships.
 To invite a friend for a game, you can use contact menu item or the button on the toolbar in a chat window.</source>
-        <translation type="unfinished"></translation>
+        <translation>Зіграйте в «Морський бій» із друзями.
+Це настільна гра, у якій потрібно потопити кораблі суперника.
+Щоб запросити друга до гри, скористайтеся пунктом меню «Контакти» або кнопкою на панелі інструментів у вікні чату.</translation>
     </message>
 </context>
 <context>
@@ -1994,6 +1996,14 @@ To invite a friend for a game, you can use contact menu item or the button on th
     <message>
         <source>Name:</source>
         <translation>Ім’я:</translation>
+    </message>
+    <message>
+        <source>Keep local message history</source>
+        <translation>Зберігати локальну історію повідомлень</translation>
+    </message>
+    <message>
+        <source>Store this room\&apos;s messages on this device when account history logging is enabled.</source>
+        <translation>Зберігайте повідомлення цього чату на цьому пристрої, якщо ввімкнено ведення історії облікового запису.</translation>
     </message>
 </context>
 <context>
@@ -2685,6 +2695,10 @@ Do you still want to close the window?</source>
         <source>%1 encryption is enabled</source>
         <translation>Шифрування %1 увімкнено</translation>
     </message>
+    <message>
+        <source>Message NOT sent: %1</source>
+        <translation>Повідомлення НЕ надіслано: %1</translation>
+    </message>
 </context>
 <context>
     <name>ChatEdit</name>
@@ -2724,15 +2738,15 @@ Do you still want to close the window?</source>
     <name>ChatTimestamp</name>
     <message>
         <source>just now</source>
-        <translation type="unfinished">щойно</translation>
+        <translation>щойно</translation>
     </message>
     <message>
         <source>1 minute ago</source>
-        <translation type="unfinished">1 хвилину тому</translation>
+        <translation>1 хвилину тому</translation>
     </message>
     <message numerus="yes">
         <source>%n minutes ago</source>
-        <translation type="unfinished">
+        <translation>
             <numerusform>%n хвилину тому</numerusform>
             <numerusform>%n хвилини тому</numerusform>
             <numerusform>%n хвилин тому</numerusform>
@@ -2740,50 +2754,50 @@ Do you still want to close the window?</source>
     </message>
     <message>
         <source>1 hour ago</source>
-        <translation type="unfinished">1 годину тому</translation>
+        <translation>1 годину тому</translation>
     </message>
     <message numerus="yes">
         <source>%n hours ago</source>
-        <translation type="unfinished">
-            <numerusform>%n година тому</numerusform>
+        <translation>
+            <numerusform>%n годину тому</numerusform>
             <numerusform>%n години тому</numerusform>
             <numerusform>%n годин тому</numerusform>
         </translation>
     </message>
     <message>
         <source>1 day ago</source>
-        <translation type="unfinished"></translation>
+        <translation>1 день тому</translation>
     </message>
     <message numerus="yes">
         <source>%n days ago</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
-            <numerusform></numerusform>
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>%n день тому</numerusform>
+            <numerusform>%n дні тому</numerusform>
+            <numerusform>%n днів тому</numerusform>
         </translation>
     </message>
     <message>
         <source>1 month ago</source>
-        <translation type="unfinished"></translation>
+        <translation>1 місяць тому</translation>
     </message>
     <message numerus="yes">
         <source>%n months ago</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
-            <numerusform></numerusform>
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>%n місяць тому</numerusform>
+            <numerusform>%n місяці тому</numerusform>
+            <numerusform>%n місяців тому</numerusform>
         </translation>
     </message>
     <message>
         <source>1 year ago</source>
-        <translation type="unfinished"></translation>
+        <translation>1 рік тому</translation>
     </message>
     <message numerus="yes">
         <source>%n years ago</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
-            <numerusform></numerusform>
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>%n рік тому</numerusform>
+            <numerusform>%n роки тому</numerusform>
+            <numerusform>%n років тому</numerusform>
         </translation>
     </message>
 </context>
@@ -4210,6 +4224,10 @@ Proceed?</source>
         <source>Unable to decrypt archived message</source>
         <translation>Не вдалося розшифрувати архівоване повідомлення</translation>
     </message>
+    <message>
+        <source>This message was not encrypted for your device</source>
+        <translation>Це повідомлення не було зашифроване для вашого пристрою</translation>
+    </message>
 </context>
 <context>
     <name>EditItemDlg</name>
@@ -5361,12 +5379,28 @@ that outgoing TCP connections are allowed.</source>
         <source>requires compliant client</source>
         <translation>вимагає сумісний клієнт</translation>
     </message>
+    <message>
+        <source>Require encrypted file transfer</source>
+        <translation>Вимагати передавання файлів у зашифрованому вигляді</translation>
+    </message>
+    <message>
+        <source>Require an encrypted file source. In an encrypted chat, HTTP uploads remain encrypted even when this option is unchecked.</source>
+        <translation>Вимагати, щоб джерело файлу було зашифрованим. У зашифрованому чаті файли, завантажені через HTTP, залишаються зашифрованими, навіть якщо цю опцію вимкнено.</translation>
+    </message>
+    <message>
+        <source>The file is unavailable for sharing</source>
+        <translation>Файл недоступний для спільного використання</translation>
+    </message>
 </context>
 <context>
     <name>FileShareDownloader</name>
     <message>
         <source>The file is larger than the automatic download limit</source>
         <translation>Файл перевищує ліміт для автоматичного завантаження</translation>
+    </message>
+    <message>
+        <source>Media exceeds the requested size limit</source>
+        <translation>Медіафайл перевищує допустимий розмір</translation>
     </message>
 </context>
 <context>
@@ -5385,6 +5419,22 @@ that outgoing TCP connections are allowed.</source>
     <message>
         <source>Failed to publish on HttpUpload service</source>
         <translation type="vanished">Не вдалося опублікувати на службі HttpUpload</translation>
+    </message>
+    <message>
+        <source>The file is unavailable for sharing</source>
+        <translation>Файл недоступний для спільного використання</translation>
+    </message>
+    <message>
+        <source>The file is already being published</source>
+        <translation>Файл уже публікується</translation>
+    </message>
+    <message>
+        <source>The file has no usable content metadata</source>
+        <translation>Файл не містить придатних для використання метаданих вмісту</translation>
+    </message>
+    <message>
+        <source>No usable file source</source>
+        <translation>Немає придатного джерела файлу</translation>
     </message>
 </context>
 <context>
@@ -5417,6 +5467,10 @@ that outgoing TCP connections are allowed.</source>
         <source>Incomplete media download</source>
         <translation>Завантаження медіафайлів не завершено</translation>
     </message>
+    <message>
+        <source>Cannot start file download</source>
+        <translation>Не вдається розпочати завантаження файлу</translation>
+    </message>
 </context>
 <context>
     <name>FileSharingPublication</name>
@@ -5443,6 +5497,42 @@ that outgoing TCP connections are allowed.</source>
     <message>
         <source>Failed to publish on HttpUpload service: %1</source>
         <translation>Не вдалося опублікувати в службі HttpUpload: %1</translation>
+    </message>
+    <message>
+        <source>The account is unavailable</source>
+        <translation>Обліковий запис недоступний</translation>
+    </message>
+    <message>
+        <source>HTTP upload service is unavailable</source>
+        <translation>Служба завантаження через HTTP недоступна</translation>
+    </message>
+    <message>
+        <source>Encrypted file publication is unavailable</source>
+        <translation>Публікація зашифрованих файлів недоступна</translation>
+    </message>
+    <message>
+        <source>The file is too large for encrypted HTTP upload</source>
+        <translation>Файл занадто великий для зашифрованого завантаження через HTTP</translation>
+    </message>
+    <message>
+        <source>Cannot read the file for encrypted upload</source>
+        <translation>Не вдається прочитати файл для завантаження в зашифрованому вигляді</translation>
+    </message>
+    <message>
+        <source>HTTP upload did not finish</source>
+        <translation>Завантаження через HTTP не завершилося</translation>
+    </message>
+    <message>
+        <source>HTTP upload failed: %1</source>
+        <translation>Не вдалося завантажити HTTP: %1</translation>
+    </message>
+    <message>
+        <source>Encrypted file sharing requires an HTTPS download URL</source>
+        <translation>Для обміну зашифрованими файлами потрібна URL-адреса для завантаження через HTTPS</translation>
+    </message>
+    <message>
+        <source>The encrypted HTTP URL is invalid</source>
+        <translation>Зашифрована HTTP-URL-адреса є недійсною</translation>
     </message>
 </context>
 <context>
@@ -5702,6 +5792,14 @@ Reason: %3</source>
     <message>
         <source>&lt;a href=&quot;https://psi-im.org/wiki/doku.php?id=en:plugins#content_downloader_plugin&quot;&gt;Wiki (Online)&lt;/a&gt;</source>
         <translation>&lt;a href=&quot;https://psi-im.org/wiki/doku.php?id=en:plugins#content_downloader_plugin&quot;&gt;Опис (в інтернеті)&lt;/a&gt;</translation>
+    </message>
+    <message>
+        <source>Install Skin</source>
+        <translation>Встановити оформлення</translation>
+    </message>
+    <message>
+        <source>Invalid content preview.</source>
+        <translation>Некоректні дані попереднього перегляду.</translation>
     </message>
 </context>
 <context>
@@ -6113,6 +6211,94 @@ Reason: %1</source>
         <source>Archive response omitted the requested index</source>
         <translation>У відповіді архіву відсутній запитаний індекс</translation>
     </message>
+    <message>
+        <source>Could not retract a message as moderator: %1</source>
+        <translation>Не вдалося відкликати повідомлення як модератор: %1</translation>
+    </message>
+    <message>
+        <source>Could not decrypt %1 message from %2: %3</source>
+        <translation>Не вдалося розшифрувати повідомлення %1 від %2: %3</translation>
+    </message>
+    <message>
+        <source>Encryption</source>
+        <translation>Шифрування</translation>
+    </message>
+    <message>
+        <source>The room topic was not sent: no active XMPP stream.</source>
+        <translation>Тему кімнати не надіслано: немає активного потоку XMPP.</translation>
+    </message>
+    <message>
+        <source>Keep local message history</source>
+        <translation>Зберігати локальну історію повідомлень</translation>
+    </message>
+    <message>
+        <source>Store this room&apos;s messages on this device when account history logging is enabled.</source>
+        <translation>Зберігати повідомлення цього чату на цьому пристрої, якщо ввімкнено ведення історії облікового запису.</translation>
+    </message>
+    <message>
+        <source>Cannot share files: the selected room encryption method is unavailable.</source>
+        <translation>Не вдається надіслати файли: вибраний метод шифрування кімнати недоступний.</translation>
+    </message>
+    <message>
+        <source>Encryption changed while uploading the file. Its key was not sent.</source>
+        <translation>Під час завантаження файлу шифрування змінилося. Його ключ не було надіслано.</translation>
+    </message>
+    <message>
+        <source>Select encryption method</source>
+        <translation>Виберіть метод шифрування</translation>
+    </message>
+    <message>
+        <source>Encrypted file was uploaded, but the room is not ready for secure delivery. Its key was not sent.</source>
+        <translation>Зашифрований файл було завантажено, але кімната не готова до безпечної доставки. Ключ до нього не було надіслано.</translation>
+    </message>
+    <message>
+        <source>Room membership or encryption policy changed</source>
+        <translation>Змінилися правила участі в кімнаті або політика шифрування</translation>
+    </message>
+    <message>
+        <source>The room is not connected</source>
+        <translation>Кімната не підключена</translation>
+    </message>
+    <message>
+        <source>Encryption: %1</source>
+        <translation>Шифрування: %1</translation>
+    </message>
+    <message>
+        <source>Encryption: %1 (%2)</source>
+        <translation>Шифрування: %1 (%2)</translation>
+    </message>
+    <message>
+        <source>Encrypted message was NOT sent: %1</source>
+        <translation>Зашифроване повідомлення НЕ було надіслано: %1</translation>
+    </message>
+    <message>
+        <source>The room encryption selection changed</source>
+        <translation>Вибір шифрування кімнати змінено</translation>
+    </message>
+    <message>
+        <source>The room has no known member JIDs</source>
+        <translation>У кімнаті немає відомих учасників із ідентифікаторами JID</translation>
+    </message>
+    <message>
+        <source>Encrypted message was NOT sent: the room encryption policy changed</source>
+        <translation>Зашифроване повідомлення НЕ було надіслано: змінилася політика шифрування кімнати</translation>
+    </message>
+    <message>
+        <source>Encrypted message was NOT sent: no active XMPP stream</source>
+        <translation>Зашифроване повідомлення НЕ було надіслано: немає активного потоку XMPP</translation>
+    </message>
+    <message>
+        <source>Encrypted message was NOT sent: the room encryption session is unavailable</source>
+        <translation>Зашифроване повідомлення НЕ було надіслано: сеанс шифрування в кімнаті недоступний</translation>
+    </message>
+    <message>
+        <source>Encrypted messages cannot be read by the following absent members because they have no published encryption devices: %1</source>
+        <translation>Зашифровані повідомлення не можуть бути прочитані наведеними нижче відсутніми учасниками, оскільки вони не мають опублікованих засобів шифрування: %1</translation>
+    </message>
+    <message>
+        <source>Plugins</source>
+        <translation>Плагіни</translation>
+    </message>
 </context>
 <context>
     <name>GCMainDlg::Private</name>
@@ -6127,6 +6313,14 @@ Reason: %1</source>
     <message>
         <source>Room membership lost; attempting to rejoin.</source>
         <translation>Втрачено членство в кімнаті; спроба повторного приєднання.</translation>
+    </message>
+    <message>
+        <source>Room Topic</source>
+        <translation>Тема кімнати</translation>
+    </message>
+    <message>
+        <source>The room topic is not end-to-end encrypted. Send it anyway?</source>
+        <translation>Тема кімнати не захищена наскрізним шифруванням. Все одно надіслати?</translation>
     </message>
 </context>
 <context>
@@ -6975,6 +7169,10 @@ To invite a friend for a game, you can use contact menu item or the button on th
         <source>Any Script</source>
         <translation>Будь-який Сценарій</translation>
     </message>
+    <message>
+        <source>The room topic is not end-to-end encrypted.</source>
+        <translation>Тема кімнати не захищена наскрізним шифруванням.</translation>
+    </message>
 </context>
 <context>
     <name>HTMLTextMenu</name>
@@ -7156,6 +7354,106 @@ To invite a friend for a game, you can use contact menu item or the button on th
         <source>No matches were found</source>
         <translation>Жодної збігу не знайдено</translation>
     </message>
+    <message>
+        <source>Back to results</source>
+        <translation>Повернутися до результатів</translation>
+    </message>
+    <message>
+        <source>Continue scanning</source>
+        <translation>Продовжити сканування</translation>
+    </message>
+    <message>
+        <source>Cancel request</source>
+        <translation>Скасувати запит</translation>
+    </message>
+    <message>
+        <source>Local history</source>
+        <translation>Локальна історія</translation>
+    </message>
+    <message>
+        <source>Server archive</source>
+        <translation>Архів сервера</translation>
+    </message>
+    <message>
+        <source>Scan server archive</source>
+        <translation>Сканувати архів сервера</translation>
+    </message>
+    <message>
+        <source>Server archive uses advertised full-text search when available. Scan reads bounded MAM pages and matches readable messages locally.</source>
+        <translation>Архів сервера використовує заявлений повнотекстовий пошук, якщо він доступний. Процес сканування зчитує обмежені сторінки MAM і локально зіставляє повідомлення, доступні для читання.</translation>
+    </message>
+    <message>
+        <source>Request cancelled</source>
+        <translation>Запит скасовано</translation>
+    </message>
+    <message>
+        <source>Local history changed. Refresh to search again.</source>
+        <translation>Історія пошуку змінилася. Оновіть сторінку, щоб виконати пошук знову.</translation>
+    </message>
+    <message>
+        <source>Account is offline. Local history is still available.</source>
+        <translation>Обліковий запис офлайн. Локальна історія все ще доступна.</translation>
+    </message>
+    <message>
+        <source>Server archive is unavailable while offline or for this selection.</source>
+        <translation>Архів сервера недоступний у режимі офлайн або для цього вибору.</translation>
+    </message>
+    <message>
+        <source>Could not discover archive capabilities: %1</source>
+        <translation>Не вдалося виявити можливості архівування: %1</translation>
+    </message>
+    <message>
+        <source>This archive does not advertise MAM.</source>
+        <translation>Цей архів не рекламує MAM.</translation>
+    </message>
+    <message>
+        <source>Archive pagination did not advance</source>
+        <translation>Пагінація архіву не просунулася вперед</translation>
+    </message>
+    <message>
+        <source>Loading server archive…</source>
+        <translation>Завантаження архіву сервера…</translation>
+    </message>
+    <message>
+        <source>Message context</source>
+        <translation>Контекст повідомлення</translation>
+    </message>
+    <message>
+        <source>%1 results loaded</source>
+        <translation>%1 результатів завантажено</translation>
+    </message>
+    <message>
+        <source>%1 messages loaded</source>
+        <translation>%1 повідомлень завантажено</translation>
+    </message>
+    <message>
+        <source>Around %1.</source>
+        <translation>Близько %1.</translation>
+    </message>
+    <message>
+        <source>Server full-text search cannot search encrypted message bodies.</source>
+        <translation>Повнотекстовий пошук на сервері не може здійснювати пошук у тілах зашифрованих повідомлень.</translation>
+    </message>
+    <message>
+        <source>Matching readable messages locally, one bounded archive page at a time.</source>
+        <translation>Зіставлення читабельних повідомлень локально — по одній обмеженій сторінці архіву за раз.</translation>
+    </message>
+    <message>
+        <source>Some encrypted messages have no available plaintext and were not searched.</source>
+        <translation>Для деяких зашифрованих повідомлень відкритий текст недоступний, тому їх не перевіряли.</translation>
+    </message>
+    <message>
+        <source>No new visible messages in this batch. Scroll or continue scanning.</source>
+        <translation>У цій групі немає нових видимих ​​повідомлень. Прокрутіть сторінку або продовжуйте перегляд.</translation>
+    </message>
+    <message>
+        <source>Scroll to load more.</source>
+        <translation>Прокрутіть, щоб завантажити ще.</translation>
+    </message>
+    <message>
+        <source>End of this search.</source>
+        <translation>Кінець цього пошуку.</translation>
+    </message>
 </context>
 <context>
     <name>HistoryImport</name>
@@ -7259,7 +7557,7 @@ You can select or deselect a contact for history removal from the context menu o
     </message>
     <message>
         <source>Archive catch-up repeated a cursor</source>
-        <translation type="unfinished"></translation>
+        <translation>Наздоганяння архіву повторило курсор</translation>
     </message>
     <message>
         <source>Archive response omitted the requested index</source>
@@ -7284,6 +7582,42 @@ You can select or deselect a contact for history removal from the context menu o
     <message>
         <source>Could not persist archive page</source>
         <translation>Не вдалося зберегти сторінку архіву</translation>
+    </message>
+    <message>
+        <source>Could not read cached archive page</source>
+        <translation>Не вдалося прочитати кешовану сторінку архіву</translation>
+    </message>
+    <message>
+        <source>Could not read cached archive message</source>
+        <translation>Не вдалося прочитати кешоване повідомлення архіву</translation>
+    </message>
+    <message>
+        <source>Invalid archive message</source>
+        <translation>Недійсне повідомлення архіву</translation>
+    </message>
+    <message>
+        <source>Invalid archive conversation</source>
+        <translation>Недійсна розмова архіву</translation>
+    </message>
+    <message>
+        <source>Could not check locally deleted messages</source>
+        <translation>Не вдалося перевірити локально видалені повідомлення</translation>
+    </message>
+    <message>
+        <source>Cached archive positions changed</source>
+        <translation>Кешовані позиції архіву змінилися</translation>
+    </message>
+    <message>
+        <source>Server archive is unavailable while offline</source>
+        <translation>Архів сервера недоступний у режимі офлайн</translation>
+    </message>
+    <message>
+        <source>Could not read local message plaintext</source>
+        <translation>Не вдалося прочитати відкритий текст локального повідомлення</translation>
+    </message>
+    <message>
+        <source>Could not persist archive search results</source>
+        <translation>Не вдалося зберегти результати пошуку в архіві</translation>
     </message>
 </context>
 <context>
@@ -8006,6 +8340,18 @@ Note: To work correctly, the option options.ui.chat.central-toolbar  must be set
         <source>Status</source>
         <translation>Статус</translation>
     </message>
+    <message>
+        <source>Female</source>
+        <translation>Жіноча</translation>
+    </message>
+    <message>
+        <source>Gender:</source>
+        <translation>Стать:</translation>
+    </message>
+    <message>
+        <source>Male</source>
+        <translation>Чоловіча</translation>
+    </message>
 </context>
 <context>
     <name>InfoDlg</name>
@@ -8179,6 +8525,70 @@ Reason: %1</source>
     <message>
         <source>Details</source>
         <translation>Подробиці</translation>
+    </message>
+    <message>
+        <source>Device</source>
+        <translation>Пристрій</translation>
+    </message>
+    <message>
+        <source>ID</source>
+        <translation>ID</translation>
+    </message>
+    <message>
+        <source>Profile</source>
+        <translation>Профіль</translation>
+    </message>
+    <message>
+        <source>Trust</source>
+        <translation>Довіряти</translation>
+    </message>
+    <message>
+        <source>Fingerprint</source>
+        <translation>Відбиток</translation>
+    </message>
+    <message>
+        <source>Do not trust</source>
+        <translation>Не довіряти</translation>
+    </message>
+    <message>
+        <source>Copy fingerprint</source>
+        <translation>Копіювати відбиток</translation>
+    </message>
+    <message>
+        <source>Copy legacy fingerprint</source>
+        <translation>Скопіювати застарілий відбиток</translation>
+    </message>
+    <message>
+        <source>OMEMO</source>
+        <translation>OMEMO</translation>
+    </message>
+    <message>
+        <source>Could not save the trust decision.</source>
+        <translation>Не вдалося зберегти рішення щодо довіри.</translation>
+    </message>
+    <message>
+        <source>This device</source>
+        <translation>Цей пристрій</translation>
+    </message>
+    <message>
+        <source>Local</source>
+        <translation>Локальний</translation>
+    </message>
+    <message>
+        <source>Own key</source>
+        <translation>Власний ключ</translation>
+    </message>
+    <message>
+        <source>Unnamed device</source>
+        <translation>Пристрій без назви</translation>
+    </message>
+    <message>
+        <source> (inactive)</source>
+        <translation>(неактивний)</translation>
+    </message>
+    <message>
+        <source>Legacy OMEMO</source>
+        <translation>Застарілий OMEMO</translation>
     </message>
 </context>
 <context>
@@ -8421,6 +8831,10 @@ to play battleship. He wants to play %2.</source>
     <message>
         <source>Jingle file transfer is disabled</source>
         <translation>Передача файлів через Jingle вимкнена</translation>
+    </message>
+    <message>
+        <source>Jingle download failed: %1</source>
+        <translation>Не вдалося завантажити джингл: %1</translation>
     </message>
 </context>
 <context>
@@ -8880,6 +9294,26 @@ Reason: %1</source>
         <source>Failed to perform operation: </source>
         <translation>Помилка:</translation>
     </message>
+    <message>
+        <source>Room membership discovery is unavailable</source>
+        <translation>Виявлення членства в кімнатах недоступне</translation>
+    </message>
+    <message>
+        <source>Could not retrieve the MUC membership list</source>
+        <translation>Не вдалося отримати список учасників MUC</translation>
+    </message>
+    <message>
+        <source>A MUC affiliation entry has no real JID</source>
+        <translation>Запис про приналежність до MUC не має реального JID</translation>
+    </message>
+    <message>
+        <source>Conflicting MUC affiliations for %1</source>
+        <translation>Суперечливі приналежності до MUC для %1</translation>
+    </message>
+    <message>
+        <source>The MUC membership snapshot is no longer valid</source>
+        <translation>Зріз даних про членство в MUC більше не є актуальним</translation>
+    </message>
 </context>
 <context>
     <name>MUCReasonsEditor</name>
@@ -9045,6 +9479,164 @@ Incoming event(s) from:</source>
     <message>
         <source>Enable Sounds</source>
         <translation>Увімкнути звуки</translation>
+    </message>
+    <message>
+        <source>CMS Signer</source>
+        <translation>Підписувач CMS</translation>
+    </message>
+    <message>
+        <source>Keyring</source>
+        <translation>Брелок</translation>
+    </message>
+    <message>
+        <source>Authorities</source>
+        <translation>Повноваження</translation>
+    </message>
+    <message>
+        <source>Text:</source>
+        <translation>Пояснення:</translation>
+    </message>
+    <message>
+        <source>Signature:</source>
+        <translation>Підпис:</translation>
+    </message>
+    <message>
+        <source>&amp;Sign</source>
+        <translation>&amp;Підписати</translation>
+    </message>
+    <message>
+        <source>&amp;Verify</source>
+        <translation>&amp;Перевірити</translation>
+    </message>
+    <message>
+        <source>&amp;File</source>
+        <translation>&amp;Файл</translation>
+    </message>
+    <message>
+        <source>Load Identity From &amp;File...</source>
+        <translation>Завантажити ідентифікаційні дані з &amp;файлу...</translation>
+    </message>
+    <message>
+        <source>Load Identity From &amp;Storage Device...</source>
+        <translation>Завантажити ідентифікаційні дані з &amp;пристрою зберігання...</translation>
+    </message>
+    <message>
+        <source>&amp;Quit</source>
+        <translation>&amp;Вихід</translation>
+    </message>
+    <message>
+        <source>About CMS Signer</source>
+        <translation>Про підписувач CMS</translation>
+    </message>
+    <message>
+        <source>Configure &amp;PKCS#11 Modules...</source>
+        <translation>Налаштувати модулі &amp;PKCS#11...</translation>
+    </message>
+    <message>
+        <source>Load &amp;Authority...</source>
+        <translation>Завантажити &amp;повноваження...</translation>
+    </message>
+    <message>
+        <source>&amp;View</source>
+        <translation>&amp;Вигляд</translation>
+    </message>
+    <message>
+        <source>Re&amp;name</source>
+        <translation>П&amp;ерейменувати</translation>
+    </message>
+    <message>
+        <source>Rem&amp;ove</source>
+        <translation>&amp;Видалити</translation>
+    </message>
+    <message>
+        <source>Open File</source>
+        <translation>Відкрити файл</translation>
+    </message>
+    <message>
+        <source>X.509 Identities (*.p12 *.pfx)</source>
+        <translation>Ідентифікаційні дані X.509 (*.p12 *.pfx)</translation>
+    </message>
+    <message>
+        <source>X.509 Certificates (*.pem *.crt)</source>
+        <translation>Сертифікати X.509 (*.pem *.crt)</translation>
+    </message>
+    <message>
+        <source>Error</source>
+        <translation>Помилка</translation>
+    </message>
+    <message>
+        <source>Error opening certificate file.</source>
+        <translation>Помилка відкриття файлу сертифіката.</translation>
+    </message>
+    <message>
+        <source>User added</source>
+        <translation>Користувача додано</translation>
+    </message>
+    <message>
+        <source>This signature was made by a previously unknown user, and so the user has now been added to the keyring as &quot;%1&quot;.</source>
+        <translation>Цей підпис зробив раніше невідомий користувач, тому його було додано до зв’язки ключів як «%1».</translation>
+    </message>
+    <message>
+        <source>No provider available supporting standard PKCS#11 configuration.</source>
+        <translation>Не знайдено постачальника, який підтримує стандартну конфігурацію PKCS#11.</translation>
+    </message>
+    <message>
+        <source>CMS Signer version %1 by Justin Karneges</source>
+        <translation>Підписувач CMS версії %1 від Justin Karneges</translation>
+    </message>
+    <message>
+        <source>A simple tool for creating and verifying digital signatures.</source>
+        <translation>Простий інструмент для створення та перевірки цифрових підписів.</translation>
+    </message>
+    <message>
+        <source>Using QCA version %1</source>
+        <translation>Використовує QCA версії %1</translation>
+    </message>
+    <message>
+        <source>Icons by Jason Kim</source>
+        <translation>Іконки від Jason Kim</translation>
+    </message>
+    <message>
+        <source>Verify</source>
+        <translation>Перевірити</translation>
+    </message>
+    <message>
+        <source>Signature verified successfully.</source>
+        <translation>Підпис успішно перевірено.</translation>
+    </message>
+    <message>
+        <source>Self-signed certificate</source>
+        <translation>Самопідписаний сертифікат</translation>
+    </message>
+    <message>
+        <source>&lt;qt&gt;The signature is made by an unknown user, and the certificate is self-signed.&lt;br&gt;
+&lt;br&gt;
+&lt;nobr&gt;Common Name: %1&lt;/nobr&gt;&lt;br&gt;
+&lt;nobr&gt;SHA1 Fingerprint: %2&lt;/nobr&gt;&lt;br&gt;
+&lt;br&gt;
+Trust the certificate?&lt;/qt&gt;</source>
+        <translation>&lt;qt&gt;Підпис створено невідомим користувачем, а сертифікат є самопідписаним.&lt;br&gt;
+&lt;br&gt;
+&lt;nobr&gt;Загальноприйнята назва: %1&lt;/nobr&gt;&lt;br&gt;
+&lt;nobr&gt;Відбиток SHA1: %2&lt;/nobr&gt;&lt;br&gt;
+&lt;br&gt;
+Довіряти сертифікату?&lt;/qt&gt;</translation>
+    </message>
+    <message>
+        <source>No support for CMS is available.  Please install an appropriate QCA plugin, such as qca-ossl.</source>
+        <translation>Підтримка CMS відсутня. Будь ласка, встановіть відповідний модуль QCA, наприклад qca-ossl.</translation>
+    </message>
+    <message>
+        <source>About PsiMedia</source>
+        <translation>Про PsiMedia</translation>
+    </message>
+    <message>
+        <source>Check for updates</source>
+        <translation>Перевірити наявність оновлень</translation>
+    </message>
+    <message>
+        <source>Update Psi</source>
+        <translation>Оновити Psi</translation>
     </message>
 </context>
 <context>
@@ -9287,6 +9879,66 @@ Size: %2</source>
     <message>
         <source>%1 selected</source>
         <translation>%1 обрано</translation>
+    </message>
+    <message>
+        <source>Delete locally</source>
+        <translation>Видалити локально</translation>
+    </message>
+    <message>
+        <source>Remove this message from this device. Cached files are kept.</source>
+        <translation>Вилучити це повідомлення з цього пристрою. Кешовані файли збережено.</translation>
+    </message>
+    <message>
+        <source>Remove selected messages from this device. Cached files are kept.</source>
+        <translation>Видалити вибрані повідомлення з цього пристрою. Кешовані файли зберігаються.</translation>
+    </message>
+    <message>
+        <source>Retract</source>
+        <translation>Відкликати</translation>
+    </message>
+    <message>
+        <source>Request retraction for eligible selected messages.</source>
+        <translation>Запит на відкликання для вибраних повідомлень, що відповідають вимогам.</translation>
+    </message>
+    <message>
+        <source>Typing</source>
+        <translation>Пише</translation>
+    </message>
+    <message>
+        <source>Waiting for refresh</source>
+        <translation>Очікування оновлення</translation>
+    </message>
+    <message>
+        <source>Preview image</source>
+        <translation>Попередній перегляд зображення</translation>
+    </message>
+    <message>
+        <source>Copy file link</source>
+        <translation>Скопіювати посилання на файл</translation>
+    </message>
+    <message>
+        <source>Copy selected messages</source>
+        <translation>Копіювати вибрані повідомлення</translation>
+    </message>
+    <message>
+        <source>Retract messages</source>
+        <translation>Відкликати повідомлення</translation>
+    </message>
+    <message>
+        <source>Only eligible messages will be retracted. Other selected messages are left unchanged.</source>
+        <translation>Відкликано буде лише ті повідомлення, що відповідають критеріям. Решту вибраних повідомлень буде залишено без змін.</translation>
+    </message>
+    <message>
+        <source>Clear selection</source>
+        <translation>Скасувати вибір</translation>
+    </message>
+    <message>
+        <source>Show surrounding messages</source>
+        <translation>Показати супутні повідомлення</translation>
+    </message>
+    <message>
+        <source>Some messages could not be loaded from local history.</source>
+        <translation>Не вдалося завантажити деякі повідомлення з локальної історії.</translation>
     </message>
 </context>
 <context>
@@ -9599,6 +10251,18 @@ Details: %1</source>
     <message>
         <source>Unexpected HTTP status</source>
         <translation>Несподіваний статус HTTP</translation>
+    </message>
+    <message>
+        <source>Media exceeds the requested size limit</source>
+        <translation>Медіафайл перевищує допустимий розмір</translation>
+    </message>
+    <message>
+        <source>Cannot store encrypted media</source>
+        <translation>Не вдається зберегти зашифровані медіадані</translation>
+    </message>
+    <message>
+        <source>Cannot retain authenticated media</source>
+        <translation>Не вдається зберегти автентифіковані медіадані</translation>
     </message>
 </context>
 <context>
@@ -10361,7 +11025,7 @@ Reason: %1.</source>
     </message>
     <message>
         <source>Message time format (all themes)</source>
-        <translation type="unfinished"></translation>
+        <translation>Формат часу повідомлень (усі теми)</translation>
     </message>
 </context>
 <context>
@@ -10555,6 +11219,34 @@ Reason: %1.</source>
     <message>
         <source>Send messages in deprecated XHTML-IM formatting (XEP-0071)</source>
         <translation>Надсилайте повідомлення у застарілому форматі XHTML-IM (XEP-0071)</translation>
+    </message>
+    <message>
+        <source>Show media previews in chats</source>
+        <translation>Показувати попередній перегляд медіафайлів у чатах</translation>
+    </message>
+    <message>
+        <source>Show media previews in group chats</source>
+        <translation>Показувати попередній перегляд медіафайлів у групових чатах</translation>
+    </message>
+    <message>
+        <source>Incomplete shared files</source>
+        <translation>Незавершені спільні файли</translation>
+    </message>
+    <message>
+        <source>Delete after inactivity:</source>
+        <translation>Видалити після періоду бездіяльності:</translation>
+    </message>
+    <message>
+        <source> days</source>
+        <translation>днів</translation>
+    </message>
+    <message>
+        <source>Delete now</source>
+        <translation>Видалити зараз</translation>
+    </message>
+    <message>
+        <source>Delete inactive incomplete files. Files being played or downloaded are kept.</source>
+        <translation>Видаліть неактивні незавершені файли. Файли, що відтворюються або завантажуються, зберігаються.</translation>
     </message>
 </context>
 <context>
@@ -12346,15 +13038,15 @@ is online and then press &quot;Update Birthdays&quot; button. It takes some time
     </message>
     <message>
         <source>Time (HH:mm)</source>
-        <translation type="unfinished"></translation>
+        <translation>Час (ГГ:хх)</translation>
     </message>
     <message>
         <source>Relative (5 minutes ago)</source>
-        <translation type="unfinished"></translation>
+        <translation>Відносний (5 хвилин тому)</translation>
     </message>
     <message>
         <source>Use one timestamp format in chats, group chats and reply previews, regardless of the message theme.</source>
-        <translation type="unfinished"></translation>
+        <translation>Використовувати один формат часу в чатах, групових чатах і попередніх переглядах відповідей, незалежно від теми повідомлень.</translation>
     </message>
 </context>
 <context>
@@ -12602,6 +13294,50 @@ is online and then press &quot;Update Birthdays&quot; button. It takes some time
     <message>
         <source>If enabled, Psi will send outcoming formatted messages with additional XHTML-IM (XEP-0071). Note: it&apos;s deprecated badly supported.</source>
         <translation>Якщо цю опцію ввімкнено, Psi надсилатиме вихідні форматовані повідомлення з додатковим XHTML-IM (XEP-0071). Примітка: цей стандарт вважається застарілим і погано підтримується.</translation>
+    </message>
+    <message>
+        <source>Deleting incomplete files…</source>
+        <translation>Видалення незавершених файлів…</translation>
+    </message>
+    <message>
+        <source>Freed %1. Files in use were kept.</source>
+        <translation>Звільнено %1. Файли, що використовувалися, було збережено.</translation>
+    </message>
+    <message>
+        <source>Show images and inline audio and video players. When disabled, media is shown as file cards and downloaded only on request.</source>
+        <translation>Відображати зображення, а також вбудовані аудіо- та відеоплеєри. Якщо цю опцію вимкнено, медіафайли відображатимуться у вигляді карток і завантажуватимуться лише за запитом.</translation>
+    </message>
+    <message>
+        <source>Pictures, voice messages and other media from contacts in your roster, and from your other devices, are downloaded and shown right away up to this size. Larger files and files from anyone else are downloaded only when you ask.</source>
+        <translation>Зображення, голосові повідомлення та інші медіафайли від контактів зі списку, а також з інших ваших пристроїв, завантажуються й відображаються одразу — за умови, що вони не перевищують цього розміру. Файли більшого розміру, а також файли від інших користувачів, завантажуються лише за вашим запитом.</translation>
+    </message>
+    <message>
+        <source>Show the number of characters in your message. This can be useful when using an SMS transport.</source>
+        <translation>Показувати кількість символів у вашому повідомленні. Це може бути корисним у разі використання SMS-транспорту.</translation>
+    </message>
+    <message>
+        <source>If enabled, Psi will display incoming messages using the contact&apos;s formatting, provided through the deprecated XHTML-IM extension (XEP-0071).</source>
+        <translation>Якщо цю опцію ввімкнено, Psi відображатиме вхідні повідомлення з використанням форматування, заданого контактом через застаріле розширення XHTML-IM (XEP-0071).</translation>
+    </message>
+    <message>
+        <source>If enabled, Psi will include formatting in outgoing messages using XHTML-IM (XEP-0071). This extension is deprecated and poorly supported.</source>
+        <translation>Якщо цю опцію ввімкнено, Psi додаватиме форматування до вихідних повідомлень за допомогою XHTML-IM (XEP-0071). Це розширення вважається застарілим і погано підтримується.</translation>
+    </message>
+    <message>
+        <source>Close tab</source>
+        <translation>Закрити вкладку</translation>
+    </message>
+    <message>
+        <source>Detach tab</source>
+        <translation>Відокремити вкладку</translation>
+    </message>
+    <message>
+        <source>Do nothing</source>
+        <translation>Нічого не робити</translation>
+    </message>
+    <message>
+        <source>Hide tab</source>
+        <translation>Приховати вкладку</translation>
     </message>
 </context>
 <context>
@@ -12913,6 +13649,26 @@ is online and then press &quot;Update Birthdays&quot; button. It takes some time
     <message>
         <source>The encryption keys of a call or whiteboard are confirmed with a trusted OMEMO device of the contact, and files are encrypted end to end (JET-OMEMO). Sessions that cannot be protected are refused instead of running unprotected. Contacts whose chat is not encrypted with OMEMO are not affected. Files to OMEMO contacts are encrypted whenever the contact supports it, also without this option.</source>
         <translation>Ключі шифрування для викликів або дошки для малювання підтверджуються через довірений пристрій контакту, що використовує OMEMO, а файли шифруються за принципом наскрізного шифрування (JET-OMEMO). Якщо сеанс неможливо захистити, він відхиляється — замість того, щоб відбуватися без захисту. Це не стосується контактів, чиє спілкування в чаті не зашифроване за допомогою OMEMO. Файли, що надсилаються контактам із підтримкою OMEMO, шифруються щоразу, коли такий контакт підтримує цю функцію, навіть якщо відповідна опція не активована окремо.</translation>
+    </message>
+    <message>
+        <source>Published profiles:</source>
+        <translation>Опубліковані профілі:</translation>
+    </message>
+    <message>
+        <source>Psi will verify this account&apos;s OMEMO 2 device list and bundles. A broken bundle for this device will be republished. Devices with no published bundle in either profile will be removed from the device lists and will stop receiving new encrypted messages.</source>
+        <translation>Psi перевірить список пристроїв OMEMO 2 та пакети даних для цього облікового запису. Пошкоджений пакет даних для певного пристрою буде опубліковано повторно. Пристрої, для яких у жодному з профілів немає опублікованого пакета даних, будуть вилучені зі списків пристроїв і перестануть отримувати нові зашифровані повідомлення.</translation>
+    </message>
+    <message>
+        <source>Manage OMEMO devices and publication</source>
+        <translation>Керування пристроями OMEMO та публікацією</translation>
+    </message>
+    <message>
+        <source>%1 — %2</source>
+        <translation>%1 — %2</translation>
+    </message>
+    <message>
+        <source>No encryption settings are available for this account.</source>
+        <translation>Для цього облікового запису немає доступних налаштувань шифрування.</translation>
     </message>
 </context>
 <context>
@@ -13713,6 +14469,10 @@ Please enter your passphrase below:</source>
     <message>
         <source>This plugin has no user configurable options</source>
         <translation>Даний плагін не має опцій для налаштування користувачем</translation>
+    </message>
+    <message>
+        <source>The plugin message was not sent without encryption.</source>
+        <translation>Повідомлення додатка не надіслано, оскільки його не можна передавати без шифрування.</translation>
     </message>
 </context>
 <context>
@@ -14535,15 +15295,15 @@ All of its message history, settings, and cached files will be deleted.</source>
     </message>
     <message>
         <source>DoH URL:</source>
-        <translation type="unfinished"></translation>
+        <translation>URL DoH:</translation>
     </message>
     <message>
         <source>DNS server:</source>
-        <translation type="unfinished"></translation>
+        <translation>DNS-сервер:</translation>
     </message>
     <message>
         <source>Test DNS...</source>
-        <translation type="unfinished"></translation>
+        <translation>Перевірити DNS...</translation>
     </message>
 </context>
 <context>
@@ -14585,15 +15345,15 @@ All of its message history, settings, and cached files will be deleted.</source>
     </message>
     <message>
         <source>DNS over HTTPS</source>
-        <translation type="unfinished"></translation>
+        <translation>DNS через HTTPS</translation>
     </message>
     <message>
         <source>DNS over TCP</source>
-        <translation type="unfinished"></translation>
+        <translation>DNS через TCP</translation>
     </message>
     <message>
         <source>A DNS server reached through this proxy. Accounts that use the proxy can look up their server with it (remote SRV lookup), so that no DNS query leaves this computer.</source>
-        <translation type="unfinished"></translation>
+        <translation>DNS-сервер, доступний через цей проксі. Облікові записи, які використовують проксі, можуть шукати свій сервер за його допомогою (віддалений пошук SRV), щоб жоден DNS-запит не залишав цей комп’ютер.</translation>
     </message>
 </context>
 <context>
@@ -14604,31 +15364,31 @@ All of its message history, settings, and cached files will be deleted.</source>
     </message>
     <message>
         <source>Test proxy DNS</source>
-        <translation type="unfinished"></translation>
+        <translation>Перевірити DNS проксі</translation>
     </message>
     <message>
         <source>Invalid proxy host or port.</source>
-        <translation type="unfinished"></translation>
+        <translation>Недійсне ім’я хоста або порт проксі.</translation>
     </message>
     <message>
         <source>Invalid DNS server address.</source>
-        <translation type="unfinished"></translation>
+        <translation>Недійсна адреса DNS-сервера.</translation>
     </message>
     <message>
         <source>XMPP domain to look up:</source>
-        <translation type="unfinished"></translation>
+        <translation>Домен XMPP для пошуку:</translation>
     </message>
     <message>
         <source>No XMPP server was found.</source>
-        <translation type="unfinished"></translation>
+        <translation>Сервер XMPP не знайдено.</translation>
     </message>
     <message>
         <source>No SRV, the domain:</source>
-        <translation type="unfinished"></translation>
+        <translation>Немає SRV, домен:</translation>
     </message>
     <message>
         <source>SRV %1:</source>
-        <translation type="unfinished"></translation>
+        <translation>SRV %1:</translation>
     </message>
 </context>
 <context>
@@ -15032,11 +15792,11 @@ Reason: %1.</source>
     </message>
     <message>
         <source>Bookmark synchronization failed</source>
-        <translation type="unfinished"></translation>
+        <translation>Не вдалося синхронізувати закладки</translation>
     </message>
     <message>
         <source>Serverless delivery failed</source>
-        <translation type="unfinished"></translation>
+        <translation>Помилка безсерверної доставки</translation>
     </message>
     <message>
         <source>Unsupported</source>
@@ -15044,7 +15804,27 @@ Reason: %1.</source>
     </message>
     <message>
         <source>Group chat whiteboards are not supported yet.</source>
-        <translation type="unfinished"></translation>
+        <translation>Дошки для малювання в групових чатах ще не підтримуються.</translation>
+    </message>
+    <message>
+        <source>No authenticated real JID for historical MUC sender %1</source>
+        <translation>Для відправника %1 у минулих повідомленнях MUC немає автентифікованого справжнього JID</translation>
+    </message>
+    <message>
+        <source>Could not read cached room message</source>
+        <translation>Не вдалося прочитати повідомлення кімнати з кешу</translation>
+    </message>
+    <message>
+        <source>Cannot create a room history decryption session</source>
+        <translation>Не вдається створити сеанс розшифрування історії кімнати</translation>
+    </message>
+    <message>
+        <source>The encrypted file key was not sent without encryption.</source>
+        <translation>Ключ до зашифрованого файлу не було надіслано без шифрування.</translation>
+    </message>
+    <message>
+        <source>Message NOT sent: %1</source>
+        <translation>Повідомлення НЕ надіслано: %1</translation>
     </message>
 </context>
 <context>
@@ -15597,6 +16377,14 @@ Reason: %1.</source>
         <source>Encryption</source>
         <translation>Шифрування</translation>
     </message>
+    <message>
+        <source>About PsiMedia</source>
+        <translation>Про PsiMedia</translation>
+    </message>
+    <message>
+        <source>About Psi&amp;Media</source>
+        <translation>Про Psi&amp;Media</translation>
+    </message>
 </context>
 <context>
     <name>PsiChatDlg</name>
@@ -15788,7 +16576,47 @@ Reason: %1.</source>
     </message>
     <message>
         <source>Whiteboard only</source>
-        <translation type="unfinished"></translation>
+        <translation>Лише дошка для малювання</translation>
+    </message>
+    <message>
+        <source>Delete locally</source>
+        <translation>Видалити локально</translation>
+    </message>
+    <message>
+        <source>Could not delete this message locally. Refresh history and try again.</source>
+        <translation>Не вдалося видалити це повідомлення локально. Оновіть історію та спробуйте ще раз.</translation>
+    </message>
+    <message>
+        <source>Cannot share files: the selected encryption method is unavailable.</source>
+        <translation>Не вдається надати доступ до файлів: вибраний метод шифрування недоступний.</translation>
+    </message>
+    <message>
+        <source>Encryption changed while uploading the file. Its key was not sent.</source>
+        <translation>Під час завантаження файлу шифрування змінилося. Його ключ не було надіслано.</translation>
+    </message>
+    <message>
+        <source>Select encryption method</source>
+        <translation>Виберіть метод шифрування</translation>
+    </message>
+    <message>
+        <source>The encrypted file was uploaded, but secure delivery is unavailable. Its key was not sent.</source>
+        <translation>Зашифрований файл було завантажено, але безпечна доставка недоступна. Ключ до нього не було надіслано.</translation>
+    </message>
+    <message>
+        <source>The chat changed while sending the file. Remaining messages were not sent.</source>
+        <translation>Під час надсилання файлу чат змінився. Решту повідомлень не було надіслано.</translation>
+    </message>
+    <message>
+        <source>Devices and fingerprints…</source>
+        <translation>Пристрої та відбитки…</translation>
+    </message>
+    <message>
+        <source>OMEMO</source>
+        <translation>OMEMO</translation>
+    </message>
+    <message>
+        <source>OpenPGP</source>
+        <translation>OpenPGP</translation>
     </message>
 </context>
 <context>
@@ -16242,11 +17070,11 @@ Migration is possible with Psi-0.15</source>
     </message>
     <message>
         <source>Call &amp;To</source>
-        <translation type="unfinished"></translation>
+        <translation>Подзвонити &amp;до</translation>
     </message>
     <message>
         <source>&amp;Whiteboard</source>
-        <translation type="unfinished"></translation>
+        <translation>&amp;Дошка для малювання</translation>
     </message>
 </context>
 <context>
@@ -16265,7 +17093,7 @@ Migration is possible with Psi-0.15</source>
     </message>
     <message>
         <source>Decline</source>
-        <translation type="unfinished"></translation>
+        <translation>Відхилити</translation>
     </message>
 </context>
 <context>
@@ -16396,6 +17224,74 @@ Migration is possible with Psi-0.15</source>
 This device&apos;s identity key is already trusted. Only its encryption session needs to be repaired.</source>
         <translation type="unfinished"></translation>
     </message>
+    <message>
+        <source>Review OMEMO devices — %1</source>
+        <translation>Переглянути пристрої OMEMO — %1</translation>
+    </message>
+    <message>
+        <source>Review new identity keys and session repair requests. Newly discovered devices are added to this list while it is open.</source>
+        <translation>Перегляньте нові ключі ідентифікації та запити на відновлення сеансу. Щойно виявлені пристрої додаються до цього списку, доки він відкритий.</translation>
+    </message>
+    <message>
+        <source>Action</source>
+        <translation>Дія</translation>
+    </message>
+    <message>
+        <source>Trust / approve selected verifies the checked identities and authorizes session repair only for rows marked for repair. Repair cannot recover the missed message. Not now leaves unresolved identities unchanged.</source>
+        <translation>Довіряти / схвалювати вибране перевіряє перевірені ідентифікаційні дані та авторизує відновлення сеансу лише для рядків, позначених для відновлення. Виправлення не може відновити пропущене повідомлення. «Не зараз» залишає невирішені ідентифікаційні дані незмінними.</translation>
+    </message>
+    <message>
+        <source>Trust / approve selected</source>
+        <translation>Довіряти / схвалити вибране</translation>
+    </message>
+    <message>
+        <source>Verify identity</source>
+        <translation>Підтвердити особу</translation>
+    </message>
+    <message>
+        <source>Could not decrypt a message: the encryption session with this device may need repair (%1)</source>
+        <translation>Не вдалося розшифрувати повідомлення: можливо, сеанс шифрування з цим пристроєм потребує відновлення (%1)</translation>
+    </message>
+    <message>
+        <source>The selected encryption method does not support groupchat</source>
+        <translation>Вибраний метод шифрування не підтримує групові чати</translation>
+    </message>
+    <message>
+        <source>Checking room encryption requirements</source>
+        <translation>Перевірка вимог до шифрування кімнати</translation>
+    </message>
+    <message>
+        <source>This encryption method requires a members-only room</source>
+        <translation>Цей метод шифрування вимагає кімнати, доступної лише для учасників.</translation>
+    </message>
+    <message>
+        <source>This encryption method requires a non-anonymous room</source>
+        <translation>Цей метод шифрування вимагає неанонімної кімнати</translation>
+    </message>
+    <message>
+        <source>This account&apos;s server cannot publish OMEMO 2 keys for groupchat</source>
+        <translation>Сервер цього облікового запису не може публікувати ключі OMEMO 2 для групового чату</translation>
+    </message>
+    <message>
+        <source>The OMEMO 2 profile is not ready for groupchat</source>
+        <translation>Профіль OMEN 2 не готовий до групового чату</translation>
+    </message>
+    <message>
+        <source>No encryption</source>
+        <translation>Без шифрування</translation>
+    </message>
+    <message>
+        <source>%1 (unavailable)</source>
+        <translation>%1 (недоступно)</translation>
+    </message>
+    <message>
+        <source>The selected encryption method is unavailable.</source>
+        <translation>Вибраний метод шифрування недоступний.</translation>
+    </message>
+    <message>
+        <source>Extra</source>
+        <translation>Додатково</translation>
+    </message>
 </context>
 <context>
     <name>PsiGroupChatBrowseWindow</name>
@@ -16470,7 +17366,7 @@ Would you like to activate that session now?</source>
     <name>PsiMedia::ScreenCapture</name>
     <message>
         <source>The media backend does not support screen sharing.</source>
-        <translation type="unfinished"></translation>
+        <translation>Медіа-бекенд не підтримує спільний доступ до екрана.</translation>
     </message>
 </context>
 <context>
@@ -16686,11 +17582,11 @@ Would you like to activate that session now?</source>
     </message>
     <message>
         <source>invites you to a whiteboard</source>
-        <translation type="unfinished"></translation>
+        <translation>запрошує вас до дошки для малювання</translation>
     </message>
     <message>
         <source>is calling you</source>
-        <translation type="unfinished"></translation>
+        <translation>телефонує вам</translation>
     </message>
 </context>
 <context>
@@ -16701,7 +17597,7 @@ Would you like to activate that session now?</source>
     </message>
     <message>
         <source>Decline</source>
-        <translation type="unfinished"></translation>
+        <translation>Відхилити</translation>
     </message>
 </context>
 <context>
@@ -16715,11 +17611,11 @@ Would you like to activate that session now?</source>
     <name>PsiTextView</name>
     <message>
         <source>unknown size</source>
-        <translation type="unfinished"></translation>
+        <translation>невідомий розмір</translation>
     </message>
     <message>
         <source>Shared media is downloading (%1, %2)</source>
-        <translation type="unfinished"></translation>
+        <translation>Завантажується спільний медіафайл (%1, %2)</translation>
     </message>
 </context>
 <context>
@@ -18480,7 +19376,7 @@ Thanks for your patience.</source>
     </message>
     <message>
         <source>Save file</source>
-        <translation type="unfinished"></translation>
+        <translation>Зберегти файл</translation>
     </message>
     <message>
         <source>No download source</source>
@@ -18488,11 +19384,11 @@ Thanks for your patience.</source>
     </message>
     <message>
         <source>Transferring, end-to-end encrypted</source>
-        <translation type="unfinished"></translation>
+        <translation>Передача, наскрізне шифрування</translation>
     </message>
     <message>
         <source>Finishing</source>
-        <translation type="unfinished"></translation>
+        <translation>Завершення</translation>
     </message>
     <message>
         <source>Done</source>
@@ -18500,23 +19396,123 @@ Thanks for your patience.</source>
     </message>
     <message>
         <source>Failed</source>
-        <translation type="unfinished"></translation>
+        <translation>Помилка</translation>
     </message>
     <message>
         <source>Native message layout</source>
-        <translation type="unfinished"></translation>
+        <translation>Вбудований макет повідомлень</translation>
     </message>
     <message>
         <source>%1 invites you to a whiteboard</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 запрошує вас до дошки для малювання</translation>
     </message>
     <message>
         <source>Downloading: %1%</source>
-        <translation type="unfinished"></translation>
+        <translation>Завантаження: %1%</translation>
     </message>
     <message>
         <source>Downloading…</source>
-        <translation type="unfinished"></translation>
+        <translation>Завантаження…</translation>
+    </message>
+    <message>
+        <source>Local image is missing or too large</source>
+        <translation>Локальне зображення відсутнє або занадто велике</translation>
+    </message>
+    <message>
+        <source>Cannot decode image</source>
+        <translation>Не вдається декодувати зображення</translation>
+    </message>
+    <message>
+        <source>Unsupported image dimensions</source>
+        <translation>Непідтримувані розміри зображення</translation>
+    </message>
+    <message>
+        <source>Image file unavailable</source>
+        <translation>Файл зображення недоступний</translation>
+    </message>
+    <message>
+        <source>Cannot open encrypted media</source>
+        <translation>Не вдається відкрити зашифрований носій</translation>
+    </message>
+    <message>
+        <source>Media authentication failed</source>
+        <translation>Не вдалося автентифікувати носій</translation>
+    </message>
+    <message>
+        <source>Cannot verify media checksum</source>
+        <translation>Не вдається перевірити контрольну суму носія</translation>
+    </message>
+    <message>
+        <source>Media checksum mismatch</source>
+        <translation>Невідповідність контрольної суми носія</translation>
+    </message>
+    <message>
+        <source>Legacy fingerprint (Curve25519): %1</source>
+        <translation>Застарілий відбиток (Curve25519): %1</translation>
+    </message>
+    <message>
+        <source>Server capabilities unknown</source>
+        <translation>Можливості сервера невідомі</translation>
+    </message>
+    <message>
+        <source>Unavailable locally</source>
+        <translation>Недоступно локально</translation>
+    </message>
+    <message>
+        <source>Unavailable on this server</source>
+        <translation>На цьому сервері недоступно</translation>
+    </message>
+    <message>
+        <source>Awaiting publication</source>
+        <translation>Очікує на публікацію</translation>
+    </message>
+    <message>
+        <source>Publishing keys…</source>
+        <translation>Публікація ключів…</translation>
+    </message>
+    <message>
+        <source>Ready</source>
+        <translation>Готовий</translation>
+    </message>
+    <message>
+        <source>Publication failed</source>
+        <translation>Публікація не вдалася</translation>
+    </message>
+    <message>
+        <source>Could not publish the exported skin directory.</source>
+        <translation>Не вдалося опублікувати теку з експортованим оформленням.</translation>
+    </message>
+    <message>
+        <source>Could not read skin image: %1</source>
+        <translation>Не вдалося прочитати зображення оформлення: %1</translation>
+    </message>
+    <message>
+        <source>Could not resolve skin image: %1</source>
+        <translation>Не вдалося визначити шлях до зображення оформлення: %1</translation>
+    </message>
+    <message>
+        <source>Could not write %1.</source>
+        <translation>Не вдалося записати %1.</translation>
+    </message>
+    <message>
+        <source>Missing or unsupported skin image: %1</source>
+        <translation>Зображення оформлення відсутнє або не підтримується: %1</translation>
+    </message>
+    <message>
+        <source>The export directory already exists: %1</source>
+        <translation>Тека для експорту вже існує: %1</translation>
+    </message>
+    <message>
+        <source>The selected skin is not valid.</source>
+        <translation>Вибране оформлення некоректне.</translation>
+    </message>
+    <message>
+        <source>The skin contains an unsupported path reference: %1</source>
+        <translation>В оформленні вказано непідтримуваний шлях: %1</translation>
+    </message>
+    <message>
+        <source>The skin package exceeds its size or file count limit.</source>
+        <translation>Перевищено допустимий розмір пакунка оформлення або кількість файлів у ньому.</translation>
     </message>
 </context>
 <context>
@@ -18738,19 +19734,19 @@ The first time you install this plugin, you need to log on to all of your accoun
     <name>ScreenShareCapture</name>
     <message>
         <source>Choose what to share</source>
-        <translation type="unfinished"></translation>
+        <translation>Виберіть, чим поділитися</translation>
     </message>
     <message>
         <source>Share a display or a single window</source>
-        <translation type="unfinished"></translation>
+        <translation>Поділитися екраном або окремим вікном</translation>
     </message>
     <message>
         <source>Displays</source>
-        <translation type="unfinished"></translation>
+        <translation>Екрани</translation>
     </message>
     <message>
         <source>Windows</source>
-        <translation type="unfinished"></translation>
+        <translation>Вікна</translation>
     </message>
     <message>
         <source>Share</source>
@@ -19617,6 +20613,14 @@ Reason: %1</source>
         <source>Set chat topic</source>
         <translation>Встановити тему чату</translation>
     </message>
+    <message>
+        <source>Cancel message correction</source>
+        <translation>Скасувати виправлення повідомлення</translation>
+    </message>
+    <message>
+        <source>Edit last sent message</source>
+        <translation>Редагувати останнє надіслане повідомлення</translation>
+    </message>
 </context>
 <context>
     <name>ShowChangeLogForm</name>
@@ -19816,6 +20820,90 @@ This allows all settings (icons, toolbar layout) to be picked up correctly. </so
     <message>
         <source>&lt;a href=&quot;https://psi-im.org/wiki/doku.php?id=en:plugins#skins_plugin&quot;&gt;Wiki (Online)&lt;/a&gt;</source>
         <translation>&lt;a href=&quot;https://psi-im.org/wiki/doku.php?id=en:plugins#skins_plugin&quot;&gt;Опис (в інтернеті)&lt;/a&gt;</translation>
+    </message>
+    <message>
+        <source>Name</source>
+        <translation>Ім&apos;я</translation>
+    </message>
+    <message>
+        <source>Author</source>
+        <translation>Автор</translation>
+    </message>
+    <message>
+        <source>Version</source>
+        <translation>Версія</translation>
+    </message>
+    <message>
+        <source>Actions</source>
+        <translation>Дії</translation>
+    </message>
+    <message>
+        <source>Overwrite selected skin with the current settings</source>
+        <translation>Перезаписати вибраний скін поточними налаштуваннями</translation>
+    </message>
+    <message>
+        <source>Reset CSS-related settings to default skin values</source>
+        <translation>Скинути налаштування, пов&apos;язані з CSS, до значень скіна за замовчуванням</translation>
+    </message>
+    <message>
+        <source>Reset CSS Style</source>
+        <translation>Скинути стилі CSS</translation>
+    </message>
+    <message>
+        <source>Show skin information</source>
+        <translation>Показати інформацію про скін</translation>
+    </message>
+    <message>
+        <source>Apply skin</source>
+        <translation>Застосувати скін</translation>
+    </message>
+    <message>
+        <source>Remove skin</source>
+        <translation>Видалити скін</translation>
+    </message>
+    <message>
+        <source>Are you sure you want to delete the skin &quot;%1&quot;? This will permanently remove the skin file.</source>
+        <translation>Ви впевнені, що хочете видалити &quot;%1&quot;? Це призведе до остаточного видалення файлу скіна.</translation>
+    </message>
+    <message>
+        <source>Are you sure you want to reset all CSS-related options to their default values?</source>
+        <translation>Ви впевнені, що хочете скинути всі налаштування, пов’язані з CSS, до їхніх значень за замовчуванням?</translation>
+    </message>
+    <message>
+        <source>Default skin is invalid!</source>
+        <translation>Скін за замовчуванням — невірний!</translation>
+    </message>
+    <message>
+        <source>Reset %1 CSS-related option(s) to default values.</source>
+        <translation>Скинути %1 параметр(и), пов’язані з CSS, до значень за замовчуванням.</translation>
+    </message>
+    <message>
+        <source>Do you want to apply %1 skin?</source>
+        <translation>Бажаєте застосувати скін %1?</translation>
+    </message>
+    <message>
+        <source>Could not encode the skin preview.</source>
+        <translation>Не вдалося закодувати зображення для попереднього перегляду оформлення.</translation>
+    </message>
+    <message>
+        <source>Export</source>
+        <translation>Експорт</translation>
+    </message>
+    <message>
+        <source>Export Skin</source>
+        <translation>Експортувати оформлення</translation>
+    </message>
+    <message>
+        <source>Export Skin to Folder</source>
+        <translation>Експортувати оформлення до теки</translation>
+    </message>
+    <message>
+        <source>Export the selected skin and its images for distribution</source>
+        <translation>Експортувати вибране оформлення разом із зображеннями для поширення</translation>
+    </message>
+    <message>
+        <source>Skin exported to %1. Publish that directory to distribute it.</source>
+        <translation>Оформлення експортовано до %1. Щоб поділитися ним, опублікуйте цю теку.</translation>
     </message>
 </context>
 <context>
@@ -21310,23 +22398,23 @@ Do you still want to close the window?</source>
     </message>
     <message>
         <source>Answered on another device.</source>
-        <translation type="unfinished"></translation>
+        <translation>Відповідь надано на іншому пристрої.</translation>
     </message>
     <message>
         <source>Declined on another device.</source>
-        <translation type="unfinished"></translation>
+        <translation>Відхилено на іншому пристрої.</translation>
     </message>
     <message>
         <source>The whiteboard invitation was declined.</source>
-        <translation type="unfinished"></translation>
+        <translation>Запрошення до дошки для малювання відхилено.</translation>
     </message>
     <message>
         <source>The whiteboard invitation was withdrawn.</source>
-        <translation type="unfinished"></translation>
+        <translation>Запрошення до дошки для малювання відкликано.</translation>
     </message>
     <message>
         <source>The whiteboard session has ended.</source>
-        <translation type="unfinished"></translation>
+        <translation>Сеанс дошки для малювання завершено.</translation>
     </message>
 </context>
 <context>
@@ -21345,7 +22433,7 @@ Do you still want to close the window?</source>
     </message>
     <message>
         <source>Clear the whiteboard for everyone</source>
-        <translation type="unfinished"></translation>
+        <translation>Очистити дошку для всіх</translation>
     </message>
     <message>
         <source>Clear the whiteboard</source>
@@ -21369,11 +22457,11 @@ Do you still want to close the window?</source>
     </message>
     <message>
         <source>Import SVG</source>
-        <translation type="unfinished"></translation>
+        <translation>Імпортувати SVG</translation>
     </message>
     <message>
         <source>Add the drawing of an SVG file</source>
-        <translation type="unfinished"></translation>
+        <translation>Додати малюнок із файлу SVG</translation>
     </message>
     <message>
         <source>Thin stroke</source>
@@ -21401,23 +22489,23 @@ Do you still want to close the window?</source>
     </message>
     <message>
         <source>Draw lines</source>
-        <translation type="unfinished"></translation>
+        <translation>Малювати лінії</translation>
     </message>
     <message>
         <source>Draw rectangles</source>
-        <translation type="unfinished"></translation>
+        <translation>Малювати прямокутники</translation>
     </message>
     <message>
         <source>Draw ellipses</source>
-        <translation type="unfinished"></translation>
+        <translation>Малювати еліпси</translation>
     </message>
     <message>
         <source>Draw rhombuses</source>
-        <translation type="unfinished"></translation>
+        <translation>Малювати ромби</translation>
     </message>
     <message>
         <source>Add text</source>
-        <translation type="unfinished"></translation>
+        <translation>Додати текст</translation>
     </message>
     <message>
         <source>Add images</source>
@@ -21429,11 +22517,11 @@ Do you still want to close the window?</source>
     </message>
     <message>
         <source>Controls</source>
-        <translation type="unfinished"></translation>
+        <translation>Керування</translation>
     </message>
     <message>
         <source>Mouse and keyboard controls</source>
-        <translation type="unfinished"></translation>
+        <translation>Керування мишею та клавіатурою</translation>
     </message>
     <message>
         <source>Whiteboard toolbar</source>
@@ -21441,67 +22529,67 @@ Do you still want to close the window?</source>
     </message>
     <message>
         <source>Right-click or Control-click</source>
-        <translation type="unfinished"></translation>
+        <translation>Клацання правою кнопкою або клацання з клавішею Control</translation>
     </message>
     <message>
         <source>Right-drag (two-finger click and drag on a trackpad)</source>
-        <translation type="unfinished"></translation>
+        <translation>Перетягування правою кнопкою (на трекпаді — клацання двома пальцями й перетягування)</translation>
     </message>
     <message>
         <source>Space + drag, or two-finger scroll</source>
-        <translation type="unfinished"></translation>
+        <translation>Пробіл + перетягування або прокручування двома пальцями</translation>
     </message>
     <message>
         <source>%1 + scroll, or pinch</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 + прокручування або масштабування жестом</translation>
     </message>
     <message>
         <source>Ctrl</source>
-        <translation type="unfinished"></translation>
+        <translation>Ctrl</translation>
     </message>
     <message>
         <source>Alt</source>
-        <translation type="unfinished"></translation>
+        <translation>Alt</translation>
     </message>
     <message>
         <source>Shift</source>
-        <translation type="unfinished"></translation>
+        <translation>Shift</translation>
     </message>
     <message>
         <source>Right-click</source>
-        <translation type="unfinished"></translation>
+        <translation>Клацання правою кнопкою</translation>
     </message>
     <message>
         <source>Right-drag</source>
-        <translation type="unfinished"></translation>
+        <translation>Перетягування правою кнопкою</translation>
     </message>
     <message>
         <source>Middle-drag or Space + drag; the wheel scrolls</source>
-        <translation type="unfinished"></translation>
+        <translation>Перетягування середньою кнопкою або Пробіл + перетягування; колесо прокручує</translation>
     </message>
     <message>
         <source>%1 + wheel, or pinch on a touchpad</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 + колесо або масштабування жестом на тачпаді</translation>
     </message>
     <message>
         <source>Drawing</source>
-        <translation type="unfinished"></translation>
+        <translation>Малювання</translation>
     </message>
     <message>
         <source>Draw with the current tool</source>
-        <translation type="unfinished"></translation>
+        <translation>Малювати поточним інструментом</translation>
     </message>
     <message>
         <source>Left button</source>
-        <translation type="unfinished"></translation>
+        <translation>Ліва кнопка</translation>
     </message>
     <message>
         <source>Straight line</source>
-        <translation type="unfinished"></translation>
+        <translation>Пряма лінія</translation>
     </message>
     <message>
         <source>%1 + drag with the pen</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 + перетягування олівцем</translation>
     </message>
     <message>
         <source>Tools</source>
@@ -21509,63 +22597,63 @@ Do you still want to close the window?</source>
     </message>
     <message>
         <source>V select, P pen, L line, R rectangle, O ellipse, D rhombus, T text, I image, E eraser</source>
-        <translation type="unfinished"></translation>
+        <translation>V — вибір, P — олівець, L — лінія, R — прямокутник, O — еліпс, D — ромб, T — текст, I — зображення, E — гумка</translation>
     </message>
     <message>
         <source>Square, circle</source>
-        <translation type="unfinished"></translation>
+        <translation>Квадрат, коло</translation>
     </message>
     <message>
         <source>%1 + drag with the rectangle or ellipse tool</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 + перетягування інструментом прямокутника або еліпса</translation>
     </message>
     <message>
         <source>Stroke width and text size</source>
-        <translation type="unfinished"></translation>
+        <translation>Ширина штриха та розмір тексту</translation>
     </message>
     <message>
         <source>Selection</source>
-        <translation type="unfinished"></translation>
+        <translation>Вибір</translation>
     </message>
     <message>
         <source>Select and move</source>
-        <translation type="unfinished"></translation>
+        <translation>Вибір і переміщення</translation>
     </message>
     <message>
         <source>%1 + drag an item (or the Select tool)</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 + перетягування елемента (або інструмент «Вибір»)</translation>
     </message>
     <message>
         <source>Select an area</source>
-        <translation type="unfinished"></translation>
+        <translation>Вибрати область</translation>
     </message>
     <message>
         <source>%1 + drag on the empty canvas</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 + перетягування на порожньому полотні</translation>
     </message>
     <message>
         <source>Add to or remove from the selection</source>
-        <translation type="unfinished"></translation>
+        <translation>Додати до вибору або вилучити з нього</translation>
     </message>
     <message>
         <source>%1 + %2 + click</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 + %2 + клацання</translation>
     </message>
     <message>
         <source>Select all / deselect</source>
-        <translation type="unfinished"></translation>
+        <translation>Вибрати все / скасувати вибір</translation>
     </message>
     <message>
         <source>%1 / Esc</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 / Esc</translation>
     </message>
     <message>
         <source>Move by 1 or 10 units</source>
-        <translation type="unfinished"></translation>
+        <translation>Переміщення на 1 або 10 одиниць</translation>
     </message>
     <message>
         <source>Arrow keys / %1 + arrow keys</source>
-        <translation type="unfinished"></translation>
+        <translation>Стрілки / %1 + стрілки</translation>
     </message>
     <message>
         <source>Scale</source>
@@ -21573,7 +22661,7 @@ Do you still want to close the window?</source>
     </message>
     <message>
         <source>%1 + %2 + drag the selection, or + and −</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 + %2 + перетягування вибору або + та −</translation>
     </message>
     <message>
         <source>Rotate</source>
@@ -21581,11 +22669,11 @@ Do you still want to close the window?</source>
     </message>
     <message>
         <source>%1, %2 + wheel, or , and . (15°), &lt; and &gt; (1°)</source>
-        <translation type="unfinished"></translation>
+        <translation>%1, %2 + колесо або , та . (15°), &lt; та &gt; (1°)</translation>
     </message>
     <message>
         <source>Duplicate</source>
-        <translation type="unfinished"></translation>
+        <translation>Дублювати</translation>
     </message>
     <message>
         <source>Delete</source>
@@ -21593,35 +22681,35 @@ Do you still want to close the window?</source>
     </message>
     <message>
         <source>Delete or Backspace</source>
-        <translation type="unfinished"></translation>
+        <translation>Delete або Backspace</translation>
     </message>
     <message>
         <source>Group / ungroup</source>
-        <translation type="unfinished"></translation>
+        <translation>Групувати / розгрупувати</translation>
     </message>
     <message>
         <source>%1 / %2</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 / %2</translation>
     </message>
     <message>
         <source>Bring forward / send backward</source>
-        <translation type="unfinished"></translation>
+        <translation>Підняти / опустити</translation>
     </message>
     <message>
         <source>Page Up / Page Down</source>
-        <translation type="unfinished"></translation>
+        <translation>Page Up / Page Down</translation>
     </message>
     <message>
         <source>Bring to front / send to back</source>
-        <translation type="unfinished"></translation>
+        <translation>На передній план / на задній план</translation>
     </message>
     <message>
         <source>Home / End</source>
-        <translation type="unfinished"></translation>
+        <translation>Home / End</translation>
     </message>
     <message>
         <source>Item menu</source>
-        <translation type="unfinished"></translation>
+        <translation>Меню елемента</translation>
     </message>
     <message>
         <source>View</source>
@@ -21629,35 +22717,35 @@ Do you still want to close the window?</source>
     </message>
     <message>
         <source>Zoom</source>
-        <translation type="unfinished"></translation>
+        <translation>Масштаб</translation>
     </message>
     <message>
         <source>%1, %2 / %3</source>
-        <translation type="unfinished"></translation>
+        <translation>%1, %2 / %3</translation>
     </message>
     <message>
         <source>Fit the canvas</source>
-        <translation type="unfinished"></translation>
+        <translation>Вписати полотно</translation>
     </message>
     <message>
         <source>Pan a zoomed canvas</source>
-        <translation type="unfinished"></translation>
+        <translation>Переміщати збільшене полотно</translation>
     </message>
     <message>
         <source>Images</source>
-        <translation type="unfinished"></translation>
+        <translation>Зображення</translation>
     </message>
     <message>
         <source>Insert</source>
-        <translation type="unfinished"></translation>
+        <translation>Вставити</translation>
     </message>
     <message>
         <source>Drop image files on the canvas, paste with %1, or click with the image tool</source>
-        <translation type="unfinished"></translation>
+        <translation>Перетягніть файли зображень на полотно, вставте за допомогою %1 або клацніть інструментом зображення</translation>
     </message>
     <message>
         <source>Whiteboard Controls</source>
-        <translation type="unfinished"></translation>
+        <translation>Керування дошкою для малювання</translation>
     </message>
     <message>
         <source>Set new width:</source>
@@ -21677,7 +22765,7 @@ Do you still want to close the window?</source>
     </message>
     <message>
         <source>Save Whiteboard</source>
-        <translation type="unfinished"></translation>
+        <translation>Зберегти дошку для малювання</translation>
     </message>
     <message>
         <source>Scalable Vector Graphics (*.svg)</source>
@@ -21685,7 +22773,7 @@ Do you still want to close the window?</source>
     </message>
     <message>
         <source>The file is not an SVG document.</source>
-        <translation type="unfinished"></translation>
+        <translation>Файл не є документом SVG.</translation>
     </message>
 </context>
 <context>
@@ -21696,11 +22784,11 @@ Do you still want to close the window?</source>
     </message>
     <message>
         <source>Images (*.png *.jpg *.jpeg *.gif *.bmp *.webp)</source>
-        <translation type="unfinished"></translation>
+        <translation>Зображення (*.png *.jpg *.jpeg *.gif *.bmp *.webp)</translation>
     </message>
     <message>
         <source>Add text</source>
-        <translation type="unfinished"></translation>
+        <translation>Додати текст</translation>
     </message>
     <message>
         <source>Text:</source>
@@ -21844,7 +22932,7 @@ Do you still want to close the window?</source>
     <name>XMPP::JT_Message</name>
     <message>
         <source>Unable to serialize message stanza</source>
-        <translation type="unfinished"></translation>
+        <translation>Не вдалося серіалізувати станзу повідомлення</translation>
     </message>
 </context>
 <context>
@@ -21862,78 +22950,78 @@ Do you still want to close the window?</source>
     <name>XMPP::LinkLocalService</name>
     <message>
         <source>The serverless name is too long for DNS-SD.</source>
-        <translation type="unfinished"></translation>
+        <translation>Безсерверне ім’я задовге для DNS-SD.</translation>
     </message>
     <message>
         <source>Cannot publish the serverless address on this network.</source>
-        <translation type="unfinished"></translation>
+        <translation>Не вдається опублікувати безсерверну адресу в цій мережі.</translation>
     </message>
     <message>
         <source>Cannot announce serverless presence.</source>
-        <translation type="unfinished"></translation>
+        <translation>Не вдається оголосити безсерверну присутність.</translation>
     </message>
     <message>
         <source>Cannot find the peer&apos;s TCP service.</source>
-        <translation type="unfinished"></translation>
+        <translation>Не вдається знайти TCP-службу співрозмовника.</translation>
     </message>
     <message>
         <source>Cannot bind to the selected network interface.</source>
-        <translation type="unfinished"></translation>
+        <translation>Не вдається прив’язатися до вибраного мережевого інтерфейсу.</translation>
     </message>
     <message>
         <source>Too many serverless connections.</source>
-        <translation type="unfinished"></translation>
+        <translation>Забагато безсерверних з’єднань.</translation>
     </message>
     <message>
         <source>The peer&apos;s TCP connection failed.</source>
-        <translation type="unfinished"></translation>
+        <translation>TCP-з’єднання зі співрозмовником не вдалося.</translation>
     </message>
     <message>
         <source>Serverless peer lookup timed out.</source>
-        <translation type="unfinished"></translation>
+        <translation>Час очікування пошуку безсерверного співрозмовника минув.</translation>
     </message>
     <message>
         <source>Invalid serverless user@machine identity.</source>
-        <translation type="unfinished"></translation>
+        <translation>Неприпустима безсерверна ідентичність user@machine.</translation>
     </message>
     <message>
         <source>Cannot start serverless messaging on the selected network interface or port.</source>
-        <translation type="unfinished"></translation>
+        <translation>Не вдається запустити безсерверний обмін повідомленнями на вибраному мережевому інтерфейсі або порту.</translation>
     </message>
     <message>
         <source>Serverless discovery failed.</source>
-        <translation type="unfinished"></translation>
+        <translation>Не вдалося виконати безсерверне виявлення.</translation>
     </message>
     <message>
         <source>This Iris build does not include JDNS serverless discovery.</source>
-        <translation type="unfinished"></translation>
+        <translation>Ця збірка Iris не містить безсерверного виявлення JDNS.</translation>
     </message>
     <message>
         <source>This user is no longer visible on the local network.</source>
-        <translation type="unfinished"></translation>
+        <translation>Цей користувач більше не видимий у локальній мережі.</translation>
     </message>
     <message>
         <source>Too many pending serverless messages or connections.</source>
-        <translation type="unfinished"></translation>
+        <translation>Забагато безсерверних повідомлень або з’єднань в очікуванні.</translation>
     </message>
 </context>
 <context>
     <name>XMPP::RemoteNameProvider</name>
     <message>
         <source>The connection to the DNS server was refused</source>
-        <translation type="unfinished"></translation>
+        <translation>З’єднання з DNS-сервером відхилено</translation>
     </message>
     <message>
         <source>The DNS server host was not found</source>
-        <translation type="unfinished"></translation>
+        <translation>Вузол DNS-сервера не знайдено</translation>
     </message>
     <message>
         <source>Could not connect to the proxy</source>
-        <translation type="unfinished"></translation>
+        <translation>Не вдалося підключитися до проксі</translation>
     </message>
     <message>
         <source>The proxy refused the connection to the DNS server</source>
-        <translation type="unfinished"></translation>
+        <translation>Проксі відхилив з’єднання з DNS-сервером</translation>
     </message>
     <message>
         <source>Proxy authentication failed</source>
@@ -21941,55 +23029,55 @@ Do you still want to close the window?</source>
     </message>
     <message>
         <source>The connection to the DNS server failed</source>
-        <translation type="unfinished"></translation>
+        <translation>Не вдалося встановити з’єднання з DNS-сервером</translation>
     </message>
     <message>
         <source>Invalid DNS server address</source>
-        <translation type="unfinished"></translation>
+        <translation>Неприпустима адреса DNS-сервера</translation>
     </message>
     <message>
         <source>The DNS resolver failed to start</source>
-        <translation type="unfinished"></translation>
+        <translation>Не вдалося запустити DNS-резолвер</translation>
     </message>
     <message>
         <source>Could not start the DNS lookup</source>
-        <translation type="unfinished"></translation>
+        <translation>Не вдалося розпочати пошук DNS</translation>
     </message>
     <message>
         <source>DNS server %1 did not answer in time</source>
-        <translation type="unfinished"></translation>
+        <translation>DNS-сервер %1 не відповів вчасно</translation>
     </message>
     <message>
         <source>Unsupported proxy type for DNS</source>
-        <translation type="unfinished"></translation>
+        <translation>Непідтримуваний тип проксі для DNS</translation>
     </message>
     <message>
         <source>The connection to DNS server %1 was lost</source>
-        <translation type="unfinished"></translation>
+        <translation>З’єднання з DNS-сервером %1 втрачено</translation>
     </message>
     <message>
         <source>TLS is not available for DNS over HTTPS</source>
-        <translation type="unfinished"></translation>
+        <translation>TLS недоступний для DNS over HTTPS</translation>
     </message>
     <message>
         <source>The certificate of DNS server %1 is not valid</source>
-        <translation type="unfinished"></translation>
+        <translation>Сертифікат DNS-сервера %1 недійсний</translation>
     </message>
     <message>
         <source>TLS with DNS server %1 failed</source>
-        <translation type="unfinished"></translation>
+        <translation>Не вдалося встановити TLS-з’єднання з DNS-сервером %1</translation>
     </message>
     <message>
         <source>Invalid HTTP reply from DNS server %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Неприпустима HTTP-відповідь від DNS-сервера %1</translation>
     </message>
     <message>
         <source>DNS server %1 answered with HTTP status %2</source>
-        <translation type="unfinished"></translation>
+        <translation>DNS-сервер %1 відповів зі статусом HTTP %2</translation>
     </message>
     <message>
         <source>Remote DNS is not available: Iris was built without JDNS</source>
-        <translation type="unfinished"></translation>
+        <translation>Віддалений DNS недоступний: Iris зібрано без JDNS</translation>
     </message>
 </context>
 <context>
@@ -22817,6 +23905,10 @@ You should authenticate %1 as well by asking your own question.</source>
         <source>OTR encryption policy</source>
         <translation>Політика шифрування OTR</translation>
     </message>
+    <message>
+        <source>OTR policy for all accounts</source>
+        <translation>Політика OTR для всіх облікових записів</translation>
+    </message>
 </context>
 <context>
     <name>psiotr::FingerprintWidget</name>
@@ -22946,6 +24038,22 @@ You should authenticate %1 as well by asking your own question.</source>
     <message>
         <source>Confirm action</source>
         <translation>Підтвердити дію</translation>
+    </message>
+    <message>
+        <source>Delete the OTR key for %1?
+
+Fingerprint: %2</source>
+        <translation>Видалити ключ OTR для %1?
+
+Відбиток: %2</translation>
+    </message>
+    <message>
+        <source>Replace the OTR key for %1?
+
+Fingerprint: %2</source>
+        <translation>Замінити ключ OTR для %1?
+
+Відбиток: %2</translation>
     </message>
 </context>
 <context>
@@ -23601,6 +24709,1598 @@ p, li { white-space: pre-wrap; }
     <message>
         <source>&lt;a href=&quot;https://psi-im.org/wiki/doku.php?id=en:plugins#yandex_narod_plugin&quot;&gt;wiki (online)&lt;/a&gt;</source>
         <translation>&lt;a href=&quot;https://psi-im.org/wiki/doku.php?id=en:plugins#yandex_narod_plugin&quot;&gt;Опис (в інтернеті)&lt;/a&gt;</translation>
+    </message>
+</context>
+<context>
+    <name>CertItemPrivateLoaderPrivate</name>
+    <message>
+        <source>Error</source>
+        <translation>Помилка</translation>
+    </message>
+    <message>
+        <source>Error accessing private key.
+Reason: %1</source>
+        <translation>Помилка доступу до закритого ключа.
+Причина: %1</translation>
+    </message>
+</context>
+<context>
+    <name>CertItemStore</name>
+    <message>
+        <source>(not usable)</source>
+        <translation>(непридатний для використання)</translation>
+    </message>
+</context>
+<context>
+    <name>CertItemStorePrivate</name>
+    <message>
+        <source>Incorrect passphrase.</source>
+        <translation>Неправильна кодова фраза.</translation>
+    </message>
+    <message>
+        <source>Unable to open or read file.</source>
+        <translation>Не вдається відкрити або прочитати файл.</translation>
+    </message>
+    <message>
+        <source>Unable to decode format.</source>
+        <translation>Не вдалося розкодувати формат.</translation>
+    </message>
+    <message>
+        <source>Error</source>
+        <translation>Помилка</translation>
+    </message>
+    <message>
+        <source>Error importing certificate and private key.
+Reason: %1</source>
+        <translation>Помилка імпорту сертифіката та закритого ключа.
+Причина: %1</translation>
+    </message>
+</context>
+<context>
+    <name>CertView</name>
+    <message>
+        <source>View Certificate</source>
+        <translation>Переглянути сертифікат</translation>
+    </message>
+</context>
+<context>
+    <name>CertViewDlg</name>
+    <message>
+        <source>Common Name (CN)</source>
+        <translation>Загальноприйняте ім&apos;я (CN)</translation>
+    </message>
+    <message>
+        <source>Email Address</source>
+        <translation>Адреса електронної пошти</translation>
+    </message>
+    <message>
+        <source>PKCS#9 Email Address</source>
+        <translation>Адреса електронної пошти PKCS#9</translation>
+    </message>
+    <message>
+        <source>Organization (O)</source>
+        <translation>Організація (О)</translation>
+    </message>
+    <message>
+        <source>Organizational Unit (OU)</source>
+        <translation>Організаційна одиниця (OU)</translation>
+    </message>
+    <message>
+        <source>Locality (L)</source>
+        <translation>Місцевість (L)</translation>
+    </message>
+    <message>
+        <source>State (ST)</source>
+        <translation>Штат (ST)</translation>
+    </message>
+    <message>
+        <source>Country Code (C)</source>
+        <translation>Код країни (C)</translation>
+    </message>
+    <message>
+        <source>Incorporation Locality</source>
+        <translation>Місце реєстрації</translation>
+    </message>
+    <message>
+        <source>Incorporation State</source>
+        <translation>Штат реєстрації</translation>
+    </message>
+    <message>
+        <source>Incorporation Country</source>
+        <translation>Країна реєстрації</translation>
+    </message>
+    <message>
+        <source>URI</source>
+        <translation>URL</translation>
+    </message>
+    <message>
+        <source>Domain Name</source>
+        <translation>Ім&apos;я домену</translation>
+    </message>
+    <message>
+        <source>IP Adddress</source>
+        <translation>IP-адреса</translation>
+    </message>
+    <message>
+        <source>XMPP Address (JID)</source>
+        <translation>Адреса XMPP (JID)</translation>
+    </message>
+    <message>
+        <source>%1: %2</source>
+        <translation>%1: %2</translation>
+    </message>
+    <message>
+        <source>Serial Number: %1</source>
+        <translation>Серійний номер: %1</translation>
+    </message>
+    <message>
+        <source>Subject</source>
+        <translation>Тема</translation>
+    </message>
+    <message>
+        <source>Issuer</source>
+        <translation>Емітент</translation>
+    </message>
+    <message>
+        <source>Validity</source>
+        <translation>Валідність</translation>
+    </message>
+    <message>
+        <source>Not before: %1</source>
+        <translation>Не раніше: %1</translation>
+    </message>
+    <message>
+        <source>Not after:  %1</source>
+        <translation>Не пізніше: %1</translation>
+    </message>
+</context>
+<context>
+    <name>ChatMediaViewerSource</name>
+    <message>
+        <source>Account closed</source>
+        <translation>Обліковий запис закрито</translation>
+    </message>
+    <message>
+        <source>Chat media history unavailable</source>
+        <translation>Історія медіафайлів чату недоступна</translation>
+    </message>
+    <message>
+        <source>Cannot read chat media</source>
+        <translation>Не вдається прочитати медіафайли в чаті</translation>
+    </message>
+    <message>
+        <source>This media is not in locally indexed chat history</source>
+        <translation>Цей медіафайл відсутній у локально проіндексованій історії чату</translation>
+    </message>
+    <message>
+        <source>This file is no longer in the loaded chat messages</source>
+        <translation>Цього файлу більше немає серед завантажених повідомлень чату</translation>
+    </message>
+    <message>
+        <source>Media source unavailable</source>
+        <translation>Медіаджерело недоступне</translation>
+    </message>
+    <message>
+        <source>Image exceeds the requested size limit</source>
+        <translation>Зображення перевищує встановлене обмеження розміру</translation>
+    </message>
+</context>
+<context>
+    <name>FileSharingDeviceOpener</name>
+    <message>
+        <source>Copy link</source>
+        <translation>Скопіювати посилання</translation>
+    </message>
+    <message>
+        <source>Copy video link</source>
+        <translation>Скопіювати посилання на відео</translation>
+    </message>
+    <message>
+        <source>Download the complete file before playing it.</source>
+        <translation>Завантажте повний файл, перш ніж відтворювати його.</translation>
+    </message>
+</context>
+<context>
+    <name>ImageViewer</name>
+    <message>
+        <source>All files (*)</source>
+        <translation>Усі файли (*)</translation>
+    </message>
+    <message>
+        <source>Error</source>
+        <translation>Помилка</translation>
+    </message>
+</context>
+<context>
+    <name>KeySelect</name>
+    <message>
+        <source>Storage Device Browser</source>
+        <translation>Оглядач пристроїв зберігання даних</translation>
+    </message>
+    <message>
+        <source>Select an identity from a storage device below:</source>
+        <translation>Виберіть ідентифікаційні дані з пристрою зберігання нижче:</translation>
+    </message>
+</context>
+<context>
+    <name>KeySelectDlg::Private</name>
+    <message>
+        <source>&amp;View</source>
+        <translation>&amp;Вигляд</translation>
+    </message>
+    <message>
+        <source>Looking for devices...</source>
+        <translation>Пошук пристроїв...</translation>
+    </message>
+</context>
+<context>
+    <name>KeyStoreModel</name>
+    <message>
+        <source>(not available)</source>
+        <translation>(недоступно)</translation>
+    </message>
+</context>
+<context>
+    <name>MUCItemsTask</name>
+    <message>
+        <source>Invalid MUC affiliation response</source>
+        <translation>Неприпустима відповідь щодо приналежності в MUC</translation>
+    </message>
+    <message>
+        <source>Unexpected affiliation in MUC response</source>
+        <translation>Неочікувана приналежність у відповіді MUC</translation>
+    </message>
+</context>
+<context>
+    <name>MediaViewer</name>
+    <message>
+        <source>Image</source>
+        <translation>Зображення</translation>
+    </message>
+    <message>
+        <source>Images</source>
+        <translation>Зображення</translation>
+    </message>
+    <message>
+        <source>Audio and video</source>
+        <translation>Аудіо та відео</translation>
+    </message>
+    <message>
+        <source>Other files</source>
+        <translation>Інші файли</translation>
+    </message>
+    <message>
+        <source>Downloaded</source>
+        <translation>Завантажено</translation>
+    </message>
+    <message>
+        <source>Partially downloaded</source>
+        <translation>Частково завантажено</translation>
+    </message>
+    <message>
+        <source>Remote</source>
+        <translation>Віддалений </translation>
+    </message>
+    <message>
+        <source>Previous</source>
+        <translation>Попереднє</translation>
+    </message>
+    <message>
+        <source>Next</source>
+        <translation>Наступне</translation>
+    </message>
+    <message>
+        <source>Retry loading this item (including download if needed)</source>
+        <translation>Повторіть спробу завантажити цей елемент (включно з завантаженням, якщо потрібно)</translation>
+    </message>
+    <message>
+        <source>Rotate clockwise</source>
+        <translation>Повернути за годинниковою стрілкою</translation>
+    </message>
+    <message>
+        <source>Copy image</source>
+        <translation>Копіювати зображення</translation>
+    </message>
+    <message>
+        <source>Save as…</source>
+        <translation>Зберегти як…</translation>
+    </message>
+    <message>
+        <source>Full screen</source>
+        <translation>На весь екран</translation>
+    </message>
+    <message>
+        <source>Exit full screen</source>
+        <translation>Вийти з повноекранного режиму</translation>
+    </message>
+    <message>
+        <source>Media</source>
+        <translation>Медіа</translation>
+    </message>
+    <message>
+        <source>Loading… %1%</source>
+        <translation>Завантаження… %1%</translation>
+    </message>
+    <message>
+        <source>Loading…</source>
+        <translation>Завантаження…</translation>
+    </message>
+    <message>
+        <source>All files (*)</source>
+        <translation>Усі файли (*)</translation>
+    </message>
+    <message>
+        <source>Images (%1);;All files (*)</source>
+        <translation>Зображення (%1);;Всі файли (*)</translation>
+    </message>
+    <message>
+        <source>Save image</source>
+        <translation>Зберегти зображення</translation>
+    </message>
+    <message>
+        <source>Error</source>
+        <translation>Помилка</translation>
+    </message>
+    <message>
+        <source>Could not save the image.</source>
+        <translation>Не вдалося зберегти зображення.</translation>
+    </message>
+    <message>
+        <source>Show in folder</source>
+        <translation>Показати в папці</translation>
+    </message>
+    <message>
+        <source>Save as...</source>
+        <translation>Зберегти як...</translation>
+    </message>
+</context>
+<context>
+    <name>ModuleListModel</name>
+    <message>
+        <source>Module name cannot be blank.</source>
+        <translation>Назва модуля не може бути порожньою.</translation>
+    </message>
+    <message>
+        <source>There is already a module with this name.</source>
+        <translation>Модуль із такою назвою вже існує.</translation>
+    </message>
+</context>
+<context>
+    <name>OpenPgpEncryptionProvider</name>
+    <message>
+        <source>OpenPGP (OX)</source>
+        <translation>OpenPGP (OX)</translation>
+    </message>
+    <message>
+        <source>OpenPGP</source>
+        <translation>OpenPGP</translation>
+    </message>
+</context>
+<context>
+    <name>OpenPgpSession</name>
+    <message>
+        <source>Legacy OpenPGP protects only the body</source>
+        <translation>Традиційний OpenPGP захищає лише тіло повідомлення</translation>
+    </message>
+    <message>
+        <source>OpenPGP requires a single direct message body</source>
+        <translation>OpenPGP вимагає наявності єдиного безпосереднього тіла повідомлення</translation>
+    </message>
+    <message>
+        <source>Assign an OpenPGP key to this contact first</source>
+        <translation>Спочатку призначте ключ OpenPGP цьому контакту</translation>
+    </message>
+    <message>
+        <source>OpenPGP encryption failed</source>
+        <translation>Не вдалося виконати шифрування OpenPGP</translation>
+    </message>
+    <message>
+        <source>This message is encrypted with OpenPGP.</source>
+        <translation>Це повідомлення зашифровано за допомогою OpenPGP.</translation>
+    </message>
+    <message>
+        <source>Invalid OpenPGP message</source>
+        <translation>Некоректне повідомлення OpenPGP</translation>
+    </message>
+    <message>
+        <source>OpenPGP decryption failed</source>
+        <translation>Не вдалося розшифрувати дані OpenPGP</translation>
+    </message>
+    <message>
+        <source>The peer does not support full-content OpenPGP</source>
+        <translation>Вузол не підтримує OpenPGP із повним вмістом</translation>
+    </message>
+    <message>
+        <source>Assign OpenPGP keys before sharing encrypted content</source>
+        <translation>Призначте ключі OpenPGP перед наданням доступу до зашифрованого вмісту</translation>
+    </message>
+    <message>
+        <source>OpenPGP signing and encryption failed</source>
+        <translation>Підписання та шифрування OpenPGP не вдалися</translation>
+    </message>
+    <message>
+        <source>Invalid signed OpenPGP message</source>
+        <translation>Некоректне підписане повідомлення OpenPGP</translation>
+    </message>
+    <message>
+        <source>OpenPGP signature verification failed</source>
+        <translation>Не вдалося перевірити підпис OpenPGP</translation>
+    </message>
+    <message>
+        <source>Invalid OpenPGP signcrypt payload or recipient</source>
+        <translation>Неприпустимі дані OpenPGP або отримувач</translation>
+    </message>
+    <message>
+        <source>The signing key does not match the assigned OpenPGP key and XMPP user ID</source>
+        <translation>Ключ підпису не збігається з призначеним ключем OpenPGP та ідентифікатором користувача XMPP</translation>
+    </message>
+</context>
+<context>
+    <name>Operation</name>
+    <message>
+        <source>Validated</source>
+        <translation>Підтверджено</translation>
+    </message>
+    <message>
+        <source>Root CA is marked to reject the specified purpose</source>
+        <translation>Кореневий центр сертифікації позначено як такий, що відхиляє використання для вказаної мети</translation>
+    </message>
+    <message>
+        <source>Certificate not trusted for the required purpose</source>
+        <translation>Сертифікат не є довіреним для необхідної мети</translation>
+    </message>
+    <message>
+        <source>Invalid signature</source>
+        <translation>Недійсний підпис</translation>
+    </message>
+    <message>
+        <source>Invalid CA certificate</source>
+        <translation>Недійсний сертифікат центру сертифікації</translation>
+    </message>
+    <message>
+        <source>Invalid certificate purpose</source>
+        <translation>Неприпустиме призначення сертифіката</translation>
+    </message>
+    <message>
+        <source>Certificate is self-signed</source>
+        <translation>Сертифікат є самопідписаним</translation>
+    </message>
+    <message>
+        <source>Certificate has been revoked</source>
+        <translation>Сертифікат анульовано</translation>
+    </message>
+    <message>
+        <source>Maximum certificate chain length exceeded</source>
+        <translation>Перевищено максимальну довжину ланцюжка сертифікатів</translation>
+    </message>
+    <message>
+        <source>Certificate has expired</source>
+        <translation>Термін дії сертифіката закінчився</translation>
+    </message>
+    <message>
+        <source>CA has expired</source>
+        <translation>Термін дії CA закінчився</translation>
+    </message>
+    <message>
+        <source>General certificate validation error</source>
+        <translation>Загальна помилка перевірки сертифіката</translation>
+    </message>
+    <message>
+        <source>Invalid passphrase.</source>
+        <translation>Недійсна кодова фраза.</translation>
+    </message>
+    <message>
+        <source>Bad input format.</source>
+        <translation>Неправильний формат вхідних даних.</translation>
+    </message>
+    <message>
+        <source>Signer key is expired.</source>
+        <translation>Ключ підписувача прострочений.</translation>
+    </message>
+    <message>
+        <source>Signer key is invalid.</source>
+        <translation>Ключ підписувача недійсний.</translation>
+    </message>
+    <message>
+        <source>Encrypting key is expired.</source>
+        <translation>Термін дії ключа шифрування минув.</translation>
+    </message>
+    <message>
+        <source>Encrypting key is untrusted.</source>
+        <translation>Ключ шифрування не є довіреним.</translation>
+    </message>
+    <message>
+        <source>Encrypting key is invalid.</source>
+        <translation>Ключ шифрування недійсний.</translation>
+    </message>
+    <message>
+        <source>Card was needed but not found.</source>
+        <translation>Картка була потрібна, але її не знайдено.</translation>
+    </message>
+    <message>
+        <source>Certificate and private key don&apos;t match.</source>
+        <translation>Сертифікат і закритий ключ не збігаються.</translation>
+    </message>
+    <message>
+        <source>General error.</source>
+        <translation>Загальна помилка.</translation>
+    </message>
+    <message>
+        <source>Invalid key: %1</source>
+        <translation>Недійсний ключ: %1</translation>
+    </message>
+    <message>
+        <source>Key not found</source>
+        <translation>Ключ не знайдено</translation>
+    </message>
+    <message>
+        <source>Unknown</source>
+        <translation>Невідомий</translation>
+    </message>
+</context>
+<context>
+    <name>Pkcs11Config</name>
+    <message>
+        <source>PKCS#11 Module Configuration</source>
+        <translation>Конфігурація модуля PKCS#11</translation>
+    </message>
+    <message>
+        <source>General</source>
+        <translation>Загальне</translation>
+    </message>
+    <message>
+        <source>Allow Loading of Root CAs</source>
+        <translation>Дозволити завантаження кореневих центрів сертифікації</translation>
+    </message>
+    <message>
+        <source>Allow Protected Authentication</source>
+        <translation>Дозволити захищену автентифікацію</translation>
+    </message>
+    <message>
+        <source>Log Level:</source>
+        <translation>Рівень журналювання:</translation>
+    </message>
+    <message>
+        <source>Remember PIN</source>
+        <translation>Запам’ятати PIN</translation>
+    </message>
+    <message>
+        <source>Until Session Ends</source>
+        <translation>До завершення сесії</translation>
+    </message>
+    <message>
+        <source>For a Time (in Seconds):</source>
+        <translation>Протягом часу (у секундах):</translation>
+    </message>
+    <message>
+        <source>PKCS#11 Modules</source>
+        <translation>Модулі PKCS#11</translation>
+    </message>
+    <message>
+        <source>&amp;New</source>
+        <translation>&amp;Створити</translation>
+    </message>
+    <message>
+        <source>Rem&amp;ove</source>
+        <translation>&amp;Видалити</translation>
+    </message>
+    <message>
+        <source>File</source>
+        <translation>Файл</translation>
+    </message>
+    <message>
+        <source>Module File:</source>
+        <translation>Файл модуля:</translation>
+    </message>
+    <message>
+        <source>Browse For Module File...</source>
+        <translation>Знайти файл модуля...</translation>
+    </message>
+    <message>
+        <source>Slot Events</source>
+        <translation>Події у слотах</translation>
+    </message>
+    <message>
+        <source>Method:</source>
+        <translation>Метод:</translation>
+    </message>
+    <message>
+        <source>Determine Automatically</source>
+        <translation>Визначати автоматично</translation>
+    </message>
+    <message>
+        <source>Trigger</source>
+        <translation>Тригер</translation>
+    </message>
+    <message>
+        <source>Polling</source>
+        <translation>Опитування</translation>
+    </message>
+    <message>
+        <source>Polling Interval</source>
+        <translation>Інтервал опитування</translation>
+    </message>
+    <message>
+        <source>No Preference, Use Internal Default</source>
+        <translation>Без уподобань, використовувати внутрішні налаштування за замовчуванням</translation>
+    </message>
+    <message>
+        <source>Custom (in Seconds):</source>
+        <translation>Власний (у секундах):</translation>
+    </message>
+    <message>
+        <source>Advanced</source>
+        <translation>Додатково</translation>
+    </message>
+    <message>
+        <source>Certificates Stored As Private Objects</source>
+        <translation>Сертифікати, що зберігаються як приватні об&apos;єкти</translation>
+    </message>
+    <message>
+        <source>Private Key Modes</source>
+        <translation>Режими роботи з приватними ключами</translation>
+    </message>
+    <message>
+        <source>Sign</source>
+        <translation>Підписати</translation>
+    </message>
+    <message>
+        <source>Unwrap</source>
+        <translation>Розгорнути</translation>
+    </message>
+    <message>
+        <source>Decrypt</source>
+        <translation>Розшифрувати</translation>
+    </message>
+    <message>
+        <source>Sign Recover</source>
+        <translation>Відновлення доступу</translation>
+    </message>
+</context>
+<context>
+    <name>Pkcs11ConfigDlg::Private</name>
+    <message>
+        <source>Module Configuration</source>
+        <translation>Конфігурація модуля</translation>
+    </message>
+    <message>
+        <source>New Module</source>
+        <translation>Новий модуль</translation>
+    </message>
+    <message>
+        <source>New Module (%1)</source>
+        <translation>Новий модуль (%1)</translation>
+    </message>
+    <message>
+        <source>Select PKCS#11 Module</source>
+        <translation>Виберіть модуль PKCS#11</translation>
+    </message>
+    <message>
+        <source>PKCS#11 Modules (*.*)</source>
+        <translation>Модулі PKCS#11 (*.*)</translation>
+    </message>
+</context>
+<context>
+    <name>Prompter</name>
+    <message>
+        <source>password</source>
+        <translation>пароль</translation>
+    </message>
+    <message>
+        <source>passphrase</source>
+        <translation>кодова фраза</translation>
+    </message>
+    <message>
+        <source>PIN</source>
+        <translation>PIN</translation>
+    </message>
+    <message>
+        <source>the &apos;%1&apos; token</source>
+        <translation>%1&apos; токен</translation>
+    </message>
+    <message>
+        <source>Enter %1 for %2</source>
+        <translation>Введіть %1 для %2</translation>
+    </message>
+    <message>
+        <source>Enter %1 for %2:</source>
+        <translation>Введіть %1 для %2:</translation>
+    </message>
+    <message>
+        <source>Enter %1:</source>
+        <translation>Введіть %1:</translation>
+    </message>
+    <message>
+        <source>Please make %1 (of %2) available</source>
+        <translation>Будь ласка, зробіть доступним %1 (з %2)</translation>
+    </message>
+    <message>
+        <source>Please insert the &apos;%1&apos; token</source>
+        <translation>Будь ласка, вставте токен &apos;%1&apos;</translation>
+    </message>
+    <message>
+        <source>%1 and click OK.</source>
+        <translation>%1 і натисніть OK.</translation>
+    </message>
+</context>
+<context>
+    <name>Prompter::Private</name>
+    <message>
+        <source>Prompt</source>
+        <translation>Промпт</translation>
+    </message>
+</context>
+<context>
+    <name>PsiRtt::Controller</name>
+    <message>
+        <source>Share text while typing (RTT)</source>
+        <translation>Обмін текстом під час введення (RTT)</translation>
+    </message>
+    <message>
+        <source>Live text sharing is off. You can enable it at any time.</source>
+        <translation>Спільний доступ до тексту в реальному часі вимкнено. Ви можете ввімкнути його в будь-який момент.</translation>
+    </message>
+    <message>
+        <source>Sharing live text. The contact chooses separately whether to share back.</source>
+        <translation>Надання доступу до тексту в реальному часі. Контакт окремо вирішує, чи надавати доступ у відповідь.</translation>
+    </message>
+    <message>
+        <source>Sharing enabled; waiting for the account to connect.</source>
+        <translation>Спільний доступ увімкнено; очікування підключення облікового запису.</translation>
+    </message>
+    <message>
+        <source>Sharing enabled; the selected encryption method must protect extension content.</source>
+        <translation>Спільний доступ увімкнено; вибраний метод шифрування має захищати вміст розширення.</translation>
+    </message>
+    <message>
+        <source>Live text delivery paused. Check encryption and trust, then switch sharing off and on to retry.</source>
+        <translation>Доставку тексту в реальному часі призупинено. Перевірте шифрування та довіру, а потім вимкніть і знову ввімкніть функцію спільного доступу, щоб спробувати ще раз.</translation>
+    </message>
+    <message>
+        <source>Sharing enabled; sending paused in this conversation mode.</source>
+        <translation>Спільний доступ увімкнено; надсилання призупинено в цьому режимі розмови.</translation>
+    </message>
+    <message>
+        <source>Sharing enabled; waiting for the contact&apos;s active device.</source>
+        <translation>Спільний доступ увімкнено; очікування на активний пристрій контакту.</translation>
+    </message>
+    <message>
+        <source>Sharing enabled; waiting for the contact&apos;s live text support.</source>
+        <translation>Спільний доступ увімкнено; очікування на підтримку текстового спілкування в реальному часі з боку контакту.</translation>
+    </message>
+    <message>
+        <source>When enabled, the other participant can read unfinished text.</source>
+        <translation>Якщо цю функцію ввімкнено, інший учасник може читати незавершений текст.</translation>
+    </message>
+    <message>
+        <source> (waiting for refresh)</source>
+        <translation>(очікування оновлення)</translation>
+    </message>
+</context>
+<context>
+    <name>SignOperation</name>
+    <message>
+        <source>Error during sign operation.
+Reason: %1</source>
+        <translation>Помилка під час операції підпису.
+Причина: %1</translation>
+    </message>
+</context>
+<context>
+    <name>VerifyOperation</name>
+    <message>
+        <source>Error during verify operation.
+Reason: %1</source>
+        <translation>Помилка під час операції перевірки.
+Причина: %1</translation>
+    </message>
+    <message>
+        <source>Verification failed!
+Reason: %1</source>
+        <translation>Не вдалося перевірити!
+Причина: %1</translation>
+    </message>
+</context>
+<context>
+    <name>XMPP::EncryptionManager</name>
+    <message>
+        <source>The selected encryption method is unavailable.</source>
+        <translation>Вибраний метод шифрування недоступний.</translation>
+    </message>
+</context>
+<context>
+    <name>XMPP::OmemoEncryption</name>
+    <message>
+        <source>No OMEMO profile is ready. Check the account&apos;s OMEMO setup.</source>
+        <translation>Немає готового профілю OMEMO. Перевірте налаштування OMEMO для цього облікового запису.</translation>
+    </message>
+    <message>
+        <source>No ready OMEMO profile is shared with the recipient.</source>
+        <translation>Готовий профіль OMEMO не передається отримувачу.</translation>
+    </message>
+</context>
+<context>
+    <name>psiotr::OtrEncryptionProvider</name>
+    <message>
+        <source>The OTR session ended</source>
+        <translation>Сеанс OTR завершився</translation>
+    </message>
+    <message>
+        <source>OTR negotiation was cancelled</source>
+        <translation>Узгодження OTR скасовано</translation>
+    </message>
+    <message>
+        <source>Could not encrypt the message with OTR</source>
+        <translation>Не вдалося зашифрувати повідомлення за допомогою OTR</translation>
+    </message>
+    <message>
+        <source>OTR is disabled</source>
+        <translation>OTR вимкнено</translation>
+    </message>
+    <message>
+        <source>The OTR account is unavailable</source>
+        <translation>Обліковий запис OTR недоступний</translation>
+    </message>
+    <message>
+        <source>The peer did not establish an OTR session</source>
+        <translation>Вузол не встановив сеанс OTR</translation>
+    </message>
+    <message>
+        <source>Could not start the OTR session</source>
+        <translation>Не вдалося розпочати сеанс OTR</translation>
+    </message>
+    <message>
+        <source>Authenticate contact</source>
+        <translation>Перевірити справжність співрозмовника</translation>
+    </message>
+    <message>
+        <source>Could not encrypt the RTT packet with OTR</source>
+        <translation>Не вдалося зашифрувати RTT-пакет за допомогою OTR</translation>
+    </message>
+    <message>
+        <source>Missing encrypted body fallback</source>
+        <translation>Відсутній резервний варіант для зашифрованого тіла повідомлення</translation>
+    </message>
+    <message>
+        <source>OTR can encrypt only a single direct message text body</source>
+        <translation>OTR може зашифрувати лише текст одного прямого повідомлення.</translation>
+    </message>
+    <message>
+        <source>OTR full-content delivery requires a compatible secure RTT peer</source>
+        <translation>Для доставки повного вмісту через OTR потрібен сумісний захищений співрозмовник, що підтримує протокол RTT.</translation>
+    </message>
+    <message>
+        <source>OTR requires a direct message for the selected endpoint</source>
+        <translation>Для вибраної кінцевої точки OTR вимагає надсилання прямого повідомлення.</translation>
+    </message>
+    <message>
+        <source>OTR requires the session&apos;s selected recipient</source>
+        <translation>OTR вимагає вибраного одержувача сеансу</translation>
+    </message>
+    <message>
+        <source>Show own fingerprint</source>
+        <translation>Показати власний відбиток</translation>
+    </message>
+    <message>
+        <source>Show secure session ID</source>
+        <translation>Показати ідентифікатор захищеного сеансу</translation>
+    </message>
+    <message>
+        <source>The message sender does not match the OTR session</source>
+        <translation>Відправник повідомлення не збігається з учасником OTR-сесії</translation>
+    </message>
+    <message>
+        <source>The stanza was not a valid OTR message</source>
+        <translation>Станза не була валідним повідомленням OTR.</translation>
+    </message>
+</context>
+<context>
+    <name>psiotr::OtrEncryptionProvider::Session</name>
+    <message>
+        <source>OTR requires the session&apos;s selected recipient</source>
+        <translation>OTR вимагає вибраного одержувача сеансу</translation>
+    </message>
+    <message>
+        <source>OTR requires a direct message for the selected endpoint</source>
+        <translation>Для вибраної кінцевої точки OTR вимагає надсилання прямого повідомлення.</translation>
+    </message>
+    <message>
+        <source>OTR full-content delivery requires a compatible secure RTT peer</source>
+        <translation>Для доставки повного вмісту через OTR потрібен сумісний захищений співрозмовник, що підтримує протокол RTT.</translation>
+    </message>
+    <message>
+        <source>Could not encrypt the RTT packet with OTR</source>
+        <translation>Не вдалося зашифрувати RTT-пакет за допомогою OTR</translation>
+    </message>
+    <message>
+        <source>Missing encrypted body fallback</source>
+        <translation>Відсутній резервний варіант для зашифрованого тіла повідомлення</translation>
+    </message>
+    <message>
+        <source>OTR can encrypt only a single direct message text body</source>
+        <translation>OTR може зашифрувати лише текст одного прямого повідомлення.</translation>
+    </message>
+    <message>
+        <source>OTR is disabled</source>
+        <translation>OTR вимкнено</translation>
+    </message>
+    <message>
+        <source>The message sender does not match the OTR session</source>
+        <translation>Відправник повідомлення не збігається з учасником OTR-сесії</translation>
+    </message>
+    <message>
+        <source>The stanza was not a valid OTR message</source>
+        <translation>Станза не була валідним повідомленням OTR.</translation>
+    </message>
+</context>
+<context>
+    <name>CapabilitiesDialog</name>
+    <message>
+        <source>%1 (%2)</source>
+        <translation>%1 (%2)</translation>
+    </message>
+    <message>
+        <source>%1 (notifications)</source>
+        <translation>%1 (сповіщення)</translation>
+    </message>
+    <message numerus="yes">
+        <source>%n advertised feature(s)</source>
+        <translation>
+            <numerusform>Заявлено %n можливість</numerusform>
+            <numerusform>Заявлено %n можливості</numerusform>
+            <numerusform>Заявлено %n можливостей</numerusform>
+        </translation>
+    </message>
+    <message>
+        <source>Abuse reporting</source>
+        <translation>Скарги на зловживання</translation>
+    </message>
+    <message>
+        <source>Account: %1</source>
+        <translation>Обліковий запис: %1</translation>
+    </message>
+    <message>
+        <source>Ad-hoc commands</source>
+        <translation>Команди на запит</translation>
+    </message>
+    <message>
+        <source>Attention requests</source>
+        <translation>Запити уваги</translation>
+    </message>
+    <message>
+        <source>Avatar conversion</source>
+        <translation>Перетворення аватарів</translation>
+    </message>
+    <message>
+        <source>Avatar data</source>
+        <translation>Дані аватара</translation>
+    </message>
+    <message>
+        <source>Avatar metadata</source>
+        <translation>Метадані аватара</translation>
+    </message>
+    <message>
+        <source>Bits of binary</source>
+        <translation>Двійкові дані</translation>
+    </message>
+    <message>
+        <source>Bookmarks</source>
+        <translation>Закладки</translation>
+    </message>
+    <message>
+        <source>Client capabilities</source>
+        <translation>Можливості клієнта</translation>
+    </message>
+    <message>
+        <source>Client resource</source>
+        <translation>Ресурс клієнта</translation>
+    </message>
+    <message>
+        <source>Contact blocking</source>
+        <translation>Блокування контактів</translation>
+    </message>
+    <message>
+        <source>Copy namespaces</source>
+        <translation>Копіювати простори назв</translation>
+    </message>
+    <message>
+        <source>Cryptographic hashes</source>
+        <translation>Криптографічні хеші</translation>
+    </message>
+    <message>
+        <source>Data forms</source>
+        <translation>Форми даних</translation>
+    </message>
+    <message>
+        <source>Delayed delivery</source>
+        <translation>Відкладена доставка</translation>
+    </message>
+    <message>
+        <source>Delivery receipts</source>
+        <translation>Підтвердження доставки</translation>
+    </message>
+    <message>
+        <source>Direct room invitations</source>
+        <translation>Прямі запрошення до конференцій</translation>
+    </message>
+    <message>
+        <source>Displayed markers</source>
+        <translation>Позначки про прочитання</translation>
+    </message>
+    <message>
+        <source>Displayed-state synchronization</source>
+        <translation>Синхронізація стану прочитання</translation>
+    </message>
+    <message>
+        <source>Encrypted Jingle transport</source>
+        <translation>Зашифрований транспорт Jingle</translation>
+    </message>
+    <message>
+        <source>Entity capabilities</source>
+        <translation>Можливості клієнта</translation>
+    </message>
+    <message>
+        <source>Entity capabilities 2</source>
+        <translation>Можливості клієнта 2</translation>
+    </message>
+    <message>
+        <source>Entity time</source>
+        <translation>Місцевий час клієнта</translation>
+    </message>
+    <message>
+        <source>Explicit encryption indication</source>
+        <translation>Явне зазначення шифрування</translation>
+    </message>
+    <message>
+        <source>External service discovery</source>
+        <translation>Виявлення зовнішніх служб</translation>
+    </message>
+    <message>
+        <source>Feature</source>
+        <translation>Можливість</translation>
+    </message>
+    <message>
+        <source>Filter by name, XEP or namespace</source>
+        <translation>Фільтр за назвою, XEP або простором назв</translation>
+    </message>
+    <message>
+        <source>Formatted XHTML messages</source>
+        <translation>Форматовані повідомлення XHTML</translation>
+    </message>
+    <message>
+        <source>Geolocation</source>
+        <translation>Геолокація</translation>
+    </message>
+    <message>
+        <source>HTTP file upload</source>
+        <translation>Вивантаження файлів через HTTP</translation>
+    </message>
+    <message>
+        <source>Idle indication</source>
+        <translation>Індикація бездіяльності</translation>
+    </message>
+    <message>
+        <source>In-band bytestreams</source>
+        <translation>Передавання байтів у потоці XMPP</translation>
+    </message>
+    <message>
+        <source>In-band registration</source>
+        <translation>Реєстрація в потоці XMPP</translation>
+    </message>
+    <message>
+        <source>Jingle DTLS security</source>
+        <translation>Захист Jingle за допомогою DTLS</translation>
+    </message>
+    <message>
+        <source>Jingle ICE-UDP transport</source>
+        <translation>Транспорт Jingle ICE-UDP</translation>
+    </message>
+    <message>
+        <source>Jingle RTP media</source>
+        <translation>Медіадані Jingle RTP</translation>
+    </message>
+    <message>
+        <source>Jingle SOCKS5 transport</source>
+        <translation>Транспорт Jingle SOCKS5</translation>
+    </message>
+    <message>
+        <source>Jingle audio calls</source>
+        <translation>Аудіовиклики Jingle</translation>
+    </message>
+    <message>
+        <source>Jingle call setup</source>
+        <translation>Встановлення виклику Jingle</translation>
+    </message>
+    <message>
+        <source>Jingle file transfer</source>
+        <translation>Передавання файлів через Jingle</translation>
+    </message>
+    <message>
+        <source>Jingle in-band transport</source>
+        <translation>Транспорт Jingle у потоці XMPP</translation>
+    </message>
+    <message>
+        <source>Jingle sessions</source>
+        <translation>Сеанси Jingle</translation>
+    </message>
+    <message>
+        <source>Jingle video calls</source>
+        <translation>Відеовиклики Jingle</translation>
+    </message>
+    <message>
+        <source>Last activity</source>
+        <translation>Остання активність</translation>
+    </message>
+    <message>
+        <source>Legacy OMEMO</source>
+        <translation>Застарілий OMEMO</translation>
+    </message>
+    <message>
+        <source>Legacy OMEMO device list</source>
+        <translation>Список пристроїв застарілого OMEMO</translation>
+    </message>
+    <message>
+        <source>Legacy OpenPGP encryption</source>
+        <translation>Застаріле шифрування OpenPGP</translation>
+    </message>
+    <message>
+        <source>Legacy bookmarks</source>
+        <translation>Закладки старого формату</translation>
+    </message>
+    <message>
+        <source>Message archive</source>
+        <translation>Архів повідомлень</translation>
+    </message>
+    <message>
+        <source>Message carbons</source>
+        <translation>Копії повідомлень на інших пристроях</translation>
+    </message>
+    <message>
+        <source>Message corrections</source>
+        <translation>Виправлення повідомлень</translation>
+    </message>
+    <message>
+        <source>Message fallback indication</source>
+        <translation>Позначення запасного тексту повідомлення</translation>
+    </message>
+    <message>
+        <source>Message reactions</source>
+        <translation>Реакції на повідомлення</translation>
+    </message>
+    <message>
+        <source>Message references</source>
+        <translation>Посилання на повідомлення</translation>
+    </message>
+    <message>
+        <source>Message replies</source>
+        <translation>Відповіді на повідомлення</translation>
+    </message>
+    <message>
+        <source>Message retraction</source>
+        <translation>Відкликання повідомлень</translation>
+    </message>
+    <message>
+        <source>Message retraction (earlier version)</source>
+        <translation>Відкликання повідомлень (рання версія)</translation>
+    </message>
+    <message>
+        <source>Message styling</source>
+        <translation>Оформлення повідомлень</translation>
+    </message>
+    <message>
+        <source>Microblogging</source>
+        <translation>Мікроблоги</translation>
+    </message>
+    <message>
+        <source>Multi-user Jingle</source>
+        <translation>Багатокористувацькі сеанси Jingle</translation>
+    </message>
+    <message>
+        <source>Multi-user chat</source>
+        <translation>Груповий чат</translation>
+    </message>
+    <message>
+        <source>Namespace</source>
+        <translation>Простір назв</translation>
+    </message>
+    <message>
+        <source>No features advertised.</source>
+        <translation>Клієнт не заявив про підтримку жодної функції.</translation>
+    </message>
+    <message>
+        <source>No verified capabilities available in the cache.</source>
+        <translation>У кеші немає перевірених відомостей про можливості.</translation>
+    </message>
+    <message>
+        <source>No verified response yet. Use Refresh to try again.</source>
+        <translation>Перевіреної відповіді ще немає. Натисніть «Оновити», щоб повторити запит.</translation>
+    </message>
+    <message>
+        <source>OMEMO 2</source>
+        <translation>OMEMO 2</translation>
+    </message>
+    <message>
+        <source>OMEMO device list</source>
+        <translation>Список пристроїв OMEMO</translation>
+    </message>
+    <message>
+        <source>OMEMO-encrypted Jingle transport</source>
+        <translation>Транспорт Jingle із шифруванням OMEMO</translation>
+    </message>
+    <message>
+        <source>Off-the-record encryption</source>
+        <translation>Шифрування OTR</translation>
+    </message>
+    <message>
+        <source>Open XEP</source>
+        <translation>Відкрити XEP</translation>
+    </message>
+    <message>
+        <source>OpenPGP for XMPP</source>
+        <translation>OpenPGP для XMPP</translation>
+    </message>
+    <message>
+        <source>OpenPGP instant messaging</source>
+        <translation>Обмін миттєвими повідомленнями через OpenPGP</translation>
+    </message>
+    <message>
+        <source>Out-of-band links</source>
+        <translation>Посилання поза потоком XMPP</translation>
+    </message>
+    <message>
+        <source>Out-of-band transfer</source>
+        <translation>Передавання поза потоком XMPP</translation>
+    </message>
+    <message>
+        <source>Ping</source>
+        <translation>Пінг</translation>
+    </message>
+    <message>
+        <source>Publish options</source>
+        <translation>Параметри публікації</translation>
+    </message>
+    <message>
+        <source>Publish-subscribe</source>
+        <translation>Публікація та підписка</translation>
+    </message>
+    <message>
+        <source>Real-time text</source>
+        <translation>Текст у реальному часі</translation>
+    </message>
+    <message>
+        <source>Refresh</source>
+        <translation>Оновити</translation>
+    </message>
+    <message>
+        <source>Requesting capabilities...</source>
+        <translation>Запит можливостей…</translation>
+    </message>
+    <message>
+        <source>Result set management</source>
+        <translation>Керування набором результатів</translation>
+    </message>
+    <message>
+        <source>Roster exchange</source>
+        <translation>Обмін контактами</translation>
+    </message>
+    <message>
+        <source>SOCKS5 bytestreams</source>
+        <translation>Потоки байтів SOCKS5</translation>
+    </message>
+    <message>
+        <source>Security labels</source>
+        <translation>Мітки безпеки</translation>
+    </message>
+    <message>
+        <source>Service information</source>
+        <translation>Відомості про службу</translation>
+    </message>
+    <message>
+        <source>Service items</source>
+        <translation>Елементи служби</translation>
+    </message>
+    <message>
+        <source>Software version</source>
+        <translation>Версія програми</translation>
+    </message>
+    <message>
+        <source>Specification</source>
+        <translation>Специфікація</translation>
+    </message>
+    <message>
+        <source>Stable stanza IDs</source>
+        <translation>Сталі ідентифікатори станз</translation>
+    </message>
+    <message>
+        <source>Stanza forwarding</source>
+        <translation>Пересилання станз</translation>
+    </message>
+    <message>
+        <source>Stanza headers</source>
+        <translation>Заголовки станз</translation>
+    </message>
+    <message>
+        <source>Stateless file sharing</source>
+        <translation>Обмін файлами без збереження стану</translation>
+    </message>
+    <message>
+        <source>Stateless media sharing</source>
+        <translation>Обмін медіафайлами без збереження стану</translation>
+    </message>
+    <message>
+        <source>Stream management</source>
+        <translation>Керування потоком</translation>
+    </message>
+    <message>
+        <source>Subscription ID header</source>
+        <translation>Заголовок з ідентифікатором підписки</translation>
+    </message>
+    <message>
+        <source>The account is no longer available.</source>
+        <translation>Обліковий запис більше недоступний.</translation>
+    </message>
+    <message>
+        <source>The capabilities announcement changed. Use Refresh to try again.</source>
+        <translation>Заявлені можливості змінилися. Натисніть «Оновити», щоб повторити запит.</translation>
+    </message>
+    <message>
+        <source>Typing and chat states</source>
+        <translation>Введення тексту та стани чату</translation>
+    </message>
+    <message>
+        <source>Unknown feature</source>
+        <translation>Невідома можливість</translation>
+    </message>
+    <message>
+        <source>User activity</source>
+        <translation>Діяльність користувача</translation>
+    </message>
+    <message>
+        <source>User mood</source>
+        <translation>Настрій користувача</translation>
+    </message>
+    <message>
+        <source>User nickname</source>
+        <translation>Псевдонім користувача</translation>
+    </message>
+    <message>
+        <source>User search</source>
+        <translation>Пошук користувачів</translation>
+    </message>
+    <message>
+        <source>User tune</source>
+        <translation>Музика користувача</translation>
+    </message>
+    <message>
+        <source>Verified capabilities. Advertised features do not prove protocol compliance.</source>
+        <translation>Відомості про можливості перевірено. Заявлена підтримка функцій не гарантує відповідності протоколу.</translation>
+    </message>
+    <message>
+        <source>vCard 4 profile</source>
+        <translation>Профіль vCard 4</translation>
+    </message>
+    <message>
+        <source>vCard profile</source>
+        <translation>Профіль vCard</translation>
+    </message>
+</context>
+<context>
+    <name>ClientCapabilitiesPlugin</name>
+    <message>
+        <source>Client capabilities...</source>
+        <translation>Можливості клієнта…</translation>
+    </message>
+</context>
+<context>
+    <name>PsiUpdater::SidebarUpdateBanner</name>
+    <message>
+        <source>
+Downloading %1%</source>
+        <translation>
+Завантаження: %1%</translation>
+    </message>
+    <message>
+        <source>
+Downloading...</source>
+        <translation>
+Завантаження…</translation>
+    </message>
+    <message>
+        <source>
+Preparing update...</source>
+        <translation>
+Підготовка оновлення…</translation>
+    </message>
+    <message>
+        <source>Install Psi update</source>
+        <translation>Встановити оновлення Psi</translation>
+    </message>
+    <message>
+        <source>Psi update %1</source>
+        <translation>Оновлення Psi %1</translation>
+    </message>
+    <message>
+        <source>Psi update %1
+%2</source>
+        <translation>Оновлення Psi %1
+%2</translation>
+    </message>
+    <message>
+        <source>Restart after download</source>
+        <translation>Перезапустити після завантаження</translation>
+    </message>
+    <message>
+        <source>Restart when ready</source>
+        <translation>Перезапустити після підготовки</translation>
+    </message>
+    <message>
+        <source>Update Psi
+Restart to install</source>
+        <translation>Оновити Psi
+Перезапустити для встановлення</translation>
+    </message>
+    <message>
+        <source>Update available</source>
+        <translation>Доступне оновлення</translation>
+    </message>
+    <message>
+        <source>Update available
+Retry download</source>
+        <translation>Доступне оновлення
+Повторити завантаження</translation>
+    </message>
+</context>
+<context>
+    <name>PsiUpdater::WindowsUpdateController</name>
+    <message>
+        <source>An update check or download is already in progress.</source>
+        <translation>Уже триває перевірка або завантаження оновлення.</translation>
+    </message>
+    <message>
+        <source>An update is currently being installed.</source>
+        <translation>Оновлення вже встановлюється.</translation>
+    </message>
+    <message>
+        <source>Cannot create update staging directory</source>
+        <translation>Не вдалося створити теку для підготовки оновлення</translation>
+    </message>
+    <message>
+        <source>Cannot finalize verified update ZIP: %1</source>
+        <translation>Не вдалося завершити підготовку перевіреного ZIP-архіву оновлення: %1</translation>
+    </message>
+    <message>
+        <source>Cannot preserve prepared update state</source>
+        <translation>Не вдалося зберегти стан підготовленого оновлення</translation>
+    </message>
+    <message>
+        <source>Cannot remove interrupted package download</source>
+        <translation>Не вдалося видалити частково завантажений пакет оновлення</translation>
+    </message>
+    <message>
+        <source>Cannot replace previously downloaded ZIP: %1</source>
+        <translation>Не вдалося замінити раніше завантажений ZIP-архів: %1</translation>
+    </message>
+    <message>
+        <source>Cannot write downloaded update ZIP: %1</source>
+        <translation>Не вдалося записати завантажений ZIP-архів оновлення: %1</translation>
+    </message>
+    <message>
+        <source>Cannot write downloaded update package</source>
+        <translation>Не вдалося записати завантажений пакет оновлення</translation>
+    </message>
+    <message>
+        <source>Could not fetch update metadata from %1 (HTTP %2): %3</source>
+        <translation>Не вдалося отримати метадані оновлення з %1 (HTTP %2): %3</translation>
+    </message>
+    <message>
+        <source>Could not launch version switcher</source>
+        <translation>Не вдалося запустити засіб перемикання версій</translation>
+    </message>
+    <message>
+        <source>Downloaded ZIP SHA-256 mismatch: expected %1, received %2.</source>
+        <translation>Хеш SHA-256 завантаженого ZIP-архіву не збігається. Очікувалося %1, отримано %2.</translation>
+    </message>
+    <message>
+        <source>Empty update manifest</source>
+        <translation>Порожній маніфест оновлення</translation>
+    </message>
+    <message>
+        <source>Incomplete update download: received %1 of %2 bytes.</source>
+        <translation>Оновлення завантажено не повністю. Отримано %1 з %2 байтів.</translation>
+    </message>
+    <message>
+        <source>Invalid update manifest JSON</source>
+        <translation>Некоректний JSON у маніфесті оновлення</translation>
+    </message>
+    <message>
+        <source>Missing installed version pointer</source>
+        <translation>Немає вказівника на встановлену версію</translation>
+    </message>
+    <message>
+        <source>No safe update URL is configured</source>
+        <translation>Не налаштовано безпечну адресу оновлення</translation>
+    </message>
+    <message>
+        <source>No updates available.
+Installed version: %1
+Latest published version: %2</source>
+        <translation>Оновлень немає.
+Встановлена версія: %1
+Остання опублікована версія: %2</translation>
+    </message>
+    <message>
+        <source>Prepared update helper has disappeared</source>
+        <translation>Не знайдено програму для встановлення підготовленого оновлення</translation>
+    </message>
+    <message>
+        <source>Public updates must use the trusted GitHub release namespace</source>
+        <translation>Загальнодоступні оновлення мають розміщуватися в довіреному розділі випусків на GitHub</translation>
+    </message>
+    <message>
+        <source>Unsupported or unsafe update manifest</source>
+        <translation>Непідтримуваний або небезпечний маніфест оновлення</translation>
+    </message>
+    <message>
+        <source>Update download failed (HTTP %1): %2</source>
+        <translation>Не вдалося завантажити оновлення (HTTP %1): %2</translation>
+    </message>
+    <message>
+        <source>Update manifest signature verification failed</source>
+        <translation>Не вдалося перевірити підпис маніфесту оновлення</translation>
+    </message>
+    <message>
+        <source>Update metadata exceeds the size limit.</source>
+        <translation>Розмір метаданих оновлення перевищує допустиму межу.</translation>
+    </message>
+    <message>
+        <source>Update server %1 did not respond within %2 seconds. Check your connection, proxy or firewall.</source>
+        <translation>Сервер оновлень %1 не відповів за відведений час (%2 с). Перевірте з’єднання, проксі-сервер або брандмауер.</translation>
+    </message>
+    <message>
+        <source>Updates are unavailable for this installation. Launch Psi via PsiLauncher.exe from a versioned installation. Windows Store builds and legacy installations cannot self-update.</source>
+        <translation>Для цієї інсталяції оновлення недоступні. Запустіть Psi через PsiLauncher.exe з теки встановленої версії. Збірки з Магазину Windows і застарілі інсталяції не підтримують самооновлення.</translation>
+    </message>
+</context>
+<context>
+    <name>SkinDownload</name>
+    <message>
+        <source>A skin package file exceeds its declared size.</source>
+        <translation>Розмір файлу в пакунку оформлення перевищує заявлений.</translation>
+    </message>
+    <message>
+        <source>Could not install the skin in %1.</source>
+        <translation>Не вдалося встановити оформлення в %1.</translation>
+    </message>
+    <message>
+        <source>Could not prepare the skin installation.</source>
+        <translation>Не вдалося підготувати встановлення оформлення.</translation>
+    </message>
+    <message>
+        <source>Could not write skin package file: %1</source>
+        <translation>Не вдалося записати файл пакунка оформлення: %1</translation>
+    </message>
+    <message>
+        <source>Skin package file failed its integrity check: %1</source>
+        <translation>Файл пакунка оформлення не пройшов перевірку цілісності: %1</translation>
+    </message>
+    <message>
+        <source>The destination skin directory already exists: %1</source>
+        <translation>Цільова тека оформлення вже існує: %1</translation>
+    </message>
+    <message>
+        <source>The downloaded skin is not valid.</source>
+        <translation>Завантажене оформлення некоректне.</translation>
+    </message>
+    <message>
+        <source>The skin package manifest is invalid.</source>
+        <translation>Маніфест пакунка оформлення некоректний.</translation>
+    </message>
+</context>
+<context>
+    <name>XMPP::JT_Roster</name>
+    <message>
+        <source>Invalid roster delimiter result</source>
+        <translation>Некоректна відповідь на запит роздільника груп списку контактів</translation>
     </message>
 </context>
 </TS>
