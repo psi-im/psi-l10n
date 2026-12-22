@@ -154,6 +154,15 @@ def run(args):
     print('Server entries:', len(remote), 'empty matches to fill:', len(updates))
     print('Local keys missing on server:', len(local.keys() - remote.keys()))
     print('PROOF updates', digest(updates))
+    from urllib.parse import urlencode
+    path = 'resource_translations?' + urlencode({'filter[resource]': RESOURCE,'filter[language]': LANGUAGE,'filter[translated]':'false','include':'resource_string'})
+    data = json.loads(request(path))
+    print('AUDIT API pending',len(data['data']),bool(data.get('links',{}).get('next')))
+    for entry in data.get('included',[])[:10]:
+        attrs = entry['attributes']
+        print('AUDIT source',entry['id'][-32:],str({k:attrs.get(k) for k in ['key','context','strings']})[:146])
+    for entry in data['data'][:10]:
+        print('AUDIT target',entry['id'][-42:], entry['attributes'].get('strings'))
     if args.publish and updates:
         if digest(updates) != 'e270cbb47cbf9d4a54481a38dd45bb61fd02c7835f0211be03e40073e1047944':
             raise SystemExit('Candidates changed since review')
