@@ -114,22 +114,102 @@ def snapshot(folder):
     print('AUDIT saved',folder,len(list(out.glob('*.ts'))),flush=True)
     return stats
 
-def audit():
-    stats=snapshot('before')
-    source=Path('before/en.ts').read_bytes()
-    src=index(source)
-    local=index(Path('translations/psi_ru.ts').read_bytes())
-    wanted={k:m for k,m in local.items() if m.find('translation').get('type') not in ('vanished','obsolete') and k not in src}
-    print('AUDIT new',len(wanted),Counter(k[3] for k in wanted))
-    print('AUDIT diff contexts',Counter(k[0] for k in wanted).most_common(12))
-    print('AUDIT unique',len(set(k[:2] for k in src)),len(set(k[:2] for k in wanted)),len(set(k[:2] for k in src)&set(k[:2] for k in wanted)))
-    print('AUDIT stats',stats['ru']['total_strings'],stats['ru']['translated_strings'])
-    import base64
-    for k in wanted: print('KEY64',base64.b64encode(json.dumps(k).encode()).decode())
-    strings=list(pages('resource_strings',{'filter[resource]':RESOURCE}))
-    Path('before/keys.json').write_text(json.dumps(strings))
-    print('AUDIT keys',len(strings))
-    flat=set((e['attributes']['context'] or '',e['attributes']['key']) for e in strings)
-    rawkeys=set(k[:2] for k in src)
-    print('AUDIT key differences',len(flat-rawkeys),len(rawkeys-flat),list(flat-rawkeys)[:2],list(rawkeys-flat)[:2])
-audit()
+def values(path):
+    out={}
+    for k,m in index(path.read_bytes()).items():
+        tr=m.find('translation')
+        if tr is None: continue
+        fields=tuple(n.text or '' for n in tr) if len(tr) else (tr.text or '',)
+        if any(fields): out[k]=fields
+    return out
+
+def verify(before,after):
+    saved=lost=changed=0
+    for path in sorted(Path(before).glob('*.ts')):
+        if path.name=='en.ts': continue
+        old=values(path)
+        now=values(Path(after)/path.name)
+        missing=[k for k in old if k not in now]
+        modified=[k for k,v in old.items() if k in now and now[k]!=v]
+        saved+=len(old)
+        lost+=len(missing)
+        changed+=len(modified)
+        print('LANG',path.name,len(old),len(now),len(missing),len(modified))
+        if missing or modified:print('DIFF',path.name,(missing+modified)[:3])
+    print('PROOF translations',saved,'lost',lost,'changed',changed)
+    assert not lost and not changed
+
+def multipart(raw,source):
+    bound=secrets.token_hex(24)
+    fields={'resource':RESOURCE}
+    if source:fields.update(keep_translations='true',replace_edited_strings='false')
+    else:fields.update(language='l:ru',file_type='default')
+    payload=b''
+    for n,v in fields.items():
+        payload+=(f'--{bound}\r\nContent-Disposition: form-data; name="{n}"\r\n\r\n{v}\r\n').encode()
+    payload+=(f'--{bound}\r\nContent-Disposition: form-data; name="content"; filename="psi.ts"\r\nContent-Type: application/octet-stream\r\n\r\n').encode()
+    payload+=raw+f'\r\n--{bound}--\r\n'.encode()
+    return job('uploads',payload,'multipart/form-data; boundary='+bound,source=source)
+from xml.sax.saxutils import escape
+def extend(raw,keys):
+    old=index(raw)
+    assert set(keys).isdisjoint(old)
+    assert {k[:2] for k in old}.isdisjoint(k[:2] for k in keys)
+    grouped={}
+    for ctx,s,comment,num in keys:
+        assert not comment and s and num in ('yes','no')
+        msg=ET.Element('message',{'numerus':'yes'} if num=='yes' else {})
+        ET.SubElement(msg,'source').text=s
+        tr=ET.SubElement(msg,'translation')
+        if num=='yes':
+            tr.set('type','unfinished')
+            for _ in range(2): ET.SubElement(tr,'numerusform')
+        else:tr.text=s
+        grouped.setdefault(ctx,[]).append(ET.tostring(msg,encoding='unicode',short_empty_elements=False))
+    def patch(match):
+        c=match.group()
+        name=ET.fromstring(c).findtext('name')
+        return c[:-10]+''.join(grouped.pop(name,[]))+'</context>'
+    xml=re.sub(r'<context>.*?</context>',patch,raw.decode(),flags=re.S)
+    extra=''.join('<context><name>'+escape(name)+'</name>'+''.join(messages)+'</context>' for name,messages in grouped.items())
+    result=xml.replace('</TS>',extra+'</TS>').encode()
+    new=index(result)
+    assert new.keys()==old.keys()|set(keys)
+    for k,m in old.items():
+        assert ET.tostring(m)==ET.tostring(new[k]),k
+    return result
+
+def identities(data):
+    return {e['id']:(e['attributes']['key'],e['attributes']['context'],e['attributes']['strings']) for e in data}
+
+def main():
+    keys=set(map(tuple,json.loads(Path('active.json').read_text())))
+    assert len(keys)==205
+    root=Path('before')
+    stats=snapshot(root)
+    raw=(root/'en.ts').read_bytes()
+    assert hashlib.sha256(raw).hexdigest()=='ed6763887547b9ff34ba3aee830034d6002575e93edd82ad65a6a03c8cdd24da'
+    candidate=extend(raw,sorted(keys))
+    Path('candidate.ts').write_bytes(candidate)
+    oldsrc=list(pages('resource_strings',{'filter[resource]':RESOURCE}))
+    (root/'keys.json').write_text(json.dumps(oldsrc))
+    old=identities(oldsrc)
+    assert len(old)==5106
+    assert fetch('en')==raw
+    print('PROOF candidate verified existing source',len(index(raw)),'additions',len(keys))
+    try:
+        result=multipart(candidate,True)
+    except urllib.error.HTTPError as exc:
+        print('ERROR source upload HTTP',exc.code)
+        raise
+    newstats=snapshot('after')
+    newdata=list(pages('resource_strings',{'filter[resource]':RESOURCE}))
+    Path('after/keys.json').write_text(json.dumps(newdata))
+    new=identities(newdata)
+    missing=[i for i in old if i not in new or new[i]!=old[i]]
+    print('PROOF ids',len(old),len(new),'missing or changed',len(missing))
+    print('PROOF counts',[(lang,s['translated_strings'],newstats[lang]['translated_strings']) for lang,s in stats.items() if lang!='en' and newstats[lang]['translated_strings']<s['translated_strings']])
+    verify(root,'after')
+    assert not missing and len(new)==len(old)+len(keys)
+    assert not result['strings_deleted']
+if __name__=='__main__':main()

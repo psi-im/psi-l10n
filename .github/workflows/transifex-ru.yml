@@ -31,3 +31,4 @@ jobs:
           path: |
             before/
             after/
+            candidate.ts
