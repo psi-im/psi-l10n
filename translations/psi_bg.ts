@@ -1804,7 +1804,9 @@ This is a paper board game where you try to sink the opponent&apos;s ships.To in
         <source>Play Battleship with your friends.
 This is a paper board game where you try to sink the opponent&apos;s ships.
 To invite a friend for a game, you can use contact menu item or the button on the toolbar in a chat window.</source>
-        <translation type="unfinished"></translation>
+        <translation>Играйте „Морски бой“ с приятелите си.
+Това е настолна игра на хартия, в която се опитвате да потопите корабите на противника.
+За да поканите приятел за игра, можете да използвате елемента от менюто за контакт или бутона на лентата с инструменти в прозореца за чат.</translation>
     </message>
 </context>
 <context>
@@ -1852,6 +1854,14 @@ To invite a friend for a game, you can use contact menu item or the button on th
     <message>
         <source>Name:</source>
         <translation>Име:</translation>
+    </message>
+    <message>
+        <source>Keep local message history</source>
+        <translation>Запазване на историята на съобщенията на това устройство</translation>
+    </message>
+    <message>
+        <source>Store this room\&apos;s messages on this device when account history logging is enabled.</source>
+        <translation>Съобщенията от тази стая се запазват на това устройство, ако историята е включена за сметката.</translation>
     </message>
 </context>
 <context>
@@ -2543,6 +2553,10 @@ Do you still want to close the window?</source>
         <source>%1 encryption is enabled</source>
         <translation>Криптирането с %1 е активирано</translation>
     </message>
+    <message>
+        <source>Message NOT sent: %1</source>
+        <translation>Съобщението НЕ е изпратено: %1</translation>
+    </message>
 </context>
 <context>
     <name>ChatEdit</name>
@@ -2582,61 +2596,61 @@ Do you still want to close the window?</source>
     <name>ChatTimestamp</name>
     <message>
         <source>just now</source>
-        <translation type="unfinished">току-що</translation>
+        <translation>току-що</translation>
     </message>
     <message>
         <source>1 minute ago</source>
-        <translation type="unfinished">преди 1 минута</translation>
+        <translation>преди 1 минута</translation>
     </message>
     <message numerus="yes">
         <source>%n minutes ago</source>
-        <translation type="unfinished">
+        <translation>
             <numerusform>преди %n минута</numerusform>
             <numerusform>преди %n минути</numerusform>
         </translation>
     </message>
     <message>
         <source>1 hour ago</source>
-        <translation type="unfinished">преди 1 час</translation>
+        <translation>преди 1 час</translation>
     </message>
     <message numerus="yes">
         <source>%n hours ago</source>
-        <translation type="unfinished">
+        <translation>
             <numerusform>преди %n час</numerusform>
             <numerusform>преди %n часа</numerusform>
         </translation>
     </message>
     <message>
         <source>1 day ago</source>
-        <translation type="unfinished"></translation>
+        <translation>преди 1 ден</translation>
     </message>
     <message numerus="yes">
         <source>%n days ago</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>преди %n ден</numerusform>
+            <numerusform>преди %n дена</numerusform>
         </translation>
     </message>
     <message>
         <source>1 month ago</source>
-        <translation type="unfinished"></translation>
+        <translation>преди 1 месец</translation>
     </message>
     <message numerus="yes">
         <source>%n months ago</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>преди %n месец</numerusform>
+            <numerusform>преди %n месеца</numerusform>
         </translation>
     </message>
     <message>
         <source>1 year ago</source>
-        <translation type="unfinished"></translation>
+        <translation>преди 1 година</translation>
     </message>
     <message numerus="yes">
         <source>%n years ago</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>преди %n година</numerusform>
+            <numerusform>преди %n години</numerusform>
         </translation>
     </message>
 </context>
@@ -4052,6 +4066,10 @@ Proceed?</source>
         <source>Unable to decrypt archived message</source>
         <translation>Архивираното съобщение не може да се декриптира</translation>
     </message>
+    <message>
+        <source>This message was not encrypted for your device</source>
+        <translation>Съобщението не е криптирано за вашето устройство</translation>
+    </message>
 </context>
 <context>
     <name>EditItemDlg</name>
@@ -5194,12 +5212,28 @@ that outgoing TCP connections are allowed.</source>
         <source>requires compliant client</source>
         <translation>изисква съвместим клиент</translation>
     </message>
+    <message>
+        <source>Require encrypted file transfer</source>
+        <translation>Изискване за криптирано прехвърляне на файлове</translation>
+    </message>
+    <message>
+        <source>Require an encrypted file source. In an encrypted chat, HTTP uploads remain encrypted even when this option is unchecked.</source>
+        <translation>Изисква се криптиран източник на файла. При криптиран разговор файловете, качени по HTTP, остават криптирани дори когато тази настройка е изключена.</translation>
+    </message>
+    <message>
+        <source>The file is unavailable for sharing</source>
+        <translation>Файлът не е достъпен за споделяне</translation>
+    </message>
 </context>
 <context>
     <name>FileShareDownloader</name>
     <message>
         <source>The file is larger than the automatic download limit</source>
         <translation>Файлът е по-голям от ограничението за автоматично изтегляне</translation>
+    </message>
+    <message>
+        <source>Media exceeds the requested size limit</source>
+        <translation>Мултимедийният файл надхвърля зададения размер</translation>
     </message>
 </context>
 <context>
@@ -5214,6 +5248,22 @@ that outgoing TCP connections are allowed.</source>
     <message>
         <source>Published on HttpUpload service</source>
         <translation type="vanished">Публикувано в услугата HttpUpload</translation>
+    </message>
+    <message>
+        <source>The file is unavailable for sharing</source>
+        <translation>Файлът не е достъпен за споделяне</translation>
+    </message>
+    <message>
+        <source>The file is already being published</source>
+        <translation>Файлът вече се публикува</translation>
+    </message>
+    <message>
+        <source>The file has no usable content metadata</source>
+        <translation>Файлът няма използваеми метаданни за съдържанието</translation>
+    </message>
+    <message>
+        <source>No usable file source</source>
+        <translation>Няма използваем източник на файла</translation>
     </message>
 </context>
 <context>
@@ -5246,6 +5296,10 @@ that outgoing TCP connections are allowed.</source>
         <source>Incomplete media download</source>
         <translation>Непълно изтегляне на мултимедия</translation>
     </message>
+    <message>
+        <source>Cannot start file download</source>
+        <translation>Изтеглянето на файла не може да започне</translation>
+    </message>
 </context>
 <context>
     <name>FileSharingPublication</name>
@@ -5272,6 +5326,42 @@ that outgoing TCP connections are allowed.</source>
     <message>
         <source>Failed to publish on HttpUpload service: %1</source>
         <translation>Неуспешно публикуване в услугата HttpUpload: %1</translation>
+    </message>
+    <message>
+        <source>The account is unavailable</source>
+        <translation>Сметката не е достъпна</translation>
+    </message>
+    <message>
+        <source>HTTP upload service is unavailable</source>
+        <translation>Услугата за качване по HTTP не е достъпна</translation>
+    </message>
+    <message>
+        <source>Encrypted file publication is unavailable</source>
+        <translation>Публикуването на криптирани файлове не е достъпно</translation>
+    </message>
+    <message>
+        <source>The file is too large for encrypted HTTP upload</source>
+        <translation>Файлът е твърде голям за криптирано качване по HTTP</translation>
+    </message>
+    <message>
+        <source>Cannot read the file for encrypted upload</source>
+        <translation>Файлът не може да се прочете за криптирано качване</translation>
+    </message>
+    <message>
+        <source>HTTP upload did not finish</source>
+        <translation>Качването по HTTP не завърши</translation>
+    </message>
+    <message>
+        <source>HTTP upload failed: %1</source>
+        <translation>Неуспешно качване по HTTP: %1</translation>
+    </message>
+    <message>
+        <source>Encrypted file sharing requires an HTTPS download URL</source>
+        <translation>За споделяне на криптирани файлове е необходим адрес за изтегляне по HTTPS</translation>
+    </message>
+    <message>
+        <source>The encrypted HTTP URL is invalid</source>
+        <translation>Криптираният HTTP адрес е невалиден</translation>
     </message>
 </context>
 <context>
@@ -5527,6 +5617,14 @@ Reason: %3</source>
     <message>
         <source>&lt;a href=&quot;https://psi-im.org/wiki/doku.php?id=en:plugins#content_downloader_plugin&quot;&gt;Wiki (Online)&lt;/a&gt;</source>
         <translation>&lt;a href=&quot;https://psi-im.org/wiki/doku.php?id=en:plugins#content_downloader_plugin&quot;&gt;Уики (онлайн)&lt;/a&gt;</translation>
+    </message>
+    <message>
+        <source>Install Skin</source>
+        <translation>Инсталиране на тапет</translation>
+    </message>
+    <message>
+        <source>Invalid content preview.</source>
+        <translation>Невалиден предварителен преглед на съдържанието.</translation>
     </message>
 </context>
 <context>
@@ -5938,6 +6036,94 @@ Reason: %1</source>
         <source>Archive response omitted the requested index</source>
         <translation>Архивният отговор пропусна искания индекс</translation>
     </message>
+    <message>
+        <source>Could not retract a message as moderator: %1</source>
+        <translation>Неуспешно оттегляне на съобщение като модератор: %1</translation>
+    </message>
+    <message>
+        <source>Could not decrypt %1 message from %2: %3</source>
+        <translation>Неуспешно декриптиране на съобщение (%1) от %2: %3</translation>
+    </message>
+    <message>
+        <source>Encryption</source>
+        <translation>Криптиране</translation>
+    </message>
+    <message>
+        <source>The room topic was not sent: no active XMPP stream.</source>
+        <translation>Темата на стаята не е изпратена, защото няма активен XMPP поток.</translation>
+    </message>
+    <message>
+        <source>Keep local message history</source>
+        <translation>Запазване на историята на съобщенията на това устройство</translation>
+    </message>
+    <message>
+        <source>Store this room&apos;s messages on this device when account history logging is enabled.</source>
+        <translation>Съобщенията от тази стая се запазват на това устройство, ако историята е включена за сметката.</translation>
+    </message>
+    <message>
+        <source>Cannot share files: the selected room encryption method is unavailable.</source>
+        <translation>Файловете не могат да се споделят, защото избраният метод за криптиране в стаята не е достъпен.</translation>
+    </message>
+    <message>
+        <source>Encryption changed while uploading the file. Its key was not sent.</source>
+        <translation>Криптирането се промени при качването на файла. Ключът му не е изпратен.</translation>
+    </message>
+    <message>
+        <source>Select encryption method</source>
+        <translation>Избор на метод за криптиране</translation>
+    </message>
+    <message>
+        <source>Encrypted file was uploaded, but the room is not ready for secure delivery. Its key was not sent.</source>
+        <translation>Криптираният файл е качен, но стаята не е готова за защитена доставка. Ключът му не е изпратен.</translation>
+    </message>
+    <message>
+        <source>Room membership or encryption policy changed</source>
+        <translation>Съставът на стаята или правилата за криптиране се промениха</translation>
+    </message>
+    <message>
+        <source>The room is not connected</source>
+        <translation>Няма връзка със стаята</translation>
+    </message>
+    <message>
+        <source>Encryption: %1</source>
+        <translation>Криптиране: %1</translation>
+    </message>
+    <message>
+        <source>Encryption: %1 (%2)</source>
+        <translation>Криптиране: %1 (%2)</translation>
+    </message>
+    <message>
+        <source>Encrypted message was NOT sent: %1</source>
+        <translation>Криптираното съобщение НЕ е изпратено: %1</translation>
+    </message>
+    <message>
+        <source>The room encryption selection changed</source>
+        <translation>Избраният метод за криптиране в стаята се промени</translation>
+    </message>
+    <message>
+        <source>The room has no known member JIDs</source>
+        <translation>Няма известни JID адреси на членове на стаята</translation>
+    </message>
+    <message>
+        <source>Encrypted message was NOT sent: the room encryption policy changed</source>
+        <translation>Криптираното съобщение НЕ е изпратено, защото правилата за криптиране в стаята се промениха</translation>
+    </message>
+    <message>
+        <source>Encrypted message was NOT sent: no active XMPP stream</source>
+        <translation>Криптираното съобщение НЕ е изпратено, защото няма активен XMPP поток</translation>
+    </message>
+    <message>
+        <source>Encrypted message was NOT sent: the room encryption session is unavailable</source>
+        <translation>Криптираното съобщение НЕ е изпратено, защото сесията за криптиране в стаята не е достъпна</translation>
+    </message>
+    <message>
+        <source>Encrypted messages cannot be read by the following absent members because they have no published encryption devices: %1</source>
+        <translation>Следните отсъстващи членове не могат да четат криптирани съобщения, защото нямат публикувани устройства за криптиране: %1</translation>
+    </message>
+    <message>
+        <source>Plugins</source>
+        <translation>Добавки</translation>
+    </message>
 </context>
 <context>
     <name>GCMainDlg::Private</name>
@@ -5952,6 +6138,14 @@ Reason: %1</source>
     <message>
         <source>Room membership lost; attempting to rejoin.</source>
         <translation>Загубено членство в стаята; се опитва да се присъедини отново.</translation>
+    </message>
+    <message>
+        <source>Room Topic</source>
+        <translation>Тема на стаята</translation>
+    </message>
+    <message>
+        <source>The room topic is not end-to-end encrypted. Send it anyway?</source>
+        <translation>Темата на стаята не е криптирана от край до край. Да се изпрати ли все пак?</translation>
     </message>
 </context>
 <context>
@@ -6775,6 +6969,10 @@ To invite a friend for a game, you can use contact menu item or the button on th
         <source>Any Script</source>
         <translation>Всеки скрипт</translation>
     </message>
+    <message>
+        <source>The room topic is not end-to-end encrypted.</source>
+        <translation>Темата на стаята не е криптирана от край до край.</translation>
+    </message>
 </context>
 <context>
     <name>HTMLTextMenu</name>
@@ -6956,6 +7154,106 @@ To invite a friend for a game, you can use contact menu item or the button on th
         <source>No matches were found</source>
         <translation>Не бяха намерени съвпадения</translation>
     </message>
+    <message>
+        <source>Back to results</source>
+        <translation>Назад към резултатите</translation>
+    </message>
+    <message>
+        <source>Continue scanning</source>
+        <translation>Продължаване на прегледа</translation>
+    </message>
+    <message>
+        <source>Cancel request</source>
+        <translation>Отмяна на заявката</translation>
+    </message>
+    <message>
+        <source>Local history</source>
+        <translation>Локална история</translation>
+    </message>
+    <message>
+        <source>Server archive</source>
+        <translation>Архив на сървъра</translation>
+    </message>
+    <message>
+        <source>Scan server archive</source>
+        <translation>Преглед на архива на сървъра страница по страница</translation>
+    </message>
+    <message>
+        <source>Server archive uses advertised full-text search when available. Scan reads bounded MAM pages and matches readable messages locally.</source>
+        <translation>Ако сървърът обявява поддръжка за пълнотекстово търсене, архивът я използва. При преглед се четат страници с ограничен размер чрез MAM и се търси локално в четимите съобщения.</translation>
+    </message>
+    <message>
+        <source>Request cancelled</source>
+        <translation>Заявката е отменена</translation>
+    </message>
+    <message>
+        <source>Local history changed. Refresh to search again.</source>
+        <translation>Локалната история е променена. Опреснете за ново търсене.</translation>
+    </message>
+    <message>
+        <source>Account is offline. Local history is still available.</source>
+        <translation>Сметката е извън линия. Локалната история остава достъпна.</translation>
+    </message>
+    <message>
+        <source>Server archive is unavailable while offline or for this selection.</source>
+        <translation>Архивът на сървъра не е достъпен извън линия или за този избор.</translation>
+    </message>
+    <message>
+        <source>Could not discover archive capabilities: %1</source>
+        <translation>Неуспешно определяне на възможностите на архива: %1</translation>
+    </message>
+    <message>
+        <source>This archive does not advertise MAM.</source>
+        <translation>Този архив не обявява поддръжка за MAM.</translation>
+    </message>
+    <message>
+        <source>Archive pagination did not advance</source>
+        <translation>Прегледът на архива не премина към следващата страница</translation>
+    </message>
+    <message>
+        <source>Loading server archive…</source>
+        <translation>Зареждане на архива от сървъра…</translation>
+    </message>
+    <message>
+        <source>Message context</source>
+        <translation>Контекст на съобщението</translation>
+    </message>
+    <message>
+        <source>%1 results loaded</source>
+        <translation>Заредени резултати: %1</translation>
+    </message>
+    <message>
+        <source>%1 messages loaded</source>
+        <translation>Заредени съобщения: %1</translation>
+    </message>
+    <message>
+        <source>Around %1.</source>
+        <translation>Около %1.</translation>
+    </message>
+    <message>
+        <source>Server full-text search cannot search encrypted message bodies.</source>
+        <translation>Пълнотекстовото търсене на сървъра не обхваща съдържанието на криптираните съобщения.</translation>
+    </message>
+    <message>
+        <source>Matching readable messages locally, one bounded archive page at a time.</source>
+        <translation>Локално търсене в четимите съобщения, страница по страница с ограничен размер.</translation>
+    </message>
+    <message>
+        <source>Some encrypted messages have no available plaintext and were not searched.</source>
+        <translation>За някои криптирани съобщения няма достъпен декриптиран текст и те са пропуснати при търсенето.</translation>
+    </message>
+    <message>
+        <source>No new visible messages in this batch. Scroll or continue scanning.</source>
+        <translation>В тази група няма нови видими съобщения. Превъртете или продължете прегледа.</translation>
+    </message>
+    <message>
+        <source>Scroll to load more.</source>
+        <translation>Превъртете за още резултати.</translation>
+    </message>
+    <message>
+        <source>End of this search.</source>
+        <translation>Край на търсенето.</translation>
+    </message>
 </context>
 <context>
     <name>HistoryImport</name>
@@ -7076,6 +7374,42 @@ You can select or deselect a contact for history removal from the context menu o
     <message>
         <source>Could not persist archive page</source>
         <translation>Архивната страница не можа да се запази</translation>
+    </message>
+    <message>
+        <source>Could not read cached archive page</source>
+        <translation>Кешираната архивна страница не може да се прочете</translation>
+    </message>
+    <message>
+        <source>Could not read cached archive message</source>
+        <translation>Кешираното архивно съобщение не може да се прочете</translation>
+    </message>
+    <message>
+        <source>Invalid archive message</source>
+        <translation>Невалидно архивно съобщение</translation>
+    </message>
+    <message>
+        <source>Invalid archive conversation</source>
+        <translation>Невалиден архивен разговор</translation>
+    </message>
+    <message>
+        <source>Could not check locally deleted messages</source>
+        <translation>Локално изтритите съобщения не можаха да се проверят</translation>
+    </message>
+    <message>
+        <source>Cached archive positions changed</source>
+        <translation>Кешираните архивни позиции се промениха</translation>
+    </message>
+    <message>
+        <source>Server archive is unavailable while offline</source>
+        <translation>Архивът на сървъра не е достъпен извън линия</translation>
+    </message>
+    <message>
+        <source>Could not read local message plaintext</source>
+        <translation>Локалният текст на съобщението не може да се прочете в открит вид</translation>
+    </message>
+    <message>
+        <source>Could not persist archive search results</source>
+        <translation>Резултатите от търсенето в архива не могат да се запазят</translation>
     </message>
 </context>
 <context>
@@ -7772,6 +8106,18 @@ Note: To work correctly, the option options.ui.chat.central-toolbar  must be set
         <source>Status</source>
         <translation>Състояние</translation>
     </message>
+    <message>
+        <source>Female</source>
+        <translation>Жена</translation>
+    </message>
+    <message>
+        <source>Gender:</source>
+        <translation>Пол:</translation>
+    </message>
+    <message>
+        <source>Male</source>
+        <translation>Мъж</translation>
+    </message>
 </context>
 <context>
     <name>InfoDlg</name>
@@ -7946,6 +8292,78 @@ Reason: %1</source>
         <source>Details</source>
         <translation>Данни</translation>
     </message>
+    <message>
+        <source>Device</source>
+        <translation>Устройство</translation>
+    </message>
+    <message>
+        <source>ID</source>
+        <translation>Идентификатор</translation>
+    </message>
+    <message>
+        <source>Profile</source>
+        <translation>Профил</translation>
+    </message>
+    <message>
+        <source>Trust</source>
+        <translation>Доверие</translation>
+    </message>
+    <message>
+        <source>Fingerprint</source>
+        <translation>Отпечатък</translation>
+    </message>
+    <message>
+        <source>Do not trust</source>
+        <translation>Без доверие</translation>
+    </message>
+    <message>
+        <source>Copy fingerprint</source>
+        <translation>Копиране на отпечатъка</translation>
+    </message>
+    <message>
+        <source>Copy legacy fingerprint</source>
+        <translation>Копиране на стария отпечатък</translation>
+    </message>
+    <message>
+        <source>OMEMO</source>
+        <translation>OMEMO</translation>
+    </message>
+    <message>
+        <source>Could not save the trust decision.</source>
+        <translation>Решението за доверие не можа да бъде запазено.</translation>
+    </message>
+    <message>
+        <source>This device</source>
+        <translation>Това устройство</translation>
+    </message>
+    <message>
+        <source>Local</source>
+        <translation>Локално</translation>
+    </message>
+    <message>
+        <source>Own key</source>
+        <translation>Собствен ключ</translation>
+    </message>
+    <message>
+        <source>Unnamed device</source>
+        <translation>Устройство без име</translation>
+    </message>
+    <message>
+        <source> (inactive)</source>
+        <translation> (неактивен)</translation>
+    </message>
+    <message>
+        <source>Legacy OMEMO</source>
+        <translation>Остарял OMEMO</translation>
+    </message>
+    <message>
+        <source>Could not start the vCard update.</source>
+        <translation>Обновяването на визитката (vCard) не може да започне.</translation>
+    </message>
+    <message>
+        <source>The server did not confirm the update.</source>
+        <translation>Сървърът не потвърди промяната.</translation>
+    </message>
 </context>
 <context>
     <name>InvateDialog</name>
@@ -8049,7 +8467,7 @@ to play battleship. He wants to play %2.</source>
     </message>
     <message>
         <source>Battliship Game Plugin - Invite</source>
-        <translation type="unfinished"></translation>
+        <translation>Добавка „Морски бой“ — покана</translation>
     </message>
 </context>
 <context>
@@ -8183,6 +8601,10 @@ to play battleship. He wants to play %2.</source>
     <message>
         <source>Jingle file transfer is disabled</source>
         <translation>Прехвърлянето на Jingle файл е деактивирано</translation>
+    </message>
+    <message>
+        <source>Jingle download failed: %1</source>
+        <translation>Неуспешно изтегляне чрез Jingle: %1</translation>
     </message>
 </context>
 <context>
@@ -8642,6 +9064,26 @@ Reason: %1</source>
         <source>Failed to perform operation: </source>
         <translation>Провал при изпълнението на операция:</translation>
     </message>
+    <message>
+        <source>Room membership discovery is unavailable</source>
+        <translation>Няма възможност за определяне на членовете на стаята</translation>
+    </message>
+    <message>
+        <source>Could not retrieve the MUC membership list</source>
+        <translation>Списъкът с членовете на стаята не може да се извлече</translation>
+    </message>
+    <message>
+        <source>A MUC affiliation entry has no real JID</source>
+        <translation>В запис за принадлежност към стаята липсва действителен JID</translation>
+    </message>
+    <message>
+        <source>Conflicting MUC affiliations for %1</source>
+        <translation>Противоречиви данни за принадлежността на %1 към стаята</translation>
+    </message>
+    <message>
+        <source>The MUC membership snapshot is no longer valid</source>
+        <translation>Данните за членството в стаята вече не са валидни</translation>
+    </message>
 </context>
 <context>
     <name>MUCReasonsEditor</name>
@@ -8795,6 +9237,164 @@ Incoming event(s) from:</source>
     <message>
         <source>Enable Sounds</source>
         <translation>Активиране на звуци</translation>
+    </message>
+    <message>
+        <source>CMS Signer</source>
+        <translation>Подписване с CMS</translation>
+    </message>
+    <message>
+        <source>Keyring</source>
+        <translation>Хранилище за ключове</translation>
+    </message>
+    <message>
+        <source>Authorities</source>
+        <translation>Удостоверители</translation>
+    </message>
+    <message>
+        <source>Text:</source>
+        <translation>Текст:</translation>
+    </message>
+    <message>
+        <source>Signature:</source>
+        <translation>Подпис:</translation>
+    </message>
+    <message>
+        <source>&amp;Sign</source>
+        <translation>Подпи&amp;сване</translation>
+    </message>
+    <message>
+        <source>&amp;Verify</source>
+        <translation>&amp;Проверка</translation>
+    </message>
+    <message>
+        <source>&amp;File</source>
+        <translation>&amp;Файл</translation>
+    </message>
+    <message>
+        <source>Load Identity From &amp;File...</source>
+        <translation>Зареждане на самоличност от &amp;файл...</translation>
+    </message>
+    <message>
+        <source>Load Identity From &amp;Storage Device...</source>
+        <translation>Зареждане на самоличност от &amp;устройство за съхранение...</translation>
+    </message>
+    <message>
+        <source>&amp;Quit</source>
+        <translation>&amp;Изход</translation>
+    </message>
+    <message>
+        <source>About CMS Signer</source>
+        <translation>Относно подписването с CMS</translation>
+    </message>
+    <message>
+        <source>Configure &amp;PKCS#11 Modules...</source>
+        <translation>Настройване на модули &amp;PKCS#11...</translation>
+    </message>
+    <message>
+        <source>Load &amp;Authority...</source>
+        <translation>Зареждане на удостовер&amp;ител...</translation>
+    </message>
+    <message>
+        <source>&amp;View</source>
+        <translation>&amp;Преглед</translation>
+    </message>
+    <message>
+        <source>Re&amp;name</source>
+        <translation>Пре&amp;именуване</translation>
+    </message>
+    <message>
+        <source>Rem&amp;ove</source>
+        <translation>Из&amp;триване</translation>
+    </message>
+    <message>
+        <source>Open File</source>
+        <translation>Отваряне на файл</translation>
+    </message>
+    <message>
+        <source>X.509 Identities (*.p12 *.pfx)</source>
+        <translation>Самоличности X.509 (*.p12 *.pfx)</translation>
+    </message>
+    <message>
+        <source>X.509 Certificates (*.pem *.crt)</source>
+        <translation>Сертификати X.509 (*.pem *.crt)</translation>
+    </message>
+    <message>
+        <source>Error</source>
+        <translation>Грешка</translation>
+    </message>
+    <message>
+        <source>Error opening certificate file.</source>
+        <translation>Грешка при отваряне на файла със сертификата.</translation>
+    </message>
+    <message>
+        <source>User added</source>
+        <translation>Потребителят е добавен</translation>
+    </message>
+    <message>
+        <source>This signature was made by a previously unknown user, and so the user has now been added to the keyring as &quot;%1&quot;.</source>
+        <translation>Подписът е на непознат досега потребител. Той е добавен в хранилището за ключове като „%1“.</translation>
+    </message>
+    <message>
+        <source>No provider available supporting standard PKCS#11 configuration.</source>
+        <translation>Няма доставчик с поддръжка на стандартната настройка на PKCS#11.</translation>
+    </message>
+    <message>
+        <source>CMS Signer version %1 by Justin Karneges</source>
+        <translation>Подписване с CMS, версия %1, от Justin Karneges</translation>
+    </message>
+    <message>
+        <source>A simple tool for creating and verifying digital signatures.</source>
+        <translation>Прост инструмент за създаване и проверка на цифрови подписи.</translation>
+    </message>
+    <message>
+        <source>Using QCA version %1</source>
+        <translation>Използва се QCA, версия %1</translation>
+    </message>
+    <message>
+        <source>Icons by Jason Kim</source>
+        <translation>Икони от Jason Kim</translation>
+    </message>
+    <message>
+        <source>Verify</source>
+        <translation>Проверка</translation>
+    </message>
+    <message>
+        <source>Signature verified successfully.</source>
+        <translation>Подписът е проверен успешно.</translation>
+    </message>
+    <message>
+        <source>Self-signed certificate</source>
+        <translation>Самоподписан сертификат</translation>
+    </message>
+    <message>
+        <source>&lt;qt&gt;The signature is made by an unknown user, and the certificate is self-signed.&lt;br&gt;
+&lt;br&gt;
+&lt;nobr&gt;Common Name: %1&lt;/nobr&gt;&lt;br&gt;
+&lt;nobr&gt;SHA1 Fingerprint: %2&lt;/nobr&gt;&lt;br&gt;
+&lt;br&gt;
+Trust the certificate?&lt;/qt&gt;</source>
+        <translation>&lt;qt&gt;Подписът е на непознат потребител и сертификатът е самоподписан.&lt;br&gt;
+&lt;br&gt;
+&lt;nobr&gt;Общо име: %1&lt;/nobr&gt;&lt;br&gt;
+&lt;nobr&gt;Отпечатък SHA1: %2&lt;/nobr&gt;&lt;br&gt;
+&lt;br&gt;
+Доверявате ли се на сертификата?&lt;/qt&gt;</translation>
+    </message>
+    <message>
+        <source>No support for CMS is available.  Please install an appropriate QCA plugin, such as qca-ossl.</source>
+        <translation>Липсва поддръжка за CMS. Инсталирайте подходяща приставка за QCA, например qca-ossl.</translation>
+    </message>
+    <message>
+        <source>About PsiMedia</source>
+        <translation>Относно PsiMedia</translation>
+    </message>
+    <message>
+        <source>Check for updates</source>
+        <translation>Проверка за обновления</translation>
+    </message>
+    <message>
+        <source>Update Psi</source>
+        <translation>Обновяване на Psi</translation>
     </message>
 </context>
 <context>
@@ -9035,6 +9635,66 @@ Size: %2</source>
     <message>
         <source>%1 selected</source>
         <translation>Избрани: %1</translation>
+    </message>
+    <message>
+        <source>Delete locally</source>
+        <translation>Изтриване локално</translation>
+    </message>
+    <message>
+        <source>Remove this message from this device. Cached files are kept.</source>
+        <translation>Премахване на това съобщение от това устройство. Кешираните файлове се запазват.</translation>
+    </message>
+    <message>
+        <source>Remove selected messages from this device. Cached files are kept.</source>
+        <translation>Премахване на избраните съобщения от това устройство. Кешираните файлове се запазват.</translation>
+    </message>
+    <message>
+        <source>Retract</source>
+        <translation>Оттегляне</translation>
+    </message>
+    <message>
+        <source>Request retraction for eligible selected messages.</source>
+        <translation>Заявка за оттегляне на избраните съобщения, за които това е възможно.</translation>
+    </message>
+    <message>
+        <source>Typing</source>
+        <translation>Пише</translation>
+    </message>
+    <message>
+        <source>Waiting for refresh</source>
+        <translation>Изчакване на опресняване</translation>
+    </message>
+    <message>
+        <source>Preview image</source>
+        <translation>Предварителен преглед на изображението</translation>
+    </message>
+    <message>
+        <source>Copy file link</source>
+        <translation>Копиране на връзката към файла</translation>
+    </message>
+    <message>
+        <source>Copy selected messages</source>
+        <translation>Копиране на избраните съобщения</translation>
+    </message>
+    <message>
+        <source>Retract messages</source>
+        <translation>Оттегляне на съобщения</translation>
+    </message>
+    <message>
+        <source>Only eligible messages will be retracted. Other selected messages are left unchanged.</source>
+        <translation>Ще се оттеглят само съобщенията, за които това е възможно. Останалите избрани съобщения няма да се променят.</translation>
+    </message>
+    <message>
+        <source>Clear selection</source>
+        <translation>Изчистване на избора</translation>
+    </message>
+    <message>
+        <source>Show surrounding messages</source>
+        <translation>Показване на съседните съобщения</translation>
+    </message>
+    <message>
+        <source>Some messages could not be loaded from local history.</source>
+        <translation>Някои съобщения не можаха да се заредят от локалната история.</translation>
     </message>
 </context>
 <context>
@@ -9347,6 +10007,18 @@ Details: %1</source>
     <message>
         <source>Unexpected HTTP status</source>
         <translation>Неочакван HTTP статус</translation>
+    </message>
+    <message>
+        <source>Media exceeds the requested size limit</source>
+        <translation>Мултимедийният файл надхвърля зададения размер</translation>
+    </message>
+    <message>
+        <source>Cannot store encrypted media</source>
+        <translation>Криптираната мултимедия не може да се съхрани</translation>
+    </message>
+    <message>
+        <source>Cannot retain authenticated media</source>
+        <translation>Мултимедията с проверена автентичност не може да се запази</translation>
     </message>
 </context>
 <context>
@@ -10097,7 +10769,7 @@ Reason: %1.</source>
     </message>
     <message>
         <source>Message time format (all themes)</source>
-        <translation type="unfinished"></translation>
+        <translation>Формат на времето на съобщенията (всички теми)</translation>
     </message>
 </context>
 <context>
@@ -10287,6 +10959,34 @@ Reason: %1.</source>
     <message>
         <source>Send messages in deprecated XHTML-IM formatting (XEP-0071)</source>
         <translation>Изпращане на съобщения в остарелия формат XHTML-IM (XEP-0071)</translation>
+    </message>
+    <message>
+        <source>Show media previews in chats</source>
+        <translation>Предварителен преглед на мултимедията в разговорите</translation>
+    </message>
+    <message>
+        <source>Show media previews in group chats</source>
+        <translation>Предварителен преглед на мултимедията в груповите разговори</translation>
+    </message>
+    <message>
+        <source>Incomplete shared files</source>
+        <translation>Недоизтеглени споделени файлове</translation>
+    </message>
+    <message>
+        <source>Delete after inactivity:</source>
+        <translation>Изтриване след период на неактивност:</translation>
+    </message>
+    <message>
+        <source> days</source>
+        <translation> д.</translation>
+    </message>
+    <message>
+        <source>Delete now</source>
+        <translation>Изтриване сега</translation>
+    </message>
+    <message>
+        <source>Delete inactive incomplete files. Files being played or downloaded are kept.</source>
+        <translation>Изтриване на неактивните недоизтеглени файлове. Файловете, които се възпроизвеждат или изтеглят, се запазват.</translation>
     </message>
 </context>
 <context>
@@ -11994,15 +12694,15 @@ is online and then press &quot;Update Birthdays&quot; button. It takes some time
     </message>
     <message>
         <source>Time (HH:mm)</source>
-        <translation type="unfinished"></translation>
+        <translation>Време (ЧЧ:мм)</translation>
     </message>
     <message>
         <source>Relative (5 minutes ago)</source>
-        <translation type="unfinished"></translation>
+        <translation>Относително (преди 5 минути)</translation>
     </message>
     <message>
         <source>Use one timestamp format in chats, group chats and reply previews, regardless of the message theme.</source>
-        <translation type="unfinished"></translation>
+        <translation>Използване на единен формат за времето в чатовете, груповите чатове и прегледите на отговорите, независимо от темата на съобщенията.</translation>
     </message>
 </context>
 <context>
@@ -12250,6 +12950,50 @@ is online and then press &quot;Update Birthdays&quot; button. It takes some time
     <message>
         <source>If enabled, Psi will send outcoming formatted messages with additional XHTML-IM (XEP-0071). Note: it&apos;s deprecated badly supported.</source>
         <translation>Ако е разрешено, Psi ще изпраща изходящи форматирани съобщения с допълнителен XHTML-IM (XEP-0071). Забележка: това е отхвърлено, лошо поддържано.</translation>
+    </message>
+    <message>
+        <source>Deleting incomplete files…</source>
+        <translation>Изтриване на недоизтеглените файлове…</translation>
+    </message>
+    <message>
+        <source>Freed %1. Files in use were kept.</source>
+        <translation>Освободено място: %1. Използваните файлове са запазени.</translation>
+    </message>
+    <message>
+        <source>Show images and inline audio and video players. When disabled, media is shown as file cards and downloaded only on request.</source>
+        <translation>Показване на изображения и вградени аудио- и видеоплейъри. Когато настройката е изключена, мултимедията се показва като файлови карти и се изтегля само при поискване.</translation>
+    </message>
+    <message>
+        <source>Pictures, voice messages and other media from contacts in your roster, and from your other devices, are downloaded and shown right away up to this size. Larger files and files from anyone else are downloaded only when you ask.</source>
+        <translation>Снимките, гласовите съобщения и другите мултимедийни файлове до този размер от списъка ви с контакти и от другите ви устройства се изтеглят и показват веднага. По-големите файлове и файловете от други податели се изтеглят само при поискване.</translation>
+    </message>
+    <message>
+        <source>Show the number of characters in your message. This can be useful when using an SMS transport.</source>
+        <translation>Показване на броя знаци в съобщението. Полезно е при използване на транспорт за SMS.</translation>
+    </message>
+    <message>
+        <source>If enabled, Psi will display incoming messages using the contact&apos;s formatting, provided through the deprecated XHTML-IM extension (XEP-0071).</source>
+        <translation>Ако е включено, Psi ще показва получените съобщения с форматирането на подателя чрез остарялото разширение XHTML-IM (XEP-0071).</translation>
+    </message>
+    <message>
+        <source>If enabled, Psi will include formatting in outgoing messages using XHTML-IM (XEP-0071). This extension is deprecated and poorly supported.</source>
+        <translation>Ако е включено, Psi ще форматира изходящите съобщения чрез XHTML-IM (XEP-0071). Това разширение е остаряло и се поддържа слабо.</translation>
+    </message>
+    <message>
+        <source>Close tab</source>
+        <translation>Затваряне на подпрозореца</translation>
+    </message>
+    <message>
+        <source>Detach tab</source>
+        <translation>Отделяне на подпрозореца</translation>
+    </message>
+    <message>
+        <source>Do nothing</source>
+        <translation>Без действие</translation>
+    </message>
+    <message>
+        <source>Hide tab</source>
+        <translation>Скриване на подпрозореца</translation>
     </message>
 </context>
 <context>
@@ -12561,6 +13305,26 @@ is online and then press &quot;Update Birthdays&quot; button. It takes some time
     <message>
         <source>The encryption keys of a call or whiteboard are confirmed with a trusted OMEMO device of the contact, and files are encrypted end to end (JET-OMEMO). Sessions that cannot be protected are refused instead of running unprotected. Contacts whose chat is not encrypted with OMEMO are not affected. Files to OMEMO contacts are encrypted whenever the contact supports it, also without this option.</source>
         <translation>Ключовете за криптиране на обаждане или бяла дъска се потвърждават с надеждно OMEMO устройство на контакта и файловете се криптират от край до край (JET-OMEMO). Сесиите, които не могат да бъдат защитени, се отказват, вместо да се изпълняват незащитени. Контактите, чийто чат не е криптиран с OMEMO, не са засегнати. Файловете към контактите на OMEMO се криптират винаги, когато контактът го поддържа, също и без тази опция.</translation>
+    </message>
+    <message>
+        <source>Published profiles:</source>
+        <translation>Публикувани профили:</translation>
+    </message>
+    <message>
+        <source>Psi will verify this account&apos;s OMEMO 2 device list and bundles. A broken bundle for this device will be republished. Devices with no published bundle in either profile will be removed from the device lists and will stop receiving new encrypted messages.</source>
+        <translation>Psi ще провери списъка с устройства и пакетите с ключове за OMEMO 2 на тази сметка. Ако пакетът за това устройство е повреден, ще бъде публикуван отново. Устройствата без публикуван пакет в нито един от двата профила ще бъдат премахнати от списъците с устройства и ще спрат да получават нови криптирани съобщения.</translation>
+    </message>
+    <message>
+        <source>Manage OMEMO devices and publication</source>
+        <translation>Управление на устройствата и публикуването на ключове за OMEMO</translation>
+    </message>
+    <message>
+        <source>%1 — %2</source>
+        <translation>%1 — %2</translation>
+    </message>
+    <message>
+        <source>No encryption settings are available for this account.</source>
+        <translation>За тази сметка няма настройки за криптиране.</translation>
     </message>
 </context>
 <context>
@@ -13333,6 +14097,10 @@ Please enter your passphrase below:</source>
     <message>
         <source>This plugin has no user configurable options</source>
         <translation>Тази добавка няма настройки, който могат да се променят</translation>
+    </message>
+    <message>
+        <source>The plugin message was not sent without encryption.</source>
+        <translation>Съобщението на приставката не е изпратено, защото не можа да бъде криптирано.</translation>
     </message>
 </context>
 <context>
@@ -14651,6 +15419,36 @@ Reason: %1.</source>
         <source>Group chat whiteboards are not supported yet.</source>
         <translation>Белите дъски в груповия чат все още не се поддържат.</translation>
     </message>
+    <message>
+        <source>No authenticated real JID for historical MUC sender %1</source>
+        <translation>Няма удостоверен действителен JID за подателя %1 от историята на стаята</translation>
+    </message>
+    <message>
+        <source>Could not read cached room message</source>
+        <translation>Кешираното съобщение от стаята не може да се прочете</translation>
+    </message>
+    <message>
+        <source>Cannot create a room history decryption session</source>
+        <translation>Не може да се създаде сесия за декриптиране на историята на стаята</translation>
+    </message>
+    <message>
+        <source>The encrypted file key was not sent without encryption.</source>
+        <translation>Ключът за криптирания файл не е изпратен, защото не можа да бъде криптиран.</translation>
+    </message>
+    <message>
+        <source>Message NOT sent: %1</source>
+        <translation>Съобщението НЕ е изпратено: %1</translation>
+    </message>
+    <message>
+        <source>Avatar</source>
+        <translation>Аватар</translation>
+    </message>
+    <message>
+        <source>Unable to update the avatar for %1.
+%2</source>
+        <translation>Аватарът на %1 не може да се обнови.
+%2</translation>
+    </message>
 </context>
 <context>
     <name>PsiActionList::Private</name>
@@ -15186,6 +15984,14 @@ Reason: %1.</source>
         <source>Encryption</source>
         <translation>Криптиране</translation>
     </message>
+    <message>
+        <source>About PsiMedia</source>
+        <translation>Относно PsiMedia</translation>
+    </message>
+    <message>
+        <source>About Psi&amp;Media</source>
+        <translation>Относно Psi&amp;Media</translation>
+    </message>
 </context>
 <context>
     <name>PsiChatDlg</name>
@@ -15367,6 +16173,46 @@ Reason: %1.</source>
         <source>Whiteboard only</source>
         <translation>Само бяла дъска</translation>
     </message>
+    <message>
+        <source>Delete locally</source>
+        <translation>Изтриване локално</translation>
+    </message>
+    <message>
+        <source>Could not delete this message locally. Refresh history and try again.</source>
+        <translation>Това съобщение не можа да се изтрие локално. Опреснете историята и опитайте отново.</translation>
+    </message>
+    <message>
+        <source>Cannot share files: the selected encryption method is unavailable.</source>
+        <translation>Файловете не могат да се споделят, защото избраният метод за криптиране не е достъпен.</translation>
+    </message>
+    <message>
+        <source>Encryption changed while uploading the file. Its key was not sent.</source>
+        <translation>Криптирането се промени при качването на файла. Ключът му не е изпратен.</translation>
+    </message>
+    <message>
+        <source>Select encryption method</source>
+        <translation>Избор на метод за криптиране</translation>
+    </message>
+    <message>
+        <source>The encrypted file was uploaded, but secure delivery is unavailable. Its key was not sent.</source>
+        <translation>Криптираният файл е качен, но защитената доставка не е достъпна. Ключът му не е изпратен.</translation>
+    </message>
+    <message>
+        <source>The chat changed while sending the file. Remaining messages were not sent.</source>
+        <translation>Разговорът се промени при изпращането на файла. Останалите съобщения не са изпратени.</translation>
+    </message>
+    <message>
+        <source>Devices and fingerprints…</source>
+        <translation>Устройства и отпечатъци…</translation>
+    </message>
+    <message>
+        <source>OMEMO</source>
+        <translation>OMEMO</translation>
+    </message>
+    <message>
+        <source>OpenPGP</source>
+        <translation>OpenPGP</translation>
+    </message>
 </context>
 <context>
     <name>PsiCli</name>
@@ -15397,7 +16243,7 @@ Reason: %1.</source>
     </message>
     <message>
         <source>Open XMPP URI. (e.g. xmpp:someone@example.org?chat) For security reasons, this must be the last option.</source>
-        <translation>Отваряне на XMPP URI. (пр. xmpp:someone@example.org?chat)&#xa0; От гледна точка на сигурността, това трябва да бъде последната опция.</translation>
+        <translation>Отваряне на XMPP URI. (пр. xmpp:someone@example.org?chat)  От гледна точка на сигурността, това трябва да бъде последната опция.</translation>
     </message>
     <message>
         <source>STATUS</source>
@@ -15974,6 +16820,74 @@ This device&apos;s identity key is already trusted. Only its encryption session 
         <translation>
 
  Ключът за самоличност на това устройство вече е надежден. Само сесията му за криптиране трябва да бъде поправена.</translation>
+    </message>
+    <message>
+        <source>Review OMEMO devices — %1</source>
+        <translation>Преглед на устройствата за OMEMO — %1</translation>
+    </message>
+    <message>
+        <source>Review new identity keys and session repair requests. Newly discovered devices are added to this list while it is open.</source>
+        <translation>Прегледайте новите ключове за самоличност и заявките за поправка на сесии. Докато списъкът е отворен, към него се добавят новооткритите устройства.</translation>
+    </message>
+    <message>
+        <source>Action</source>
+        <translation>Действие</translation>
+    </message>
+    <message>
+        <source>Trust / approve selected verifies the checked identities and authorizes session repair only for rows marked for repair. Repair cannot recover the missed message. Not now leaves unresolved identities unchanged.</source>
+        <translation>„Доверие / одобряване на избраните“ потвърждава отбелязаните самоличности и разрешава поправка на сесията само за редовете, отбелязани за поправка. Поправката не възстановява пропуснатото съобщение. „Не сега“ оставя непотвърдените самоличности без промяна.</translation>
+    </message>
+    <message>
+        <source>Trust / approve selected</source>
+        <translation>Доверие / одобряване на избраните</translation>
+    </message>
+    <message>
+        <source>Verify identity</source>
+        <translation>Проверка на самоличността</translation>
+    </message>
+    <message>
+        <source>Could not decrypt a message: the encryption session with this device may need repair (%1)</source>
+        <translation>Съобщението не можа да се декриптира. Може да е необходима поправка на сесията за криптиране с това устройство (%1)</translation>
+    </message>
+    <message>
+        <source>The selected encryption method does not support groupchat</source>
+        <translation>Избраният метод за криптиране не поддържа групови разговори</translation>
+    </message>
+    <message>
+        <source>Checking room encryption requirements</source>
+        <translation>Проверка на изискванията за криптиране в стаята</translation>
+    </message>
+    <message>
+        <source>This encryption method requires a members-only room</source>
+        <translation>Този метод за криптиране изисква стая само за членове</translation>
+    </message>
+    <message>
+        <source>This encryption method requires a non-anonymous room</source>
+        <translation>Този метод за криптиране изисква стая без анонимност</translation>
+    </message>
+    <message>
+        <source>This account&apos;s server cannot publish OMEMO 2 keys for groupchat</source>
+        <translation>Сървърът на тази сметка не може да публикува ключове за OMEMO 2 за групови разговори</translation>
+    </message>
+    <message>
+        <source>The OMEMO 2 profile is not ready for groupchat</source>
+        <translation>Профилът за OMEMO 2 не е готов за групови разговори</translation>
+    </message>
+    <message>
+        <source>No encryption</source>
+        <translation>Без криптиране</translation>
+    </message>
+    <message>
+        <source>%1 (unavailable)</source>
+        <translation>%1 (недостъпно)</translation>
+    </message>
+    <message>
+        <source>The selected encryption method is unavailable.</source>
+        <translation>Избраният метод за криптиране не е достъпен.</translation>
+    </message>
+    <message>
+        <source>Extra</source>
+        <translation>Допълнителни действия</translation>
     </message>
 </context>
 <context>
@@ -18073,6 +18987,106 @@ Thanks for your patience.</source>
         <source>Downloading…</source>
         <translation>Изтегляне…</translation>
     </message>
+    <message>
+        <source>Local image is missing or too large</source>
+        <translation>Локалното изображение липсва или е твърде голямо</translation>
+    </message>
+    <message>
+        <source>Cannot decode image</source>
+        <translation>Изображението не може да се декодира</translation>
+    </message>
+    <message>
+        <source>Unsupported image dimensions</source>
+        <translation>Неподдържани размери на изображението</translation>
+    </message>
+    <message>
+        <source>Image file unavailable</source>
+        <translation>Файлът с изображението не е достъпен</translation>
+    </message>
+    <message>
+        <source>Cannot open encrypted media</source>
+        <translation>Криптираният мултимедиен файл не може да се отвори</translation>
+    </message>
+    <message>
+        <source>Media authentication failed</source>
+        <translation>Неуспешна проверка на автентичността на мултимедийния файл</translation>
+    </message>
+    <message>
+        <source>Cannot verify media checksum</source>
+        <translation>Контролната сума на мултимедийния файл не може да се провери</translation>
+    </message>
+    <message>
+        <source>Media checksum mismatch</source>
+        <translation>Контролната сума на мултимедийния файл не съвпада</translation>
+    </message>
+    <message>
+        <source>Legacy fingerprint (Curve25519): %1</source>
+        <translation>Стар отпечатък (Curve25519): %1</translation>
+    </message>
+    <message>
+        <source>Server capabilities unknown</source>
+        <translation>Възможностите на сървъра са неизвестни</translation>
+    </message>
+    <message>
+        <source>Unavailable locally</source>
+        <translation>Не е достъпно на това устройство</translation>
+    </message>
+    <message>
+        <source>Unavailable on this server</source>
+        <translation>Не е достъпно на този сървър</translation>
+    </message>
+    <message>
+        <source>Awaiting publication</source>
+        <translation>Изчакване на публикуване</translation>
+    </message>
+    <message>
+        <source>Publishing keys…</source>
+        <translation>Публикуване на ключове…</translation>
+    </message>
+    <message>
+        <source>Ready</source>
+        <translation>Готово</translation>
+    </message>
+    <message>
+        <source>Publication failed</source>
+        <translation>Неуспешно публикуване</translation>
+    </message>
+    <message>
+        <source>Could not publish the exported skin directory.</source>
+        <translation>Папката с изнесения тапет не може да се публикува.</translation>
+    </message>
+    <message>
+        <source>Could not read skin image: %1</source>
+        <translation>Изображението от тапета не може да се прочете: %1</translation>
+    </message>
+    <message>
+        <source>Could not resolve skin image: %1</source>
+        <translation>Пътят до изображението от тапета не може да се определи: %1</translation>
+    </message>
+    <message>
+        <source>Could not write %1.</source>
+        <translation>Записът на %1 е неуспешен.</translation>
+    </message>
+    <message>
+        <source>Missing or unsupported skin image: %1</source>
+        <translation>Липсващо или неподдържано изображение от тапета: %1</translation>
+    </message>
+    <message>
+        <source>The export directory already exists: %1</source>
+        <translation>Папката за изнасяне вече съществува: %1</translation>
+    </message>
+    <message>
+        <source>The selected skin is not valid.</source>
+        <translation>Избраният тапет е невалиден.</translation>
+    </message>
+    <message>
+        <source>The skin contains an unsupported path reference: %1</source>
+        <translation>Тапетът съдържа препратка към неподдържан път: %1</translation>
+    </message>
+    <message>
+        <source>The skin package exceeds its size or file count limit.</source>
+        <translation>Пакетът с тапета надхвърля ограничението за размер или брой файлове.</translation>
+    </message>
 </context>
 <context>
     <name>QipXStatuses</name>
@@ -19169,6 +20183,14 @@ Reason: %1</source>
         <source>Set chat topic</source>
         <translation>Задаване на тема на чата</translation>
     </message>
+    <message>
+        <source>Cancel message correction</source>
+        <translation>Отмяна на редактирането на съобщението</translation>
+    </message>
+    <message>
+        <source>Edit last sent message</source>
+        <translation>Редактиране на последното изпратено съобщение</translation>
+    </message>
 </context>
 <context>
     <name>ShowChangeLogForm</name>
@@ -19364,6 +20386,90 @@ This allows all settings (icons, toolbar layout) to be picked up correctly. </so
     <message>
         <source>&lt;a href=&quot;https://psi-im.org/wiki/doku.php?id=en:plugins#skins_plugin&quot;&gt;Wiki (Online)&lt;/a&gt;</source>
         <translation>&lt;a href=&quot;https://psi-im.org/wiki/doku.php?id=en:plugins#skins_plugin&quot;&gt;Уики (онлайн)&lt;/a&gt;</translation>
+    </message>
+    <message>
+        <source>Name</source>
+        <translation>Име</translation>
+    </message>
+    <message>
+        <source>Author</source>
+        <translation>Автор</translation>
+    </message>
+    <message>
+        <source>Version</source>
+        <translation>Версия</translation>
+    </message>
+    <message>
+        <source>Actions</source>
+        <translation>Действия</translation>
+    </message>
+    <message>
+        <source>Overwrite selected skin with the current settings</source>
+        <translation>Презаписване на избрания тапет с текущите настройки</translation>
+    </message>
+    <message>
+        <source>Reset CSS-related settings to default skin values</source>
+        <translation>Възстановяване на настройките за CSS от тапета по подразбиране</translation>
+    </message>
+    <message>
+        <source>Reset CSS Style</source>
+        <translation>Възстановяване на стила на CSS</translation>
+    </message>
+    <message>
+        <source>Show skin information</source>
+        <translation>Информация за тапета</translation>
+    </message>
+    <message>
+        <source>Apply skin</source>
+        <translation>Прилагане на тапета</translation>
+    </message>
+    <message>
+        <source>Remove skin</source>
+        <translation>Премахване на тапета</translation>
+    </message>
+    <message>
+        <source>Are you sure you want to delete the skin &quot;%1&quot;? This will permanently remove the skin file.</source>
+        <translation>Наистина ли искате да изтриете тапета „%1“? Файлът на тапета ще бъде изтрит окончателно.</translation>
+    </message>
+    <message>
+        <source>Are you sure you want to reset all CSS-related options to their default values?</source>
+        <translation>Наистина ли искате да възстановите стойностите по подразбиране на всички настройки за CSS?</translation>
+    </message>
+    <message>
+        <source>Default skin is invalid!</source>
+        <translation>Тапетът по подразбиране е невалиден!</translation>
+    </message>
+    <message>
+        <source>Reset %1 CSS-related option(s) to default values.</source>
+        <translation>Настройки за CSS, върнати към стойностите по подразбиране: %1.</translation>
+    </message>
+    <message>
+        <source>Do you want to apply %1 skin?</source>
+        <translation>Да се приложи ли тапетът „%1“?</translation>
+    </message>
+    <message>
+        <source>Could not encode the skin preview.</source>
+        <translation>Предварителният преглед на тапета не може да се кодира.</translation>
+    </message>
+    <message>
+        <source>Export</source>
+        <translation>Експорт</translation>
+    </message>
+    <message>
+        <source>Export Skin</source>
+        <translation>Изнасяне на тапет</translation>
+    </message>
+    <message>
+        <source>Export Skin to Folder</source>
+        <translation>Изнасяне на тапет в папка</translation>
+    </message>
+    <message>
+        <source>Export the selected skin and its images for distribution</source>
+        <translation>Изнасяне на избрания тапет и изображенията му за разпространение</translation>
+    </message>
+    <message>
+        <source>Skin exported to %1. Publish that directory to distribute it.</source>
+        <translation>Тапетът е изнесен в %1. Публикувайте тази папка, за да го разпространите.</translation>
     </message>
 </context>
 <context>
@@ -22128,6 +23234,10 @@ You should authenticate %1 as well by asking your own question.</source>
         <source>OTR encryption policy</source>
         <translation>OTR политика за криптиране</translation>
     </message>
+    <message>
+        <source>OTR policy for all accounts</source>
+        <translation>Правила за OTR за всички сметки</translation>
+    </message>
 </context>
 <context>
     <name>psiotr::FingerprintWidget</name>
@@ -22245,6 +23355,22 @@ You should authenticate %1 as well by asking your own question.</source>
     <message>
         <source>Confirm action</source>
         <translation>Потвърждение на действие</translation>
+    </message>
+    <message>
+        <source>Delete the OTR key for %1?
+
+Fingerprint: %2</source>
+        <translation>Да се изтрие ли ключът за OTR на %1?
+
+Отпечатък: %2</translation>
+    </message>
+    <message>
+        <source>Replace the OTR key for %1?
+
+Fingerprint: %2</source>
+        <translation>Да се замени ли ключът за OTR на %1?
+
+Отпечатък: %2</translation>
     </message>
 </context>
 <context>
@@ -22868,6 +23994,1615 @@ p, li { white-space: pre-wrap; }
     <message>
         <source>&lt;a href=&quot;https://psi-im.org/wiki/doku.php?id=en:plugins#yandex_narod_plugin&quot;&gt;wiki (online)&lt;/a&gt;</source>
         <translation>&lt;a href=&quot;https://psi-im.org/wiki/doku.php?id=en:plugins#yandex_narod_plugin&quot;&gt;wiki (онлайн)&lt;/a&gt;</translation>
+    </message>
+</context>
+<context>
+    <name>CertItemPrivateLoaderPrivate</name>
+    <message>
+        <source>Error</source>
+        <translation>Грешка</translation>
+    </message>
+    <message>
+        <source>Error accessing private key.
+Reason: %1</source>
+        <translation>Грешка при достъп до частния ключ.
+Причина: %1</translation>
+    </message>
+</context>
+<context>
+    <name>CertItemStore</name>
+    <message>
+        <source>(not usable)</source>
+        <translation>(не може да се използва)</translation>
+    </message>
+</context>
+<context>
+    <name>CertItemStorePrivate</name>
+    <message>
+        <source>Incorrect passphrase.</source>
+        <translation>Грешна паролна фраза.</translation>
+    </message>
+    <message>
+        <source>Unable to open or read file.</source>
+        <translation>Файлът не може да се отвори или прочете.</translation>
+    </message>
+    <message>
+        <source>Unable to decode format.</source>
+        <translation>Форматът не може да се декодира.</translation>
+    </message>
+    <message>
+        <source>Error</source>
+        <translation>Грешка</translation>
+    </message>
+    <message>
+        <source>Error importing certificate and private key.
+Reason: %1</source>
+        <translation>Грешка при внасяне на сертификата и частния ключ.
+Причина: %1</translation>
+    </message>
+</context>
+<context>
+    <name>CertView</name>
+    <message>
+        <source>View Certificate</source>
+        <translation>Преглед на сертификата</translation>
+    </message>
+</context>
+<context>
+    <name>CertViewDlg</name>
+    <message>
+        <source>Common Name (CN)</source>
+        <translation>Общо име (CN)</translation>
+    </message>
+    <message>
+        <source>Email Address</source>
+        <translation>Адрес на електронна поща</translation>
+    </message>
+    <message>
+        <source>PKCS#9 Email Address</source>
+        <translation>Адрес на електронна поща по PKCS#9</translation>
+    </message>
+    <message>
+        <source>Organization (O)</source>
+        <translation>Организация (O)</translation>
+    </message>
+    <message>
+        <source>Organizational Unit (OU)</source>
+        <translation>Организационно звено (OU)</translation>
+    </message>
+    <message>
+        <source>Locality (L)</source>
+        <translation>Населено място (L)</translation>
+    </message>
+    <message>
+        <source>State (ST)</source>
+        <translation>Област (ST)</translation>
+    </message>
+    <message>
+        <source>Country Code (C)</source>
+        <translation>Код на държавата (C)</translation>
+    </message>
+    <message>
+        <source>Incorporation Locality</source>
+        <translation>Населено място на регистрация</translation>
+    </message>
+    <message>
+        <source>Incorporation State</source>
+        <translation>Област на регистрация</translation>
+    </message>
+    <message>
+        <source>Incorporation Country</source>
+        <translation>Държава на регистрация</translation>
+    </message>
+    <message>
+        <source>URI</source>
+        <translation>URI</translation>
+    </message>
+    <message>
+        <source>Domain Name</source>
+        <translation>Име на домейн</translation>
+    </message>
+    <message>
+        <source>IP Adddress</source>
+        <translation>IP адрес</translation>
+    </message>
+    <message>
+        <source>XMPP Address (JID)</source>
+        <translation>XMPP адрес (JID)</translation>
+    </message>
+    <message>
+        <source>%1: %2</source>
+        <translation>%1: %2</translation>
+    </message>
+    <message>
+        <source>Serial Number: %1</source>
+        <translation>Сериен номер: %1</translation>
+    </message>
+    <message>
+        <source>Subject</source>
+        <translation>Притежател</translation>
+    </message>
+    <message>
+        <source>Issuer</source>
+        <translation>Издател</translation>
+    </message>
+    <message>
+        <source>Validity</source>
+        <translation>Валидност</translation>
+    </message>
+    <message>
+        <source>Not before: %1</source>
+        <translation>Валиден от: %1</translation>
+    </message>
+    <message>
+        <source>Not after:  %1</source>
+        <translation>Валиден до:  %1</translation>
+    </message>
+</context>
+<context>
+    <name>ChatMediaViewerSource</name>
+    <message>
+        <source>Account closed</source>
+        <translation>Сметката е затворена</translation>
+    </message>
+    <message>
+        <source>Chat media history unavailable</source>
+        <translation>Историята на мултимедията в разговора не е достъпна</translation>
+    </message>
+    <message>
+        <source>Cannot read chat media</source>
+        <translation>Мултимедията от разговора не може да се прочете</translation>
+    </message>
+    <message>
+        <source>This media is not in locally indexed chat history</source>
+        <translation>Този мултимедиен файл липсва в локалния индекс на историята на разговора</translation>
+    </message>
+    <message>
+        <source>This file is no longer in the loaded chat messages</source>
+        <translation>Този файл вече не е сред заредените съобщения в разговора</translation>
+    </message>
+    <message>
+        <source>Media source unavailable</source>
+        <translation>Източникът на мултимедия не е достъпен</translation>
+    </message>
+    <message>
+        <source>Image exceeds the requested size limit</source>
+        <translation>Изображението надхвърля зададения размер</translation>
+    </message>
+</context>
+<context>
+    <name>FileSharingDeviceOpener</name>
+    <message>
+        <source>Copy link</source>
+        <translation>Копиране на връзката</translation>
+    </message>
+    <message>
+        <source>Copy video link</source>
+        <translation>Копиране на връзката към видеото</translation>
+    </message>
+    <message>
+        <source>Download the complete file before playing it.</source>
+        <translation>Изтеглете целия файл преди възпроизвеждане.</translation>
+    </message>
+</context>
+<context>
+    <name>ImageViewer</name>
+    <message>
+        <source>All files (*)</source>
+        <translation>Всички файлове (*)</translation>
+    </message>
+    <message>
+        <source>Error</source>
+        <translation>Грешка</translation>
+    </message>
+</context>
+<context>
+    <name>KeySelect</name>
+    <message>
+        <source>Storage Device Browser</source>
+        <translation>Преглед на устройства за съхранение</translation>
+    </message>
+    <message>
+        <source>Select an identity from a storage device below:</source>
+        <translation>Изберете самоличност от устройство за съхранение по-долу:</translation>
+    </message>
+</context>
+<context>
+    <name>KeySelectDlg::Private</name>
+    <message>
+        <source>&amp;View</source>
+        <translation>&amp;Преглед</translation>
+    </message>
+    <message>
+        <source>Looking for devices...</source>
+        <translation>Търсене на устройства...</translation>
+    </message>
+</context>
+<context>
+    <name>KeyStoreModel</name>
+    <message>
+        <source>(not available)</source>
+        <translation>(не е достъпно)</translation>
+    </message>
+</context>
+<context>
+    <name>MUCItemsTask</name>
+    <message>
+        <source>Invalid MUC affiliation response</source>
+        <translation>Невалиден отговор за принадлежността към стаята</translation>
+    </message>
+    <message>
+        <source>Unexpected affiliation in MUC response</source>
+        <translation>Неочаквана принадлежност в отговора от стаята</translation>
+    </message>
+</context>
+<context>
+    <name>MediaViewer</name>
+    <message>
+        <source>Image</source>
+        <translation>Изображение</translation>
+    </message>
+    <message>
+        <source>Images</source>
+        <translation>Изображения</translation>
+    </message>
+    <message>
+        <source>Audio and video</source>
+        <translation>Аудио и видео</translation>
+    </message>
+    <message>
+        <source>Other files</source>
+        <translation>Други файлове</translation>
+    </message>
+    <message>
+        <source>Downloaded</source>
+        <translation>Изтеглени</translation>
+    </message>
+    <message>
+        <source>Partially downloaded</source>
+        <translation>Частично изтеглени</translation>
+    </message>
+    <message>
+        <source>Remote</source>
+        <translation>Отдалечени</translation>
+    </message>
+    <message>
+        <source>Previous</source>
+        <translation>Назад</translation>
+    </message>
+    <message>
+        <source>Next</source>
+        <translation>Напред</translation>
+    </message>
+    <message>
+        <source>Retry loading this item (including download if needed)</source>
+        <translation>Нов опит за зареждане на този елемент (при нужда и за изтегляне)</translation>
+    </message>
+    <message>
+        <source>Rotate clockwise</source>
+        <translation>Завъртане по часовниковата стрелка</translation>
+    </message>
+    <message>
+        <source>Copy image</source>
+        <translation>Копиране на изображението</translation>
+    </message>
+    <message>
+        <source>Save as…</source>
+        <translation>Запазване като…</translation>
+    </message>
+    <message>
+        <source>Full screen</source>
+        <translation>Цял екран</translation>
+    </message>
+    <message>
+        <source>Exit full screen</source>
+        <translation>Изход от цял екран</translation>
+    </message>
+    <message>
+        <source>Media</source>
+        <translation>Мултимедия</translation>
+    </message>
+    <message>
+        <source>Loading… %1%</source>
+        <translation>Зареждане… %1%</translation>
+    </message>
+    <message>
+        <source>Loading…</source>
+        <translation>Зареждане…</translation>
+    </message>
+    <message>
+        <source>All files (*)</source>
+        <translation>Всички файлове (*)</translation>
+    </message>
+    <message>
+        <source>Images (%1);;All files (*)</source>
+        <translation>Изображения (%1);;Всички файлове (*)</translation>
+    </message>
+    <message>
+        <source>Save image</source>
+        <translation>Запазване на Изображение</translation>
+    </message>
+    <message>
+        <source>Error</source>
+        <translation>Грешка</translation>
+    </message>
+    <message>
+        <source>Could not save the image.</source>
+        <translation>Изображението не може да се запази.</translation>
+    </message>
+    <message>
+        <source>Show in folder</source>
+        <translation>Показване в папката</translation>
+    </message>
+    <message>
+        <source>Save as...</source>
+        <translation>Запазване като...</translation>
+    </message>
+</context>
+<context>
+    <name>ModuleListModel</name>
+    <message>
+        <source>Module name cannot be blank.</source>
+        <translation>Името на модула не може да е празно.</translation>
+    </message>
+    <message>
+        <source>There is already a module with this name.</source>
+        <translation>Вече има модул с това име.</translation>
+    </message>
+</context>
+<context>
+    <name>OpenPgpEncryptionProvider</name>
+    <message>
+        <source>OpenPGP (OX)</source>
+        <translation>OpenPGP (OX)</translation>
+    </message>
+    <message>
+        <source>OpenPGP</source>
+        <translation>OpenPGP</translation>
+    </message>
+</context>
+<context>
+    <name>OpenPgpSession</name>
+    <message>
+        <source>Legacy OpenPGP protects only the body</source>
+        <translation>Старият вариант на OpenPGP защитава само текста на съобщението</translation>
+    </message>
+    <message>
+        <source>OpenPGP requires a single direct message body</source>
+        <translation>OpenPGP изисква лично съобщение с едно текстово тяло</translation>
+    </message>
+    <message>
+        <source>Assign an OpenPGP key to this contact first</source>
+        <translation>Първо задайте OpenPGP ключ за този контакт</translation>
+    </message>
+    <message>
+        <source>OpenPGP encryption failed</source>
+        <translation>Неуспешно криптиране с OpenPGP</translation>
+    </message>
+    <message>
+        <source>This message is encrypted with OpenPGP.</source>
+        <translation>Това съобщение е криптирано с OpenPGP.</translation>
+    </message>
+    <message>
+        <source>Invalid OpenPGP message</source>
+        <translation>Невалидно съобщение на OpenPGP</translation>
+    </message>
+    <message>
+        <source>OpenPGP decryption failed</source>
+        <translation>Неуспешно декриптиране с OpenPGP</translation>
+    </message>
+    <message>
+        <source>The peer does not support full-content OpenPGP</source>
+        <translation>Събеседникът не поддържа OpenPGP за цялото съдържание</translation>
+    </message>
+    <message>
+        <source>Assign OpenPGP keys before sharing encrypted content</source>
+        <translation>Задайте OpenPGP ключове, преди да споделяте криптирано съдържание</translation>
+    </message>
+    <message>
+        <source>OpenPGP signing and encryption failed</source>
+        <translation>Неуспешно подписване и криптиране с OpenPGP</translation>
+    </message>
+    <message>
+        <source>Invalid signed OpenPGP message</source>
+        <translation>Невалидно съобщение, подписано с OpenPGP</translation>
+    </message>
+    <message>
+        <source>OpenPGP signature verification failed</source>
+        <translation>Неуспешна проверка на подписа на OpenPGP</translation>
+    </message>
+    <message>
+        <source>Invalid OpenPGP signcrypt payload or recipient</source>
+        <translation>Невалидни подписани и криптирани данни на OpenPGP или невалиден получател</translation>
+    </message>
+    <message>
+        <source>The signing key does not match the assigned OpenPGP key and XMPP user ID</source>
+        <translation>Ключът за подписване не съответства на зададения OpenPGP ключ и потребителския идентификатор в XMPP</translation>
+    </message>
+</context>
+<context>
+    <name>Operation</name>
+    <message>
+        <source>Validated</source>
+        <translation>Потвърдено</translation>
+    </message>
+    <message>
+        <source>Root CA is marked to reject the specified purpose</source>
+        <translation>Кореновият удостоверител е отбелязан да отхвърля посочената употреба</translation>
+    </message>
+    <message>
+        <source>Certificate not trusted for the required purpose</source>
+        <translation>Няма доверие в сертификата за исканата употреба</translation>
+    </message>
+    <message>
+        <source>Invalid signature</source>
+        <translation>Невалиден подпис</translation>
+    </message>
+    <message>
+        <source>Invalid CA certificate</source>
+        <translation>Невалиден сертификат на удостоверителя</translation>
+    </message>
+    <message>
+        <source>Invalid certificate purpose</source>
+        <translation>Невалидно предназначение на сертификата</translation>
+    </message>
+    <message>
+        <source>Certificate is self-signed</source>
+        <translation>Сертификатът е самоподписан</translation>
+    </message>
+    <message>
+        <source>Certificate has been revoked</source>
+        <translation>Сертификатът е оттеглен</translation>
+    </message>
+    <message>
+        <source>Maximum certificate chain length exceeded</source>
+        <translation>Надхвърлена е максималната дължина на веригата от сертификати</translation>
+    </message>
+    <message>
+        <source>Certificate has expired</source>
+        <translation>Срокът на сертификата е изтекъл</translation>
+    </message>
+    <message>
+        <source>CA has expired</source>
+        <translation>Срокът на сертификата на удостоверителя е изтекъл</translation>
+    </message>
+    <message>
+        <source>General certificate validation error</source>
+        <translation>Обща грешка при проверка на сертификата</translation>
+    </message>
+    <message>
+        <source>Invalid passphrase.</source>
+        <translation>Невалидна паролна фраза.</translation>
+    </message>
+    <message>
+        <source>Bad input format.</source>
+        <translation>Неправилен формат на входните данни.</translation>
+    </message>
+    <message>
+        <source>Signer key is expired.</source>
+        <translation>Срокът на ключа на подписващия е изтекъл.</translation>
+    </message>
+    <message>
+        <source>Signer key is invalid.</source>
+        <translation>Ключът на подписващия е невалиден.</translation>
+    </message>
+    <message>
+        <source>Encrypting key is expired.</source>
+        <translation>Срокът на ключа за криптиране е изтекъл.</translation>
+    </message>
+    <message>
+        <source>Encrypting key is untrusted.</source>
+        <translation>Няма доверие в ключа за криптиране.</translation>
+    </message>
+    <message>
+        <source>Encrypting key is invalid.</source>
+        <translation>Ключът за криптиране е невалиден.</translation>
+    </message>
+    <message>
+        <source>Card was needed but not found.</source>
+        <translation>Необходимата карта не е открита.</translation>
+    </message>
+    <message>
+        <source>Certificate and private key don&apos;t match.</source>
+        <translation>Сертификатът и частният ключ не съответстват.</translation>
+    </message>
+    <message>
+        <source>General error.</source>
+        <translation>Обща грешка.</translation>
+    </message>
+    <message>
+        <source>Invalid key: %1</source>
+        <translation>Невалиден ключ: %1</translation>
+    </message>
+    <message>
+        <source>Key not found</source>
+        <translation>Ключът не е открит</translation>
+    </message>
+    <message>
+        <source>Unknown</source>
+        <translation>Неизвестно</translation>
+    </message>
+</context>
+<context>
+    <name>Pkcs11Config</name>
+    <message>
+        <source>PKCS#11 Module Configuration</source>
+        <translation>Настройка на модул за PKCS#11</translation>
+    </message>
+    <message>
+        <source>General</source>
+        <translation>Общи</translation>
+    </message>
+    <message>
+        <source>Allow Loading of Root CAs</source>
+        <translation>Разрешаване на зареждането на коренови удостоверители</translation>
+    </message>
+    <message>
+        <source>Allow Protected Authentication</source>
+        <translation>Разрешаване на защитено удостоверяване</translation>
+    </message>
+    <message>
+        <source>Log Level:</source>
+        <translation>Ниво на запис в дневника:</translation>
+    </message>
+    <message>
+        <source>Remember PIN</source>
+        <translation>Запомняне на ПИН</translation>
+    </message>
+    <message>
+        <source>Until Session Ends</source>
+        <translation>До края на сесията</translation>
+    </message>
+    <message>
+        <source>For a Time (in Seconds):</source>
+        <translation>За определено време (в секунди):</translation>
+    </message>
+    <message>
+        <source>PKCS#11 Modules</source>
+        <translation>Модули за PKCS#11</translation>
+    </message>
+    <message>
+        <source>&amp;New</source>
+        <translation>&amp;Нов</translation>
+    </message>
+    <message>
+        <source>Rem&amp;ove</source>
+        <translation>Из&amp;триване</translation>
+    </message>
+    <message>
+        <source>File</source>
+        <translation>Файл</translation>
+    </message>
+    <message>
+        <source>Module File:</source>
+        <translation>Файл на модула:</translation>
+    </message>
+    <message>
+        <source>Browse For Module File...</source>
+        <translation>Избор на файл на модула...</translation>
+    </message>
+    <message>
+        <source>Slot Events</source>
+        <translation>Събития на слота</translation>
+    </message>
+    <message>
+        <source>Method:</source>
+        <translation>Метод:</translation>
+    </message>
+    <message>
+        <source>Determine Automatically</source>
+        <translation>Автоматично определяне</translation>
+    </message>
+    <message>
+        <source>Trigger</source>
+        <translation>При събитие</translation>
+    </message>
+    <message>
+        <source>Polling</source>
+        <translation>Периодична проверка</translation>
+    </message>
+    <message>
+        <source>Polling Interval</source>
+        <translation>Интервал на проверка</translation>
+    </message>
+    <message>
+        <source>No Preference, Use Internal Default</source>
+        <translation>Без предпочитания, използване на вътрешната стойност по подразбиране</translation>
+    </message>
+    <message>
+        <source>Custom (in Seconds):</source>
+        <translation>По избор (в секунди):</translation>
+    </message>
+    <message>
+        <source>Advanced</source>
+        <translation>Разширени</translation>
+    </message>
+    <message>
+        <source>Certificates Stored As Private Objects</source>
+        <translation>Сертификатите се съхраняват като частни обекти</translation>
+    </message>
+    <message>
+        <source>Private Key Modes</source>
+        <translation>Режими на частния ключ</translation>
+    </message>
+    <message>
+        <source>Sign</source>
+        <translation>Подписване</translation>
+    </message>
+    <message>
+        <source>Unwrap</source>
+        <translation>Разопаковане на ключ</translation>
+    </message>
+    <message>
+        <source>Decrypt</source>
+        <translation>Декриптиране</translation>
+    </message>
+    <message>
+        <source>Sign Recover</source>
+        <translation>Подписване с възстановяване на съобщението</translation>
+    </message>
+</context>
+<context>
+    <name>Pkcs11ConfigDlg::Private</name>
+    <message>
+        <source>Module Configuration</source>
+        <translation>Настройка на модула</translation>
+    </message>
+    <message>
+        <source>New Module</source>
+        <translation>Нов модул</translation>
+    </message>
+    <message>
+        <source>New Module (%1)</source>
+        <translation>Нов модул (%1)</translation>
+    </message>
+    <message>
+        <source>Select PKCS#11 Module</source>
+        <translation>Избор на модул за PKCS#11</translation>
+    </message>
+    <message>
+        <source>PKCS#11 Modules (*.*)</source>
+        <translation>Модули за PKCS#11 (*.*)</translation>
+    </message>
+</context>
+<context>
+    <name>Prompter</name>
+    <message>
+        <source>password</source>
+        <translation>парола</translation>
+    </message>
+    <message>
+        <source>passphrase</source>
+        <translation>паролна фраза</translation>
+    </message>
+    <message>
+        <source>PIN</source>
+        <translation>ПИН</translation>
+    </message>
+    <message>
+        <source>the &apos;%1&apos; token</source>
+        <translation>токена „%1“</translation>
+    </message>
+    <message>
+        <source>Enter %1 for %2</source>
+        <translation>Въведете %1 за %2</translation>
+    </message>
+    <message>
+        <source>Enter %1 for %2:</source>
+        <translation>Въведете %1 за %2:</translation>
+    </message>
+    <message>
+        <source>Enter %1:</source>
+        <translation>Въведете %1:</translation>
+    </message>
+    <message>
+        <source>Please make %1 (of %2) available</source>
+        <translation>Осигурете достъп до %1 (от %2)</translation>
+    </message>
+    <message>
+        <source>Please insert the &apos;%1&apos; token</source>
+        <translation>Поставете токена „%1“</translation>
+    </message>
+    <message>
+        <source>%1 and click OK.</source>
+        <translation>%1 и натиснете OK.</translation>
+    </message>
+</context>
+<context>
+    <name>Prompter::Private</name>
+    <message>
+        <source>Prompt</source>
+        <translation>Подкана</translation>
+    </message>
+</context>
+<context>
+    <name>PsiRtt::Controller</name>
+    <message>
+        <source>Share text while typing (RTT)</source>
+        <translation>Споделяне на текста при писане (RTT)</translation>
+    </message>
+    <message>
+        <source>Live text sharing is off. You can enable it at any time.</source>
+        <translation>Споделянето на текст в реално време е изключено. Можете да го включите по всяко време.</translation>
+    </message>
+    <message>
+        <source>Sharing live text. The contact chooses separately whether to share back.</source>
+        <translation>Споделяте текст в реално време. Събеседникът ви решава сам дали също да споделя текста си.</translation>
+    </message>
+    <message>
+        <source>Sharing enabled; waiting for the account to connect.</source>
+        <translation>Споделянето е включено. Изчаква се свързване на сметката.</translation>
+    </message>
+    <message>
+        <source>Sharing enabled; the selected encryption method must protect extension content.</source>
+        <translation>Споделянето е включено. Избраният метод за криптиране трябва да защитава съдържанието на разширенията.</translation>
+    </message>
+    <message>
+        <source>Live text delivery paused. Check encryption and trust, then switch sharing off and on to retry.</source>
+        <translation>Изпращането на текст в реално време е на пауза. Проверете криптирането и доверието в устройствата, след което изключете и включете споделянето за нов опит.</translation>
+    </message>
+    <message>
+        <source>Sharing enabled; sending paused in this conversation mode.</source>
+        <translation>Споделянето е включено, но изпращането е на пауза в този режим на разговор.</translation>
+    </message>
+    <message>
+        <source>Sharing enabled; waiting for the contact&apos;s active device.</source>
+        <translation>Споделянето е включено. Изчаква се активното устройство на събеседника.</translation>
+    </message>
+    <message>
+        <source>Sharing enabled; waiting for the contact&apos;s live text support.</source>
+        <translation>Споделянето е включено. Изчаква се поддръжка за текст в реално време от събеседника.</translation>
+    </message>
+    <message>
+        <source>When enabled, the other participant can read unfinished text.</source>
+        <translation>Ако включите тази настройка, събеседникът ви ще може да чете текста, преди да сте го довършили.</translation>
+    </message>
+    <message>
+        <source> (waiting for refresh)</source>
+        <translation> (изчакване на опресняване)</translation>
+    </message>
+</context>
+<context>
+    <name>SignOperation</name>
+    <message>
+        <source>Error during sign operation.
+Reason: %1</source>
+        <translation>Грешка при подписване.
+Причина: %1</translation>
+    </message>
+</context>
+<context>
+    <name>VerifyOperation</name>
+    <message>
+        <source>Error during verify operation.
+Reason: %1</source>
+        <translation>Грешка при проверката.
+Причина: %1</translation>
+    </message>
+    <message>
+        <source>Verification failed!
+Reason: %1</source>
+        <translation>Неуспешна проверка!
+Причина: %1</translation>
+    </message>
+</context>
+<context>
+    <name>XMPP::EncryptionManager</name>
+    <message>
+        <source>The selected encryption method is unavailable.</source>
+        <translation>Избраният метод за криптиране не е достъпен.</translation>
+    </message>
+</context>
+<context>
+    <name>XMPP::OmemoEncryption</name>
+    <message>
+        <source>No OMEMO profile is ready. Check the account&apos;s OMEMO setup.</source>
+        <translation>Няма готов профил за OMEMO. Проверете настройките за OMEMO на сметката.</translation>
+    </message>
+    <message>
+        <source>No ready OMEMO profile is shared with the recipient.</source>
+        <translation>Нямате общ готов профил за OMEMO с получателя.</translation>
+    </message>
+</context>
+<context>
+    <name>psiotr::OtrEncryptionProvider</name>
+    <message>
+        <source>The OTR session ended</source>
+        <translation>Сесията на OTR приключи</translation>
+    </message>
+    <message>
+        <source>OTR negotiation was cancelled</source>
+        <translation>Договарянето на OTR е отменено</translation>
+    </message>
+    <message>
+        <source>Could not encrypt the message with OTR</source>
+        <translation>Съобщението не можа да бъде криптирано с OTR</translation>
+    </message>
+    <message>
+        <source>OTR is disabled</source>
+        <translation>OTR е изключен</translation>
+    </message>
+    <message>
+        <source>The OTR account is unavailable</source>
+        <translation>Сметката за OTR не е достъпна</translation>
+    </message>
+    <message>
+        <source>The peer did not establish an OTR session</source>
+        <translation>Събеседникът не установи сесия на OTR</translation>
+    </message>
+    <message>
+        <source>Could not start the OTR session</source>
+        <translation>Неуспешно започване на сесия на OTR</translation>
+    </message>
+    <message>
+        <source>Authenticate contact</source>
+        <translation>Удостоверяване на контакта</translation>
+    </message>
+    <message>
+        <source>Could not encrypt the RTT packet with OTR</source>
+        <translation>Пакетът с текст в реално време не може да се криптира с OTR</translation>
+    </message>
+    <message>
+        <source>Missing encrypted body fallback</source>
+        <translation>Липсва заместващият текст за криптираното съдържание</translation>
+    </message>
+    <message>
+        <source>OTR can encrypt only a single direct message text body</source>
+        <translation>OTR може да криптира само едно текстово тяло на лично съобщение</translation>
+    </message>
+    <message>
+        <source>OTR full-content delivery requires a compatible secure RTT peer</source>
+        <translation>За изпращане на цялото съдържание чрез OTR събеседникът трябва да поддържа защитен RTT</translation>
+    </message>
+    <message>
+        <source>OTR requires a direct message for the selected endpoint</source>
+        <translation>OTR изисква лично съобщение до избраната крайна точка</translation>
+    </message>
+    <message>
+        <source>OTR requires the session&apos;s selected recipient</source>
+        <translation>OTR изисква получателя, избран за сесията</translation>
+    </message>
+    <message>
+        <source>Show own fingerprint</source>
+        <translation>Показване на собствения отпечатък</translation>
+    </message>
+    <message>
+        <source>Show secure session ID</source>
+        <translation>Показване на идентификатора на защитената сесия</translation>
+    </message>
+    <message>
+        <source>The message sender does not match the OTR session</source>
+        <translation>Подателят на съобщението не съответства на събеседника в сесията на OTR</translation>
+    </message>
+    <message>
+        <source>The stanza was not a valid OTR message</source>
+        <translation>Строфата не беше валидно OTR съобщение</translation>
+    </message>
+</context>
+<context>
+    <name>psiotr::OtrEncryptionProvider::Session</name>
+    <message>
+        <source>OTR requires the session&apos;s selected recipient</source>
+        <translation>OTR изисква получателя, избран за сесията</translation>
+    </message>
+    <message>
+        <source>OTR requires a direct message for the selected endpoint</source>
+        <translation>OTR изисква лично съобщение до избраната крайна точка</translation>
+    </message>
+    <message>
+        <source>OTR full-content delivery requires a compatible secure RTT peer</source>
+        <translation>За изпращане на цялото съдържание чрез OTR събеседникът трябва да поддържа защитен RTT</translation>
+    </message>
+    <message>
+        <source>Could not encrypt the RTT packet with OTR</source>
+        <translation>Пакетът с текст в реално време не може да се криптира с OTR</translation>
+    </message>
+    <message>
+        <source>Missing encrypted body fallback</source>
+        <translation>Липсва заместващият текст за криптираното съдържание</translation>
+    </message>
+    <message>
+        <source>OTR can encrypt only a single direct message text body</source>
+        <translation>OTR може да криптира само едно текстово тяло на лично съобщение</translation>
+    </message>
+    <message>
+        <source>OTR is disabled</source>
+        <translation>OTR е изключен</translation>
+    </message>
+    <message>
+        <source>The message sender does not match the OTR session</source>
+        <translation>Подателят на съобщението не съответства на събеседника в сесията на OTR</translation>
+    </message>
+    <message>
+        <source>The stanza was not a valid OTR message</source>
+        <translation>Строфата не беше валидно OTR съобщение</translation>
+    </message>
+</context>
+<context>
+    <name>CapabilitiesDialog</name>
+    <message>
+        <source>%1 (%2)</source>
+        <translation>%1 (%2)</translation>
+    </message>
+    <message>
+        <source>%1 (notifications)</source>
+        <translation>%1 (известия)</translation>
+    </message>
+    <message numerus="yes">
+        <source>%n advertised feature(s)</source>
+        <translation>
+            <numerusform>%n обявена функция</numerusform>
+            <numerusform>%n обявени функции</numerusform>
+        </translation>
+    </message>
+    <message>
+        <source>Abuse reporting</source>
+        <translation>Докладване на злоупотреба</translation>
+    </message>
+    <message>
+        <source>Account: %1</source>
+        <translation>Сметка: %1</translation>
+    </message>
+    <message>
+        <source>Ad-hoc commands</source>
+        <translation>Команди при поискване</translation>
+    </message>
+    <message>
+        <source>Attention requests</source>
+        <translation>Заявки за внимание</translation>
+    </message>
+    <message>
+        <source>Avatar conversion</source>
+        <translation>Преобразуване на аватари</translation>
+    </message>
+    <message>
+        <source>Avatar data</source>
+        <translation>Данни за аватара</translation>
+    </message>
+    <message>
+        <source>Avatar metadata</source>
+        <translation>Метаданни за аватара</translation>
+    </message>
+    <message>
+        <source>Bits of binary</source>
+        <translation>Двоични данни (BoB)</translation>
+    </message>
+    <message>
+        <source>Bookmarks</source>
+        <translation>Отметки</translation>
+    </message>
+    <message>
+        <source>Client capabilities</source>
+        <translation>Възможности на клиента</translation>
+    </message>
+    <message>
+        <source>Client resource</source>
+        <translation>Ресурс на клиента</translation>
+    </message>
+    <message>
+        <source>Contact blocking</source>
+        <translation>Блокиране на контакти</translation>
+    </message>
+    <message>
+        <source>Copy namespaces</source>
+        <translation>Копиране на именните пространства</translation>
+    </message>
+    <message>
+        <source>Cryptographic hashes</source>
+        <translation>Криптографски хешове</translation>
+    </message>
+    <message>
+        <source>Data forms</source>
+        <translation>Формуляри за данни</translation>
+    </message>
+    <message>
+        <source>Delayed delivery</source>
+        <translation>Отложена доставка</translation>
+    </message>
+    <message>
+        <source>Delivery receipts</source>
+        <translation>Потвърждения за доставка</translation>
+    </message>
+    <message>
+        <source>Direct room invitations</source>
+        <translation>Преки покани за стаи</translation>
+    </message>
+    <message>
+        <source>Displayed markers</source>
+        <translation>Маркери за прочитане</translation>
+    </message>
+    <message>
+        <source>Displayed-state synchronization</source>
+        <translation>Синхронизиране на състоянието на прочитане</translation>
+    </message>
+    <message>
+        <source>Encrypted Jingle transport</source>
+        <translation>Криптиран транспорт на Jingle</translation>
+    </message>
+    <message>
+        <source>Entity capabilities</source>
+        <translation>Възможности на XMPP обекта</translation>
+    </message>
+    <message>
+        <source>Entity capabilities 2</source>
+        <translation>Възможности на XMPP обекта 2</translation>
+    </message>
+    <message>
+        <source>Entity time</source>
+        <translation>Местно време на XMPP обекта</translation>
+    </message>
+    <message>
+        <source>Explicit encryption indication</source>
+        <translation>Изрично указване на криптирането</translation>
+    </message>
+    <message>
+        <source>External service discovery</source>
+        <translation>Откриване на външни услуги</translation>
+    </message>
+    <message>
+        <source>Feature</source>
+        <translation>Функция</translation>
+    </message>
+    <message>
+        <source>Filter by name, XEP or namespace</source>
+        <translation>Филтриране по име, XEP или именно пространство</translation>
+    </message>
+    <message>
+        <source>Formatted XHTML messages</source>
+        <translation>Форматирани съобщения с XHTML</translation>
+    </message>
+    <message>
+        <source>Geolocation</source>
+        <translation>Геолокация</translation>
+    </message>
+    <message>
+        <source>HTTP file upload</source>
+        <translation>Качване на файлове по HTTP</translation>
+    </message>
+    <message>
+        <source>Idle indication</source>
+        <translation>Индикация за неактивност</translation>
+    </message>
+    <message>
+        <source>In-band bytestreams</source>
+        <translation>Байтови потоци в основния канал</translation>
+    </message>
+    <message>
+        <source>In-band registration</source>
+        <translation>Регистрация в основния канал</translation>
+    </message>
+    <message>
+        <source>Jingle DTLS security</source>
+        <translation>Защита на Jingle чрез DTLS</translation>
+    </message>
+    <message>
+        <source>Jingle ICE-UDP transport</source>
+        <translation>Транспорт ICE-UDP за Jingle</translation>
+    </message>
+    <message>
+        <source>Jingle RTP media</source>
+        <translation>Мултимедия по RTP за Jingle</translation>
+    </message>
+    <message>
+        <source>Jingle SOCKS5 transport</source>
+        <translation>Транспорт SOCKS5 за Jingle</translation>
+    </message>
+    <message>
+        <source>Jingle audio calls</source>
+        <translation>Гласови разговори чрез Jingle</translation>
+    </message>
+    <message>
+        <source>Jingle call setup</source>
+        <translation>Установяване на разговор чрез Jingle</translation>
+    </message>
+    <message>
+        <source>Jingle file transfer</source>
+        <translation>Прехвърляне на файлове чрез Jingle</translation>
+    </message>
+    <message>
+        <source>Jingle in-band transport</source>
+        <translation>Транспорт в основния канал за Jingle</translation>
+    </message>
+    <message>
+        <source>Jingle sessions</source>
+        <translation>Сесии на Jingle</translation>
+    </message>
+    <message>
+        <source>Jingle video calls</source>
+        <translation>Видеоразговори чрез Jingle</translation>
+    </message>
+    <message>
+        <source>Last activity</source>
+        <translation>Последна активност</translation>
+    </message>
+    <message>
+        <source>Legacy OMEMO</source>
+        <translation>Остарял OMEMO</translation>
+    </message>
+    <message>
+        <source>Legacy OMEMO device list</source>
+        <translation>Списък с устройства за стария вариант на OMEMO</translation>
+    </message>
+    <message>
+        <source>Legacy OpenPGP encryption</source>
+        <translation>Криптиране със стария вариант на OpenPGP</translation>
+    </message>
+    <message>
+        <source>Legacy bookmarks</source>
+        <translation>Отметки в стария формат</translation>
+    </message>
+    <message>
+        <source>Message archive</source>
+        <translation>Архив на съобщенията</translation>
+    </message>
+    <message>
+        <source>Message carbons</source>
+        <translation>Копия на съобщенията между устройствата</translation>
+    </message>
+    <message>
+        <source>Message corrections</source>
+        <translation>Редактиране на съобщения</translation>
+    </message>
+    <message>
+        <source>Message fallback indication</source>
+        <translation>Обозначаване на заместващо съдържание в съобщенията</translation>
+    </message>
+    <message>
+        <source>Message reactions</source>
+        <translation>Реакции на съобщения</translation>
+    </message>
+    <message>
+        <source>Message references</source>
+        <translation>Препратки в съобщенията</translation>
+    </message>
+    <message>
+        <source>Message replies</source>
+        <translation>Отговори на съобщения</translation>
+    </message>
+    <message>
+        <source>Message retraction</source>
+        <translation>Оттегляне на съобщения</translation>
+    </message>
+    <message>
+        <source>Message retraction (earlier version)</source>
+        <translation>Оттегляне на съобщения (предишна версия)</translation>
+    </message>
+    <message>
+        <source>Message styling</source>
+        <translation>Оформление на съобщенията</translation>
+    </message>
+    <message>
+        <source>Microblogging</source>
+        <translation>Микроблогове</translation>
+    </message>
+    <message>
+        <source>Multi-user Jingle</source>
+        <translation>Jingle за няколко участници</translation>
+    </message>
+    <message>
+        <source>Multi-user chat</source>
+        <translation>Групов разговор</translation>
+    </message>
+    <message>
+        <source>Namespace</source>
+        <translation>Именно пространство</translation>
+    </message>
+    <message>
+        <source>No features advertised.</source>
+        <translation>Няма обявени функции.</translation>
+    </message>
+    <message>
+        <source>No verified capabilities available in the cache.</source>
+        <translation>В кеша няма проверени възможности.</translation>
+    </message>
+    <message>
+        <source>No verified response yet. Use Refresh to try again.</source>
+        <translation>Все още няма проверен отговор. Натиснете „Опресняване“ за нов опит.</translation>
+    </message>
+    <message>
+        <source>OMEMO 2</source>
+        <translation>OMEMO 2</translation>
+    </message>
+    <message>
+        <source>OMEMO device list</source>
+        <translation>Списък с устройства за OMEMO</translation>
+    </message>
+    <message>
+        <source>OMEMO-encrypted Jingle transport</source>
+        <translation>Транспорт на Jingle, криптиран с OMEMO</translation>
+    </message>
+    <message>
+        <source>Off-the-record encryption</source>
+        <translation>Криптиране Off-the-Record (OTR)</translation>
+    </message>
+    <message>
+        <source>Open XEP</source>
+        <translation>Отваряне на XEP</translation>
+    </message>
+    <message>
+        <source>OpenPGP for XMPP</source>
+        <translation>OpenPGP за XMPP</translation>
+    </message>
+    <message>
+        <source>OpenPGP instant messaging</source>
+        <translation>Незабавни съобщения с OpenPGP</translation>
+    </message>
+    <message>
+        <source>Out-of-band links</source>
+        <translation>Връзки извън основния канал</translation>
+    </message>
+    <message>
+        <source>Out-of-band transfer</source>
+        <translation>Прехвърляне извън основния канал</translation>
+    </message>
+    <message>
+        <source>Ping</source>
+        <translation>Пинг</translation>
+    </message>
+    <message>
+        <source>Publish options</source>
+        <translation>Настройки за публикуване</translation>
+    </message>
+    <message>
+        <source>Publish-subscribe</source>
+        <translation>Публикуване и абониране</translation>
+    </message>
+    <message>
+        <source>Real-time text</source>
+        <translation>Текст в реално време</translation>
+    </message>
+    <message>
+        <source>Refresh</source>
+        <translation>Опресняване</translation>
+    </message>
+    <message>
+        <source>Requesting capabilities...</source>
+        <translation>Заявка за възможностите...</translation>
+    </message>
+    <message>
+        <source>Result set management</source>
+        <translation>Управление на набори от резултати</translation>
+    </message>
+    <message>
+        <source>Roster exchange</source>
+        <translation>Обмен на списъци с контакти</translation>
+    </message>
+    <message>
+        <source>SOCKS5 bytestreams</source>
+        <translation>Байтови потоци през SOCKS5</translation>
+    </message>
+    <message>
+        <source>Security labels</source>
+        <translation>Етикети за сигурност</translation>
+    </message>
+    <message>
+        <source>Service information</source>
+        <translation>Информация за услугата</translation>
+    </message>
+    <message>
+        <source>Service items</source>
+        <translation>Елементи на услугата</translation>
+    </message>
+    <message>
+        <source>Software version</source>
+        <translation>Версия на софтуера</translation>
+    </message>
+    <message>
+        <source>Specification</source>
+        <translation>Спецификация</translation>
+    </message>
+    <message>
+        <source>Stable stanza IDs</source>
+        <translation>Стабилни идентификатори на XMPP строфи</translation>
+    </message>
+    <message>
+        <source>Stanza forwarding</source>
+        <translation>Препращане на XMPP строфи</translation>
+    </message>
+    <message>
+        <source>Stanza headers</source>
+        <translation>Заглавки на XMPP строфи</translation>
+    </message>
+    <message>
+        <source>Stateless file sharing</source>
+        <translation>Споделяне на файлове без запазване на състояние</translation>
+    </message>
+    <message>
+        <source>Stateless media sharing</source>
+        <translation>Споделяне на мултимедия без запазване на състояние</translation>
+    </message>
+    <message>
+        <source>Stream management</source>
+        <translation>Управление на потока</translation>
+    </message>
+    <message>
+        <source>Subscription ID header</source>
+        <translation>Заглавка с идентификатор на абонамента</translation>
+    </message>
+    <message>
+        <source>The account is no longer available.</source>
+        <translation>Сметката вече не е достъпна.</translation>
+    </message>
+    <message>
+        <source>The capabilities announcement changed. Use Refresh to try again.</source>
+        <translation>Обявените възможности се промениха. Натиснете „Опресняване“ за нов опит.</translation>
+    </message>
+    <message>
+        <source>Typing and chat states</source>
+        <translation>Индикация за писане и състояния на разговора</translation>
+    </message>
+    <message>
+        <source>Unknown feature</source>
+        <translation>Неизвестна функция</translation>
+    </message>
+    <message>
+        <source>User activity</source>
+        <translation>Дейност на потребителя</translation>
+    </message>
+    <message>
+        <source>User mood</source>
+        <translation>Настроение на потребителя</translation>
+    </message>
+    <message>
+        <source>User nickname</source>
+        <translation>Псевдоним на потребителя</translation>
+    </message>
+    <message>
+        <source>User search</source>
+        <translation>Търсене на потребители</translation>
+    </message>
+    <message>
+        <source>User tune</source>
+        <translation>Музика, която потребителят слуша</translation>
+    </message>
+    <message>
+        <source>Verified capabilities. Advertised features do not prove protocol compliance.</source>
+        <translation>Възможностите са проверени. Обявените функции не доказват съответствие с протокола.</translation>
+    </message>
+    <message>
+        <source>vCard 4 profile</source>
+        <translation>Профил vCard 4</translation>
+    </message>
+    <message>
+        <source>vCard profile</source>
+        <translation>Профил vCard</translation>
+    </message>
+</context>
+<context>
+    <name>ClientCapabilitiesPlugin</name>
+    <message>
+        <source>Client capabilities...</source>
+        <translation>Възможности на клиента...</translation>
+    </message>
+</context>
+<context>
+    <name>PsiUpdater::SidebarUpdateBanner</name>
+    <message>
+        <source>
+Downloading %1%</source>
+        <translation>
+Изтегляне: %1%</translation>
+    </message>
+    <message>
+        <source>
+Downloading...</source>
+        <translation>
+Изтегляне...</translation>
+    </message>
+    <message>
+        <source>
+Preparing update...</source>
+        <translation>
+Подготовка на обновлението...</translation>
+    </message>
+    <message>
+        <source>Install Psi update</source>
+        <translation>Инсталиране на обновление за Psi</translation>
+    </message>
+    <message>
+        <source>Psi update %1</source>
+        <translation>Обновление за Psi %1</translation>
+    </message>
+    <message>
+        <source>Psi update %1
+%2</source>
+        <translation>Обновление за Psi %1
+%2</translation>
+    </message>
+    <message>
+        <source>Restart after download</source>
+        <translation>Рестартиране след изтеглянето</translation>
+    </message>
+    <message>
+        <source>Restart when ready</source>
+        <translation>Рестартиране при готовност</translation>
+    </message>
+    <message>
+        <source>Update Psi
+Restart to install</source>
+        <translation>Обновяване на Psi
+Рестартиране за инсталиране</translation>
+    </message>
+    <message>
+        <source>Update available</source>
+        <translation>Има налично обновление</translation>
+    </message>
+    <message>
+        <source>Update available
+Retry download</source>
+        <translation>Има налично обновление
+Нов опит за изтегляне</translation>
+    </message>
+</context>
+<context>
+    <name>PsiUpdater::WindowsUpdateController</name>
+    <message>
+        <source>An update check or download is already in progress.</source>
+        <translation>Вече се извършва проверка за обновления или изтегляне на обновление.</translation>
+    </message>
+    <message>
+        <source>An update is currently being installed.</source>
+        <translation>В момента се инсталира обновление.</translation>
+    </message>
+    <message>
+        <source>Cannot create update staging directory</source>
+        <translation>Папката за подготовка на обновлението не може да се създаде</translation>
+    </message>
+    <message>
+        <source>Cannot finalize verified update ZIP: %1</source>
+        <translation>Неуспешно завършване на обработката на проверения ZIP архив с обновлението: %1</translation>
+    </message>
+    <message>
+        <source>Cannot preserve prepared update state</source>
+        <translation>Състоянието на подготвеното обновление не може да се запази</translation>
+    </message>
+    <message>
+        <source>Cannot remove interrupted package download</source>
+        <translation>Недоизтегленият пакет не може да се премахне</translation>
+    </message>
+    <message>
+        <source>Cannot replace previously downloaded ZIP: %1</source>
+        <translation>Изтегленият по-рано ZIP архив не може да се замени: %1</translation>
+    </message>
+    <message>
+        <source>Cannot write downloaded update ZIP: %1</source>
+        <translation>Изтегленият ZIP архив с обновлението не може да се запише: %1</translation>
+    </message>
+    <message>
+        <source>Cannot write downloaded update package</source>
+        <translation>Изтегленият пакет с обновлението не може да се запише</translation>
+    </message>
+    <message>
+        <source>Could not fetch update metadata from %1 (HTTP %2): %3</source>
+        <translation>Метаданните за обновлението не могат да се извлекат от %1 (HTTP %2): %3</translation>
+    </message>
+    <message>
+        <source>Could not launch version switcher</source>
+        <translation>Програмата за смяна на версията не може да се стартира</translation>
+    </message>
+    <message>
+        <source>Downloaded ZIP SHA-256 mismatch: expected %1, received %2.</source>
+        <translation>Хешът SHA-256 на изтегления ZIP архив не съвпада. Очаква се %1, а е получен %2.</translation>
+    </message>
+    <message>
+        <source>Empty update manifest</source>
+        <translation>Празен манифест на обновлението</translation>
+    </message>
+    <message>
+        <source>Incomplete update download: received %1 of %2 bytes.</source>
+        <translation>Обновлението не е изтеглено изцяло. Получени са %1 от %2 байта.</translation>
+    </message>
+    <message>
+        <source>Invalid update manifest JSON</source>
+        <translation>Невалиден JSON в манифеста на обновлението</translation>
+    </message>
+    <message>
+        <source>Missing installed version pointer</source>
+        <translation>Липсва указател към инсталираната версия</translation>
+    </message>
+    <message>
+        <source>No safe update URL is configured</source>
+        <translation>Не е зададен безопасен адрес за обновяване</translation>
+    </message>
+    <message>
+        <source>No updates available.
+Installed version: %1
+Latest published version: %2</source>
+        <translation>Няма налични обновления.
+Инсталирана версия: %1
+Последна публикувана версия: %2</translation>
+    </message>
+    <message>
+        <source>Prepared update helper has disappeared</source>
+        <translation>Подготвената помощна програма за обновяване вече липсва</translation>
+    </message>
+    <message>
+        <source>Public updates must use the trusted GitHub release namespace</source>
+        <translation>Публичните обновления трябва да използват довереното именно пространство за издания в GitHub</translation>
+    </message>
+    <message>
+        <source>Unsupported or unsafe update manifest</source>
+        <translation>Неподдържан или опасен манифест на обновлението</translation>
+    </message>
+    <message>
+        <source>Update download failed (HTTP %1): %2</source>
+        <translation>Неуспешно изтегляне на обновлението (HTTP %1): %2</translation>
+    </message>
+    <message>
+        <source>Update manifest signature verification failed</source>
+        <translation>Неуспешна проверка на подписа на манифеста на обновлението</translation>
+    </message>
+    <message>
+        <source>Update metadata exceeds the size limit.</source>
+        <translation>Метаданните за обновлението надхвърлят ограничението за размер.</translation>
+    </message>
+    <message>
+        <source>Update server %1 did not respond within %2 seconds. Check your connection, proxy or firewall.</source>
+        <translation>Сървърът за обновления %1 не отговори в рамките на %2 секунди. Проверете връзката, прокси сървъра или защитната стена.</translation>
+    </message>
+    <message>
+        <source>Updates are unavailable for this installation. Launch Psi via PsiLauncher.exe from a versioned installation. Windows Store builds and legacy installations cannot self-update.</source>
+        <translation>Тази инсталация не поддържа обновяване. Стартирайте Psi чрез PsiLauncher.exe от инсталация с отделни папки за версиите. Версиите от Windows Store и старите инсталации не могат да се обновяват сами.</translation>
+    </message>
+</context>
+<context>
+    <name>SkinDownload</name>
+    <message>
+        <source>A skin package file exceeds its declared size.</source>
+        <translation>Файл от пакета с тапета надхвърля обявения размер.</translation>
+    </message>
+    <message>
+        <source>Could not install the skin in %1.</source>
+        <translation>Тапетът не може да се инсталира в %1.</translation>
+    </message>
+    <message>
+        <source>Could not prepare the skin installation.</source>
+        <translation>Инсталирането на тапета не може да се подготви.</translation>
+    </message>
+    <message>
+        <source>Could not write skin package file: %1</source>
+        <translation>Файлът от пакета с тапета не може да се запише: %1</translation>
+    </message>
+    <message>
+        <source>Skin package file failed its integrity check: %1</source>
+        <translation>Неуспешна проверка на целостта на файл от пакета с тапета: %1</translation>
+    </message>
+    <message>
+        <source>The destination skin directory already exists: %1</source>
+        <translation>Целевата папка за тапета вече съществува: %1</translation>
+    </message>
+    <message>
+        <source>The downloaded skin is not valid.</source>
+        <translation>Изтегленият тапет е невалиден.</translation>
+    </message>
+    <message>
+        <source>The skin package manifest is invalid.</source>
+        <translation>Манифестът на пакета с тапета е невалиден.</translation>
+    </message>
+</context>
+<context>
+    <name>XMPP::JT_Roster</name>
+    <message>
+        <source>Invalid roster delimiter result</source>
+        <translation>Невалиден резултат за разделителя на списъка с контакти</translation>
+    </message>
+</context>
+<context>
+    <name>AvatarFactory</name>
+    <message>
+        <source>Could not load the image.</source>
+        <translation>Изображението не може да се зареди.</translation>
+    </message>
+    <message>
+        <source>Could not encode the image.</source>
+        <translation>Изображението не може да се кодира.</translation>
+    </message>
+</context>
+<context>
+    <name>VCardRequest</name>
+    <message>
+        <source>Disconnected before the vCard could be retrieved.</source>
+        <translation>Връзката прекъсна преди получаването на визитката (vCard).</translation>
     </message>
 </context>
 </TS>

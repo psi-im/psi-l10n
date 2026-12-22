@@ -1840,7 +1840,9 @@ Ovo je društvena igra na papiru u kojoj pokušavate da potopite protivničke br
         <source>Play Battleship with your friends.
 This is a paper board game where you try to sink the opponent&apos;s ships.
 To invite a friend for a game, you can use contact menu item or the button on the toolbar in a chat window.</source>
-        <translation type="unfinished"></translation>
+        <translation>Igrajte Potapanje brodova sa prijateljima.
+Ovo je društvena igra na papiru u kojoj pokušavate da potopite protivničke brodove.
+Da biste pozvali prijatelja na igru, možete koristiti stavku menija kontakta ili dugme na traci sa alatkama u prozoru razgovora.</translation>
     </message>
 </context>
 <context>
@@ -1888,6 +1890,14 @@ To invite a friend for a game, you can use contact menu item or the button on th
     <message>
         <source>Name:</source>
         <translation>Ime:</translation>
+    </message>
+    <message>
+        <source>Keep local message history</source>
+        <translation>Čuvaj istoriju poruka na ovom uređaju</translation>
+    </message>
+    <message>
+        <source>Store this room\&apos;s messages on this device when account history logging is enabled.</source>
+        <translation>Čuvaj poruke iz ove sobe na ovom uređaju ako je za nalog uključeno beleženje istorije.</translation>
     </message>
 </context>
 <context>
@@ -2571,6 +2581,10 @@ Da li i dalje želite da zatvorite prozor?</translation>
         <source>%1 encryption is enabled</source>
         <translation>Šifrovanje %1 je omogućeno</translation>
     </message>
+    <message>
+        <source>Message NOT sent: %1</source>
+        <translation>Poruka NIJE poslata: %1</translation>
+    </message>
 </context>
 <context>
     <name>ChatEdit</name>
@@ -2610,15 +2624,15 @@ Da li i dalje želite da zatvorite prozor?</translation>
     <name>ChatTimestamp</name>
     <message>
         <source>just now</source>
-        <translation type="unfinished">upravo sada</translation>
+        <translation>upravo sada</translation>
     </message>
     <message>
         <source>1 minute ago</source>
-        <translation type="unfinished">pre 1 minut</translation>
+        <translation>pre 1 minut</translation>
     </message>
     <message numerus="yes">
         <source>%n minutes ago</source>
-        <translation type="unfinished">
+        <translation>
             <numerusform>pre %n minut</numerusform>
             <numerusform>pre %n minuta</numerusform>
             <numerusform>pre %n minuta</numerusform>
@@ -2626,11 +2640,11 @@ Da li i dalje želite da zatvorite prozor?</translation>
     </message>
     <message>
         <source>1 hour ago</source>
-        <translation type="unfinished">pre 1 sat</translation>
+        <translation>pre 1 sat</translation>
     </message>
     <message numerus="yes">
         <source>%n hours ago</source>
-        <translation type="unfinished">
+        <translation>
             <numerusform>pre %n sat</numerusform>
             <numerusform>pre %n sata</numerusform>
             <numerusform>pre %n sati</numerusform>
@@ -2638,38 +2652,38 @@ Da li i dalje želite da zatvorite prozor?</translation>
     </message>
     <message>
         <source>1 day ago</source>
-        <translation type="unfinished"></translation>
+        <translation>pre 1 dan</translation>
     </message>
     <message numerus="yes">
         <source>%n days ago</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
-            <numerusform></numerusform>
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>pre %n dan</numerusform>
+            <numerusform>pre %n dana</numerusform>
+            <numerusform>pre %n dana</numerusform>
         </translation>
     </message>
     <message>
         <source>1 month ago</source>
-        <translation type="unfinished"></translation>
+        <translation>pre 1 mesec</translation>
     </message>
     <message numerus="yes">
         <source>%n months ago</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
-            <numerusform></numerusform>
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>pre %n mesec</numerusform>
+            <numerusform>pre %n meseca</numerusform>
+            <numerusform>pre %n meseci</numerusform>
         </translation>
     </message>
     <message>
         <source>1 year ago</source>
-        <translation type="unfinished"></translation>
+        <translation>pre 1 godinu</translation>
     </message>
     <message numerus="yes">
         <source>%n years ago</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
-            <numerusform></numerusform>
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>pre %n godinu</numerusform>
+            <numerusform>pre %n godine</numerusform>
+            <numerusform>pre %n godina</numerusform>
         </translation>
     </message>
 </context>
@@ -4073,6 +4087,10 @@ Da nastavim?</translation>
         <source>Unable to decrypt archived message</source>
         <translation>Nije moguće dešifrovati arhiviranu poruku</translation>
     </message>
+    <message>
+        <source>This message was not encrypted for your device</source>
+        <translation>Ova poruka nije šifrovana za vaš uređaj</translation>
+    </message>
 </context>
 <context>
     <name>EditItemDlg</name>
@@ -5215,12 +5233,28 @@ morate proveriti da li su dozvoljene izlazne TCP veze.</translation>
         <source>requires compliant client</source>
         <translation>zahteva kompatibilan klijent</translation>
     </message>
+    <message>
+        <source>Require encrypted file transfer</source>
+        <translation>Zahtevaj šifrovan prenos datoteka</translation>
+    </message>
+    <message>
+        <source>Require an encrypted file source. In an encrypted chat, HTTP uploads remain encrypted even when this option is unchecked.</source>
+        <translation>Zahtevaj šifrovan izvor datoteke. U šifrovanom razgovoru datoteke otpremljene preko HTTP-a ostaju šifrovane i kada ova opcija nije označena.</translation>
+    </message>
+    <message>
+        <source>The file is unavailable for sharing</source>
+        <translation>Datoteka nije dostupna za deljenje</translation>
+    </message>
 </context>
 <context>
     <name>FileShareDownloader</name>
     <message>
         <source>The file is larger than the automatic download limit</source>
         <translation>Fajl je veći od ograničenja za automatsko preuzimanje</translation>
+    </message>
+    <message>
+        <source>Media exceeds the requested size limit</source>
+        <translation>Medijski sadržaj premašuje zadato ograničenje veličine</translation>
     </message>
 </context>
 <context>
@@ -5235,6 +5269,22 @@ morate proveriti da li su dozvoljene izlazne TCP veze.</translation>
     <message>
         <source>Published on HttpUpload service</source>
         <translation type="vanished">Objavljeno na HttpUpload usluzi</translation>
+    </message>
+    <message>
+        <source>The file is unavailable for sharing</source>
+        <translation>Datoteka nije dostupna za deljenje</translation>
+    </message>
+    <message>
+        <source>The file is already being published</source>
+        <translation>Objavljivanje datoteke je već u toku</translation>
+    </message>
+    <message>
+        <source>The file has no usable content metadata</source>
+        <translation>Datoteka nema upotrebljive metapodatke o sadržaju</translation>
+    </message>
+    <message>
+        <source>No usable file source</source>
+        <translation>Nema upotrebljivog izvora datoteke</translation>
     </message>
 </context>
 <context>
@@ -5267,6 +5317,10 @@ morate proveriti da li su dozvoljene izlazne TCP veze.</translation>
         <source>Incomplete media download</source>
         <translation>Nepotpuno preuzimanje medija</translation>
     </message>
+    <message>
+        <source>Cannot start file download</source>
+        <translation>Nije moguće pokrenuti preuzimanje datoteke</translation>
+    </message>
 </context>
 <context>
     <name>FileSharingPublication</name>
@@ -5293,6 +5347,42 @@ morate proveriti da li su dozvoljene izlazne TCP veze.</translation>
     <message>
         <source>Failed to publish on HttpUpload service: %1</source>
         <translation>Objavljivanje na HttpUpload usluzi nije uspelo: %1</translation>
+    </message>
+    <message>
+        <source>The account is unavailable</source>
+        <translation>Nalog nije dostupan</translation>
+    </message>
+    <message>
+        <source>HTTP upload service is unavailable</source>
+        <translation>Usluga otpremanja preko HTTP-a nije dostupna</translation>
+    </message>
+    <message>
+        <source>Encrypted file publication is unavailable</source>
+        <translation>Objavljivanje šifrovanih datoteka nije dostupno</translation>
+    </message>
+    <message>
+        <source>The file is too large for encrypted HTTP upload</source>
+        <translation>Datoteka je prevelika za šifrovano otpremanje preko HTTP-a</translation>
+    </message>
+    <message>
+        <source>Cannot read the file for encrypted upload</source>
+        <translation>Nije moguće pročitati datoteku za šifrovano otpremanje</translation>
+    </message>
+    <message>
+        <source>HTTP upload did not finish</source>
+        <translation>Otpremanje preko HTTP-a nije završeno</translation>
+    </message>
+    <message>
+        <source>HTTP upload failed: %1</source>
+        <translation>Otpremanje preko HTTP-a nije uspelo: %1</translation>
+    </message>
+    <message>
+        <source>Encrypted file sharing requires an HTTPS download URL</source>
+        <translation>Za deljenje šifrovanih datoteka potrebna je HTTPS adresa za preuzimanje</translation>
+    </message>
+    <message>
+        <source>The encrypted HTTP URL is invalid</source>
+        <translation>Šifrovana HTTP adresa nije ispravna</translation>
     </message>
 </context>
 <context>
@@ -5552,6 +5642,14 @@ Razlog: %3</translation>
     <message>
         <source>&lt;a href=&quot;https://psi-im.org/wiki/doku.php?id=en:plugins#content_downloader_plugin&quot;&gt;Wiki (Online)&lt;/a&gt;</source>
         <translation>&lt;a href=&quot;https://psi-im.org/wiki/doku.php?id=en:plugins#content_downloader_plugin&quot;&gt;Viki (na mreži)&lt;/a&gt;</translation>
+    </message>
+    <message>
+        <source>Install Skin</source>
+        <translation>Instaliraj omot</translation>
+    </message>
+    <message>
+        <source>Invalid content preview.</source>
+        <translation>Neispravan pregled sadržaja.</translation>
     </message>
 </context>
 <context>
@@ -5963,6 +6061,94 @@ Razlog: %1</translation>
         <source>Archive response omitted the requested index</source>
         <translation>Odgovor arhive je izostavio traženi indeks</translation>
     </message>
+    <message>
+        <source>Could not retract a message as moderator: %1</source>
+        <translation>Nije uspelo povlačenje poruke u svojstvu moderatora: %1</translation>
+    </message>
+    <message>
+        <source>Could not decrypt %1 message from %2: %3</source>
+        <translation>Nije moguće dešifrovati poruku (%1) od %2: %3</translation>
+    </message>
+    <message>
+        <source>Encryption</source>
+        <translation>Enkripcija</translation>
+    </message>
+    <message>
+        <source>The room topic was not sent: no active XMPP stream.</source>
+        <translation>Tema sobe nije poslata jer nema aktivnog XMPP toka.</translation>
+    </message>
+    <message>
+        <source>Keep local message history</source>
+        <translation>Čuvaj istoriju poruka na ovom uređaju</translation>
+    </message>
+    <message>
+        <source>Store this room&apos;s messages on this device when account history logging is enabled.</source>
+        <translation>Čuvaj poruke iz ove sobe na ovom uređaju ako je za nalog uključeno beleženje istorije.</translation>
+    </message>
+    <message>
+        <source>Cannot share files: the selected room encryption method is unavailable.</source>
+        <translation>Deljenje datoteka nije moguće jer izabrani način šifrovanja u sobi nije dostupan.</translation>
+    </message>
+    <message>
+        <source>Encryption changed while uploading the file. Its key was not sent.</source>
+        <translation>Šifrovanje se promenilo tokom otpremanja datoteke. Njen ključ nije poslat.</translation>
+    </message>
+    <message>
+        <source>Select encryption method</source>
+        <translation>Izaberi način šifrovanja</translation>
+    </message>
+    <message>
+        <source>Encrypted file was uploaded, but the room is not ready for secure delivery. Its key was not sent.</source>
+        <translation>Šifrovana datoteka je otpremljena, ali soba nije spremna za bezbednu isporuku. Ključ datoteke nije poslat.</translation>
+    </message>
+    <message>
+        <source>Room membership or encryption policy changed</source>
+        <translation>Došlo je do promene članstva u sobi ili pravila šifrovanja</translation>
+    </message>
+    <message>
+        <source>The room is not connected</source>
+        <translation>Nema veze sa sobom</translation>
+    </message>
+    <message>
+        <source>Encryption: %1</source>
+        <translation>Šifrovanje: %1</translation>
+    </message>
+    <message>
+        <source>Encryption: %1 (%2)</source>
+        <translation>Šifrovanje: %1 (%2)</translation>
+    </message>
+    <message>
+        <source>Encrypted message was NOT sent: %1</source>
+        <translation>Šifrovana poruka NIJE poslata: %1</translation>
+    </message>
+    <message>
+        <source>The room encryption selection changed</source>
+        <translation>Izbor šifrovanja u sobi se promenio</translation>
+    </message>
+    <message>
+        <source>The room has no known member JIDs</source>
+        <translation>Nisu poznati JID-ovi članova sobe</translation>
+    </message>
+    <message>
+        <source>Encrypted message was NOT sent: the room encryption policy changed</source>
+        <translation>Šifrovana poruka NIJE poslata jer su se promenila pravila šifrovanja u sobi</translation>
+    </message>
+    <message>
+        <source>Encrypted message was NOT sent: no active XMPP stream</source>
+        <translation>Šifrovana poruka NIJE poslata jer nema aktivnog XMPP toka</translation>
+    </message>
+    <message>
+        <source>Encrypted message was NOT sent: the room encryption session is unavailable</source>
+        <translation>Šifrovana poruka NIJE poslata jer sesija šifrovanja u sobi nije dostupna</translation>
+    </message>
+    <message>
+        <source>Encrypted messages cannot be read by the following absent members because they have no published encryption devices: %1</source>
+        <translation>Sledeći odsutni članovi ne mogu da čitaju šifrovane poruke jer nemaju objavljene uređaje za šifrovanje: %1</translation>
+    </message>
+    <message>
+        <source>Plugins</source>
+        <translation>Priključci</translation>
+    </message>
 </context>
 <context>
     <name>GCMainDlg::Private</name>
@@ -5977,6 +6163,14 @@ Razlog: %1</translation>
     <message>
         <source>Room membership lost; attempting to rejoin.</source>
         <translation>Članstvo u sobi je izgubljeno; pokušavam ponovno pridruživanje.</translation>
+    </message>
+    <message>
+        <source>Room Topic</source>
+        <translation>Tema sobe</translation>
+    </message>
+    <message>
+        <source>The room topic is not end-to-end encrypted. Send it anyway?</source>
+        <translation>Tema sobe nije šifrovana s kraja na kraj. Ipak je poslati?</translation>
     </message>
 </context>
 <context>
@@ -6776,6 +6970,10 @@ Da biste pozvali prijatelja na igru, možete koristiti stavku menija kontakta il
         <source>Any Script</source>
         <translation>Bilo koje pismo</translation>
     </message>
+    <message>
+        <source>The room topic is not end-to-end encrypted.</source>
+        <translation>Tema sobe nije šifrovana s kraja na kraj.</translation>
+    </message>
 </context>
 <context>
     <name>HTMLTextMenu</name>
@@ -6957,6 +7155,106 @@ Da biste pozvali prijatelja na igru, možete koristiti stavku menija kontakta il
         <source>No matches were found</source>
         <translation>Nema pronađenih podudaranja</translation>
     </message>
+    <message>
+        <source>Back to results</source>
+        <translation>Nazad na rezultate</translation>
+    </message>
+    <message>
+        <source>Continue scanning</source>
+        <translation>Nastavi pregledanje</translation>
+    </message>
+    <message>
+        <source>Cancel request</source>
+        <translation>Otkaži zahtev</translation>
+    </message>
+    <message>
+        <source>Local history</source>
+        <translation>Lokalna istorija</translation>
+    </message>
+    <message>
+        <source>Server archive</source>
+        <translation>Arhiva na serveru</translation>
+    </message>
+    <message>
+        <source>Scan server archive</source>
+        <translation>Pregledaj arhivu na serveru stranicu po stranicu</translation>
+    </message>
+    <message>
+        <source>Server archive uses advertised full-text search when available. Scan reads bounded MAM pages and matches readable messages locally.</source>
+        <translation>Arhiva koristi pretragu celog teksta ako server oglašava tu mogućnost. Pri pregledanju se preko MAM-a čitaju stranice ograničene veličine i lokalno se pretražuju čitljive poruke.</translation>
+    </message>
+    <message>
+        <source>Request cancelled</source>
+        <translation>Zahtev je otkazan</translation>
+    </message>
+    <message>
+        <source>Local history changed. Refresh to search again.</source>
+        <translation>Lokalna istorija je izmenjena. Osvežite je da biste ponovili pretragu.</translation>
+    </message>
+    <message>
+        <source>Account is offline. Local history is still available.</source>
+        <translation>Nalog nije na vezi. Lokalna istorija je i dalje dostupna.</translation>
+    </message>
+    <message>
+        <source>Server archive is unavailable while offline or for this selection.</source>
+        <translation>Arhiva na serveru nije dostupna van mreže ili za ovaj izbor.</translation>
+    </message>
+    <message>
+        <source>Could not discover archive capabilities: %1</source>
+        <translation>Nije moguće utvrditi mogućnosti arhive: %1</translation>
+    </message>
+    <message>
+        <source>This archive does not advertise MAM.</source>
+        <translation>Ova arhiva ne oglašava podršku za MAM.</translation>
+    </message>
+    <message>
+        <source>Archive pagination did not advance</source>
+        <translation>Pregled arhive nije prešao na sledeću stranicu</translation>
+    </message>
+    <message>
+        <source>Loading server archive…</source>
+        <translation>Učitavanje arhive sa servera…</translation>
+    </message>
+    <message>
+        <source>Message context</source>
+        <translation>Kontekst poruke</translation>
+    </message>
+    <message>
+        <source>%1 results loaded</source>
+        <translation>Učitano rezultata: %1</translation>
+    </message>
+    <message>
+        <source>%1 messages loaded</source>
+        <translation>Učitano poruka: %1</translation>
+    </message>
+    <message>
+        <source>Around %1.</source>
+        <translation>Oko %1.</translation>
+    </message>
+    <message>
+        <source>Server full-text search cannot search encrypted message bodies.</source>
+        <translation>Serverska pretraga celog teksta ne može da pretraži sadržaj šifrovanih poruka.</translation>
+    </message>
+    <message>
+        <source>Matching readable messages locally, one bounded archive page at a time.</source>
+        <translation>Lokalna pretraga čitljivih poruka, po jedna stranica arhive ograničene veličine.</translation>
+    </message>
+    <message>
+        <source>Some encrypted messages have no available plaintext and were not searched.</source>
+        <translation>Za neke šifrovane poruke nije dostupan dešifrovani tekst pa nisu pretražene.</translation>
+    </message>
+    <message>
+        <source>No new visible messages in this batch. Scroll or continue scanning.</source>
+        <translation>U ovoj grupi nema novih vidljivih poruka. Pomerite prikaz ili nastavite pregledanje.</translation>
+    </message>
+    <message>
+        <source>Scroll to load more.</source>
+        <translation>Pomerite prikaz za još rezultata.</translation>
+    </message>
+    <message>
+        <source>End of this search.</source>
+        <translation>Kraj pretrage.</translation>
+    </message>
 </context>
 <context>
     <name>HistoryImport</name>
@@ -7071,6 +7369,42 @@ Možete odabrati ili ukloniti kontakt za istoriju preko menija kontakata ili pre
     <message>
         <source>Could not persist archive page</source>
         <translation>Nije moguće sačuvati stranicu arhive</translation>
+    </message>
+    <message>
+        <source>Could not read cached archive page</source>
+        <translation>Nije moguće pročitati keširanu stranicu arhive</translation>
+    </message>
+    <message>
+        <source>Could not read cached archive message</source>
+        <translation>Nije moguće pročitati keširanu poruku arhive</translation>
+    </message>
+    <message>
+        <source>Invalid archive message</source>
+        <translation>Nevažeća poruka arhive</translation>
+    </message>
+    <message>
+        <source>Invalid archive conversation</source>
+        <translation>Nevažeći razgovor arhive</translation>
+    </message>
+    <message>
+        <source>Could not check locally deleted messages</source>
+        <translation>Nije moguće proveriti lokalno obrisane poruke</translation>
+    </message>
+    <message>
+        <source>Cached archive positions changed</source>
+        <translation>Keširane pozicije arhive su se promenile</translation>
+    </message>
+    <message>
+        <source>Server archive is unavailable while offline</source>
+        <translation>Arhiva na serveru nije dostupna van mreže</translation>
+    </message>
+    <message>
+        <source>Could not read local message plaintext</source>
+        <translation>Nije moguće pročitati lokalni tekst poruke u otvorenom obliku</translation>
+    </message>
+    <message>
+        <source>Could not persist archive search results</source>
+        <translation>Nije moguće sačuvati rezultate pretrage arhive</translation>
     </message>
 </context>
 <context>
@@ -7775,6 +8109,18 @@ Napomena: Da bi radili ispravno, opcija options.ui.chat.central-toolbar mora bit
         <source>Status</source>
         <translation>Status</translation>
     </message>
+    <message>
+        <source>Female</source>
+        <translation>Ženski</translation>
+    </message>
+    <message>
+        <source>Gender:</source>
+        <translation>Pol:</translation>
+    </message>
+    <message>
+        <source>Male</source>
+        <translation>Muški</translation>
+    </message>
 </context>
 <context>
     <name>InfoDlg</name>
@@ -7949,6 +8295,78 @@ Razlog: %1</translation>
         <source>Details</source>
         <translation>Detalji</translation>
     </message>
+    <message>
+        <source>Device</source>
+        <translation>Uređaj</translation>
+    </message>
+    <message>
+        <source>ID</source>
+        <translation>ID</translation>
+    </message>
+    <message>
+        <source>Profile</source>
+        <translation>Profil</translation>
+    </message>
+    <message>
+        <source>Trust</source>
+        <translation>Veruj</translation>
+    </message>
+    <message>
+        <source>Fingerprint</source>
+        <translation>Otisak</translation>
+    </message>
+    <message>
+        <source>Do not trust</source>
+        <translation>Ne veruj</translation>
+    </message>
+    <message>
+        <source>Copy fingerprint</source>
+        <translation>Kopiraj otisak</translation>
+    </message>
+    <message>
+        <source>Copy legacy fingerprint</source>
+        <translation>Kopiraj stari otisak</translation>
+    </message>
+    <message>
+        <source>OMEMO</source>
+        <translation>OMEMO</translation>
+    </message>
+    <message>
+        <source>Could not save the trust decision.</source>
+        <translation>Nije moguće sačuvati odluku o poverenju.</translation>
+    </message>
+    <message>
+        <source>This device</source>
+        <translation>Ovaj uređaj</translation>
+    </message>
+    <message>
+        <source>Local</source>
+        <translation>Lokalno</translation>
+    </message>
+    <message>
+        <source>Own key</source>
+        <translation>Sopstveni ključ</translation>
+    </message>
+    <message>
+        <source>Unnamed device</source>
+        <translation>Neimenovani uređaj</translation>
+    </message>
+    <message>
+        <source> (inactive)</source>
+        <translation> (neaktivan)</translation>
+    </message>
+    <message>
+        <source>Legacy OMEMO</source>
+        <translation>Zastareli OMEMO</translation>
+    </message>
+    <message>
+        <source>Could not start the vCard update.</source>
+        <translation>Nije moguće pokrenuti ažuriranje vizitkarte (vCard).</translation>
+    </message>
+    <message>
+        <source>The server did not confirm the update.</source>
+        <translation>Server nije potvrdio izmenu.</translation>
+    </message>
 </context>
 <context>
     <name>InvateDialog</name>
@@ -8052,7 +8470,7 @@ da igrate Potapanje brodova. On želi da igra %2.</translation>
     </message>
     <message>
         <source>Battliship Game Plugin - Invite</source>
-        <translation type="unfinished"></translation>
+        <translation>Priključak igre Potapanje brodova – poziv</translation>
     </message>
 </context>
 <context>
@@ -8186,6 +8604,10 @@ da igrate Potapanje brodova. On želi da igra %2.</translation>
     <message>
         <source>Jingle file transfer is disabled</source>
         <translation>Jingle prenos fajlova je onemogućen</translation>
+    </message>
+    <message>
+        <source>Jingle download failed: %1</source>
+        <translation>Preuzimanje preko Jingle-a nije uspelo: %1</translation>
     </message>
 </context>
 <context>
@@ -8641,6 +9063,26 @@ Razlog: %1</translation>
         <source>Failed to perform operation: </source>
         <translation>Operacija nije uspela: </translation>
     </message>
+    <message>
+        <source>Room membership discovery is unavailable</source>
+        <translation>Utvrđivanje članstva u sobi nije dostupno</translation>
+    </message>
+    <message>
+        <source>Could not retrieve the MUC membership list</source>
+        <translation>Nije moguće dobiti spisak članova grupne sobe</translation>
+    </message>
+    <message>
+        <source>A MUC affiliation entry has no real JID</source>
+        <translation>Zapisu o pripadnosti grupnoj sobi nedostaje stvarni JID</translation>
+    </message>
+    <message>
+        <source>Conflicting MUC affiliations for %1</source>
+        <translation>Neusaglašeni podaci o pripadnosti korisnika %1 grupnoj sobi</translation>
+    </message>
+    <message>
+        <source>The MUC membership snapshot is no longer valid</source>
+        <translation>Snimak članstva u grupnoj sobi više ne važi</translation>
+    </message>
 </context>
 <context>
     <name>MUCReasonsEditor</name>
@@ -8794,6 +9236,164 @@ Dolazni dogadjaj(i) od:</translation>
     <message>
         <source>Enable Sounds</source>
         <translation>Uključi zvukove</translation>
+    </message>
+    <message>
+        <source>CMS Signer</source>
+        <translation>CMS potpisivanje</translation>
+    </message>
+    <message>
+        <source>Keyring</source>
+        <translation>Svežanj ključeva</translation>
+    </message>
+    <message>
+        <source>Authorities</source>
+        <translation>Sertifikaciona tela</translation>
+    </message>
+    <message>
+        <source>Text:</source>
+        <translation>Tekst:</translation>
+    </message>
+    <message>
+        <source>Signature:</source>
+        <translation>Potpis:</translation>
+    </message>
+    <message>
+        <source>&amp;Sign</source>
+        <translation>&amp;Potpiši</translation>
+    </message>
+    <message>
+        <source>&amp;Verify</source>
+        <translation>Pro&amp;veri</translation>
+    </message>
+    <message>
+        <source>&amp;File</source>
+        <translation>&amp;Fajl</translation>
+    </message>
+    <message>
+        <source>Load Identity From &amp;File...</source>
+        <translation>Učitaj identitet iz &amp;datoteke...</translation>
+    </message>
+    <message>
+        <source>Load Identity From &amp;Storage Device...</source>
+        <translation>Učitaj identitet sa &amp;uređaja za skladištenje...</translation>
+    </message>
+    <message>
+        <source>&amp;Quit</source>
+        <translation>&amp;Napusti</translation>
+    </message>
+    <message>
+        <source>About CMS Signer</source>
+        <translation>O CMS potpisivanju</translation>
+    </message>
+    <message>
+        <source>Configure &amp;PKCS#11 Modules...</source>
+        <translation>Podesi &amp;PKCS#11 module...</translation>
+    </message>
+    <message>
+        <source>Load &amp;Authority...</source>
+        <translation>Učitaj sertifikaciono &amp;telo...</translation>
+    </message>
+    <message>
+        <source>&amp;View</source>
+        <translation>&amp;Prikaži</translation>
+    </message>
+    <message>
+        <source>Re&amp;name</source>
+        <translation>Pre&amp;imenuj</translation>
+    </message>
+    <message>
+        <source>Rem&amp;ove</source>
+        <translation>Ukl&amp;oni</translation>
+    </message>
+    <message>
+        <source>Open File</source>
+        <translation>Otvori datoteku</translation>
+    </message>
+    <message>
+        <source>X.509 Identities (*.p12 *.pfx)</source>
+        <translation>X.509 identiteti (*.p12 *.pfx)</translation>
+    </message>
+    <message>
+        <source>X.509 Certificates (*.pem *.crt)</source>
+        <translation>X.509 sertifikati (*.pem *.crt)</translation>
+    </message>
+    <message>
+        <source>Error</source>
+        <translation>Greška</translation>
+    </message>
+    <message>
+        <source>Error opening certificate file.</source>
+        <translation>Greška pri otvaranju datoteke sertifikata.</translation>
+    </message>
+    <message>
+        <source>User added</source>
+        <translation>Korisnik je dodat</translation>
+    </message>
+    <message>
+        <source>This signature was made by a previously unknown user, and so the user has now been added to the keyring as &quot;%1&quot;.</source>
+        <translation>Potpis pripada dosad nepoznatom korisniku. Korisnik je dodat u svežanj ključeva kao „%1“.</translation>
+    </message>
+    <message>
+        <source>No provider available supporting standard PKCS#11 configuration.</source>
+        <translation>Nema dostupnog pružaoca usluga koji podržava standardno podešavanje PKCS#11.</translation>
+    </message>
+    <message>
+        <source>CMS Signer version %1 by Justin Karneges</source>
+        <translation>CMS potpisivanje, verzija %1, autor Justin Karneges</translation>
+    </message>
+    <message>
+        <source>A simple tool for creating and verifying digital signatures.</source>
+        <translation>Jednostavan alat za izradu i proveru digitalnih potpisa.</translation>
+    </message>
+    <message>
+        <source>Using QCA version %1</source>
+        <translation>Koristi se QCA verzije %1</translation>
+    </message>
+    <message>
+        <source>Icons by Jason Kim</source>
+        <translation>Ikone izradio Jason Kim</translation>
+    </message>
+    <message>
+        <source>Verify</source>
+        <translation>Proveri</translation>
+    </message>
+    <message>
+        <source>Signature verified successfully.</source>
+        <translation>Potpis je uspešno proveren.</translation>
+    </message>
+    <message>
+        <source>Self-signed certificate</source>
+        <translation>Samopotpisani sertifikat</translation>
+    </message>
+    <message>
+        <source>&lt;qt&gt;The signature is made by an unknown user, and the certificate is self-signed.&lt;br&gt;
+&lt;br&gt;
+&lt;nobr&gt;Common Name: %1&lt;/nobr&gt;&lt;br&gt;
+&lt;nobr&gt;SHA1 Fingerprint: %2&lt;/nobr&gt;&lt;br&gt;
+&lt;br&gt;
+Trust the certificate?&lt;/qt&gt;</source>
+        <translation>&lt;qt&gt;Potpis pripada nepoznatom korisniku, a sertifikat je samopotpisan.&lt;br&gt;
+&lt;br&gt;
+&lt;nobr&gt;Opšte ime: %1&lt;/nobr&gt;&lt;br&gt;
+&lt;nobr&gt;SHA1 otisak: %2&lt;/nobr&gt;&lt;br&gt;
+&lt;br&gt;
+Verujete li ovom sertifikatu?&lt;/qt&gt;</translation>
+    </message>
+    <message>
+        <source>No support for CMS is available.  Please install an appropriate QCA plugin, such as qca-ossl.</source>
+        <translation>Nema podrške za CMS. Instalirajte odgovarajući dodatak za QCA, na primer qca-ossl.</translation>
+    </message>
+    <message>
+        <source>About PsiMedia</source>
+        <translation>O PsiMeia</translation>
+    </message>
+    <message>
+        <source>Check for updates</source>
+        <translation>Proveri ima li ažuriranja</translation>
+    </message>
+    <message>
+        <source>Update Psi</source>
+        <translation>Ažuriraj Psi</translation>
     </message>
 </context>
 <context>
@@ -9036,6 +9636,66 @@ Veličina: %2</translation>
     <message>
         <source>%1 selected</source>
         <translation>Izabrano: %1</translation>
+    </message>
+    <message>
+        <source>Delete locally</source>
+        <translation>Obriši lokalno</translation>
+    </message>
+    <message>
+        <source>Remove this message from this device. Cached files are kept.</source>
+        <translation>Ukloni ovu poruku sa ovog uređaja. Keširani fajlovi se čuvaju.</translation>
+    </message>
+    <message>
+        <source>Remove selected messages from this device. Cached files are kept.</source>
+        <translation>Ukloni izabrane poruke sa ovog uređaja. Keširane datoteke ostaju sačuvane.</translation>
+    </message>
+    <message>
+        <source>Retract</source>
+        <translation>Povuci</translation>
+    </message>
+    <message>
+        <source>Request retraction for eligible selected messages.</source>
+        <translation>Zatraži povlačenje izabranih poruka koje je moguće povući.</translation>
+    </message>
+    <message>
+        <source>Typing</source>
+        <translation>Piše</translation>
+    </message>
+    <message>
+        <source>Waiting for refresh</source>
+        <translation>Čeka se osvežavanje</translation>
+    </message>
+    <message>
+        <source>Preview image</source>
+        <translation>Pregled slike</translation>
+    </message>
+    <message>
+        <source>Copy file link</source>
+        <translation>Kopiraj vezu do datoteke</translation>
+    </message>
+    <message>
+        <source>Copy selected messages</source>
+        <translation>Kopiraj izabrane poruke</translation>
+    </message>
+    <message>
+        <source>Retract messages</source>
+        <translation>Povuci poruke</translation>
+    </message>
+    <message>
+        <source>Only eligible messages will be retracted. Other selected messages are left unchanged.</source>
+        <translation>Biće povučene samo poruke koje je moguće povući. Ostale izabrane poruke ostaće nepromenjene.</translation>
+    </message>
+    <message>
+        <source>Clear selection</source>
+        <translation>Poništi izbor</translation>
+    </message>
+    <message>
+        <source>Show surrounding messages</source>
+        <translation>Prikaži okolne poruke</translation>
+    </message>
+    <message>
+        <source>Some messages could not be loaded from local history.</source>
+        <translation>Neke poruke nije bilo moguće učitati iz lokalne istorije.</translation>
     </message>
 </context>
 <context>
@@ -9349,6 +10009,18 @@ Detalji: %1</translation>
     <message>
         <source>Unexpected HTTP status</source>
         <translation>Neočekivani HTTP status</translation>
+    </message>
+    <message>
+        <source>Media exceeds the requested size limit</source>
+        <translation>Medijski sadržaj premašuje zadato ograničenje veličine</translation>
+    </message>
+    <message>
+        <source>Cannot store encrypted media</source>
+        <translation>Nije moguće sačuvati šifrovani medijski sadržaj</translation>
+    </message>
+    <message>
+        <source>Cannot retain authenticated media</source>
+        <translation>Nije moguće zadržati medijski sadržaj potvrđene autentičnosti</translation>
     </message>
 </context>
 <context>
@@ -10072,7 +10744,7 @@ Razlog: %1.</translation>
     </message>
     <message>
         <source>Message time format (all themes)</source>
-        <translation type="unfinished"></translation>
+        <translation>Format vremena poruka (sve teme)</translation>
     </message>
 </context>
 <context>
@@ -10266,6 +10938,34 @@ Razlog: %1.</translation>
     <message>
         <source>Send messages in deprecated XHTML-IM formatting (XEP-0071)</source>
         <translation>Šalji poruke u zastarelom XHTML-IM formatu (XEP-0071)</translation>
+    </message>
+    <message>
+        <source>Show media previews in chats</source>
+        <translation>Prikaži preglede medija u razgovorima</translation>
+    </message>
+    <message>
+        <source>Show media previews in group chats</source>
+        <translation>Prikaži preglede medija u grupnim razgovorima</translation>
+    </message>
+    <message>
+        <source>Incomplete shared files</source>
+        <translation>Nepotpuno preuzete deljene datoteke</translation>
+    </message>
+    <message>
+        <source>Delete after inactivity:</source>
+        <translation>Obriši nakon perioda neaktivnosti:</translation>
+    </message>
+    <message>
+        <source> days</source>
+        <translation> d</translation>
+    </message>
+    <message>
+        <source>Delete now</source>
+        <translation>Obriši sada</translation>
+    </message>
+    <message>
+        <source>Delete inactive incomplete files. Files being played or downloaded are kept.</source>
+        <translation>Obriši neaktivne delimično preuzete datoteke. Datoteke čija je reprodukcija ili preuzimanje u toku ostaju sačuvane.</translation>
     </message>
 </context>
 <context>
@@ -11991,15 +12691,15 @@ Nazivi opcija ne smeju biti prazni, završavati se tačkom ili sadržati „..�
     </message>
     <message>
         <source>Time (HH:mm)</source>
-        <translation type="unfinished"></translation>
+        <translation>Vreme (HH:mm)</translation>
     </message>
     <message>
         <source>Relative (5 minutes ago)</source>
-        <translation type="unfinished"></translation>
+        <translation>Relativno (pre 5 minuta)</translation>
     </message>
     <message>
         <source>Use one timestamp format in chats, group chats and reply previews, regardless of the message theme.</source>
-        <translation type="unfinished"></translation>
+        <translation>Koristi jedinstveni format vremena u razgovorima, grupnim razgovorima i pregledima odgovora, bez obzira na temu poruka.</translation>
     </message>
 </context>
 <context>
@@ -12247,6 +12947,50 @@ Nazivi opcija ne smeju biti prazni, završavati se tačkom ili sadržati „..�
     <message>
         <source>If enabled, Psi will send outcoming formatted messages with additional XHTML-IM (XEP-0071). Note: it&apos;s deprecated badly supported.</source>
         <translation>Ako je omogućeno, Psi će slati odlazne formatirane poruke sa dodatnim XHTML-IM (XEP-0071). Napomena: zastareo je i slabo podržan.</translation>
+    </message>
+    <message>
+        <source>Deleting incomplete files…</source>
+        <translation>Brisanje delimično preuzetih datoteka…</translation>
+    </message>
+    <message>
+        <source>Freed %1. Files in use were kept.</source>
+        <translation>Oslobođeno: %1. Datoteke koje se koriste su sačuvane.</translation>
+    </message>
+    <message>
+        <source>Show images and inline audio and video players. When disabled, media is shown as file cards and downloaded only on request.</source>
+        <translation>Prikaži slike i ugrađene plejere za zvuk i video. Kada je ova opcija isključena, mediji se prikazuju kao kartice datoteka i preuzimaju se samo na zahtev.</translation>
+    </message>
+    <message>
+        <source>Pictures, voice messages and other media from contacts in your roster, and from your other devices, are downloaded and shown right away up to this size. Larger files and files from anyone else are downloaded only when you ask.</source>
+        <translation>Slike, glasovne poruke i drugi mediji do ove veličine od osoba sa vašeg spiska kontakata i sa vaših drugih uređaja odmah se preuzimaju i prikazuju. Veće datoteke i datoteke drugih pošiljalaca preuzimaju se samo na zahtev.</translation>
+    </message>
+    <message>
+        <source>Show the number of characters in your message. This can be useful when using an SMS transport.</source>
+        <translation>Prikaži broj znakova u poruci. Ovo može biti korisno kada koristite SMS transport.</translation>
+    </message>
+    <message>
+        <source>If enabled, Psi will display incoming messages using the contact&apos;s formatting, provided through the deprecated XHTML-IM extension (XEP-0071).</source>
+        <translation>Kada je ova opcija uključena, Psi prikazuje primljene poruke uz formatiranje koje je pošiljalac poslao preko zastarelog proširenja XHTML-IM (XEP-0071).</translation>
+    </message>
+    <message>
+        <source>If enabled, Psi will include formatting in outgoing messages using XHTML-IM (XEP-0071). This extension is deprecated and poorly supported.</source>
+        <translation>Kada je ova opcija uključena, Psi šalje formatirane poruke pomoću XHTML-IM-a (XEP-0071). Ovo proširenje je zastarelo i slabo podržano.</translation>
+    </message>
+    <message>
+        <source>Close tab</source>
+        <translation>Zatvori tab</translation>
+    </message>
+    <message>
+        <source>Detach tab</source>
+        <translation>Odvoji tab</translation>
+    </message>
+    <message>
+        <source>Do nothing</source>
+        <translation>Ne radi ništa</translation>
+    </message>
+    <message>
+        <source>Hide tab</source>
+        <translation>Sakrij tab</translation>
     </message>
 </context>
 <context>
@@ -12552,6 +13296,26 @@ Nazivi opcija ne smeju biti prazni, završavati se tačkom ili sadržati „..�
     <message>
         <source>The encryption keys of a call or whiteboard are confirmed with a trusted OMEMO device of the contact, and files are encrypted end to end (JET-OMEMO). Sessions that cannot be protected are refused instead of running unprotected. Contacts whose chat is not encrypted with OMEMO are not affected. Files to OMEMO contacts are encrypted whenever the contact supports it, also without this option.</source>
         <translation>Ključevi šifrovanja poziva ili bele table potvrđuju se pouzdanim OMEMO uređajem kontakta, a fajlovi se šifruju od kraja do kraja (JET-OMEMO). Sesije koje nije moguće zaštititi se odbijaju umesto da rade nezaštićene. Kontakti čiji razgovor nije šifrovan OMEMO-om nisu pogođeni. Fajlovi za OMEMO kontakte šifruju se uvek kada kontakt to podržava, čak i bez ove opcije.</translation>
+    </message>
+    <message>
+        <source>Published profiles:</source>
+        <translation>Objavljeni profili:</translation>
+    </message>
+    <message>
+        <source>Psi will verify this account&apos;s OMEMO 2 device list and bundles. A broken bundle for this device will be republished. Devices with no published bundle in either profile will be removed from the device lists and will stop receiving new encrypted messages.</source>
+        <translation>Psi će proveriti spisak uređaja i pakete ključeva za OMEMO 2 na ovom nalogu. Ako je paket ovog uređaja oštećen, biće ponovo objavljen. Uređaji koji nemaju objavljen paket ni na jednom od dva profila biće uklonjeni sa spiskova uređaja i više neće primati nove šifrovane poruke.</translation>
+    </message>
+    <message>
+        <source>Manage OMEMO devices and publication</source>
+        <translation>Upravljaj uređajima i objavljivanjem OMEMO ključeva</translation>
+    </message>
+    <message>
+        <source>%1 — %2</source>
+        <translation>%1 — %2</translation>
+    </message>
+    <message>
+        <source>No encryption settings are available for this account.</source>
+        <translation>Za ovaj nalog nema dostupnih podešavanja šifrovanja.</translation>
     </message>
 </context>
 <context>
@@ -13344,6 +14108,10 @@ Molimo unesite vašu lozinku u nastavku:</translation>
     <message>
         <source>This plugin has no user configurable options</source>
         <translation>Ovaj priključak nema korisničke opcije</translation>
+    </message>
+    <message>
+        <source>The plugin message was not sent without encryption.</source>
+        <translation>Poruka dodatka nije poslata jer nije mogla da se šifruje.</translation>
     </message>
 </context>
 <context>
@@ -14650,6 +15418,36 @@ Razlog: %1.</translation>
         <source>Group chat whiteboards are not supported yet.</source>
         <translation>Bele table u grupnim razgovorima još nisu podržane.</translation>
     </message>
+    <message>
+        <source>No authenticated real JID for historical MUC sender %1</source>
+        <translation>Nema potvrđenog stvarnog JID-a za pošiljaoca %1 iz istorije grupne sobe</translation>
+    </message>
+    <message>
+        <source>Could not read cached room message</source>
+        <translation>Nije moguće pročitati keširanu poruku iz sobe</translation>
+    </message>
+    <message>
+        <source>Cannot create a room history decryption session</source>
+        <translation>Nije moguće napraviti sesiju za dešifrovanje istorije sobe</translation>
+    </message>
+    <message>
+        <source>The encrypted file key was not sent without encryption.</source>
+        <translation>Ključ šifrovane datoteke nije poslat jer nije bilo moguće šifrovati ključ.</translation>
+    </message>
+    <message>
+        <source>Message NOT sent: %1</source>
+        <translation>Poruka NIJE poslata: %1</translation>
+    </message>
+    <message>
+        <source>Avatar</source>
+        <translation>Avatar</translation>
+    </message>
+    <message>
+        <source>Unable to update the avatar for %1.
+%2</source>
+        <translation>Nije moguće ažurirati avatar za %1.
+%2</translation>
+    </message>
 </context>
 <context>
     <name>PsiActionList::Private</name>
@@ -15201,6 +15999,14 @@ Razlog: %1.</translation>
         <source>Encryption</source>
         <translation>Enkripcija</translation>
     </message>
+    <message>
+        <source>About PsiMedia</source>
+        <translation>O PsiMeia</translation>
+    </message>
+    <message>
+        <source>About Psi&amp;Media</source>
+        <translation>O programu Psi&amp;Media</translation>
+    </message>
 </context>
 <context>
     <name>PsiChatDlg</name>
@@ -15381,6 +16187,46 @@ Razlog: %1.</translation>
     <message>
         <source>Whiteboard only</source>
         <translation>Samo bela tabla</translation>
+    </message>
+    <message>
+        <source>Delete locally</source>
+        <translation>Obriši lokalno</translation>
+    </message>
+    <message>
+        <source>Could not delete this message locally. Refresh history and try again.</source>
+        <translation>Nije moguće obrisati ovu poruku lokalno. Osvežite istoriju i pokušajte ponovo.</translation>
+    </message>
+    <message>
+        <source>Cannot share files: the selected encryption method is unavailable.</source>
+        <translation>Deljenje datoteka nije moguće jer izabrani način šifrovanja nije dostupan.</translation>
+    </message>
+    <message>
+        <source>Encryption changed while uploading the file. Its key was not sent.</source>
+        <translation>Šifrovanje se promenilo tokom otpremanja datoteke. Njen ključ nije poslat.</translation>
+    </message>
+    <message>
+        <source>Select encryption method</source>
+        <translation>Izaberi način šifrovanja</translation>
+    </message>
+    <message>
+        <source>The encrypted file was uploaded, but secure delivery is unavailable. Its key was not sent.</source>
+        <translation>Šifrovana datoteka je otpremljena, ali bezbedna isporuka nije dostupna. Ključ datoteke nije poslat.</translation>
+    </message>
+    <message>
+        <source>The chat changed while sending the file. Remaining messages were not sent.</source>
+        <translation>Razgovor se promenio tokom slanja datoteke. Preostale poruke nisu poslate.</translation>
+    </message>
+    <message>
+        <source>Devices and fingerprints…</source>
+        <translation>Uređaji i otisci…</translation>
+    </message>
+    <message>
+        <source>OMEMO</source>
+        <translation>OMEMO</translation>
+    </message>
+    <message>
+        <source>OpenPGP</source>
+        <translation>Otvoreni PGP</translation>
     </message>
 </context>
 <context>
@@ -15981,6 +16827,74 @@ This device&apos;s identity key is already trusted. Only its encryption session 
         <translation>
 
 Identitetski ključ ovog uređaja je već pouzdan. Potrebno je samo popraviti njegovu sesiju šifrovanja.</translation>
+    </message>
+    <message>
+        <source>Review OMEMO devices — %1</source>
+        <translation>Pregled OMEMO uređaja — %1</translation>
+    </message>
+    <message>
+        <source>Review new identity keys and session repair requests. Newly discovered devices are added to this list while it is open.</source>
+        <translation>Pregledajte nove ključeve identiteta i zahteve za popravku sesija. Novootkriveni uređaji dodaju se na spisak dok je otvoren.</translation>
+    </message>
+    <message>
+        <source>Action</source>
+        <translation>Akcija</translation>
+    </message>
+    <message>
+        <source>Trust / approve selected verifies the checked identities and authorizes session repair only for rows marked for repair. Repair cannot recover the missed message. Not now leaves unresolved identities unchanged.</source>
+        <translation>„Veruj / odobri izabrano“ potvrđuje označene identitete i dozvoljava popravku sesije samo za redove označene za popravku. Popravka ne može da vrati propuštenu poruku. „Ne sada“ ostavlja nerešene identitete nepromenjene.</translation>
+    </message>
+    <message>
+        <source>Trust / approve selected</source>
+        <translation>Veruj / odobri izabrano</translation>
+    </message>
+    <message>
+        <source>Verify identity</source>
+        <translation>Proveri identitet</translation>
+    </message>
+    <message>
+        <source>Could not decrypt a message: the encryption session with this device may need repair (%1)</source>
+        <translation>Poruka nije mogla da se dešifruje. Možda je potrebna popravka sesije šifrovanja sa ovim uređajem (%1)</translation>
+    </message>
+    <message>
+        <source>The selected encryption method does not support groupchat</source>
+        <translation>Izabrani način šifrovanja ne podržava grupni razgovor</translation>
+    </message>
+    <message>
+        <source>Checking room encryption requirements</source>
+        <translation>Provera uslova za šifrovanje u sobi</translation>
+    </message>
+    <message>
+        <source>This encryption method requires a members-only room</source>
+        <translation>Ovaj način šifrovanja zahteva sobu samo za članove</translation>
+    </message>
+    <message>
+        <source>This encryption method requires a non-anonymous room</source>
+        <translation>Ovaj način šifrovanja zahteva sobu u kojoj učesnici nisu anonimni</translation>
+    </message>
+    <message>
+        <source>This account&apos;s server cannot publish OMEMO 2 keys for groupchat</source>
+        <translation>Server ovog naloga ne može da objavi OMEMO 2 ključeve za grupne razgovore</translation>
+    </message>
+    <message>
+        <source>The OMEMO 2 profile is not ready for groupchat</source>
+        <translation>Profil OMEMO 2 nije spreman za grupni razgovor</translation>
+    </message>
+    <message>
+        <source>No encryption</source>
+        <translation>Bez šifrovanja</translation>
+    </message>
+    <message>
+        <source>%1 (unavailable)</source>
+        <translation>%1 (nedostupno)</translation>
+    </message>
+    <message>
+        <source>The selected encryption method is unavailable.</source>
+        <translation>Izabrani način šifrovanja nije dostupan.</translation>
+    </message>
+    <message>
+        <source>Extra</source>
+        <translation>Dodatne radnje</translation>
     </message>
 </context>
 <context>
@@ -18056,6 +18970,106 @@ Hvala na strpljenju.</translation>
         <source>Downloading…</source>
         <translation>Preuzimanje…</translation>
     </message>
+    <message>
+        <source>Local image is missing or too large</source>
+        <translation>Lokalna slika nedostaje ili je prevelika</translation>
+    </message>
+    <message>
+        <source>Cannot decode image</source>
+        <translation>Nije moguće dekodirati sliku</translation>
+    </message>
+    <message>
+        <source>Unsupported image dimensions</source>
+        <translation>Nepodržane dimenzije slike</translation>
+    </message>
+    <message>
+        <source>Image file unavailable</source>
+        <translation>Datoteka slike nije dostupna</translation>
+    </message>
+    <message>
+        <source>Cannot open encrypted media</source>
+        <translation>Nije moguće otvoriti šifrovani medijski sadržaj</translation>
+    </message>
+    <message>
+        <source>Media authentication failed</source>
+        <translation>Provera autentičnosti medijskog sadržaja nije uspela</translation>
+    </message>
+    <message>
+        <source>Cannot verify media checksum</source>
+        <translation>Nije moguće proveriti kontrolni zbir medijske datoteke</translation>
+    </message>
+    <message>
+        <source>Media checksum mismatch</source>
+        <translation>Kontrolni zbir medijske datoteke se ne podudara</translation>
+    </message>
+    <message>
+        <source>Legacy fingerprint (Curve25519): %1</source>
+        <translation>Stari otisak (Curve25519): %1</translation>
+    </message>
+    <message>
+        <source>Server capabilities unknown</source>
+        <translation>Mogućnosti servera nisu poznate</translation>
+    </message>
+    <message>
+        <source>Unavailable locally</source>
+        <translation>Nije dostupno lokalno</translation>
+    </message>
+    <message>
+        <source>Unavailable on this server</source>
+        <translation>Nije dostupno na ovom serveru</translation>
+    </message>
+    <message>
+        <source>Awaiting publication</source>
+        <translation>Čeka se objavljivanje</translation>
+    </message>
+    <message>
+        <source>Publishing keys…</source>
+        <translation>Objavljivanje ključeva…</translation>
+    </message>
+    <message>
+        <source>Ready</source>
+        <translation>Spreman</translation>
+    </message>
+    <message>
+        <source>Publication failed</source>
+        <translation>Objavljivanje nije uspelo</translation>
+    </message>
+    <message>
+        <source>Could not publish the exported skin directory.</source>
+        <translation>Nije moguće objaviti fasciklu izvezenog omota.</translation>
+    </message>
+    <message>
+        <source>Could not read skin image: %1</source>
+        <translation>Nije moguće pročitati sliku omota: %1</translation>
+    </message>
+    <message>
+        <source>Could not resolve skin image: %1</source>
+        <translation>Nije moguće utvrditi putanju do slike omota: %1</translation>
+    </message>
+    <message>
+        <source>Could not write %1.</source>
+        <translation>Nije moguće upisati %1.</translation>
+    </message>
+    <message>
+        <source>Missing or unsupported skin image: %1</source>
+        <translation>Slika omota nedostaje ili nije podržana: %1</translation>
+    </message>
+    <message>
+        <source>The export directory already exists: %1</source>
+        <translation>Fascikla za izvoz već postoji: %1</translation>
+    </message>
+    <message>
+        <source>The selected skin is not valid.</source>
+        <translation>Izabrani omot nije ispravan.</translation>
+    </message>
+    <message>
+        <source>The skin contains an unsupported path reference: %1</source>
+        <translation>Omot sadrži upućivanje na nepodržanu putanju: %1</translation>
+    </message>
+    <message>
+        <source>The skin package exceeds its size or file count limit.</source>
+        <translation>Paket omota premašuje ograničenje veličine ili broja datoteka.</translation>
+    </message>
 </context>
 <context>
     <name>QipXStatuses</name>
@@ -19143,6 +20157,14 @@ Razlog: %1</translation>
         <source>Set chat topic</source>
         <translation>Postavi temu razgovora</translation>
     </message>
+    <message>
+        <source>Cancel message correction</source>
+        <translation>Otkaži ispravku poruke</translation>
+    </message>
+    <message>
+        <source>Edit last sent message</source>
+        <translation>Izmeni poslednju poslatu poruku</translation>
+    </message>
 </context>
 <context>
     <name>ShowChangeLogForm</name>
@@ -19342,6 +20364,90 @@ Time se sva podešavanja (ikonice, raspored trake sa alatkama) ispravno preuzima
     <message>
         <source>&lt;a href=&quot;https://psi-im.org/wiki/doku.php?id=en:plugins#skins_plugin&quot;&gt;Wiki (Online)&lt;/a&gt;</source>
         <translation>&lt;a href=&quot;https://psi-im.org/wiki/doku.php?id=en:plugins#skins_plugin&quot;&gt;Viki (na mreži)&lt;/a&gt;</translation>
+    </message>
+    <message>
+        <source>Name</source>
+        <translation>Ime</translation>
+    </message>
+    <message>
+        <source>Author</source>
+        <translation>Autor</translation>
+    </message>
+    <message>
+        <source>Version</source>
+        <translation>Verzija</translation>
+    </message>
+    <message>
+        <source>Actions</source>
+        <translation>Akcije</translation>
+    </message>
+    <message>
+        <source>Overwrite selected skin with the current settings</source>
+        <translation>Prepiši izabrani omot trenutnim podešavanjima</translation>
+    </message>
+    <message>
+        <source>Reset CSS-related settings to default skin values</source>
+        <translation>Vrati CSS podešavanja podrazumevanog omota</translation>
+    </message>
+    <message>
+        <source>Reset CSS Style</source>
+        <translation>Vrati podrazumevani CSS stil</translation>
+    </message>
+    <message>
+        <source>Show skin information</source>
+        <translation>Prikaži podatke o omotu</translation>
+    </message>
+    <message>
+        <source>Apply skin</source>
+        <translation>Primeni omot</translation>
+    </message>
+    <message>
+        <source>Remove skin</source>
+        <translation>Ukloni omot</translation>
+    </message>
+    <message>
+        <source>Are you sure you want to delete the skin &quot;%1&quot;? This will permanently remove the skin file.</source>
+        <translation>Želite li zaista da obrišete omot „%1“? Datoteka omota biće trajno obrisana.</translation>
+    </message>
+    <message>
+        <source>Are you sure you want to reset all CSS-related options to their default values?</source>
+        <translation>Želite li zaista da vratite sva CSS podešavanja na podrazumevane vrednosti?</translation>
+    </message>
+    <message>
+        <source>Default skin is invalid!</source>
+        <translation>Podrazumevani omot nije ispravan!</translation>
+    </message>
+    <message>
+        <source>Reset %1 CSS-related option(s) to default values.</source>
+        <translation>Broj CSS podešavanja vraćenih na podrazumevane vrednosti: %1.</translation>
+    </message>
+    <message>
+        <source>Do you want to apply %1 skin?</source>
+        <translation>Želite li da primenite omot „%1“?</translation>
+    </message>
+    <message>
+        <source>Could not encode the skin preview.</source>
+        <translation>Nije moguće kodirati pregled omota.</translation>
+    </message>
+    <message>
+        <source>Export</source>
+        <translation>Izvezi</translation>
+    </message>
+    <message>
+        <source>Export Skin</source>
+        <translation>Izvezi omot</translation>
+    </message>
+    <message>
+        <source>Export Skin to Folder</source>
+        <translation>Izvezi omot u fasciklu</translation>
+    </message>
+    <message>
+        <source>Export the selected skin and its images for distribution</source>
+        <translation>Izvezi izabrani omot i njegove slike radi distribucije</translation>
+    </message>
+    <message>
+        <source>Skin exported to %1. Publish that directory to distribute it.</source>
+        <translation>Omot je izvezen u %1. Objavite tu fasciklu da biste ga distribuirali.</translation>
     </message>
 </context>
 <context>
@@ -22186,6 +23292,10 @@ Takođe treba da autentifikujete %1 tako što ćete postaviti sopstveno pitanje.
         <source>OTR encryption policy</source>
         <translation>Politika OTR šifrovanja</translation>
     </message>
+    <message>
+        <source>OTR policy for all accounts</source>
+        <translation>Pravila OTR-a za sve naloge</translation>
+    </message>
 </context>
 <context>
     <name>psiotr::FingerprintWidget</name>
@@ -22311,6 +23421,22 @@ Takođe treba da autentifikujete %1 tako što ćete postaviti sopstveno pitanje.
     <message>
         <source>Confirm action</source>
         <translation>Potvrdi radnju</translation>
+    </message>
+    <message>
+        <source>Delete the OTR key for %1?
+
+Fingerprint: %2</source>
+        <translation>Obrisati OTR ključ za %1?
+
+Otisak: %2</translation>
+    </message>
+    <message>
+        <source>Replace the OTR key for %1?
+
+Fingerprint: %2</source>
+        <translation>Zameniti OTR ključ za %1?
+
+Otisak: %2</translation>
     </message>
 </context>
 <context>
@@ -22947,6 +24073,1616 @@ p, li { white-space: pre-wrap; }
     <message>
         <source>&lt;a href=&quot;https://psi-im.org/wiki/doku.php?id=en:plugins#yandex_narod_plugin&quot;&gt;wiki (online)&lt;/a&gt;</source>
         <translation>&lt;a href=&quot;https://psi-im.org/wiki/doku.php?id=en:plugins#yandex_narod_plugin&quot;&gt;viki (na mreži)&lt;/a&gt;</translation>
+    </message>
+</context>
+<context>
+    <name>CertItemPrivateLoaderPrivate</name>
+    <message>
+        <source>Error</source>
+        <translation>Greška</translation>
+    </message>
+    <message>
+        <source>Error accessing private key.
+Reason: %1</source>
+        <translation>Greška pri pristupu privatnom ključu.
+Razlog: %1</translation>
+    </message>
+</context>
+<context>
+    <name>CertItemStore</name>
+    <message>
+        <source>(not usable)</source>
+        <translation>(neupotrebljivo)</translation>
+    </message>
+</context>
+<context>
+    <name>CertItemStorePrivate</name>
+    <message>
+        <source>Incorrect passphrase.</source>
+        <translation>Pogrešna pristupna fraza.</translation>
+    </message>
+    <message>
+        <source>Unable to open or read file.</source>
+        <translation>Nije moguće otvoriti ili pročitati datoteku.</translation>
+    </message>
+    <message>
+        <source>Unable to decode format.</source>
+        <translation>Nije moguće dekodirati format.</translation>
+    </message>
+    <message>
+        <source>Error</source>
+        <translation>Greška</translation>
+    </message>
+    <message>
+        <source>Error importing certificate and private key.
+Reason: %1</source>
+        <translation>Greška pri uvozu sertifikata i privatnog ključa.
+Razlog: %1</translation>
+    </message>
+</context>
+<context>
+    <name>CertView</name>
+    <message>
+        <source>View Certificate</source>
+        <translation>Prikaži sertifikat</translation>
+    </message>
+</context>
+<context>
+    <name>CertViewDlg</name>
+    <message>
+        <source>Common Name (CN)</source>
+        <translation>Opšte ime (CN)</translation>
+    </message>
+    <message>
+        <source>Email Address</source>
+        <translation>Adresa e-pošte</translation>
+    </message>
+    <message>
+        <source>PKCS#9 Email Address</source>
+        <translation>Adresa e-pošte po standardu PKCS#9</translation>
+    </message>
+    <message>
+        <source>Organization (O)</source>
+        <translation>Organizacija (O)</translation>
+    </message>
+    <message>
+        <source>Organizational Unit (OU)</source>
+        <translation>Organizaciona jedinica (OU)</translation>
+    </message>
+    <message>
+        <source>Locality (L)</source>
+        <translation>Mesto (L)</translation>
+    </message>
+    <message>
+        <source>State (ST)</source>
+        <translation>Oblast (ST)</translation>
+    </message>
+    <message>
+        <source>Country Code (C)</source>
+        <translation>Oznaka države (C)</translation>
+    </message>
+    <message>
+        <source>Incorporation Locality</source>
+        <translation>Mesto registracije</translation>
+    </message>
+    <message>
+        <source>Incorporation State</source>
+        <translation>Oblast registracije</translation>
+    </message>
+    <message>
+        <source>Incorporation Country</source>
+        <translation>Država registracije</translation>
+    </message>
+    <message>
+        <source>URI</source>
+        <translation>URI</translation>
+    </message>
+    <message>
+        <source>Domain Name</source>
+        <translation>Ime domena</translation>
+    </message>
+    <message>
+        <source>IP Adddress</source>
+        <translation>IP adresa</translation>
+    </message>
+    <message>
+        <source>XMPP Address (JID)</source>
+        <translation>XMPP adresa (JID)</translation>
+    </message>
+    <message>
+        <source>%1: %2</source>
+        <translation>%1: %2</translation>
+    </message>
+    <message>
+        <source>Serial Number: %1</source>
+        <translation>Serijski broj: %1</translation>
+    </message>
+    <message>
+        <source>Subject</source>
+        <translation>Nosilac</translation>
+    </message>
+    <message>
+        <source>Issuer</source>
+        <translation>Izdavalac</translation>
+    </message>
+    <message>
+        <source>Validity</source>
+        <translation>Važenje</translation>
+    </message>
+    <message>
+        <source>Not before: %1</source>
+        <translation>Važi od: %1</translation>
+    </message>
+    <message>
+        <source>Not after:  %1</source>
+        <translation>Važi do:  %1</translation>
+    </message>
+</context>
+<context>
+    <name>ChatMediaViewerSource</name>
+    <message>
+        <source>Account closed</source>
+        <translation>Nalog je zatvoren</translation>
+    </message>
+    <message>
+        <source>Chat media history unavailable</source>
+        <translation>Istorija medija u razgovoru nije dostupna</translation>
+    </message>
+    <message>
+        <source>Cannot read chat media</source>
+        <translation>Nije moguće pročitati medije iz razgovora</translation>
+    </message>
+    <message>
+        <source>This media is not in locally indexed chat history</source>
+        <translation>Ovaj medijski sadržaj nije u lokalnom indeksu istorije razgovora</translation>
+    </message>
+    <message>
+        <source>This file is no longer in the loaded chat messages</source>
+        <translation>Ova datoteka više nije među učitanim porukama razgovora</translation>
+    </message>
+    <message>
+        <source>Media source unavailable</source>
+        <translation>Izvor medijskog sadržaja nije dostupan</translation>
+    </message>
+    <message>
+        <source>Image exceeds the requested size limit</source>
+        <translation>Slika premašuje zadato ograničenje veličine</translation>
+    </message>
+</context>
+<context>
+    <name>FileSharingDeviceOpener</name>
+    <message>
+        <source>Copy link</source>
+        <translation>Kopiraj vezu</translation>
+    </message>
+    <message>
+        <source>Copy video link</source>
+        <translation>Kopiraj vezu do video-snimka</translation>
+    </message>
+    <message>
+        <source>Download the complete file before playing it.</source>
+        <translation>Preuzmite celu datoteku pre reprodukcije.</translation>
+    </message>
+</context>
+<context>
+    <name>ImageViewer</name>
+    <message>
+        <source>All files (*)</source>
+        <translation>Svi fajlovi (*)</translation>
+    </message>
+    <message>
+        <source>Error</source>
+        <translation>Greška</translation>
+    </message>
+</context>
+<context>
+    <name>KeySelect</name>
+    <message>
+        <source>Storage Device Browser</source>
+        <translation>Pregled uređaja za skladištenje</translation>
+    </message>
+    <message>
+        <source>Select an identity from a storage device below:</source>
+        <translation>Izaberite identitet sa jednog od dolenavedenih uređaja za skladištenje:</translation>
+    </message>
+</context>
+<context>
+    <name>KeySelectDlg::Private</name>
+    <message>
+        <source>&amp;View</source>
+        <translation>&amp;Prikaži</translation>
+    </message>
+    <message>
+        <source>Looking for devices...</source>
+        <translation>Traženje uređaja...</translation>
+    </message>
+</context>
+<context>
+    <name>KeyStoreModel</name>
+    <message>
+        <source>(not available)</source>
+        <translation>(nije dostupno)</translation>
+    </message>
+</context>
+<context>
+    <name>MUCItemsTask</name>
+    <message>
+        <source>Invalid MUC affiliation response</source>
+        <translation>Neispravan odgovor o pripadnosti grupnoj sobi</translation>
+    </message>
+    <message>
+        <source>Unexpected affiliation in MUC response</source>
+        <translation>Neočekivana pripadnost u odgovoru iz grupne sobe</translation>
+    </message>
+</context>
+<context>
+    <name>MediaViewer</name>
+    <message>
+        <source>Image</source>
+        <translation>Slika</translation>
+    </message>
+    <message>
+        <source>Images</source>
+        <translation>Slike</translation>
+    </message>
+    <message>
+        <source>Audio and video</source>
+        <translation>Audio i video</translation>
+    </message>
+    <message>
+        <source>Other files</source>
+        <translation>Ostale datoteke</translation>
+    </message>
+    <message>
+        <source>Downloaded</source>
+        <translation>Preuzeto</translation>
+    </message>
+    <message>
+        <source>Partially downloaded</source>
+        <translation>Delimično preuzeto</translation>
+    </message>
+    <message>
+        <source>Remote</source>
+        <translation>Udaljeno</translation>
+    </message>
+    <message>
+        <source>Previous</source>
+        <translation>Prethodni</translation>
+    </message>
+    <message>
+        <source>Next</source>
+        <translation>Sledeći</translation>
+    </message>
+    <message>
+        <source>Retry loading this item (including download if needed)</source>
+        <translation>Ponovo pokušaj da učitaš ovu stavku (uključujući preuzimanje po potrebi)</translation>
+    </message>
+    <message>
+        <source>Rotate clockwise</source>
+        <translation>Rotiraj u smeru kazaljke na satu</translation>
+    </message>
+    <message>
+        <source>Copy image</source>
+        <translation>Kopiraj sliku</translation>
+    </message>
+    <message>
+        <source>Save as…</source>
+        <translation>Sačuvaj kao…</translation>
+    </message>
+    <message>
+        <source>Full screen</source>
+        <translation>Ceo ekran</translation>
+    </message>
+    <message>
+        <source>Exit full screen</source>
+        <translation>Izađi iz prikaza preko celog ekrana</translation>
+    </message>
+    <message>
+        <source>Media</source>
+        <translation>Mediji</translation>
+    </message>
+    <message>
+        <source>Loading… %1%</source>
+        <translation>Učitavanje… %1%</translation>
+    </message>
+    <message>
+        <source>Loading…</source>
+        <translation>Učitavanje…</translation>
+    </message>
+    <message>
+        <source>All files (*)</source>
+        <translation>Svi fajlovi (*)</translation>
+    </message>
+    <message>
+        <source>Images (%1);;All files (*)</source>
+        <translation>Slike (%1);;Sve datoteke (*)</translation>
+    </message>
+    <message>
+        <source>Save image</source>
+        <translation>Sačuvaj sliku</translation>
+    </message>
+    <message>
+        <source>Error</source>
+        <translation>Greška</translation>
+    </message>
+    <message>
+        <source>Could not save the image.</source>
+        <translation>Nije moguće sačuvati sliku.</translation>
+    </message>
+    <message>
+        <source>Show in folder</source>
+        <translation>Prikaži u fascikli</translation>
+    </message>
+    <message>
+        <source>Save as...</source>
+        <translation>Sačuvaj kao...</translation>
+    </message>
+</context>
+<context>
+    <name>ModuleListModel</name>
+    <message>
+        <source>Module name cannot be blank.</source>
+        <translation>Ime modula ne sme biti prazno.</translation>
+    </message>
+    <message>
+        <source>There is already a module with this name.</source>
+        <translation>Već postoji modul sa tim imenom.</translation>
+    </message>
+</context>
+<context>
+    <name>OpenPgpEncryptionProvider</name>
+    <message>
+        <source>OpenPGP (OX)</source>
+        <translation>OpenPGP (OX)</translation>
+    </message>
+    <message>
+        <source>OpenPGP</source>
+        <translation>Otvoreni PGP</translation>
+    </message>
+</context>
+<context>
+    <name>OpenPgpSession</name>
+    <message>
+        <source>Legacy OpenPGP protects only the body</source>
+        <translation>Stari OpenPGP štiti samo telo poruke</translation>
+    </message>
+    <message>
+        <source>OpenPGP requires a single direct message body</source>
+        <translation>OpenPGP zahteva direktnu poruku sa samo jednim tekstualnim telom</translation>
+    </message>
+    <message>
+        <source>Assign an OpenPGP key to this contact first</source>
+        <translation>Najpre dodelite OpenPGP ključ ovom kontaktu</translation>
+    </message>
+    <message>
+        <source>OpenPGP encryption failed</source>
+        <translation>Šifrovanje pomoću OpenPGP-a nije uspelo</translation>
+    </message>
+    <message>
+        <source>This message is encrypted with OpenPGP.</source>
+        <translation>Ova poruka je šifrovana pomoću OpenPGP-a.</translation>
+    </message>
+    <message>
+        <source>Invalid OpenPGP message</source>
+        <translation>Neispravna OpenPGP poruka</translation>
+    </message>
+    <message>
+        <source>OpenPGP decryption failed</source>
+        <translation>Dešifrovanje pomoću OpenPGP-a nije uspelo</translation>
+    </message>
+    <message>
+        <source>The peer does not support full-content OpenPGP</source>
+        <translation>Sagovornik ne podržava OpenPGP za celokupan sadržaj</translation>
+    </message>
+    <message>
+        <source>Assign OpenPGP keys before sharing encrypted content</source>
+        <translation>Dodelite OpenPGP ključeve pre deljenja šifrovanog sadržaja</translation>
+    </message>
+    <message>
+        <source>OpenPGP signing and encryption failed</source>
+        <translation>Potpisivanje i šifrovanje pomoću OpenPGP-a nije uspelo</translation>
+    </message>
+    <message>
+        <source>Invalid signed OpenPGP message</source>
+        <translation>Neispravna poruka potpisana pomoću OpenPGP-a</translation>
+    </message>
+    <message>
+        <source>OpenPGP signature verification failed</source>
+        <translation>Provera OpenPGP potpisa nije uspela</translation>
+    </message>
+    <message>
+        <source>Invalid OpenPGP signcrypt payload or recipient</source>
+        <translation>Neispravan potpisan i šifrovan OpenPGP sadržaj ili neispravan primalac</translation>
+    </message>
+    <message>
+        <source>The signing key does not match the assigned OpenPGP key and XMPP user ID</source>
+        <translation>Ključ za potpisivanje ne odgovara dodeljenom OpenPGP ključu i XMPP identifikatoru korisnika</translation>
+    </message>
+</context>
+<context>
+    <name>Operation</name>
+    <message>
+        <source>Validated</source>
+        <translation>Potvrđeno</translation>
+    </message>
+    <message>
+        <source>Root CA is marked to reject the specified purpose</source>
+        <translation>Korensko sertifikaciono telo je označeno da odbija navedenu namenu</translation>
+    </message>
+    <message>
+        <source>Certificate not trusted for the required purpose</source>
+        <translation>Sertifikat nije pouzdan za traženu namenu</translation>
+    </message>
+    <message>
+        <source>Invalid signature</source>
+        <translation>Neispravan potpis</translation>
+    </message>
+    <message>
+        <source>Invalid CA certificate</source>
+        <translation>Neispravan sertifikat sertifikacionog tela</translation>
+    </message>
+    <message>
+        <source>Invalid certificate purpose</source>
+        <translation>Neispravna namena sertifikata</translation>
+    </message>
+    <message>
+        <source>Certificate is self-signed</source>
+        <translation>Sertifikat je samopotpisan</translation>
+    </message>
+    <message>
+        <source>Certificate has been revoked</source>
+        <translation>Sertifikat je opozvan</translation>
+    </message>
+    <message>
+        <source>Maximum certificate chain length exceeded</source>
+        <translation>Prekoračena je najveća dozvoljena dužina lanca sertifikata</translation>
+    </message>
+    <message>
+        <source>Certificate has expired</source>
+        <translation>Sertifikat je istekao</translation>
+    </message>
+    <message>
+        <source>CA has expired</source>
+        <translation>Sertifikat sertifikacionog tela je istekao</translation>
+    </message>
+    <message>
+        <source>General certificate validation error</source>
+        <translation>Opšta greška pri proveri sertifikata</translation>
+    </message>
+    <message>
+        <source>Invalid passphrase.</source>
+        <translation>Neispravna pristupna fraza.</translation>
+    </message>
+    <message>
+        <source>Bad input format.</source>
+        <translation>Pogrešan format ulaznih podataka.</translation>
+    </message>
+    <message>
+        <source>Signer key is expired.</source>
+        <translation>Ključ potpisnika je istekao.</translation>
+    </message>
+    <message>
+        <source>Signer key is invalid.</source>
+        <translation>Ključ potpisnika nije ispravan.</translation>
+    </message>
+    <message>
+        <source>Encrypting key is expired.</source>
+        <translation>Ključ za šifrovanje je istekao.</translation>
+    </message>
+    <message>
+        <source>Encrypting key is untrusted.</source>
+        <translation>Ključ za šifrovanje nije pouzdan.</translation>
+    </message>
+    <message>
+        <source>Encrypting key is invalid.</source>
+        <translation>Ključ za šifrovanje nije ispravan.</translation>
+    </message>
+    <message>
+        <source>Card was needed but not found.</source>
+        <translation>Potrebna kartica nije pronađena.</translation>
+    </message>
+    <message>
+        <source>Certificate and private key don&apos;t match.</source>
+        <translation>Sertifikat i privatni ključ se ne podudaraju.</translation>
+    </message>
+    <message>
+        <source>General error.</source>
+        <translation>Opšta greška.</translation>
+    </message>
+    <message>
+        <source>Invalid key: %1</source>
+        <translation>Neispravan ključ: %1</translation>
+    </message>
+    <message>
+        <source>Key not found</source>
+        <translation>Ključ nije pronađen</translation>
+    </message>
+    <message>
+        <source>Unknown</source>
+        <translation>Nepoznato</translation>
+    </message>
+</context>
+<context>
+    <name>Pkcs11Config</name>
+    <message>
+        <source>PKCS#11 Module Configuration</source>
+        <translation>Podešavanje PKCS#11 modula</translation>
+    </message>
+    <message>
+        <source>General</source>
+        <translation>Opšte</translation>
+    </message>
+    <message>
+        <source>Allow Loading of Root CAs</source>
+        <translation>Dozvoli učitavanje korenskih sertifikacionih tela</translation>
+    </message>
+    <message>
+        <source>Allow Protected Authentication</source>
+        <translation>Dozvoli zaštićenu autentifikaciju</translation>
+    </message>
+    <message>
+        <source>Log Level:</source>
+        <translation>Nivo beleženja u dnevnik:</translation>
+    </message>
+    <message>
+        <source>Remember PIN</source>
+        <translation>Zapamti PIN</translation>
+    </message>
+    <message>
+        <source>Until Session Ends</source>
+        <translation>Do kraja sesije</translation>
+    </message>
+    <message>
+        <source>For a Time (in Seconds):</source>
+        <translation>Na određeno vreme (u sekundama):</translation>
+    </message>
+    <message>
+        <source>PKCS#11 Modules</source>
+        <translation>PKCS#11 moduli</translation>
+    </message>
+    <message>
+        <source>&amp;New</source>
+        <translation>&amp;Novo</translation>
+    </message>
+    <message>
+        <source>Rem&amp;ove</source>
+        <translation>Ukl&amp;oni</translation>
+    </message>
+    <message>
+        <source>File</source>
+        <translation>Fajl</translation>
+    </message>
+    <message>
+        <source>Module File:</source>
+        <translation>Datoteka modula:</translation>
+    </message>
+    <message>
+        <source>Browse For Module File...</source>
+        <translation>Potraži datoteku modula...</translation>
+    </message>
+    <message>
+        <source>Slot Events</source>
+        <translation>Događaji u slotu</translation>
+    </message>
+    <message>
+        <source>Method:</source>
+        <translation>Način:</translation>
+    </message>
+    <message>
+        <source>Determine Automatically</source>
+        <translation>Odredi automatski</translation>
+    </message>
+    <message>
+        <source>Trigger</source>
+        <translation>Na događaj</translation>
+    </message>
+    <message>
+        <source>Polling</source>
+        <translation>Periodična provera</translation>
+    </message>
+    <message>
+        <source>Polling Interval</source>
+        <translation>Razmak između provera</translation>
+    </message>
+    <message>
+        <source>No Preference, Use Internal Default</source>
+        <translation>Bez posebnog izbora, koristi ugrađenu podrazumevanu vrednost</translation>
+    </message>
+    <message>
+        <source>Custom (in Seconds):</source>
+        <translation>Prilagođeno (u sekundama):</translation>
+    </message>
+    <message>
+        <source>Advanced</source>
+        <translation>Napredno</translation>
+    </message>
+    <message>
+        <source>Certificates Stored As Private Objects</source>
+        <translation>Sertifikati se čuvaju kao privatni objekti</translation>
+    </message>
+    <message>
+        <source>Private Key Modes</source>
+        <translation>Režimi privatnog ključa</translation>
+    </message>
+    <message>
+        <source>Sign</source>
+        <translation>Potpiši</translation>
+    </message>
+    <message>
+        <source>Unwrap</source>
+        <translation>Raspakuj ključ</translation>
+    </message>
+    <message>
+        <source>Decrypt</source>
+        <translation>Dešifruj</translation>
+    </message>
+    <message>
+        <source>Sign Recover</source>
+        <translation>Potpiši uz mogućnost oporavka poruke</translation>
+    </message>
+</context>
+<context>
+    <name>Pkcs11ConfigDlg::Private</name>
+    <message>
+        <source>Module Configuration</source>
+        <translation>Podešavanje modula</translation>
+    </message>
+    <message>
+        <source>New Module</source>
+        <translation>Novi modul</translation>
+    </message>
+    <message>
+        <source>New Module (%1)</source>
+        <translation>Novi modul (%1)</translation>
+    </message>
+    <message>
+        <source>Select PKCS#11 Module</source>
+        <translation>Izaberi PKCS#11 modul</translation>
+    </message>
+    <message>
+        <source>PKCS#11 Modules (*.*)</source>
+        <translation>PKCS#11 moduli (*.*)</translation>
+    </message>
+</context>
+<context>
+    <name>Prompter</name>
+    <message>
+        <source>password</source>
+        <translation>lozinka</translation>
+    </message>
+    <message>
+        <source>passphrase</source>
+        <translation>pristupna fraza</translation>
+    </message>
+    <message>
+        <source>PIN</source>
+        <translation>PIN</translation>
+    </message>
+    <message>
+        <source>the &apos;%1&apos; token</source>
+        <translation>token „%1“</translation>
+    </message>
+    <message>
+        <source>Enter %1 for %2</source>
+        <translation>Unesite podatak „%1“ za %2</translation>
+    </message>
+    <message>
+        <source>Enter %1 for %2:</source>
+        <translation>Unesite podatak „%1“ za %2:</translation>
+    </message>
+    <message>
+        <source>Enter %1:</source>
+        <translation>Unesite podatak „%1“:</translation>
+    </message>
+    <message>
+        <source>Please make %1 (of %2) available</source>
+        <translation>Omogućite pristup za %1 (od %2)</translation>
+    </message>
+    <message>
+        <source>Please insert the &apos;%1&apos; token</source>
+        <translation>Umetnite token „%1“</translation>
+    </message>
+    <message>
+        <source>%1 and click OK.</source>
+        <translation>%1 i kliknite na U redu.</translation>
+    </message>
+</context>
+<context>
+    <name>Prompter::Private</name>
+    <message>
+        <source>Prompt</source>
+        <translation>Upit</translation>
+    </message>
+</context>
+<context>
+    <name>PsiRtt::Controller</name>
+    <message>
+        <source>Share text while typing (RTT)</source>
+        <translation>Deli tekst tokom kucanja (RTT)</translation>
+    </message>
+    <message>
+        <source>Live text sharing is off. You can enable it at any time.</source>
+        <translation>Deljenje teksta u realnom vremenu je isključeno. Možete ga uključiti u svakom trenutku.</translation>
+    </message>
+    <message>
+        <source>Sharing live text. The contact chooses separately whether to share back.</source>
+        <translation>Delite tekst u realnom vremenu. Sagovornik sam odlučuje da li će i on deliti svoj tekst.</translation>
+    </message>
+    <message>
+        <source>Sharing enabled; waiting for the account to connect.</source>
+        <translation>Deljenje je uključeno. Čeka se povezivanje naloga.</translation>
+    </message>
+    <message>
+        <source>Sharing enabled; the selected encryption method must protect extension content.</source>
+        <translation>Deljenje je uključeno. Izabrani način šifrovanja mora da štiti sadržaj proširenja.</translation>
+    </message>
+    <message>
+        <source>Live text delivery paused. Check encryption and trust, then switch sharing off and on to retry.</source>
+        <translation>Slanje teksta u realnom vremenu je pauzirano. Proverite šifrovanje i poverenje u uređaje, pa isključite i ponovo uključite deljenje da biste pokušali ponovo.</translation>
+    </message>
+    <message>
+        <source>Sharing enabled; sending paused in this conversation mode.</source>
+        <translation>Deljenje je uključeno. Slanje je pauzirano u ovom režimu razgovora.</translation>
+    </message>
+    <message>
+        <source>Sharing enabled; waiting for the contact&apos;s active device.</source>
+        <translation>Deljenje je uključeno. Čeka se aktivni uređaj sagovornika.</translation>
+    </message>
+    <message>
+        <source>Sharing enabled; waiting for the contact&apos;s live text support.</source>
+        <translation>Deljenje je uključeno. Čeka se podrška za tekst u realnom vremenu kod sagovornika.</translation>
+    </message>
+    <message>
+        <source>When enabled, the other participant can read unfinished text.</source>
+        <translation>Ako uključite ovu opciju, sagovornik će moći da čita tekst pre nego što završite sa pisanjem.</translation>
+    </message>
+    <message>
+        <source> (waiting for refresh)</source>
+        <translation> (čeka se osvežavanje)</translation>
+    </message>
+</context>
+<context>
+    <name>SignOperation</name>
+    <message>
+        <source>Error during sign operation.
+Reason: %1</source>
+        <translation>Greška pri potpisivanju.
+Razlog: %1</translation>
+    </message>
+</context>
+<context>
+    <name>VerifyOperation</name>
+    <message>
+        <source>Error during verify operation.
+Reason: %1</source>
+        <translation>Greška pri proveri.
+Razlog: %1</translation>
+    </message>
+    <message>
+        <source>Verification failed!
+Reason: %1</source>
+        <translation>Provera nije uspela!
+Razlog: %1</translation>
+    </message>
+</context>
+<context>
+    <name>XMPP::EncryptionManager</name>
+    <message>
+        <source>The selected encryption method is unavailable.</source>
+        <translation>Izabrani način šifrovanja nije dostupan.</translation>
+    </message>
+</context>
+<context>
+    <name>XMPP::OmemoEncryption</name>
+    <message>
+        <source>No OMEMO profile is ready. Check the account&apos;s OMEMO setup.</source>
+        <translation>Nijedan OMEMO profil nije spreman. Proverite OMEMO podešavanja naloga.</translation>
+    </message>
+    <message>
+        <source>No ready OMEMO profile is shared with the recipient.</source>
+        <translation>Nemate zajednički spreman OMEMO profil sa primaocem.</translation>
+    </message>
+</context>
+<context>
+    <name>psiotr::OtrEncryptionProvider</name>
+    <message>
+        <source>The OTR session ended</source>
+        <translation>OTR sesija je završena</translation>
+    </message>
+    <message>
+        <source>OTR negotiation was cancelled</source>
+        <translation>Pregovaranje o OTR-u je otkazano</translation>
+    </message>
+    <message>
+        <source>Could not encrypt the message with OTR</source>
+        <translation>Nije moguće šifrovati poruku pomoću OTR-a</translation>
+    </message>
+    <message>
+        <source>OTR is disabled</source>
+        <translation>OTR je isključen</translation>
+    </message>
+    <message>
+        <source>The OTR account is unavailable</source>
+        <translation>OTR nalog nije dostupan</translation>
+    </message>
+    <message>
+        <source>The peer did not establish an OTR session</source>
+        <translation>Sagovornik nije uspostavio OTR sesiju</translation>
+    </message>
+    <message>
+        <source>Could not start the OTR session</source>
+        <translation>Nije moguće pokrenuti OTR sesiju</translation>
+    </message>
+    <message>
+        <source>Authenticate contact</source>
+        <translation>Potvrdi identitet kontakta</translation>
+    </message>
+    <message>
+        <source>Could not encrypt the RTT packet with OTR</source>
+        <translation>Nije moguće šifrovati RTT paket pomoću OTR-a</translation>
+    </message>
+    <message>
+        <source>Missing encrypted body fallback</source>
+        <translation>Nedostaje zamenski tekst za šifrovano telo poruke</translation>
+    </message>
+    <message>
+        <source>OTR can encrypt only a single direct message text body</source>
+        <translation>OTR može da šifruje samo jedno tekstualno telo direktne poruke</translation>
+    </message>
+    <message>
+        <source>OTR full-content delivery requires a compatible secure RTT peer</source>
+        <translation>Za slanje celog sadržaja preko OTR-a sagovornik mora da podržava bezbedan RTT</translation>
+    </message>
+    <message>
+        <source>OTR requires a direct message for the selected endpoint</source>
+        <translation>OTR zahteva direktnu poruku za izabranu krajnju tačku</translation>
+    </message>
+    <message>
+        <source>OTR requires the session&apos;s selected recipient</source>
+        <translation>OTR zahteva primaoca izabranog za sesiju</translation>
+    </message>
+    <message>
+        <source>Show own fingerprint</source>
+        <translation>Prikaži sopstveni otisak</translation>
+    </message>
+    <message>
+        <source>Show secure session ID</source>
+        <translation>Prikaži ID bezbedne sesije</translation>
+    </message>
+    <message>
+        <source>The message sender does not match the OTR session</source>
+        <translation>Pošiljalac poruke ne odgovara sagovorniku u OTR sesiji</translation>
+    </message>
+    <message>
+        <source>The stanza was not a valid OTR message</source>
+        <translation>Stanca nije bila važeća OTR poruka</translation>
+    </message>
+</context>
+<context>
+    <name>psiotr::OtrEncryptionProvider::Session</name>
+    <message>
+        <source>OTR requires the session&apos;s selected recipient</source>
+        <translation>OTR zahteva primaoca izabranog za sesiju</translation>
+    </message>
+    <message>
+        <source>OTR requires a direct message for the selected endpoint</source>
+        <translation>OTR zahteva direktnu poruku za izabranu krajnju tačku</translation>
+    </message>
+    <message>
+        <source>OTR full-content delivery requires a compatible secure RTT peer</source>
+        <translation>Za slanje celog sadržaja preko OTR-a sagovornik mora da podržava bezbedan RTT</translation>
+    </message>
+    <message>
+        <source>Could not encrypt the RTT packet with OTR</source>
+        <translation>Nije moguće šifrovati RTT paket pomoću OTR-a</translation>
+    </message>
+    <message>
+        <source>Missing encrypted body fallback</source>
+        <translation>Nedostaje zamenski tekst za šifrovano telo poruke</translation>
+    </message>
+    <message>
+        <source>OTR can encrypt only a single direct message text body</source>
+        <translation>OTR može da šifruje samo jedno tekstualno telo direktne poruke</translation>
+    </message>
+    <message>
+        <source>OTR is disabled</source>
+        <translation>OTR je isključen</translation>
+    </message>
+    <message>
+        <source>The message sender does not match the OTR session</source>
+        <translation>Pošiljalac poruke ne odgovara sagovorniku u OTR sesiji</translation>
+    </message>
+    <message>
+        <source>The stanza was not a valid OTR message</source>
+        <translation>Stanca nije bila važeća OTR poruka</translation>
+    </message>
+</context>
+<context>
+    <name>CapabilitiesDialog</name>
+    <message>
+        <source>%1 (%2)</source>
+        <translation>%1 (%2)</translation>
+    </message>
+    <message>
+        <source>%1 (notifications)</source>
+        <translation>%1 (obaveštenja)</translation>
+    </message>
+    <message numerus="yes">
+        <source>%n advertised feature(s)</source>
+        <translation>
+            <numerusform>%n oglašena funkcija</numerusform>
+            <numerusform>%n oglašene funkcije</numerusform>
+            <numerusform>%n oglašenih funkcija</numerusform>
+        </translation>
+    </message>
+    <message>
+        <source>Abuse reporting</source>
+        <translation>Prijavljivanje zloupotrebe</translation>
+    </message>
+    <message>
+        <source>Account: %1</source>
+        <translation>Nalog: %1</translation>
+    </message>
+    <message>
+        <source>Ad-hoc commands</source>
+        <translation>Ad hok naredbe</translation>
+    </message>
+    <message>
+        <source>Attention requests</source>
+        <translation>Zahtevi za pažnju</translation>
+    </message>
+    <message>
+        <source>Avatar conversion</source>
+        <translation>Pretvaranje avatara</translation>
+    </message>
+    <message>
+        <source>Avatar data</source>
+        <translation>Podaci avatara</translation>
+    </message>
+    <message>
+        <source>Avatar metadata</source>
+        <translation>Metapodaci avatara</translation>
+    </message>
+    <message>
+        <source>Bits of binary</source>
+        <translation>Binarni podaci (BoB)</translation>
+    </message>
+    <message>
+        <source>Bookmarks</source>
+        <translation>Označeno</translation>
+    </message>
+    <message>
+        <source>Client capabilities</source>
+        <translation>Mogućnosti klijenta</translation>
+    </message>
+    <message>
+        <source>Client resource</source>
+        <translation>Resurs klijenta</translation>
+    </message>
+    <message>
+        <source>Contact blocking</source>
+        <translation>Blokiranje kontakata</translation>
+    </message>
+    <message>
+        <source>Copy namespaces</source>
+        <translation>Kopiraj imenske prostore</translation>
+    </message>
+    <message>
+        <source>Cryptographic hashes</source>
+        <translation>Kriptografske heš vrednosti</translation>
+    </message>
+    <message>
+        <source>Data forms</source>
+        <translation>Obrasci za podatke</translation>
+    </message>
+    <message>
+        <source>Delayed delivery</source>
+        <translation>Odložena isporuka</translation>
+    </message>
+    <message>
+        <source>Delivery receipts</source>
+        <translation>Potvrde isporuke</translation>
+    </message>
+    <message>
+        <source>Direct room invitations</source>
+        <translation>Direktni pozivi u sobe</translation>
+    </message>
+    <message>
+        <source>Displayed markers</source>
+        <translation>Oznake pročitanih poruka</translation>
+    </message>
+    <message>
+        <source>Displayed-state synchronization</source>
+        <translation>Usklađivanje stanja pročitanosti</translation>
+    </message>
+    <message>
+        <source>Encrypted Jingle transport</source>
+        <translation>Šifrovani Jingle transport</translation>
+    </message>
+    <message>
+        <source>Entity capabilities</source>
+        <translation>Mogućnosti XMPP entiteta</translation>
+    </message>
+    <message>
+        <source>Entity capabilities 2</source>
+        <translation>Mogućnosti XMPP entiteta 2</translation>
+    </message>
+    <message>
+        <source>Entity time</source>
+        <translation>Lokalno vreme XMPP entiteta</translation>
+    </message>
+    <message>
+        <source>Explicit encryption indication</source>
+        <translation>Izričita oznaka šifrovanja</translation>
+    </message>
+    <message>
+        <source>External service discovery</source>
+        <translation>Otkrivanje spoljnih usluga</translation>
+    </message>
+    <message>
+        <source>Feature</source>
+        <translation>Funkcija</translation>
+    </message>
+    <message>
+        <source>Filter by name, XEP or namespace</source>
+        <translation>Filtriraj po imenu, XEP-u ili imenskom prostoru</translation>
+    </message>
+    <message>
+        <source>Formatted XHTML messages</source>
+        <translation>Poruke formatirane pomoću XHTML-a</translation>
+    </message>
+    <message>
+        <source>Geolocation</source>
+        <translation>Geolokacija</translation>
+    </message>
+    <message>
+        <source>HTTP file upload</source>
+        <translation>Otpremanje datoteka preko HTTP-a</translation>
+    </message>
+    <message>
+        <source>Idle indication</source>
+        <translation>Oznaka neaktivnosti</translation>
+    </message>
+    <message>
+        <source>In-band bytestreams</source>
+        <translation>Tokovi bajtova u osnovnom kanalu</translation>
+    </message>
+    <message>
+        <source>In-band registration</source>
+        <translation>Registracija u osnovnom kanalu</translation>
+    </message>
+    <message>
+        <source>Jingle DTLS security</source>
+        <translation>DTLS zaštita za Jingle</translation>
+    </message>
+    <message>
+        <source>Jingle ICE-UDP transport</source>
+        <translation>ICE-UDP transport za Jingle</translation>
+    </message>
+    <message>
+        <source>Jingle RTP media</source>
+        <translation>RTP mediji za Jingle</translation>
+    </message>
+    <message>
+        <source>Jingle SOCKS5 transport</source>
+        <translation>SOCKS5 transport za Jingle</translation>
+    </message>
+    <message>
+        <source>Jingle audio calls</source>
+        <translation>Glasovni pozivi preko Jingle-a</translation>
+    </message>
+    <message>
+        <source>Jingle call setup</source>
+        <translation>Uspostavljanje poziva preko Jingle-a</translation>
+    </message>
+    <message>
+        <source>Jingle file transfer</source>
+        <translation>Prenos datoteka preko Jingle-a</translation>
+    </message>
+    <message>
+        <source>Jingle in-band transport</source>
+        <translation>Jingle transport u osnovnom kanalu</translation>
+    </message>
+    <message>
+        <source>Jingle sessions</source>
+        <translation>Jingle sesije</translation>
+    </message>
+    <message>
+        <source>Jingle video calls</source>
+        <translation>Video-pozivi preko Jingle-a</translation>
+    </message>
+    <message>
+        <source>Last activity</source>
+        <translation>Poslednja aktivnost</translation>
+    </message>
+    <message>
+        <source>Legacy OMEMO</source>
+        <translation>Zastareli OMEMO</translation>
+    </message>
+    <message>
+        <source>Legacy OMEMO device list</source>
+        <translation>Spisak uređaja za stari OMEMO</translation>
+    </message>
+    <message>
+        <source>Legacy OpenPGP encryption</source>
+        <translation>Šifrovanje starim OpenPGP-om</translation>
+    </message>
+    <message>
+        <source>Legacy bookmarks</source>
+        <translation>Obeleživači u starom formatu</translation>
+    </message>
+    <message>
+        <source>Message archive</source>
+        <translation>Arhiva poruka</translation>
+    </message>
+    <message>
+        <source>Message carbons</source>
+        <translation>Kopije poruka između uređaja</translation>
+    </message>
+    <message>
+        <source>Message corrections</source>
+        <translation>Ispravke poruka</translation>
+    </message>
+    <message>
+        <source>Message fallback indication</source>
+        <translation>Oznaka zamenskog sadržaja poruke</translation>
+    </message>
+    <message>
+        <source>Message reactions</source>
+        <translation>Reakcije na poruke</translation>
+    </message>
+    <message>
+        <source>Message references</source>
+        <translation>Reference u porukama</translation>
+    </message>
+    <message>
+        <source>Message replies</source>
+        <translation>Odgovori na poruke</translation>
+    </message>
+    <message>
+        <source>Message retraction</source>
+        <translation>Povlačenje poruka</translation>
+    </message>
+    <message>
+        <source>Message retraction (earlier version)</source>
+        <translation>Povlačenje poruka (ranija verzija)</translation>
+    </message>
+    <message>
+        <source>Message styling</source>
+        <translation>Oblikovanje poruka</translation>
+    </message>
+    <message>
+        <source>Microblogging</source>
+        <translation>Mikroblogovanje</translation>
+    </message>
+    <message>
+        <source>Multi-user Jingle</source>
+        <translation>Jingle za više učesnika</translation>
+    </message>
+    <message>
+        <source>Multi-user chat</source>
+        <translation>Grupni razgovor</translation>
+    </message>
+    <message>
+        <source>Namespace</source>
+        <translation>Imenski prostor</translation>
+    </message>
+    <message>
+        <source>No features advertised.</source>
+        <translation>Nema oglašenih funkcija.</translation>
+    </message>
+    <message>
+        <source>No verified capabilities available in the cache.</source>
+        <translation>U kešu nema proverenih mogućnosti.</translation>
+    </message>
+    <message>
+        <source>No verified response yet. Use Refresh to try again.</source>
+        <translation>Još nema proverenog odgovora. Kliknite na „Osveži“ da biste pokušali ponovo.</translation>
+    </message>
+    <message>
+        <source>OMEMO 2</source>
+        <translation>OMEMO 2</translation>
+    </message>
+    <message>
+        <source>OMEMO device list</source>
+        <translation>Spisak OMEMO uređaja</translation>
+    </message>
+    <message>
+        <source>OMEMO-encrypted Jingle transport</source>
+        <translation>Jingle transport šifrovan pomoću OMEMO-a</translation>
+    </message>
+    <message>
+        <source>Off-the-record encryption</source>
+        <translation>Šifrovanje Off-the-Record (OTR)</translation>
+    </message>
+    <message>
+        <source>Open XEP</source>
+        <translation>Otvori XEP</translation>
+    </message>
+    <message>
+        <source>OpenPGP for XMPP</source>
+        <translation>OpenPGP za XMPP</translation>
+    </message>
+    <message>
+        <source>OpenPGP instant messaging</source>
+        <translation>Trenutne poruke sa OpenPGP-om</translation>
+    </message>
+    <message>
+        <source>Out-of-band links</source>
+        <translation>Veze izvan osnovnog kanala</translation>
+    </message>
+    <message>
+        <source>Out-of-band transfer</source>
+        <translation>Prenos izvan osnovnog kanala</translation>
+    </message>
+    <message>
+        <source>Ping</source>
+        <translation>Ping</translation>
+    </message>
+    <message>
+        <source>Publish options</source>
+        <translation>Opcije objavljivanja</translation>
+    </message>
+    <message>
+        <source>Publish-subscribe</source>
+        <translation>Objavljivanje i pretplata</translation>
+    </message>
+    <message>
+        <source>Real-time text</source>
+        <translation>Tekst u realnom vremenu</translation>
+    </message>
+    <message>
+        <source>Refresh</source>
+        <translation>Osveži</translation>
+    </message>
+    <message>
+        <source>Requesting capabilities...</source>
+        <translation>Traženje podataka o mogućnostima...</translation>
+    </message>
+    <message>
+        <source>Result set management</source>
+        <translation>Upravljanje skupovima rezultata</translation>
+    </message>
+    <message>
+        <source>Roster exchange</source>
+        <translation>Razmena spiskova kontakata</translation>
+    </message>
+    <message>
+        <source>SOCKS5 bytestreams</source>
+        <translation>Tokovi bajtova preko SOCKS5</translation>
+    </message>
+    <message>
+        <source>Security labels</source>
+        <translation>Bezbednosne oznake</translation>
+    </message>
+    <message>
+        <source>Service information</source>
+        <translation>Podaci o usluzi</translation>
+    </message>
+    <message>
+        <source>Service items</source>
+        <translation>Stavke usluge</translation>
+    </message>
+    <message>
+        <source>Software version</source>
+        <translation>Verzija softvera</translation>
+    </message>
+    <message>
+        <source>Specification</source>
+        <translation>Specifikacija</translation>
+    </message>
+    <message>
+        <source>Stable stanza IDs</source>
+        <translation>Stalni identifikatori XMPP strofa</translation>
+    </message>
+    <message>
+        <source>Stanza forwarding</source>
+        <translation>Prosleđivanje XMPP strofa</translation>
+    </message>
+    <message>
+        <source>Stanza headers</source>
+        <translation>Zaglavlja XMPP strofa</translation>
+    </message>
+    <message>
+        <source>Stateless file sharing</source>
+        <translation>Deljenje datoteka bez čuvanja stanja</translation>
+    </message>
+    <message>
+        <source>Stateless media sharing</source>
+        <translation>Deljenje medija bez čuvanja stanja</translation>
+    </message>
+    <message>
+        <source>Stream management</source>
+        <translation>Upravljanje tokom</translation>
+    </message>
+    <message>
+        <source>Subscription ID header</source>
+        <translation>Zaglavlje sa ID-om pretplate</translation>
+    </message>
+    <message>
+        <source>The account is no longer available.</source>
+        <translation>Nalog više nije dostupan.</translation>
+    </message>
+    <message>
+        <source>The capabilities announcement changed. Use Refresh to try again.</source>
+        <translation>Oglašene mogućnosti su se promenile. Kliknite na „Osveži“ da biste pokušali ponovo.</translation>
+    </message>
+    <message>
+        <source>Typing and chat states</source>
+        <translation>Pokazatelj kucanja i stanja razgovora</translation>
+    </message>
+    <message>
+        <source>Unknown feature</source>
+        <translation>Nepoznata funkcija</translation>
+    </message>
+    <message>
+        <source>User activity</source>
+        <translation>Aktivnost korisnika</translation>
+    </message>
+    <message>
+        <source>User mood</source>
+        <translation>Raspoloženje korisnika</translation>
+    </message>
+    <message>
+        <source>User nickname</source>
+        <translation>Nadimak korisnika</translation>
+    </message>
+    <message>
+        <source>User search</source>
+        <translation>Pretraga korisnika</translation>
+    </message>
+    <message>
+        <source>User tune</source>
+        <translation>Muzika koju korisnik sluša</translation>
+    </message>
+    <message>
+        <source>Verified capabilities. Advertised features do not prove protocol compliance.</source>
+        <translation>Mogućnosti su proverene. Oglašene funkcije ne dokazuju usklađenost sa protokolom.</translation>
+    </message>
+    <message>
+        <source>vCard 4 profile</source>
+        <translation>Profil vCard 4</translation>
+    </message>
+    <message>
+        <source>vCard profile</source>
+        <translation>Profil vCard</translation>
+    </message>
+</context>
+<context>
+    <name>ClientCapabilitiesPlugin</name>
+    <message>
+        <source>Client capabilities...</source>
+        <translation>Mogućnosti klijenta...</translation>
+    </message>
+</context>
+<context>
+    <name>PsiUpdater::SidebarUpdateBanner</name>
+    <message>
+        <source>
+Downloading %1%</source>
+        <translation>
+Preuzimanje: %1%</translation>
+    </message>
+    <message>
+        <source>
+Downloading...</source>
+        <translation>
+Preuzimanje...</translation>
+    </message>
+    <message>
+        <source>
+Preparing update...</source>
+        <translation>
+Priprema ažuriranja...</translation>
+    </message>
+    <message>
+        <source>Install Psi update</source>
+        <translation>Instaliraj ažuriranje za Psi</translation>
+    </message>
+    <message>
+        <source>Psi update %1</source>
+        <translation>Ažuriranje za Psi %1</translation>
+    </message>
+    <message>
+        <source>Psi update %1
+%2</source>
+        <translation>Ažuriranje za Psi %1
+%2</translation>
+    </message>
+    <message>
+        <source>Restart after download</source>
+        <translation>Ponovo pokreni nakon preuzimanja</translation>
+    </message>
+    <message>
+        <source>Restart when ready</source>
+        <translation>Ponovo pokreni kada bude spremno</translation>
+    </message>
+    <message>
+        <source>Update Psi
+Restart to install</source>
+        <translation>Ažuriraj Psi
+Ponovo pokreni radi instalacije</translation>
+    </message>
+    <message>
+        <source>Update available</source>
+        <translation>Dostupno je ažuriranje</translation>
+    </message>
+    <message>
+        <source>Update available
+Retry download</source>
+        <translation>Dostupno je ažuriranje
+Ponovi preuzimanje</translation>
+    </message>
+</context>
+<context>
+    <name>PsiUpdater::WindowsUpdateController</name>
+    <message>
+        <source>An update check or download is already in progress.</source>
+        <translation>Provera ili preuzimanje ažuriranja je već u toku.</translation>
+    </message>
+    <message>
+        <source>An update is currently being installed.</source>
+        <translation>Instalacija ažuriranja je u toku.</translation>
+    </message>
+    <message>
+        <source>Cannot create update staging directory</source>
+        <translation>Nije moguće napraviti fasciklu za pripremu ažuriranja</translation>
+    </message>
+    <message>
+        <source>Cannot finalize verified update ZIP: %1</source>
+        <translation>Nije moguće dovršiti obradu proverene ZIP arhive ažuriranja: %1</translation>
+    </message>
+    <message>
+        <source>Cannot preserve prepared update state</source>
+        <translation>Nije moguće sačuvati stanje pripremljenog ažuriranja</translation>
+    </message>
+    <message>
+        <source>Cannot remove interrupted package download</source>
+        <translation>Nije moguće ukloniti delimično preuzeti paket</translation>
+    </message>
+    <message>
+        <source>Cannot replace previously downloaded ZIP: %1</source>
+        <translation>Nije moguće zameniti prethodno preuzetu ZIP arhivu: %1</translation>
+    </message>
+    <message>
+        <source>Cannot write downloaded update ZIP: %1</source>
+        <translation>Nije moguće upisati preuzetu ZIP arhivu ažuriranja: %1</translation>
+    </message>
+    <message>
+        <source>Cannot write downloaded update package</source>
+        <translation>Nije moguće upisati preuzeti paket ažuriranja</translation>
+    </message>
+    <message>
+        <source>Could not fetch update metadata from %1 (HTTP %2): %3</source>
+        <translation>Nije moguće dobaviti metapodatke ažuriranja sa adrese %1 (HTTP %2): %3</translation>
+    </message>
+    <message>
+        <source>Could not launch version switcher</source>
+        <translation>Nije moguće pokrenuti program za promenu verzije</translation>
+    </message>
+    <message>
+        <source>Downloaded ZIP SHA-256 mismatch: expected %1, received %2.</source>
+        <translation>SHA-256 preuzete ZIP arhive se ne podudara. Očekivano: %1, dobijeno: %2.</translation>
+    </message>
+    <message>
+        <source>Empty update manifest</source>
+        <translation>Prazan manifest ažuriranja</translation>
+    </message>
+    <message>
+        <source>Incomplete update download: received %1 of %2 bytes.</source>
+        <translation>Ažuriranje nije u potpunosti preuzeto. Primljeno je %1 od %2 bajtova.</translation>
+    </message>
+    <message>
+        <source>Invalid update manifest JSON</source>
+        <translation>Neispravan JSON u manifestu ažuriranja</translation>
+    </message>
+    <message>
+        <source>Missing installed version pointer</source>
+        <translation>Nedostaje pokazivač na instaliranu verziju</translation>
+    </message>
+    <message>
+        <source>No safe update URL is configured</source>
+        <translation>Nije podešena bezbedna adresa za ažuriranje</translation>
+    </message>
+    <message>
+        <source>No updates available.
+Installed version: %1
+Latest published version: %2</source>
+        <translation>Nema dostupnih ažuriranja.
+Instalirana verzija: %1
+Poslednja objavljena verzija: %2</translation>
+    </message>
+    <message>
+        <source>Prepared update helper has disappeared</source>
+        <translation>Pripremljeni pomoćni program za ažuriranje više nije dostupan</translation>
+    </message>
+    <message>
+        <source>Public updates must use the trusted GitHub release namespace</source>
+        <translation>Javna ažuriranja moraju da koriste pouzdani imenski prostor za izdanja na GitHub-u</translation>
+    </message>
+    <message>
+        <source>Unsupported or unsafe update manifest</source>
+        <translation>Nepodržan ili nebezbedan manifest ažuriranja</translation>
+    </message>
+    <message>
+        <source>Update download failed (HTTP %1): %2</source>
+        <translation>Preuzimanje ažuriranja nije uspelo (HTTP %1): %2</translation>
+    </message>
+    <message>
+        <source>Update manifest signature verification failed</source>
+        <translation>Provera potpisa manifesta ažuriranja nije uspela</translation>
+    </message>
+    <message>
+        <source>Update metadata exceeds the size limit.</source>
+        <translation>Metapodaci ažuriranja premašuju ograničenje veličine.</translation>
+    </message>
+    <message>
+        <source>Update server %1 did not respond within %2 seconds. Check your connection, proxy or firewall.</source>
+        <translation>Server za ažuriranja %1 nije odgovorio u roku od %2 sekundi. Proverite vezu, proksi ili zaštitni zid.</translation>
+    </message>
+    <message>
+        <source>Updates are unavailable for this installation. Launch Psi via PsiLauncher.exe from a versioned installation. Windows Store builds and legacy installations cannot self-update.</source>
+        <translation>Ažuriranja nisu dostupna za ovu instalaciju. Pokrenite Psi pomoću programa PsiLauncher.exe iz instalacije sa zasebnim fasciklama za verzije. Izdanja iz Windows prodavnice i stare instalacije ne mogu sama da se ažuriraju.</translation>
+    </message>
+</context>
+<context>
+    <name>SkinDownload</name>
+    <message>
+        <source>A skin package file exceeds its declared size.</source>
+        <translation>Datoteka iz paketa omota premašuje navedenu veličinu.</translation>
+    </message>
+    <message>
+        <source>Could not install the skin in %1.</source>
+        <translation>Nije moguće instalirati omot u %1.</translation>
+    </message>
+    <message>
+        <source>Could not prepare the skin installation.</source>
+        <translation>Nije moguće pripremiti instalaciju omota.</translation>
+    </message>
+    <message>
+        <source>Could not write skin package file: %1</source>
+        <translation>Nije moguće upisati datoteku iz paketa omota: %1</translation>
+    </message>
+    <message>
+        <source>Skin package file failed its integrity check: %1</source>
+        <translation>Provera ispravnosti datoteke iz paketa omota nije uspela: %1</translation>
+    </message>
+    <message>
+        <source>The destination skin directory already exists: %1</source>
+        <translation>Odredišna fascikla za omot već postoji: %1</translation>
+    </message>
+    <message>
+        <source>The downloaded skin is not valid.</source>
+        <translation>Preuzeti omot nije ispravan.</translation>
+    </message>
+    <message>
+        <source>The skin package manifest is invalid.</source>
+        <translation>Manifest paketa omota nije ispravan.</translation>
+    </message>
+</context>
+<context>
+    <name>XMPP::JT_Roster</name>
+    <message>
+        <source>Invalid roster delimiter result</source>
+        <translation>Neispravan rezultat upita za graničnik spiska kontakata</translation>
+    </message>
+</context>
+<context>
+    <name>AvatarFactory</name>
+    <message>
+        <source>Could not load the image.</source>
+        <translation>Nije moguće učitati sliku.</translation>
+    </message>
+    <message>
+        <source>Could not encode the image.</source>
+        <translation>Nije moguće kodirati sliku.</translation>
+    </message>
+</context>
+<context>
+    <name>VCardRequest</name>
+    <message>
+        <source>Disconnected before the vCard could be retrieved.</source>
+        <translation>Veza je prekinuta pre prijema vizitkarte (vCard).</translation>
     </message>
 </context>
 </TS>
