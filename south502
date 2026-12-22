@@ -1,0 +1,46 @@
+|Изтегляне: %1%~|Preuzimanje: %1%
+|Изтегляне...~|Preuzimanje...
+|Подготовка на обновлението...~|Priprema ažuriranja...
+Инсталиране на обновление за Psi~Instaliraj ažuriranje za Psi
+Обновление за Psi %1~Ažuriranje za Psi %1
+Обновление за Psi %1|%2~Ažuriranje za Psi %1|%2
+Рестартиране след изтеглянето~Ponovo pokreni nakon preuzimanja
+Рестартиране при готовност~Ponovo pokreni kada bude spremno
+Обновяване на Psi|Рестартиране за инсталиране~Ažuriraj Psi|Ponovo pokreni radi instalacije
+Има налично обновление~Dostupno je ažuriranje
+Има налично обновление|Нов опит за изтегляне~Dostupno je ažuriranje|Ponovi preuzimanje
+Вече се извършва проверка за обновления или изтегляне на обновление.~Provera ili preuzimanje ažuriranja je već u toku.
+В момента се инсталира обновление.~Instalacija ažuriranja je u toku.
+Папката за подготовка на обновлението не може да се създаде~Nije moguće napraviti fasciklu za pripremu ažuriranja
+Неуспешно завършване на обработката на проверения ZIP архив с обновлението: %1~Nije moguće dovršiti obradu proverene ZIP arhive ažuriranja: %1
+Състоянието на подготвеното обновление не може да се запази~Nije moguće sačuvati stanje pripremljenog ažuriranja
+Недоизтегленият пакет не може да се премахне~Nije moguće ukloniti delimično preuzeti paket
+Изтегленият по-рано ZIP архив не може да се замени: %1~Nije moguće zameniti prethodno preuzetu ZIP arhivu: %1
+Изтегленият ZIP архив с обновлението не може да се запише: %1~Nije moguće upisati preuzetu ZIP arhivu ažuriranja: %1
+Изтегленият пакет с обновлението не може да се запише~Nije moguće upisati preuzeti paket ažuriranja
+Метаданните за обновлението не могат да се извлекат от %1 (HTTP %2): %3~Nije moguće dobaviti metapodatke ažuriranja sa adrese %1 (HTTP %2): %3
+Програмата за смяна на версията не може да се стартира~Nije moguće pokrenuti program za promenu verzije
+Хешът SHA-256 на изтегления ZIP архив не съвпада. Очаква се %1, а е получен %2.~SHA-256 preuzete ZIP arhive se ne podudara. Očekivano: %1, dobijeno: %2.
+Празен манифест на обновлението~Prazan manifest ažuriranja
+Обновлението не е изтеглено изцяло. Получени са %1 от %2 байта.~Ažuriranje nije u potpunosti preuzeto. Primljeno je %1 od %2 bajtova.
+Невалиден JSON в манифеста на обновлението~Neispravan JSON u manifestu ažuriranja
+Липсва указател към инсталираната версия~Nedostaje pokazivač na instaliranu verziju
+Не е зададен безопасен адрес за обновяване~Nije podešena bezbedna adresa za ažuriranje
+Няма налични обновления.|Инсталирана версия: %1|Последна публикувана версия: %2~Nema dostupnih ažuriranja.|Instalirana verzija: %1|Poslednja objavljena verzija: %2
+Подготвената помощна програма за обновяване вече липсва~Pripremljeni pomoćni program za ažuriranje više nije dostupan
+Публичните обновления трябва да използват довереното именно пространство за издания в GitHub~Javna ažuriranja moraju da koriste pouzdani imenski prostor za izdanja na GitHub-u
+Неподдържан или опасен манифест на обновлението~Nepodržan ili nebezbedan manifest ažuriranja
+Неуспешно изтегляне на обновлението (HTTP %1): %2~Preuzimanje ažuriranja nije uspelo (HTTP %1): %2
+Неуспешна проверка на подписа на манифеста на обновлението~Provera potpisa manifesta ažuriranja nije uspela
+Метаданните за обновлението надхвърлят ограничението за размер.~Metapodaci ažuriranja premašuju ograničenje veličine.
+Сървърът за обновления %1 не отговори в рамките на %2 секунди. Проверете връзката, прокси сървъра или защитната стена.~Server za ažuriranja %1 nije odgovorio u roku od %2 sekundi. Proverite vezu, proksi ili zaštitni zid.
+Тази инсталация не поддържа обновяване. Стартирайте Psi чрез PsiLauncher.exe от инсталация с отделни папки за версиите. Версиите от Windows Store и старите инсталации не могат да се обновяват сами.~Ažuriranja nisu dostupna za ovu instalaciju. Pokrenite Psi pomoću programa PsiLauncher.exe iz instalacije sa zasebnim fasciklama za verzije. Izdanja iz Windows prodavnice i stare instalacije ne mogu sama da se ažuriraju.
+Файл от пакета с тапета надхвърля обявения размер.~Datoteka iz paketa omota premašuje navedenu veličinu.
+Тапетът не може да се инсталира в %1.~Nije moguće instalirati omot u %1.
+Инсталирането на тапета не може да се подготви.~Nije moguće pripremiti instalaciju omota.
+Файлът от пакета с тапета не може да се запише: %1~Nije moguće upisati datoteku iz paketa omota: %1
+Неуспешна проверка на целостта на файл от пакета с тапета: %1~Provera ispravnosti datoteke iz paketa omota nije uspela: %1
+Целевата папка за тапета вече съществува: %1~Odredišna fascikla za omot već postoji: %1
+Изтегленият тапет е невалиден.~Preuzeti omot nije ispravan.
+Манифестът на пакета с тапета е невалиден.~Manifest paketa omota nije ispravan.
+Невалиден резултат за разделителя на списъка с контакти~Neispravan rezultat upita za graničnik spiska kontakata

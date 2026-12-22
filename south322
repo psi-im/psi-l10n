@@ -1,0 +1,77 @@
+Споделянето е включено. Изчаква се свързване на сметката.~Deljenje je uključeno. Čeka se povezivanje naloga.
+Споделянето е включено. Избраният метод за криптиране трябва да защитава съдържанието на разширенията.~Deljenje je uključeno. Izabrani način šifrovanja mora da štiti sadržaj proširenja.
+Изпращането на текст в реално време е на пауза. Проверете криптирането и доверието в устройствата, след което изключете и включете споделянето за нов опит.~Slanje teksta u realnom vremenu je pauzirano. Proverite šifrovanje i poverenje u uređaje, pa isključite i ponovo uključite deljenje da biste pokušali ponovo.
+Споделянето е включено, но изпращането е на пауза в този режим на разговор.~Deljenje je uključeno. Slanje je pauzirano u ovom režimu razgovora.
+Споделянето е включено. Изчаква се активното устройство на събеседника.~Deljenje je uključeno. Čeka se aktivni uređaj sagovornika.
+Споделянето е включено. Изчаква се поддръжка за текст в реално време от събеседника.~Deljenje je uključeno. Čeka se podrška za tekst u realnom vremenu kod sagovornika.
+Ако включите тази настройка, събеседникът ви ще може да чете текста, преди да сте го довършили.~Ako uključite ovu opciju, sagovornik će moći da čita tekst pre nego što završite sa pisanjem.
+ (изчакване на опресняване)~ (čeka se osvežavanje)
+Локалното изображение липсва или е твърде голямо~Lokalna slika nedostaje ili je prevelika
+Изображението не може да се декодира~Nije moguće dekodirati sliku
+Неподдържани размери на изображението~Nepodržane dimenzije slike
+Файлът с изображението не е достъпен~Datoteka slike nije dostupna
+Криптираният мултимедиен файл не може да се отвори~Nije moguće otvoriti šifrovani medijski sadržaj
+Неуспешна проверка на автентичността на мултимедийния файл~Provera autentičnosti medijskog sadržaja nije uspela
+Контролната сума на мултимедийния файл не може да се провери~Nije moguće proveriti kontrolni zbir medijske datoteke
+Контролната сума на мултимедийния файл не съвпада~Kontrolni zbir medijske datoteke se ne podudara
+Стар отпечатък (Curve25519): %1~Stari otisak (Curve25519): %1
+Възможностите на сървъра са неизвестни~Mogućnosti servera nisu poznate
+Не е достъпно на това устройство~Nije dostupno lokalno
+Не е достъпно на този сървър~Nije dostupno na ovom serveru
+Изчакване на публикуване~Čeka se objavljivanje
+Публикуване на ключове…~Objavljivanje ključeva…
+Неуспешно публикуване~Objavljivanje nije uspelo
+Папката с изнесения тапет не може да се публикува.~Nije moguće objaviti fasciklu izvezenog omota.
+Изображението от тапета не може да се прочете: %1~Nije moguće pročitati sliku omota: %1
+Пътят до изображението от тапета не може да се определи: %1~Nije moguće utvrditi putanju do slike omota: %1
+Записът на %1 е неуспешен.~Nije moguće upisati %1.
+Липсващо или неподдържано изображение от тапета: %1~Slika omota nedostaje ili nije podržana: %1
+Папката за изнасяне вече съществува: %1~Fascikla za izvoz već postoji: %1
+Избраният тапет е невалиден.~Izabrani omot nije ispravan.
+Тапетът съдържа препратка към неподдържан път: %1~Omot sadrži upućivanje na nepodržanu putanju: %1
+Пакетът с тапета надхвърля ограничението за размер или брой файлове.~Paket omota premašuje ograničenje veličine ili broja datoteka.
+Отмяна на редактирането на съобщението~Otkaži ispravku poruke
+Редактиране на последното изпратено съобщение~Izmeni poslednju poslatu poruku
+Грешка при подписване.|Причина: %1~Greška pri potpisivanju.|Razlog: %1
+Автор~Autor
+Презаписване на избрания тапет с текущите настройки~Prepiši izabrani omot trenutnim podešavanjima
+Възстановяване на настройките за CSS от тапета по подразбиране~Vrati CSS podešavanja podrazumevanog omota
+Възстановяване на стила на CSS~Vrati podrazumevani CSS stil
+Информация за тапета~Prikaži podatke o omotu
+Прилагане на тапета~Primeni omot
+Премахване на тапета~Ukloni omot
+Наистина ли искате да изтриете тапета „%1“? Файлът на тапета ще бъде изтрит окончателно.~Želite li zaista da obrišete omot „%1“? Datoteka omota biće trajno obrisana.
+Наистина ли искате да възстановите стойностите по подразбиране на всички настройки за CSS?~Želite li zaista da vratite sva CSS podešavanja na podrazumevane vrednosti?
+Тапетът по подразбиране е невалиден!~Podrazumevani omot nije ispravan!
+Настройки за CSS, върнати към стойностите по подразбиране: %1.~Broj CSS podešavanja vraćenih na podrazumevane vrednosti: %1.
+Да се приложи ли тапетът „%1“?~Želite li da primenite omot „%1“?
+Предварителният преглед на тапета не може да се кодира.~Nije moguće kodirati pregled omota.
+Изнасяне на тапет~Izvezi omot
+Изнасяне на тапет в папка~Izvezi omot u fasciklu
+Изнасяне на избрания тапет и изображенията му за разпространение~Izvezi izabrani omot i njegove slike radi distribucije
+Тапетът е изнесен в %1. Публикувайте тази папка, за да го разпространите.~Omot je izvezen u %1. Objavite tu fasciklu da biste ga distribuirali.
+Грешка при проверката.|Причина: %1~Greška pri proveri.|Razlog: %1
+Неуспешна проверка!|Причина: %1~Provera nije uspela!|Razlog: %1
+Няма готов профил за OMEMO. Проверете настройките за OMEMO на сметката.~Nijedan OMEMO profil nije spreman. Proverite OMEMO podešavanja naloga.
+Нямате общ готов профил за OMEMO с получателя.~Nemate zajednički spreman OMEMO profil sa primaocem.
+Правила за OTR за всички сметки~Pravila OTR-a za sve naloge
+Сесията на OTR приключи~OTR sesija je završena
+Договарянето на OTR е отменено~Pregovaranje o OTR-u je otkazano
+OTR е изключен~OTR je isključen
+Сметката за OTR не е достъпна~OTR nalog nije dostupan
+Събеседникът не установи сесия на OTR~Sagovornik nije uspostavio OTR sesiju
+Неуспешно започване на сесия на OTR~Nije moguće pokrenuti OTR sesiju
+Удостоверяване на контакта~Potvrdi identitet kontakta
+Пакетът с текст в реално време не може да се криптира с OTR~Nije moguće šifrovati RTT paket pomoću OTR-a
+Липсва заместващият текст за криптираното съдържание~Nedostaje zamenski tekst za šifrovano telo poruke
+OTR може да криптира само едно текстово тяло на лично съобщение~OTR može da šifruje samo jedno tekstualno telo direktne poruke
+За изпращане на цялото съдържание чрез OTR събеседникът трябва да поддържа защитен RTT~Za slanje celog sadržaja preko OTR-a sagovornik mora da podržava bezbedan RTT
+OTR изисква лично съобщение до избраната крайна точка~OTR zahteva direktnu poruku za izabranu krajnju tačku
+OTR изисква получателя, избран за сесията~OTR zahteva primaoca izabranog za sesiju
+Показване на собствения отпечатък~Prikaži sopstveni otisak
+Показване на идентификатора на защитената сесия~Prikaži ID bezbedne sesije
+Подателят на съобщението не съответства на събеседника в сесията на OTR~Pošiljalac poruke ne odgovara sagovorniku u OTR sesiji
+Да се изтрие ли ключът за OTR на %1?||Отпечатък: %2~Obrisati OTR ključ za %1?||Otisak: %2
+Да се замени ли ключът за OTR на %1?||Отпечатък: %2~Zameniti OTR ključ za %1?||Otisak: %2
+%1 (известия)~%1 (obaveštenja)
+%n обявена функция^%n обявени функции~%n oglašena funkcija^%n oglašene funkcije^%n oglašenih funkcija

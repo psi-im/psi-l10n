@@ -1,0 +1,118 @@
+Това устройство~Ovaj uređaj
+Собствен ключ~Sopstveni ključ
+ (неактивен)~ (neaktivan)
+Неуспешно изтегляне чрез Jingle: %1~Preuzimanje preko Jingle-a nije uspelo: %1
+Преглед на устройства за съхранение~Pregled uređaja za skladištenje
+Изберете самоличност от устройство за съхранение по-долу:~Izaberite identitet sa jednog od dolenavedenih uređaja za skladištenje:
+&Преглед~&Prikaži
+Търсене на устройства...~Traženje uređaja...
+(не е достъпно)~(nije dostupno)
+Невалиден отговор за принадлежността към стаята~Neispravan odgovor o pripadnosti grupnoj sobi
+Неочаквана принадлежност в отговора от стаята~Neočekivana pripadnost u odgovoru iz grupne sobe
+Няма възможност за определяне на членовете на стаята~Utvrđivanje članstva u sobi nije dostupno
+Списъкът с членовете на стаята не може да се извлече~Nije moguće dobiti spisak članova grupne sobe
+В запис за принадлежност към стаята липсва действителен JID~Zapisu o pripadnosti grupnoj sobi nedostaje stvarni JID
+Противоречиви данни за принадлежността на %1 към стаята~Neusaglašeni podaci o pripadnosti korisnika %1 grupnoj sobi
+Данните за членството в стаята вече не са валидни~Snimak članstva u grupnoj sobi više ne važi
+Подписване с CMS~CMS potpisivanje
+Хранилище за ключове~Svežanj ključeva
+Удостоверители~Sertifikaciona tela
+Подпис:~Potpis:
+Подпи&сване~&Potpiši
+&Проверка~Pro&veri
+Зареждане на самоличност от &файл...~Učitaj identitet iz &datoteke...
+Зареждане на самоличност от &устройство за съхранение...~Učitaj identitet sa &uređaja za skladištenje...
+Относно подписването с CMS~O CMS potpisivanju
+Настройване на модули &PKCS#11...~Podesi &PKCS#11 module...
+Зареждане на удостовер&ител...~Učitaj sertifikaciono &telo...
+Отваряне на файл~Otvori datoteku
+Самоличности X.509 (*.p12 *.pfx)~X.509 identiteti (*.p12 *.pfx)
+Сертификати X.509 (*.pem *.crt)~X.509 sertifikati (*.pem *.crt)
+Грешка при отваряне на файла със сертификата.~Greška pri otvaranju datoteke sertifikata.
+Потребителят е добавен~Korisnik je dodat
+Подписът е на непознат досега потребител. Той е добавен в хранилището за ключове като „%1“.~Potpis pripada dosad nepoznatom korisniku. Korisnik je dodat u svežanj ključeva kao „%1“.
+Няма доставчик с поддръжка на стандартната настройка на PKCS#11.~Nema dostupnog pružaoca usluga koji podržava standardno podešavanje PKCS#11.
+Подписване с CMS, версия %1, от Justin Karneges~CMS potpisivanje, verzija %1, autor Justin Karneges
+Прост инструмент за създаване и проверка на цифрови подписи.~Jednostavan alat za izradu i proveru digitalnih potpisa.
+Използва се QCA, версия %1~Koristi se QCA verzije %1
+Икони от Jason Kim~Ikone izradio Jason Kim
+Проверка~Proveri
+Подписът е проверен успешно.~Potpis je uspešno proveren.
+Самоподписан сертификат~Samopotpisani sertifikat
+<qt>Подписът е на непознат потребител и сертификатът е самоподписан.<br>|<br>|<nobr>Общо име: %1</nobr><br>|<nobr>Отпечатък SHA1: %2</nobr><br>|<br>|Доверявате ли се на сертификата?</qt>~<qt>Potpis pripada nepoznatom korisniku, a sertifikat je samopotpisan.<br>|<br>|<nobr>Opšte ime: %1</nobr><br>|<nobr>SHA1 otisak: %2</nobr><br>|<br>|Verujete li ovom sertifikatu?</qt>
+Липсва поддръжка за CMS. Инсталирайте подходяща приставка за QCA, например qca-ossl.~Nema podrške za CMS. Instalirajte odgovarajući dodatak za QCA, na primer qca-ossl.
+Проверка за обновления~Proveri ima li ažuriranja
+Обновяване на Psi~Ažuriraj Psi
+Премахване на избраните съобщения от това устройство. Кешираните файлове се запазват.~Ukloni izabrane poruke sa ovog uređaja. Keširane datoteke ostaju sačuvane.
+Оттегляне~Povuci
+Заявка за оттегляне на избраните съобщения, за които това е възможно.~Zatraži povlačenje izabranih poruka koje je moguće povući.
+Пише~Piše
+Изчакване на опресняване~Čeka se osvežavanje
+Предварителен преглед на изображението~Pregled slike
+Копиране на връзката към файла~Kopiraj vezu do datoteke
+Копиране на избраните съобщения~Kopiraj izabrane poruke
+Оттегляне на съобщения~Povuci poruke
+Ще се оттеглят само съобщенията, за които това е възможно. Останалите избрани съобщения няма да се променят.~Biće povučene samo poruke koje je moguće povući. Ostale izabrane poruke ostaće nepromenjene.
+Изчистване на избора~Poništi izbor
+Показване на съседните съобщения~Prikaži okolne poruke
+Някои съобщения не можаха да се заредят от локалната история.~Neke poruke nije bilo moguće učitati iz lokalne istorije.
+Аудио и видео~Audio i video
+Други файлове~Ostale datoteke
+Изтеглени~Preuzeto
+Частично изтеглени~Delimično preuzeto
+Отдалечени~Udaljeno
+Нов опит за зареждане на този елемент (при нужда и за изтегляне)~Ponovo pokušaj da učitaš ovu stavku (uključujući preuzimanje po potrebi)
+Завъртане по часовниковата стрелка~Rotiraj u smeru kazaljke na satu
+Запазване като…~Sačuvaj kao…
+Цял екран~Ceo ekran
+Изход от цял екран~Izađi iz prikaza preko celog ekrana
+Мултимедия~Mediji
+Зареждане… %1%~Učitavanje… %1%
+Зареждане…~Učitavanje…
+Изображения (%1);;Всички файлове (*)~Slike (%1);;Sve datoteke (*)
+Изображението не може да се запази.~Nije moguće sačuvati sliku.
+Показване в папката~Prikaži u fascikli
+Запазване като...~Sačuvaj kao...
+Името на модула не може да е празно.~Ime modula ne sme biti prazno.
+Вече има модул с това име.~Već postoji modul sa tim imenom.
+Криптираната мултимедия не може да се съхрани~Nije moguće sačuvati šifrovani medijski sadržaj
+Мултимедията с проверена автентичност не може да се запази~Nije moguće zadržati medijski sadržaj potvrđene autentičnosti
+OpenPGP (OX)~OpenPGP (OX)
+Старият вариант на OpenPGP защитава само текста на съобщението~Stari OpenPGP štiti samo telo poruke
+OpenPGP изисква лично съобщение с едно текстово тяло~OpenPGP zahteva direktnu poruku sa samo jednim tekstualnim telom
+Първо задайте OpenPGP ключ за този контакт~Najpre dodelite OpenPGP ključ ovom kontaktu
+Неуспешно криптиране с OpenPGP~Šifrovanje pomoću OpenPGP-a nije uspelo
+Това съобщение е криптирано с OpenPGP.~Ova poruka je šifrovana pomoću OpenPGP-a.
+Невалидно съобщение на OpenPGP~Neispravna OpenPGP poruka
+Неуспешно декриптиране с OpenPGP~Dešifrovanje pomoću OpenPGP-a nije uspelo
+Събеседникът не поддържа OpenPGP за цялото съдържание~Sagovornik ne podržava OpenPGP za celokupan sadržaj
+Задайте OpenPGP ключове, преди да споделяте криптирано съдържание~Dodelite OpenPGP ključeve pre deljenja šifrovanog sadržaja
+Неуспешно подписване и криптиране с OpenPGP~Potpisivanje i šifrovanje pomoću OpenPGP-a nije uspelo
+Невалидно съобщение, подписано с OpenPGP~Neispravna poruka potpisana pomoću OpenPGP-a
+Неуспешна проверка на подписа на OpenPGP~Provera OpenPGP potpisa nije uspela
+Невалидни подписани и криптирани данни на OpenPGP или невалиден получател~Neispravan potpisan i šifrovan OpenPGP sadržaj ili neispravan primalac
+Ключът за подписване не съответства на зададения OpenPGP ключ и потребителския идентификатор в XMPP~Ključ za potpisivanje ne odgovara dodeljenom OpenPGP ključu i XMPP identifikatoru korisnika
+Потвърдено~Potvrđeno
+Кореновият удостоверител е отбелязан да отхвърля посочената употреба~Korensko sertifikaciono telo je označeno da odbija navedenu namenu
+Няма доверие в сертификата за исканата употреба~Sertifikat nije pouzdan za traženu namenu
+Невалиден подпис~Neispravan potpis
+Невалиден сертификат на удостоверителя~Neispravan sertifikat sertifikacionog tela
+Невалидно предназначение на сертификата~Neispravna namena sertifikata
+Сертификатът е самоподписан~Sertifikat je samopotpisan
+Сертификатът е оттеглен~Sertifikat je opozvan
+Надхвърлена е максималната дължина на веригата от сертификати~Prekoračena je najveća dozvoljena dužina lanca sertifikata
+Срокът на сертификата е изтекъл~Sertifikat je istekao
+Срокът на сертификата на удостоверителя е изтекъл~Sertifikat sertifikacionog tela je istekao
+Обща грешка при проверка на сертификата~Opšta greška pri proveri sertifikata
+Невалидна паролна фраза.~Neispravna pristupna fraza.
+Неправилен формат на входните данни.~Pogrešan format ulaznih podataka.
+Срокът на ключа на подписващия е изтекъл.~Ključ potpisnika je istekao.
+Ключът на подписващия е невалиден.~Ključ potpisnika nije ispravan.
+Срокът на ключа за криптиране е изтекъл.~Ključ za šifrovanje je istekao.
+Няма доверие в ключа за криптиране.~Ključ za šifrovanje nije pouzdan.
+Ключът за криптиране е невалиден.~Ključ za šifrovanje nije ispravan.
+Необходимата карта не е открита.~Potrebna kartica nije pronađena.
+Сертификатът и частният ключ не съответстват.~Sertifikat i privatni ključ se ne podudaraju.
+Обща грешка.~Opšta greška.
+Невалиден ключ: %1~Neispravan ključ: %1
+Ключът не е открит~Ključ nije pronađen

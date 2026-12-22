@@ -1,0 +1,115 @@
+Запазване на историята на съобщенията на това устройство~Čuvaj istoriju poruka na ovom uređaju
+Съобщенията от тази стая се запазват на това устройство, ако историята е включена за сметката.~Čuvaj poruke iz ove sobe na ovom uređaju ako je za nalog uključeno beleženje istorije.
+Грешка при достъп до частния ключ.|Причина: %1~Greška pri pristupu privatnom ključu.|Razlog: %1
+(не може да се използва)~(neupotrebljivo)
+Грешна паролна фраза.~Pogrešna pristupna fraza.
+Файлът не може да се отвори или прочете.~Nije moguće otvoriti ili pročitati datoteku.
+Форматът не може да се декодира.~Nije moguće dekodirati format.
+Грешка при внасяне на сертификата и частния ключ.|Причина: %1~Greška pri uvozu sertifikata i privatnog ključa.|Razlog: %1
+Преглед на сертификата~Prikaži sertifikat
+Общо име (CN)~Opšte ime (CN)
+Адрес на електронна поща~Adresa e-pošte
+Адрес на електронна поща по PKCS#9~Adresa e-pošte po standardu PKCS#9
+Организация (O)~Organizacija (O)
+Организационно звено (OU)~Organizaciona jedinica (OU)
+Населено място (L)~Mesto (L)
+Област (ST)~Oblast (ST)
+Код на държавата (C)~Oznaka države (C)
+Населено място на регистрация~Mesto registracije
+Област на регистрация~Oblast registracije
+Държава на регистрация~Država registracije
+Име на домейн~Ime domena
+IP адрес~IP adresa
+XMPP адрес (JID)~XMPP adresa (JID)
+%1: %2~%1: %2
+Сериен номер: %1~Serijski broj: %1
+Притежател~Nosilac
+Издател~Izdavalac
+Валидност~Važenje
+Валиден от: %1~Važi od: %1
+Валиден до:  %1~Važi do:  %1
+Съобщението НЕ е изпратено: %1~Poruka NIJE poslata: %1
+Сметката е затворена~Nalog je zatvoren
+Историята на мултимедията в разговора не е достъпна~Istorija medija u razgovoru nije dostupna
+Мултимедията от разговора не може да се прочете~Nije moguće pročitati medije iz razgovora
+Този мултимедиен файл липсва в локалния индекс на историята на разговора~Ovaj medijski sadržaj nije u lokalnom indeksu istorije razgovora
+Този файл вече не е сред заредените съобщения в разговора~Ova datoteka više nije među učitanim porukama razgovora
+Източникът на мултимедия не е достъпен~Izvor medijskog sadržaja nije dostupan
+Изображението надхвърля зададения размер~Slika premašuje zadato ograničenje veličine
+Съобщението не е криптирано за вашето устройство~Ova poruka nije šifrovana za vaš uređaj
+Изискване за криптирано прехвърляне на файлове~Zahtevaj šifrovan prenos datoteka
+Изисква се криптиран източник на файла. При криптиран разговор файловете, качени по HTTP, остават криптирани дори когато тази настройка е изключена.~Zahtevaj šifrovan izvor datoteke. U šifrovanom razgovoru datoteke otpremljene preko HTTP-a ostaju šifrovane i kada ova opcija nije označena.
+Файлът не е достъпен за споделяне~Datoteka nije dostupna za deljenje
+Мултимедийният файл надхвърля зададения размер~Medijski sadržaj premašuje zadato ograničenje veličine
+Копиране на връзката~Kopiraj vezu
+Копиране на връзката към видеото~Kopiraj vezu do video-snimka
+Изтеглете целия файл преди възпроизвеждане.~Preuzmite celu datoteku pre reprodukcije.
+Файлът вече се публикува~Objavljivanje datoteke je već u toku
+Файлът няма използваеми метаданни за съдържанието~Datoteka nema upotrebljive metapodatke o sadržaju
+Няма използваем източник на файла~Nema upotrebljivog izvora datoteke
+Изтеглянето на файла не може да започне~Nije moguće pokrenuti preuzimanje datoteke
+Сметката не е достъпна~Nalog nije dostupan
+Услугата за качване по HTTP не е достъпна~Usluga otpremanja preko HTTP-a nije dostupna
+Публикуването на криптирани файлове не е достъпно~Objavljivanje šifrovanih datoteka nije dostupno
+Файлът е твърде голям за криптирано качване по HTTP~Datoteka je prevelika za šifrovano otpremanje preko HTTP-a
+Файлът не може да се прочете за криптирано качване~Nije moguće pročitati datoteku za šifrovano otpremanje
+Качването по HTTP не завърши~Otpremanje preko HTTP-a nije završeno
+Неуспешно качване по HTTP: %1~Otpremanje preko HTTP-a nije uspelo: %1
+За споделяне на криптирани файлове е необходим адрес за изтегляне по HTTPS~Za deljenje šifrovanih datoteka potrebna je HTTPS adresa za preuzimanje
+Криптираният HTTP адрес е невалиден~Šifrovana HTTP adresa nije ispravna
+Инсталиране на тапет~Instaliraj omot
+Невалиден предварителен преглед на съдържанието.~Neispravan pregled sadržaja.
+Неуспешно оттегляне на съобщение като модератор: %1~Nije uspelo povlačenje poruke u svojstvu moderatora: %1
+Неуспешно декриптиране на съобщение (%1) от %2: %3~Nije moguće dešifrovati poruku (%1) od %2: %3
+Темата на стаята не е изпратена, защото няма активен XMPP поток.~Tema sobe nije poslata jer nema aktivnog XMPP toka.
+Съобщенията от тази стая се запазват на това устройство, ако историята е включена за сметката.~Čuvaj poruke iz ove sobe na ovom uređaju ako je za nalog uključeno beleženje istorije.
+Файловете не могат да се споделят, защото избраният метод за криптиране в стаята не е достъпен.~Deljenje datoteka nije moguće jer izabrani način šifrovanja u sobi nije dostupan.
+Криптирането се промени при качването на файла. Ключът му не е изпратен.~Šifrovanje se promenilo tokom otpremanja datoteke. Njen ključ nije poslat.
+Избор на метод за криптиране~Izaberi način šifrovanja
+Криптираният файл е качен, но стаята не е готова за защитена доставка. Ключът му не е изпратен.~Šifrovana datoteka je otpremljena, ali soba nije spremna za bezbednu isporuku. Ključ datoteke nije poslat.
+Съставът на стаята или правилата за криптиране се промениха~Došlo je do promene članstva u sobi ili pravila šifrovanja
+Няма връзка със стаята~Nema veze sa sobom
+Криптиране: %1 (%2)~Šifrovanje: %1 (%2)
+Криптираното съобщение НЕ е изпратено: %1~Šifrovana poruka NIJE poslata: %1
+Избраният метод за криптиране в стаята се промени~Izbor šifrovanja u sobi se promenio
+Няма известни JID адреси на членове на стаята~Nisu poznati JID-ovi članova sobe
+Криптираното съобщение НЕ е изпратено, защото правилата за криптиране в стаята се промениха~Šifrovana poruka NIJE poslata jer su se promenila pravila šifrovanja u sobi
+Криптираното съобщение НЕ е изпратено, защото няма активен XMPP поток~Šifrovana poruka NIJE poslata jer nema aktivnog XMPP toka
+Криптираното съобщение НЕ е изпратено, защото сесията за криптиране в стаята не е достъпна~Šifrovana poruka NIJE poslata jer sesija šifrovanja u sobi nije dostupna
+Следните отсъстващи членове не могат да четат криптирани съобщения, защото нямат публикувани устройства за криптиране: %1~Sledeći odsutni članovi ne mogu da čitaju šifrovane poruke jer nemaju objavljene uređaje za šifrovanje: %1
+Тема на стаята~Tema sobe
+Темата на стаята не е криптирана от край до край. Да се изпрати ли все пак?~Tema sobe nije šifrovana s kraja na kraj. Ipak je poslati?
+Темата на стаята не е криптирана от край до край.~Tema sobe nije šifrovana s kraja na kraj.
+Назад към резултатите~Nazad na rezultate
+Продължаване на прегледа~Nastavi pregledanje
+Отмяна на заявката~Otkaži zahtev
+Локална история~Lokalna istorija
+Архив на сървъра~Arhiva na serveru
+Преглед на архива на сървъра страница по страница~Pregledaj arhivu na serveru stranicu po stranicu
+Ако сървърът обявява поддръжка за пълнотекстово търсене, архивът я използва. При преглед се четат страници с ограничен размер чрез MAM и се търси локално в четимите съобщения.~Arhiva koristi pretragu celog teksta ako server oglašava tu mogućnost. Pri pregledanju se preko MAM-a čitaju stranice ograničene veličine i lokalno se pretražuju čitljive poruke.
+Заявката е отменена~Zahtev je otkazan
+Локалната история е променена. Опреснете за ново търсене.~Lokalna istorija je izmenjena. Osvežite je da biste ponovili pretragu.
+Сметката е извън линия. Локалната история остава достъпна.~Nalog nije na vezi. Lokalna istorija je i dalje dostupna.
+Архивът на сървъра не е достъпен извън линия или за този избор.~Arhiva na serveru nije dostupna van mreže ili za ovaj izbor.
+Неуспешно определяне на възможностите на архива: %1~Nije moguće utvrditi mogućnosti arhive: %1
+Този архив не обявява поддръжка за MAM.~Ova arhiva ne oglašava podršku za MAM.
+Прегледът на архива не премина към следващата страница~Pregled arhive nije prešao na sledeću stranicu
+Зареждане на архива от сървъра…~Učitavanje arhive sa servera…
+Контекст на съобщението~Kontekst poruke
+Заредени резултати: %1~Učitano rezultata: %1
+Заредени съобщения: %1~Učitano poruka: %1
+Около %1.~Oko %1.
+Пълнотекстовото търсене на сървъра не обхваща съдържанието на криптираните съобщения.~Serverska pretraga celog teksta ne može da pretraži sadržaj šifrovanih poruka.
+Локално търсене в четимите съобщения, страница по страница с ограничен размер.~Lokalna pretraga čitljivih poruka, po jedna stranica arhive ograničene veličine.
+За някои криптирани съобщения няма достъпен декриптиран текст и те са пропуснати при търсенето.~Za neke šifrovane poruke nije dostupan dešifrovani tekst pa nisu pretražene.
+В тази група няма нови видими съобщения. Превъртете или продължете прегледа.~U ovoj grupi nema novih vidljivih poruka. Pomerite prikaz ili nastavite pregledanje.
+Превъртете за още резултати.~Pomerite prikaz za još rezultata.
+Край на търсенето.~Kraj pretrage.
+Архивът на сървъра не е достъпен извън линия~Arhiva na serveru nije dostupna van mreže
+Локалният текст на съобщението не може да се прочете в открит вид~Nije moguće pročitati lokalni tekst poruke u otvorenom obliku
+Резултатите от търсенето в архива не могат да се запазят~Nije moguće sačuvati rezultate pretrage arhive
+Жена~Ženski
+Пол:~Pol:
+Мъж~Muški
+Идентификатор~ID
+Копиране на стария отпечатък~Kopiraj stari otisak

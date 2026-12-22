@@ -1,0 +1,103 @@
+Докладване на злоупотреба~Prijavljivanje zloupotrebe
+Сметка: %1~Nalog: %1
+Команди при поискване~Ad hok naredbe
+Заявки за внимание~Zahtevi za pažnju
+Преобразуване на аватари~Pretvaranje avatara
+Данни за аватара~Podaci avatara
+Метаданни за аватара~Metapodaci avatara
+Двоични данни (BoB)~Binarni podaci (BoB)
+Възможности на клиента~Mogućnosti klijenta
+Ресурс на клиента~Resurs klijenta
+Блокиране на контакти~Blokiranje kontakata
+Копиране на именните пространства~Kopiraj imenske prostore
+Криптографски хешове~Kriptografske heš vrednosti
+Формуляри за данни~Obrasci za podatke
+Отложена доставка~Odložena isporuka
+Потвърждения за доставка~Potvrde isporuke
+Преки покани за стаи~Direktni pozivi u sobe
+Маркери за прочитане~Oznake pročitanih poruka
+Синхронизиране на състоянието на прочитане~Usklađivanje stanja pročitanosti
+Криптиран транспорт на Jingle~Šifrovani Jingle transport
+Възможности на XMPP обекта~Mogućnosti XMPP entiteta
+Възможности на XMPP обекта 2~Mogućnosti XMPP entiteta 2
+Местно време на XMPP обекта~Lokalno vreme XMPP entiteta
+Изрично указване на криптирането~Izričita oznaka šifrovanja
+Откриване на външни услуги~Otkrivanje spoljnih usluga
+Функция~Funkcija
+Филтриране по име, XEP или именно пространство~Filtriraj po imenu, XEP-u ili imenskom prostoru
+Форматирани съобщения с XHTML~Poruke formatirane pomoću XHTML-a
+Качване на файлове по HTTP~Otpremanje datoteka preko HTTP-a
+Индикация за неактивност~Oznaka neaktivnosti
+Байтови потоци в основния канал~Tokovi bajtova u osnovnom kanalu
+Регистрация в основния канал~Registracija u osnovnom kanalu
+Защита на Jingle чрез DTLS~DTLS zaštita za Jingle
+Транспорт ICE-UDP за Jingle~ICE-UDP transport za Jingle
+Мултимедия по RTP за Jingle~RTP mediji za Jingle
+Транспорт SOCKS5 за Jingle~SOCKS5 transport za Jingle
+Гласови разговори чрез Jingle~Glasovni pozivi preko Jingle-a
+Установяване на разговор чрез Jingle~Uspostavljanje poziva preko Jingle-a
+Прехвърляне на файлове чрез Jingle~Prenos datoteka preko Jingle-a
+Транспорт в основния канал за Jingle~Jingle transport u osnovnom kanalu
+Сесии на Jingle~Jingle sesije
+Видеоразговори чрез Jingle~Video-pozivi preko Jingle-a
+Последна активност~Poslednja aktivnost
+Списък с устройства за стария вариант на OMEMO~Spisak uređaja za stari OMEMO
+Криптиране със стария вариант на OpenPGP~Šifrovanje starim OpenPGP-om
+Отметки в стария формат~Obeleživači u starom formatu
+Архив на съобщенията~Arhiva poruka
+Копия на съобщенията между устройствата~Kopije poruka između uređaja
+Редактиране на съобщения~Ispravke poruka
+Обозначаване на заместващо съдържание в съобщенията~Oznaka zamenskog sadržaja poruke
+Реакции на съобщения~Reakcije na poruke
+Препратки в съобщенията~Reference u porukama
+Отговори на съобщения~Odgovori na poruke
+Оттегляне на съобщения~Povlačenje poruka
+Оттегляне на съобщения (предишна версия)~Povlačenje poruka (ranija verzija)
+Оформление на съобщенията~Oblikovanje poruka
+Микроблогове~Mikroblogovanje
+Jingle за няколко участници~Jingle za više učesnika
+Групов разговор~Grupni razgovor
+Именно пространство~Imenski prostor
+Няма обявени функции.~Nema oglašenih funkcija.
+В кеша няма проверени възможности.~U kešu nema proverenih mogućnosti.
+Все още няма проверен отговор. Натиснете „Опресняване“ за нов опит.~Još nema proverenog odgovora. Kliknite na „Osveži“ da biste pokušali ponovo.
+Списък с устройства за OMEMO~Spisak OMEMO uređaja
+Транспорт на Jingle, криптиран с OMEMO~Jingle transport šifrovan pomoću OMEMO-a
+Криптиране Off-the-Record (OTR)~Šifrovanje Off-the-Record (OTR)
+Отваряне на XEP~Otvori XEP
+OpenPGP за XMPP~OpenPGP za XMPP
+Незабавни съобщения с OpenPGP~Trenutne poruke sa OpenPGP-om
+Връзки извън основния канал~Veze izvan osnovnog kanala
+Прехвърляне извън основния канал~Prenos izvan osnovnog kanala
+Настройки за публикуване~Opcije objavljivanja
+Публикуване и абониране~Objavljivanje i pretplata
+Текст в реално време~Tekst u realnom vremenu
+Заявка за възможностите...~Traženje podataka o mogućnostima...
+Управление на набори от резултати~Upravljanje skupovima rezultata
+Обмен на списъци с контакти~Razmena spiskova kontakata
+Байтови потоци през SOCKS5~Tokovi bajtova preko SOCKS5
+Етикети за сигурност~Bezbednosne oznake
+Информация за услугата~Podaci o usluzi
+Елементи на услугата~Stavke usluge
+Версия на софтуера~Verzija softvera
+Спецификация~Specifikacija
+Стабилни идентификатори на XMPP строфи~Stalni identifikatori XMPP strofa
+Препращане на XMPP строфи~Prosleđivanje XMPP strofa
+Заглавки на XMPP строфи~Zaglavlja XMPP strofa
+Споделяне на файлове без запазване на състояние~Deljenje datoteka bez čuvanja stanja
+Споделяне на мултимедия без запазване на състояние~Deljenje medija bez čuvanja stanja
+Управление на потока~Upravljanje tokom
+Заглавка с идентификатор на абонамента~Zaglavlje sa ID-om pretplate
+Сметката вече не е достъпна.~Nalog više nije dostupan.
+Обявените възможности се промениха. Натиснете „Опресняване“ за нов опит.~Oglašene mogućnosti su se promenile. Kliknite na „Osveži“ da biste pokušali ponovo.
+Индикация за писане и състояния на разговора~Pokazatelj kucanja i stanja razgovora
+Неизвестна функция~Nepoznata funkcija
+Дейност на потребителя~Aktivnost korisnika
+Настроение на потребителя~Raspoloženje korisnika
+Псевдоним на потребителя~Nadimak korisnika
+Търсене на потребители~Pretraga korisnika
+Музика, която потребителят слуша~Muzika koju korisnik sluša
+Възможностите са проверени. Обявените функции не доказват съответствие с протокола.~Mogućnosti su proverene. Oglašene funkcije ne dokazuju usklađenost sa protokolom.
+Профил vCard 4~Profil vCard 4
+Профил vCard~Profil vCard
+Възможности на клиента...~Mogućnosti klijenta...

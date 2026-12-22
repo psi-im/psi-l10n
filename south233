@@ -1,0 +1,89 @@
+Предварителен преглед на мултимедията в разговорите~Prikaži preglede medija u razgovorima
+Предварителен преглед на мултимедията в груповите разговори~Prikaži preglede medija u grupnim razgovorima
+Недоизтеглени споделени файлове~Nepotpuno preuzete deljene datoteke
+Изтриване след период на неактивност:~Obriši nakon perioda neaktivnosti:
+ д.~ d
+Изтриване сега~Obriši sada
+Изтриване на неактивните недоизтеглени файлове. Файловете, които се възпроизвеждат или изтеглят, се запазват.~Obriši neaktivne delimično preuzete datoteke. Datoteke čija je reprodukcija ili preuzimanje u toku ostaju sačuvane.
+Изтриване на недоизтеглените файлове…~Brisanje delimično preuzetih datoteka…
+Освободено място: %1. Използваните файлове са запазени.~Oslobođeno: %1. Datoteke koje se koriste su sačuvane.
+Показване на изображения и вградени аудио- и видеоплейъри. Когато настройката е изключена, мултимедията се показва като файлови карти и се изтегля само при поискване.~Prikaži slike i ugrađene plejere za zvuk i video. Kada je ova opcija isključena, mediji se prikazuju kao kartice datoteka i preuzimaju se samo na zahtev.
+Снимките, гласовите съобщения и другите мултимедийни файлове до този размер от списъка ви с контакти и от другите ви устройства се изтеглят и показват веднага. По-големите файлове и файловете от други податели се изтеглят само при поискване.~Slike, glasovne poruke i drugi mediji do ove veličine od osoba sa vašeg spiska kontakata i sa vaših drugih uređaja odmah se preuzimaju i prikazuju. Veće datoteke i datoteke drugih pošiljalaca preuzimaju se samo na zahtev.
+Показване на броя знаци в съобщението. Полезно е при използване на транспорт за SMS.~Prikaži broj znakova u poruci. Ovo može biti korisno kada koristite SMS transport.
+Ако е включено, Psi ще показва получените съобщения с форматирането на подателя чрез остарялото разширение XHTML-IM (XEP-0071).~Kada je ova opcija uključena, Psi prikazuje primljene poruke uz formatiranje koje je pošiljalac poslao preko zastarelog proširenja XHTML-IM (XEP-0071).
+Ако е включено, Psi ще форматира изходящите съобщения чрез XHTML-IM (XEP-0071). Това разширение е остаряло и се поддържа слабо.~Kada je ova opcija uključena, Psi šalje formatirane poruke pomoću XHTML-IM-a (XEP-0071). Ovo proširenje je zastarelo i slabo podržano.
+Затваряне на подпрозореца~Zatvori tab
+Отделяне на подпрозореца~Odvoji tab
+Без действие~Ne radi ništa
+Скриване на подпрозореца~Sakrij tab
+Публикувани профили:~Objavljeni profili:
+Psi ще провери списъка с устройства и пакетите с ключове за OMEMO 2 на тази сметка. Ако пакетът за това устройство е повреден, ще бъде публикуван отново. Устройствата без публикуван пакет в нито един от двата профила ще бъдат премахнати от списъците с устройства и ще спрат да получават нови криптирани съобщения.~Psi će proveriti spisak uređaja i pakete ključeva za OMEMO 2 na ovom nalogu. Ako je paket ovog uređaja oštećen, biće ponovo objavljen. Uređaji koji nemaju objavljen paket ni na jednom od dva profila biće uklonjeni sa spiskova uređaja i više neće primati nove šifrovane poruke.
+Управление на устройствата и публикуването на ключове за OMEMO~Upravljaj uređajima i objavljivanjem OMEMO ključeva
+За тази сметка няма настройки за криптиране.~Za ovaj nalog nema dostupnih podešavanja šifrovanja.
+Настройка на модул за PKCS#11~Podešavanje PKCS#11 modula
+Разрешаване на зареждането на коренови удостоверители~Dozvoli učitavanje korenskih sertifikacionih tela
+Разрешаване на защитено удостоверяване~Dozvoli zaštićenu autentifikaciju
+Ниво на запис в дневника:~Nivo beleženja u dnevnik:
+Запомняне на ПИН~Zapamti PIN
+До края на сесията~Do kraja sesije
+За определено време (в секунди):~Na određeno vreme (u sekundama):
+Модули за PKCS#11~PKCS#11 moduli
+Файл на модула:~Datoteka modula:
+Избор на файл на модула...~Potraži datoteku modula...
+Събития на слота~Događaji u slotu
+Метод:~Način:
+Автоматично определяне~Odredi automatski
+При събитие~Na događaj
+Периодична проверка~Periodična provera
+Интервал на проверка~Razmak između provera
+Без предпочитания, използване на вътрешната стойност по подразбиране~Bez posebnog izbora, koristi ugrađenu podrazumevanu vrednost
+По избор (в секунди):~Prilagođeno (u sekundama):
+Сертификатите се съхраняват като частни обекти~Sertifikati se čuvaju kao privatni objekti
+Режими на частния ключ~Režimi privatnog ključa
+Подписване~Potpiši
+Разопаковане на ключ~Raspakuj ključ
+Декриптиране~Dešifruj
+Подписване с възстановяване на съобщението~Potpiši uz mogućnost oporavka poruke
+Настройка на модула~Podešavanje modula
+Нов модул~Novi modul
+Нов модул (%1)~Novi modul (%1)
+Избор на модул за PKCS#11~Izaberi PKCS#11 modul
+Модули за PKCS#11 (*.*)~PKCS#11 moduli (*.*)
+Съобщението на приставката не е изпратено, защото не можа да бъде криптирано.~Poruka dodatka nije poslata jer nije mogla da se šifruje.
+парола~lozinka
+паролна фраза~pristupna fraza
+ПИН~PIN
+токена „%1“~token „%1“
+Въведете %1 за %2~Unesite podatak „%1“ za %2
+Въведете %1 за %2:~Unesite podatak „%1“ za %2:
+Въведете %1:~Unesite podatak „%1“:
+Осигурете достъп до %1 (от %2)~Omogućite pristup za %1 (od %2)
+Поставете токена „%1“~Umetnite token „%1“
+%1 и натиснете OK.~%1 i kliknite na U redu.
+Подкана~Upit
+Няма удостоверен действителен JID за подателя %1 от историята на стаята~Nema potvrđenog stvarnog JID-a za pošiljaoca %1 iz istorije grupne sobe
+Кешираното съобщение от стаята не може да се прочете~Nije moguće pročitati keširanu poruku iz sobe
+Не може да се създаде сесия за декриптиране на историята на стаята~Nije moguće napraviti sesiju za dešifrovanje istorije sobe
+Ключът за криптирания файл не е изпратен, защото не можа да бъде криптиран.~Ključ šifrovane datoteke nije poslat jer nije bilo moguće šifrovati ključ.
+Относно Psi&Media~O programu Psi&Media
+Файловете не могат да се споделят, защото избраният метод за криптиране не е достъпен.~Deljenje datoteka nije moguće jer izabrani način šifrovanja nije dostupan.
+Криптираният файл е качен, но защитената доставка не е достъпна. Ключът му не е изпратен.~Šifrovana datoteka je otpremljena, ali bezbedna isporuka nije dostupna. Ključ datoteke nije poslat.
+Разговорът се промени при изпращането на файла. Останалите съобщения не са изпратени.~Razgovor se promenio tokom slanja datoteke. Preostale poruke nisu poslate.
+Устройства и отпечатъци…~Uređaji i otisci…
+Преглед на устройствата за OMEMO — %1~Pregled OMEMO uređaja — %1
+Прегледайте новите ключове за самоличност и заявките за поправка на сесии. Докато списъкът е отворен, към него се добавят новооткритите устройства.~Pregledajte nove ključeve identiteta i zahteve za popravku sesija. Novootkriveni uređaji dodaju se na spisak dok je otvoren.
+„Доверие / одобряване на избраните“ потвърждава отбелязаните самоличности и разрешава поправка на сесията само за редовете, отбелязани за поправка. Поправката не възстановява пропуснатото съобщение. „Не сега“ оставя непотвърдените самоличности без промяна.~„Veruj / odobri izabrano“ potvrđuje označene identitete i dozvoljava popravku sesije samo za redove označene za popravku. Popravka ne može da vrati propuštenu poruku. „Ne sada“ ostavlja nerešene identitete nepromenjene.
+Доверие / одобряване на избраните~Veruj / odobri izabrano
+Проверка на самоличността~Proveri identitet
+Съобщението не можа да се декриптира. Може да е необходима поправка на сесията за криптиране с това устройство (%1)~Poruka nije mogla da se dešifruje. Možda je potrebna popravka sesije šifrovanja sa ovim uređajem (%1)
+Избраният метод за криптиране не поддържа групови разговори~Izabrani način šifrovanja ne podržava grupni razgovor
+Проверка на изискванията за криптиране в стаята~Provera uslova za šifrovanje u sobi
+Този метод за криптиране изисква стая само за членове~Ovaj način šifrovanja zahteva sobu samo za članove
+Този метод за криптиране изисква стая без анонимност~Ovaj način šifrovanja zahteva sobu u kojoj učesnici nisu anonimni
+Сървърът на тази сметка не може да публикува ключове за OMEMO 2 за групови разговори~Server ovog naloga ne može da objavi OMEMO 2 ključeve za grupne razgovore
+Профилът за OMEMO 2 не е готов за групови разговори~Profil OMEMO 2 nije spreman za grupni razgovor
+Избраният метод за криптиране не е достъпен.~Izabrani način šifrovanja nije dostupan.
+Допълнителни действия~Dodatne radnje
+Споделяне на текста при писане (RTT)~Deli tekst tokom kucanja (RTT)
+Споделянето на текст в реално време е изключено. Можете да го включите по всяко време.~Deljenje teksta u realnom vremenu je isključeno. Možete ga uključiti u svakom trenutku.
+Споделяте текст в реално време. Събеседникът ви решава сам дали също да споделя текста си.~Delite tekst u realnom vremenu. Sagovornik sam odlučuje da li će i on deliti svoj tekst.
