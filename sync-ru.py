@@ -92,20 +92,13 @@ def fields(msg):
     return tuple(n.text or '' for n in tr) if len(tr) else (tr.text or '',)
 
 import base64,zlib
-out=Path('after')
-out.mkdir(exist_ok=True)
 stats=stat()
-for lang in ['es','it','pt_BR']:
-    raw=fetch(lang)
-    server=index(raw)
-    base=index(Path('translations/psi_'+lang+'.ts').read_bytes())
-    delta=[]
-    for k,m in server.items():
-        if k in base and fields(base[k])==fields(m) and base[k].find('translation').get('type') is None:continue
-        delta.append((k,fields(m),m.find('translation').get('type')))
-    print('PROOF',lang,len(server),stats[lang]['translated_strings'],len(delta),Counter(k[2] for k in delta))
-    (out/(lang+'.ts')).write_bytes(raw)
-    blob=base64.b64encode(zlib.compress(json.dumps(delta,ensure_ascii=False).encode())).decode()
-    print('AUDIT',lang,len(blob),hashlib.sha256(blob.encode()).hexdigest())
-    for i in range(0,len(blob),3000):
-        print('CAT64',lang,blob[i:i+3000])
+rank=sorted((v['total_strings']-v['translated_strings'],l) for l,v in stats.items())
+print('AUDIT',rank)
+for n,l in [(n,l) for n,l in rank if n and l!='en'][:4]:
+    raw=fetch(l)
+    a=index(raw)
+    keys=[k for k,v in a.items() if not any(fields(v))]
+    print('AUDIT',l,len(keys),Counter(len(fields(v)) for k,v in a.items() if k[3]=='yes'))
+    blob=base64.b64encode(zlib.compress(json.dumps(keys).encode())).decode()
+    for i in range(0,len(blob),3000):print('GAPS',l,blob[i:i+3000])
