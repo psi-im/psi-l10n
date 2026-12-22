@@ -167,7 +167,7 @@ def sync(lang,proposals):
         tr=msg.find('translation')
         if tr is None:tr=ET.SubElement(msg,'translation')
         tr.clear()
-        if len(vals)==1:tr.text=vals[0]
+        if k[3]!='yes':tr.text=vals[0]
         else:
             for v in vals:ET.SubElement(tr,'numerusform').text=v
         pending[k]=vals
@@ -187,6 +187,7 @@ def sync(lang,proposals):
     now=index(raw)
     changed=[k for k,m in baseline.items() if any(fields(m)) and fields(now[k])!=fields(m)]
     failed=[k for k,v in pending.items() if fields(now[k])!=v]
+    for k in failed[:3]:print('DIFF',k,fields(now[k]))
     print('PROOF',lang,'previous changed',len(changed),'not verified',len(failed),failed[:3])
     assert not changed and not failed
 
