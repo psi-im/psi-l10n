@@ -121,6 +121,7 @@ def run(args):
     delta = prepare(remote, local)
     updates = entries(delta)
     print('Server entries:', len(remote), 'empty matches to fill:', len(updates))
+    print('Local keys missing on server:', len(local.keys() - remote.keys()))
     if args.publish and updates:
         fresh = entries(pull())
         if remote.keys() != fresh.keys() or any(forms(m) != forms(fresh[k]) for k,m in remote.items()):
@@ -154,7 +155,7 @@ if __name__ == '__main__':
     args = parser.parse_args()
     token = os.environ.get('TX_TOKEN') or (getpass.getpass('Transifex API token: ') if os.isatty(0) else '')
     if not token:
-        raise SystemExit('Missing TX_TOKEN')
+        raise SystemExit('Missing TX_TOKEN in the transifex environment')
     try:
         run(args)
     except urllib.error.HTTPError as exc:
