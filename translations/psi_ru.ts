@@ -5223,7 +5223,7 @@ Importantly: a large part of the options are important system settings. These re
     </message>
     <message>
         <source>Ready</source>
-        <translation> </translation>
+        <translation>Готово</translation>
     </message>
     <message>
         <source>Error</source>
@@ -24969,7 +24969,7 @@ Reason: %1</source>
     </message>
     <message>
         <source>Next</source>
-        <translation>Далее</translation>
+        <translation>Следующее</translation>
     </message>
     <message>
         <source>Retry loading this item (including download if needed)</source>
@@ -26283,6 +26283,17 @@ Latest published version: %2</source>
     <message>
         <source>Invalid roster delimiter result</source>
         <translation>Некорректный ответ на запрос разделителя групп ростера</translation>
+    </message>
+</context>
+<context>
+    <name>ImageViewer</name>
+    <message>
+        <source>All files (*)</source>
+        <translation>Все файлы (*)</translation>
+    </message>
+    <message>
+        <source>Error</source>
+        <translation>Ошибка</translation>
     </message>
 </context>
 </TS>
