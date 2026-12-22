@@ -1993,6 +1993,14 @@ To invite a friend for a game, you can use contact menu item or the button on th
         <source>Name:</source>
         <translation>Имя:</translation>
     </message>
+    <message>
+        <source>Keep local message history</source>
+        <translation>Хранить историю сообщений на этом устройстве</translation>
+    </message>
+    <message>
+        <source>Store this room\&apos;s messages on this device when account history logging is enabled.</source>
+        <translation>Сохранять сообщения этой конференции на устройстве, если в настройках учётной записи включено ведение истории.</translation>
+    </message>
 </context>
 <context>
     <name>BookmarkManageDlg</name>
@@ -2682,6 +2690,10 @@ Do you still want to close the window?</source>
     <message>
         <source>%1 encryption is enabled</source>
         <translation>Шифрование %1 включено</translation>
+    </message>
+    <message>
+        <source>Message NOT sent: %1</source>
+        <translation>Сообщение НЕ отправлено: %1</translation>
     </message>
 </context>
 <context>
@@ -4209,6 +4221,10 @@ Proceed?</source>
         <source>Unable to decrypt archived message</source>
         <translation>Не удалось расшифровать сообщение из архива</translation>
     </message>
+    <message>
+        <source>This message was not encrypted for your device</source>
+        <translation>Это сообщение не было зашифровано для вашего устройства</translation>
+    </message>
 </context>
 <context>
     <name>EditItemDlg</name>
@@ -5362,12 +5378,28 @@ that outgoing TCP connections are allowed.</source>
         <source>requires compliant client</source>
         <translation>требует совместимого клиента</translation>
     </message>
+    <message>
+        <source>Require encrypted file transfer</source>
+        <translation>Требовать шифрования при передаче файлов</translation>
+    </message>
+    <message>
+        <source>Require an encrypted file source. In an encrypted chat, HTTP uploads remain encrypted even when this option is unchecked.</source>
+        <translation>Требовать зашифрованный источник файла. В зашифрованном чате файлы перед отправкой по HTTP шифруются даже при отключённой настройке.</translation>
+    </message>
+    <message>
+        <source>The file is unavailable for sharing</source>
+        <translation>Файл недоступен для отправки</translation>
+    </message>
 </context>
 <context>
     <name>FileShareDownloader</name>
     <message>
         <source>The file is larger than the automatic download limit</source>
         <translation>Файл превышает предел автоматической загрузки</translation>
+    </message>
+    <message>
+        <source>Media exceeds the requested size limit</source>
+        <translation>Медиафайл превышает заданный предел размера</translation>
     </message>
 </context>
 <context>
@@ -5386,6 +5418,22 @@ that outgoing TCP connections are allowed.</source>
     <message>
         <source>Failed to publish on HttpUpload service</source>
         <translation type="vanished">Не удалось опубликовать через сервис HttpUpload</translation>
+    </message>
+    <message>
+        <source>The file is unavailable for sharing</source>
+        <translation>Файл недоступен для отправки</translation>
+    </message>
+    <message>
+        <source>The file is already being published</source>
+        <translation>Файл уже публикуется</translation>
+    </message>
+    <message>
+        <source>The file has no usable content metadata</source>
+        <translation>Нет подходящих метаданных о содержимом файла</translation>
+    </message>
+    <message>
+        <source>No usable file source</source>
+        <translation>Нет доступного источника файла</translation>
     </message>
 </context>
 <context>
@@ -5418,6 +5466,10 @@ that outgoing TCP connections are allowed.</source>
         <source>Incomplete media download</source>
         <translation>Неполная загрузка медиаданных</translation>
     </message>
+    <message>
+        <source>Cannot start file download</source>
+        <translation>Не удалось начать скачивание файла</translation>
+    </message>
 </context>
 <context>
     <name>FileSharingPublication</name>
@@ -5444,6 +5496,42 @@ that outgoing TCP connections are allowed.</source>
     <message>
         <source>Failed to publish on HttpUpload service: %1</source>
         <translation>Не удалось опубликовать на службе HttpUpload: %1</translation>
+    </message>
+    <message>
+        <source>The account is unavailable</source>
+        <translation>Учётная запись недоступна</translation>
+    </message>
+    <message>
+        <source>HTTP upload service is unavailable</source>
+        <translation>Служба загрузки по HTTP недоступна</translation>
+    </message>
+    <message>
+        <source>Encrypted file publication is unavailable</source>
+        <translation>Публикация зашифрованных файлов недоступна</translation>
+    </message>
+    <message>
+        <source>The file is too large for encrypted HTTP upload</source>
+        <translation>Файл слишком велик для отправки с шифрованием по HTTP</translation>
+    </message>
+    <message>
+        <source>Cannot read the file for encrypted upload</source>
+        <translation>Не удалось прочитать файл для отправки с шифрованием</translation>
+    </message>
+    <message>
+        <source>HTTP upload did not finish</source>
+        <translation>Загрузка по HTTP не завершена</translation>
+    </message>
+    <message>
+        <source>HTTP upload failed: %1</source>
+        <translation>Ошибка загрузки по HTTP: %1</translation>
+    </message>
+    <message>
+        <source>Encrypted file sharing requires an HTTPS download URL</source>
+        <translation>Для передачи зашифрованного файла нужна ссылка для скачивания по HTTPS</translation>
+    </message>
+    <message>
+        <source>The encrypted HTTP URL is invalid</source>
+        <translation>Некорректный HTTP-адрес зашифрованного файла</translation>
     </message>
 </context>
 <context>
@@ -5703,6 +5791,14 @@ Reason: %3</source>
     <message>
         <source>&lt;a href=&quot;https://psi-im.org/wiki/doku.php?id=en:plugins#content_downloader_plugin&quot;&gt;Wiki (Online)&lt;/a&gt;</source>
         <translation>&lt;a href=&quot;https://psi-im.org/wiki/doku.php?id=en:plugins#content_downloader_plugin&quot;&gt;Описание (в интернете)&lt;/a&gt;</translation>
+    </message>
+    <message>
+        <source>Invalid content preview.</source>
+        <translation>Некорректные данные предпросмотра.</translation>
+    </message>
+    <message>
+        <source>Install Skin</source>
+        <translation>Установить оформление</translation>
     </message>
 </context>
 <context>
@@ -6114,6 +6210,94 @@ Reason: %1</source>
         <source>Archive response omitted the requested index</source>
         <translation>В ответе архива отсутствует запрошенный индекс</translation>
     </message>
+    <message>
+        <source>Could not retract a message as moderator: %1</source>
+        <translation>Не удалось отозвать сообщение от имени модератора: %1</translation>
+    </message>
+    <message>
+        <source>Could not decrypt %1 message from %2: %3</source>
+        <translation>Не удалось расшифровать сообщение %1 от %2: %3</translation>
+    </message>
+    <message>
+        <source>Encryption</source>
+        <translation>Шифрование</translation>
+    </message>
+    <message>
+        <source>The room topic was not sent: no active XMPP stream.</source>
+        <translation>Тема конференции не отправлена. Нет активного потока XMPP.</translation>
+    </message>
+    <message>
+        <source>Keep local message history</source>
+        <translation>Хранить историю сообщений на этом устройстве</translation>
+    </message>
+    <message>
+        <source>Store this room&apos;s messages on this device when account history logging is enabled.</source>
+        <translation>Сохранять сообщения этой конференции на устройстве, если в настройках учётной записи включено ведение истории.</translation>
+    </message>
+    <message>
+        <source>Cannot share files: the selected room encryption method is unavailable.</source>
+        <translation>Невозможно отправить файлы. Выбранный способ шифрования в конференции недоступен.</translation>
+    </message>
+    <message>
+        <source>Encryption changed while uploading the file. Its key was not sent.</source>
+        <translation>Во время загрузки файла изменились настройки шифрования. Ключ файла не отправлен.</translation>
+    </message>
+    <message>
+        <source>Select encryption method</source>
+        <translation>Выберите способ шифрования</translation>
+    </message>
+    <message>
+        <source>Encrypted file was uploaded, but the room is not ready for secure delivery. Its key was not sent.</source>
+        <translation>Зашифрованный файл загружен, но конференция не готова к защищённой передаче. Ключ файла не отправлен.</translation>
+    </message>
+    <message>
+        <source>Room membership or encryption policy changed</source>
+        <translation>Изменился состав участников или правила шифрования конференции</translation>
+    </message>
+    <message>
+        <source>The room is not connected</source>
+        <translation>Нет подключения к конференции</translation>
+    </message>
+    <message>
+        <source>Encryption: %1</source>
+        <translation>Шифрование: %1</translation>
+    </message>
+    <message>
+        <source>Encryption: %1 (%2)</source>
+        <translation>Шифрование: %1 (%2)</translation>
+    </message>
+    <message>
+        <source>Encrypted message was NOT sent: %1</source>
+        <translation>Зашифрованное сообщение НЕ отправлено: %1</translation>
+    </message>
+    <message>
+        <source>The room encryption selection changed</source>
+        <translation>Изменился выбранный способ шифрования конференции</translation>
+    </message>
+    <message>
+        <source>The room has no known member JIDs</source>
+        <translation>JID участников конференции неизвестны</translation>
+    </message>
+    <message>
+        <source>Encrypted message was NOT sent: the room encryption policy changed</source>
+        <translation>Зашифрованное сообщение НЕ отправлено. Изменились правила шифрования конференции</translation>
+    </message>
+    <message>
+        <source>Encrypted message was NOT sent: no active XMPP stream</source>
+        <translation>Зашифрованное сообщение НЕ отправлено. Нет активного потока XMPP</translation>
+    </message>
+    <message>
+        <source>Encrypted message was NOT sent: the room encryption session is unavailable</source>
+        <translation>Зашифрованное сообщение НЕ отправлено. Сеанс шифрования конференции недоступен</translation>
+    </message>
+    <message>
+        <source>Encrypted messages cannot be read by the following absent members because they have no published encryption devices: %1</source>
+        <translation>Следующие отсутствующие участники не смогут прочитать зашифрованные сообщения, поскольку не опубликовали сведения об устройствах шифрования: %1</translation>
+    </message>
+    <message>
+        <source>Plugins</source>
+        <translation>Плагины</translation>
+    </message>
 </context>
 <context>
     <name>GCMainDlg::Private</name>
@@ -6128,6 +6312,14 @@ Reason: %1</source>
     <message>
         <source>Room membership lost; attempting to rejoin.</source>
         <translation>Утрачено членство в комнате; попытка повторно войти.</translation>
+    </message>
+    <message>
+        <source>Room Topic</source>
+        <translation>Тема конференции</translation>
+    </message>
+    <message>
+        <source>The room topic is not end-to-end encrypted. Send it anyway?</source>
+        <translation>Тема конференции передаётся без сквозного шифрования. Всё равно отправить?</translation>
     </message>
 </context>
 <context>
@@ -6976,6 +7168,10 @@ To invite a friend for a game, you can use contact menu item or the button on th
         <source>Any Script</source>
         <translation>Любой скрипт</translation>
     </message>
+    <message>
+        <source>The room topic is not end-to-end encrypted.</source>
+        <translation>Тема конференции передаётся без сквозного шифрования.</translation>
+    </message>
 </context>
 <context>
     <name>HTMLTextMenu</name>
@@ -7157,6 +7353,106 @@ To invite a friend for a game, you can use contact menu item or the button on th
         <source>No matches were found</source>
         <translation>Совпадений не найдено</translation>
     </message>
+    <message>
+        <source>Back to results</source>
+        <translation>К результатам</translation>
+    </message>
+    <message>
+        <source>Continue scanning</source>
+        <translation>Продолжить просмотр архива</translation>
+    </message>
+    <message>
+        <source>Cancel request</source>
+        <translation>Отменить запрос</translation>
+    </message>
+    <message>
+        <source>Local history</source>
+        <translation>Локальная история</translation>
+    </message>
+    <message>
+        <source>Server archive</source>
+        <translation>Серверный архив</translation>
+    </message>
+    <message>
+        <source>Scan server archive</source>
+        <translation>Просмотреть серверный архив</translation>
+    </message>
+    <message>
+        <source>Server archive uses advertised full-text search when available. Scan reads bounded MAM pages and matches readable messages locally.</source>
+        <translation>Если сервер поддерживает полнотекстовый поиск, поиск по архиву выполняется на сервере. При просмотре архива страницы MAM загружаются поочерёдно, а поиск по доступным для чтения сообщениям выполняется на устройстве.</translation>
+    </message>
+    <message>
+        <source>Request cancelled</source>
+        <translation>Запрос отменён</translation>
+    </message>
+    <message>
+        <source>Local history changed. Refresh to search again.</source>
+        <translation>Локальная история изменилась. Обновите результаты, чтобы повторить поиск.</translation>
+    </message>
+    <message>
+        <source>Account is offline. Local history is still available.</source>
+        <translation>Учётная запись не в сети. Локальная история по-прежнему доступна.</translation>
+    </message>
+    <message>
+        <source>Server archive is unavailable while offline or for this selection.</source>
+        <translation>Серверный архив недоступен без подключения или для выбранных параметров.</translation>
+    </message>
+    <message>
+        <source>Could not discover archive capabilities: %1</source>
+        <translation>Не удалось определить возможности архива: %1</translation>
+    </message>
+    <message>
+        <source>This archive does not advertise MAM.</source>
+        <translation>Этот архив не заявляет о поддержке MAM.</translation>
+    </message>
+    <message>
+        <source>Archive pagination did not advance</source>
+        <translation>Не удалось перейти к следующей странице архива</translation>
+    </message>
+    <message>
+        <source>Loading server archive…</source>
+        <translation>Загрузка серверного архива…</translation>
+    </message>
+    <message>
+        <source>Message context</source>
+        <translation>Контекст сообщения</translation>
+    </message>
+    <message>
+        <source>%1 results loaded</source>
+        <translation>Загружено результатов: %1</translation>
+    </message>
+    <message>
+        <source>%1 messages loaded</source>
+        <translation>Загружено сообщений: %1</translation>
+    </message>
+    <message>
+        <source>Around %1.</source>
+        <translation>Вблизи %1.</translation>
+    </message>
+    <message>
+        <source>Server full-text search cannot search encrypted message bodies.</source>
+        <translation>Полнотекстовый поиск на сервере недоступен для содержимого зашифрованных сообщений.</translation>
+    </message>
+    <message>
+        <source>Matching readable messages locally, one bounded archive page at a time.</source>
+        <translation>Поиск на устройстве по доступным для чтения сообщениям выполняется постранично.</translation>
+    </message>
+    <message>
+        <source>Some encrypted messages have no available plaintext and were not searched.</source>
+        <translation>Некоторые сообщения не удалось расшифровать, поэтому поиск по ним не выполнялся.</translation>
+    </message>
+    <message>
+        <source>No new visible messages in this batch. Scroll or continue scanning.</source>
+        <translation>На этой странице нет новых видимых сообщений. Прокрутите список или продолжите просмотр архива.</translation>
+    </message>
+    <message>
+        <source>Scroll to load more.</source>
+        <translation>Прокрутите список, чтобы загрузить ещё.</translation>
+    </message>
+    <message>
+        <source>End of this search.</source>
+        <translation>Поиск завершён.</translation>
+    </message>
 </context>
 <context>
     <name>HistoryImport</name>
@@ -7285,6 +7581,42 @@ You can select or deselect a contact for history removal from the context menu o
     <message>
         <source>Could not persist archive page</source>
         <translation>Не удалось сохранить страницу архива</translation>
+    </message>
+    <message>
+        <source>Could not read cached archive page</source>
+        <translation>Не удалось прочитать кэшированную страницу архива</translation>
+    </message>
+    <message>
+        <source>Could not read cached archive message</source>
+        <translation>Не удалось прочитать кэшированное сообщение архива</translation>
+    </message>
+    <message>
+        <source>Invalid archive message</source>
+        <translation>Недопустимое сообщение архива</translation>
+    </message>
+    <message>
+        <source>Invalid archive conversation</source>
+        <translation>Недопустимая беседа архива</translation>
+    </message>
+    <message>
+        <source>Could not check locally deleted messages</source>
+        <translation>Не удалось проверить локально удалённые сообщения</translation>
+    </message>
+    <message>
+        <source>Cached archive positions changed</source>
+        <translation>Кэшированные позиции архива изменились</translation>
+    </message>
+    <message>
+        <source>Server archive is unavailable while offline</source>
+        <translation>Серверный архив недоступен без подключения</translation>
+    </message>
+    <message>
+        <source>Could not read local message plaintext</source>
+        <translation>Не удалось прочитать расшифрованный текст сообщения на устройстве</translation>
+    </message>
+    <message>
+        <source>Could not persist archive search results</source>
+        <translation>Не удалось сохранить результаты поиска по архиву</translation>
     </message>
 </context>
 <context>
@@ -8007,6 +8339,18 @@ Note: To work correctly, the option options.ui.chat.central-toolbar  must be set
         <source>Status</source>
         <translation>Статус</translation>
     </message>
+    <message>
+        <source>Gender:</source>
+        <translation>Пол:</translation>
+    </message>
+    <message>
+        <source>Male</source>
+        <translation>Мужской</translation>
+    </message>
+    <message>
+        <source>Female</source>
+        <translation>Женский</translation>
+    </message>
 </context>
 <context>
     <name>InfoDlg</name>
@@ -8180,6 +8524,70 @@ Reason: %1</source>
     <message>
         <source>Details</source>
         <translation>Подробности</translation>
+    </message>
+    <message>
+        <source>Device</source>
+        <translation>Устройство</translation>
+    </message>
+    <message>
+        <source>ID</source>
+        <translation>Идентификатор</translation>
+    </message>
+    <message>
+        <source>Profile</source>
+        <translation>Профиль</translation>
+    </message>
+    <message>
+        <source>Trust</source>
+        <translation>Доверять</translation>
+    </message>
+    <message>
+        <source>Fingerprint</source>
+        <translation>Отпечаток</translation>
+    </message>
+    <message>
+        <source>Do not trust</source>
+        <translation>Не доверять</translation>
+    </message>
+    <message>
+        <source>Copy fingerprint</source>
+        <translation>Копировать отпечаток</translation>
+    </message>
+    <message>
+        <source>Copy legacy fingerprint</source>
+        <translation>Копировать отпечаток старого формата</translation>
+    </message>
+    <message>
+        <source>OMEMO</source>
+        <translation>OMEMO</translation>
+    </message>
+    <message>
+        <source>Could not save the trust decision.</source>
+        <translation>Не удалось сохранить решение о доверии.</translation>
+    </message>
+    <message>
+        <source>This device</source>
+        <translation>Это устройство</translation>
+    </message>
+    <message>
+        <source>Local</source>
+        <translation>Локально</translation>
+    </message>
+    <message>
+        <source>Own key</source>
+        <translation>Собственный ключ</translation>
+    </message>
+    <message>
+        <source>Unnamed device</source>
+        <translation>Устройство без имени</translation>
+    </message>
+    <message>
+        <source> (inactive)</source>
+        <translation> (неактивно)</translation>
+    </message>
+    <message>
+        <source>Legacy OMEMO</source>
+        <translation>Устаревший OMEMO</translation>
     </message>
 </context>
 <context>
@@ -8422,6 +8830,10 @@ to play battleship. He wants to play %2.</source>
     <message>
         <source>Jingle file transfer is disabled</source>
         <translation>Передача файлов Jingle отключена</translation>
+    </message>
+    <message>
+        <source>Jingle download failed: %1</source>
+        <translation>Ошибка скачивания через Jingle: %1</translation>
     </message>
 </context>
 <context>
@@ -8881,6 +9293,26 @@ Reason: %1</source>
         <source>Failed to perform operation: </source>
         <translation>Ошибка выполнения операции: </translation>
     </message>
+    <message>
+        <source>Room membership discovery is unavailable</source>
+        <translation>Не удалось определить состав участников конференции</translation>
+    </message>
+    <message>
+        <source>Could not retrieve the MUC membership list</source>
+        <translation>Не удалось получить список участников конференции</translation>
+    </message>
+    <message>
+        <source>A MUC affiliation entry has no real JID</source>
+        <translation>В записи об участнике конференции отсутствует настоящий JID</translation>
+    </message>
+    <message>
+        <source>Conflicting MUC affiliations for %1</source>
+        <translation>Противоречивые сведения о принадлежности к конференции для %1</translation>
+    </message>
+    <message>
+        <source>The MUC membership snapshot is no longer valid</source>
+        <translation>Список участников конференции устарел</translation>
+    </message>
 </context>
 <context>
     <name>MUCReasonsEditor</name>
@@ -9046,6 +9478,164 @@ Incoming event(s) from:</source>
     <message>
         <source>Enable Sounds</source>
         <translation>Включить звуки</translation>
+    </message>
+    <message>
+        <source>CMS Signer</source>
+        <translation>Подпись CMS</translation>
+    </message>
+    <message>
+        <source>Keyring</source>
+        <translation>Связка ключей</translation>
+    </message>
+    <message>
+        <source>Authorities</source>
+        <translation>Центры сертификации</translation>
+    </message>
+    <message>
+        <source>Text:</source>
+        <translation>Пояснение:</translation>
+    </message>
+    <message>
+        <source>Signature:</source>
+        <translation>Подпись:</translation>
+    </message>
+    <message>
+        <source>&amp;Sign</source>
+        <translation>&amp;Подписать</translation>
+    </message>
+    <message>
+        <source>&amp;Verify</source>
+        <translation>П&amp;роверить</translation>
+    </message>
+    <message>
+        <source>&amp;File</source>
+        <translation>&amp;Файл</translation>
+    </message>
+    <message>
+        <source>Load Identity From &amp;File...</source>
+        <translation>Загрузить удостоверение из &amp;файла…</translation>
+    </message>
+    <message>
+        <source>Load Identity From &amp;Storage Device...</source>
+        <translation>Загрузить удостоверение с &amp;носителя…</translation>
+    </message>
+    <message>
+        <source>&amp;Quit</source>
+        <translation>&amp;Выход</translation>
+    </message>
+    <message>
+        <source>About CMS Signer</source>
+        <translation>О программе подписи CMS</translation>
+    </message>
+    <message>
+        <source>Configure &amp;PKCS#11 Modules...</source>
+        <translation>Настроить модули &amp;PKCS#11…</translation>
+    </message>
+    <message>
+        <source>Load &amp;Authority...</source>
+        <translation>Загрузить сертификат &amp;центра сертификации…</translation>
+    </message>
+    <message>
+        <source>&amp;View</source>
+        <translation>&amp;Просмотреть</translation>
+    </message>
+    <message>
+        <source>Re&amp;name</source>
+        <translation>П&amp;ереименовать</translation>
+    </message>
+    <message>
+        <source>Rem&amp;ove</source>
+        <translation>&amp;Удалить</translation>
+    </message>
+    <message>
+        <source>Open File</source>
+        <translation>Открыть файл</translation>
+    </message>
+    <message>
+        <source>X.509 Identities (*.p12 *.pfx)</source>
+        <translation>Удостоверения X.509 (*.p12 *.pfx)</translation>
+    </message>
+    <message>
+        <source>X.509 Certificates (*.pem *.crt)</source>
+        <translation>Сертификаты X.509 (*.pem *.crt)</translation>
+    </message>
+    <message>
+        <source>Error</source>
+        <translation>Ошибка</translation>
+    </message>
+    <message>
+        <source>Error opening certificate file.</source>
+        <translation>Ошибка открытия файла сертификата.</translation>
+    </message>
+    <message>
+        <source>User added</source>
+        <translation>Пользователь добавлен</translation>
+    </message>
+    <message>
+        <source>This signature was made by a previously unknown user, and so the user has now been added to the keyring as &quot;%1&quot;.</source>
+        <translation>Эту подпись создал ранее неизвестный пользователь. Он добавлен в связку ключей под именем «%1».</translation>
+    </message>
+    <message>
+        <source>No provider available supporting standard PKCS#11 configuration.</source>
+        <translation>Нет поставщика с поддержкой стандартной настройки PKCS#11.</translation>
+    </message>
+    <message>
+        <source>CMS Signer version %1 by Justin Karneges</source>
+        <translation>Подпись CMS, версия %1. Автор — Джастин Карнегес</translation>
+    </message>
+    <message>
+        <source>A simple tool for creating and verifying digital signatures.</source>
+        <translation>Простая программа для создания и проверки цифровых подписей.</translation>
+    </message>
+    <message>
+        <source>Using QCA version %1</source>
+        <translation>Используется QCA версии %1</translation>
+    </message>
+    <message>
+        <source>Icons by Jason Kim</source>
+        <translation>Значки — Джейсон Ким</translation>
+    </message>
+    <message>
+        <source>Verify</source>
+        <translation>Проверить</translation>
+    </message>
+    <message>
+        <source>Signature verified successfully.</source>
+        <translation>Подпись успешно проверена.</translation>
+    </message>
+    <message>
+        <source>Self-signed certificate</source>
+        <translation>Самоподписанный сертификат</translation>
+    </message>
+    <message>
+        <source>&lt;qt&gt;The signature is made by an unknown user, and the certificate is self-signed.&lt;br&gt;
+&lt;br&gt;
+&lt;nobr&gt;Common Name: %1&lt;/nobr&gt;&lt;br&gt;
+&lt;nobr&gt;SHA1 Fingerprint: %2&lt;/nobr&gt;&lt;br&gt;
+&lt;br&gt;
+Trust the certificate?&lt;/qt&gt;</source>
+        <translation>&lt;qt&gt;Подпись принадлежит неизвестному пользователю, сертификат самоподписанный.&lt;br&gt;
+&lt;br&gt;
+&lt;nobr&gt;Общее имя: %1&lt;/nobr&gt;&lt;br&gt;
+&lt;nobr&gt;Отпечаток SHA1: %2&lt;/nobr&gt;&lt;br&gt;
+&lt;br&gt;
+Доверять сертификату?&lt;/qt&gt;</translation>
+    </message>
+    <message>
+        <source>No support for CMS is available.  Please install an appropriate QCA plugin, such as qca-ossl.</source>
+        <translation>Поддержка CMS недоступна. Установите подходящий модуль QCA, например qca-ossl.</translation>
+    </message>
+    <message>
+        <source>About PsiMedia</source>
+        <translation>О PsiMedia</translation>
+    </message>
+    <message>
+        <source>Update Psi</source>
+        <translation>Обновить Psi</translation>
+    </message>
+    <message>
+        <source>Check for updates</source>
+        <translation>Проверить наличие обновлений</translation>
     </message>
 </context>
 <context>
@@ -9272,6 +9862,66 @@ Size: %2</source>
     <message>
         <source>%1 selected</source>
         <translation>Выбрано: %1</translation>
+    </message>
+    <message>
+        <source>Delete locally</source>
+        <translation>Удалить локально</translation>
+    </message>
+    <message>
+        <source>Remove this message from this device. Cached files are kept.</source>
+        <translation>Удалить это сообщение с этого устройства. Кэшированные файлы сохранятся.</translation>
+    </message>
+    <message>
+        <source>Remove selected messages from this device. Cached files are kept.</source>
+        <translation>Удалить выбранные сообщения с этого устройства. Файлы в кэше сохранятся.</translation>
+    </message>
+    <message>
+        <source>Retract</source>
+        <translation>Отозвать</translation>
+    </message>
+    <message>
+        <source>Request retraction for eligible selected messages.</source>
+        <translation>Запросить отзыв тех выбранных сообщений, которые можно отозвать.</translation>
+    </message>
+    <message>
+        <source>Typing</source>
+        <translation>Печатает</translation>
+    </message>
+    <message>
+        <source>Waiting for refresh</source>
+        <translation>Ожидание обновления</translation>
+    </message>
+    <message>
+        <source>Preview image</source>
+        <translation>Предпросмотр изображения</translation>
+    </message>
+    <message>
+        <source>Copy file link</source>
+        <translation>Копировать ссылку на файл</translation>
+    </message>
+    <message>
+        <source>Copy selected messages</source>
+        <translation>Копировать выбранные сообщения</translation>
+    </message>
+    <message>
+        <source>Retract messages</source>
+        <translation>Отозвать сообщения</translation>
+    </message>
+    <message>
+        <source>Only eligible messages will be retracted. Other selected messages are left unchanged.</source>
+        <translation>Будут отозваны только те сообщения, которые можно отозвать. Остальные выбранные сообщения останутся без изменений.</translation>
+    </message>
+    <message>
+        <source>Clear selection</source>
+        <translation>Снять выделение</translation>
+    </message>
+    <message>
+        <source>Show surrounding messages</source>
+        <translation>Показать соседние сообщения</translation>
+    </message>
+    <message>
+        <source>Some messages could not be loaded from local history.</source>
+        <translation>Некоторые сообщения не удалось загрузить из локальной истории.</translation>
     </message>
 </context>
 <context>
@@ -9584,6 +10234,18 @@ Details: %1</source>
     <message>
         <source>Unexpected HTTP status</source>
         <translation>Неожиданный статус HTTP</translation>
+    </message>
+    <message>
+        <source>Media exceeds the requested size limit</source>
+        <translation>Медиафайл превышает заданный предел размера</translation>
+    </message>
+    <message>
+        <source>Cannot store encrypted media</source>
+        <translation>Не удалось сохранить зашифрованный медиафайл</translation>
+    </message>
+    <message>
+        <source>Cannot retain authenticated media</source>
+        <translation>Не удалось сохранить проверенный медиафайл</translation>
     </message>
 </context>
 <context>
@@ -10540,6 +11202,34 @@ Reason: %1.</source>
     <message>
         <source>Send messages in deprecated XHTML-IM formatting (XEP-0071)</source>
         <translation>Отправлять сообщения в устаревшем формате XHTML-IM (XEP-0071)</translation>
+    </message>
+    <message>
+        <source>Show media previews in chats</source>
+        <translation>Показывать предпросмотр медиафайлов в чатах</translation>
+    </message>
+    <message>
+        <source>Show media previews in group chats</source>
+        <translation>Показывать предпросмотр медиафайлов в групповых чатах</translation>
+    </message>
+    <message>
+        <source>Incomplete shared files</source>
+        <translation>Не полностью скачанные файлы</translation>
+    </message>
+    <message>
+        <source>Delete after inactivity:</source>
+        <translation>Удалять при отсутствии активности в течение:</translation>
+    </message>
+    <message>
+        <source> days</source>
+        <translation> дн.</translation>
+    </message>
+    <message>
+        <source>Delete now</source>
+        <translation>Удалить сейчас</translation>
+    </message>
+    <message>
+        <source>Delete inactive incomplete files. Files being played or downloaded are kept.</source>
+        <translation>Удалить не полностью скачанные файлы, которые не используются. Файлы, которые сейчас воспроизводятся или скачиваются, сохранятся.</translation>
     </message>
 </context>
 <context>
@@ -12589,6 +13279,50 @@ is online and then press &quot;Update Birthdays&quot; button. It takes some time
         <source>If enabled, Psi will send outcoming formatted messages with additional XHTML-IM (XEP-0071). Note: it&apos;s deprecated badly supported.</source>
         <translation>Если включено, Psi будет отправлять форматированные исходящие сообщения с дополнительным XHTML-IM (XEP-0071). Примечание: он устарел и плохо поддерживается.</translation>
     </message>
+    <message>
+        <source>Deleting incomplete files…</source>
+        <translation>Удаление не полностью скачанных файлов…</translation>
+    </message>
+    <message>
+        <source>Freed %1. Files in use were kept.</source>
+        <translation>Освобождено %1. Используемые файлы сохранены.</translation>
+    </message>
+    <message>
+        <source>Show images and inline audio and video players. When disabled, media is shown as file cards and downloaded only on request.</source>
+        <translation>Показывать изображения и встроенные проигрыватели аудио и видео. Если отключить, вместо них будут видны карточки файлов, а скачивание начнётся только по запросу.</translation>
+    </message>
+    <message>
+        <source>Pictures, voice messages and other media from contacts in your roster, and from your other devices, are downloaded and shown right away up to this size. Larger files and files from anyone else are downloaded only when you ask.</source>
+        <translation>Изображения, голосовые сообщения и другие медиафайлы не больше указанного размера от контактов из ростера и с других ваших устройств скачиваются и показываются сразу. Файлы большего размера и файлы от остальных отправителей скачиваются только по запросу.</translation>
+    </message>
+    <message>
+        <source>Show the number of characters in your message. This can be useful when using an SMS transport.</source>
+        <translation>Показывать количество символов в сообщении. Это удобно при использовании SMS-транспорта.</translation>
+    </message>
+    <message>
+        <source>If enabled, Psi will display incoming messages using the contact&apos;s formatting, provided through the deprecated XHTML-IM extension (XEP-0071).</source>
+        <translation>Показывать входящие сообщения с оформлением, которое собеседник передал через устаревшее расширение XHTML-IM (XEP-0071).</translation>
+    </message>
+    <message>
+        <source>If enabled, Psi will include formatting in outgoing messages using XHTML-IM (XEP-0071). This extension is deprecated and poorly supported.</source>
+        <translation>Добавлять оформление в исходящие сообщения с помощью XHTML-IM (XEP-0071). Это расширение устарело и поддерживается не всеми клиентами.</translation>
+    </message>
+    <message>
+        <source>Do nothing</source>
+        <translation>Ничего не делать</translation>
+    </message>
+    <message>
+        <source>Hide tab</source>
+        <translation>Скрыть вкладку</translation>
+    </message>
+    <message>
+        <source>Close tab</source>
+        <translation>Закрыть вкладку</translation>
+    </message>
+    <message>
+        <source>Detach tab</source>
+        <translation>Отделить вкладку</translation>
+    </message>
 </context>
 <context>
     <name>OptionsTabPlugin</name>
@@ -12899,6 +13633,26 @@ is online and then press &quot;Update Birthdays&quot; button. It takes some time
     <message>
         <source>The encryption keys of a call or whiteboard are confirmed with a trusted OMEMO device of the contact, and files are encrypted end to end (JET-OMEMO). Sessions that cannot be protected are refused instead of running unprotected. Contacts whose chat is not encrypted with OMEMO are not affected. Files to OMEMO contacts are encrypted whenever the contact supports it, also without this option.</source>
         <translation>Ключи шифрования звонка или доски для рисования подтверждаются доверенным OMEMO-устройством контакта, а файлы защищены сквозным шифрованием (JET-OMEMO). Сеансы, которые невозможно защитить, отклоняются вместо работы без защиты. Контакты, чей чат не зашифрован с помощью OMEMO, не затрагиваются. Файлы для контактов с OMEMO шифруются всегда, когда контакт это поддерживает, в том числе без этой опции.</translation>
+    </message>
+    <message>
+        <source>Published profiles:</source>
+        <translation>Опубликованные профили:</translation>
+    </message>
+    <message>
+        <source>Psi will verify this account&apos;s OMEMO 2 device list and bundles. A broken bundle for this device will be republished. Devices with no published bundle in either profile will be removed from the device lists and will stop receiving new encrypted messages.</source>
+        <translation>Psi проверит список устройств OMEMO 2 и наборы ключей этой учётной записи. Повреждённый набор ключей этого устройства будет опубликован заново. Устройства без опубликованных ключей в обоих профилях будут удалены из списков и перестанут получать новые зашифрованные сообщения.</translation>
+    </message>
+    <message>
+        <source>Manage OMEMO devices and publication</source>
+        <translation>Управление устройствами OMEMO и публикацией ключей</translation>
+    </message>
+    <message>
+        <source>%1 — %2</source>
+        <translation>%1 — %2</translation>
+    </message>
+    <message>
+        <source>No encryption settings are available for this account.</source>
+        <translation>Для этой учётной записи нет доступных настроек шифрования.</translation>
     </message>
 </context>
 <context>
@@ -13699,6 +14453,10 @@ Please enter your passphrase below:</source>
     <message>
         <source>This plugin has no user configurable options</source>
         <translation>Данный плагин не имеет опций для настройки пользователем</translation>
+    </message>
+    <message>
+        <source>The plugin message was not sent without encryption.</source>
+        <translation>Сообщение плагина не отправлено, поскольку его нельзя передать без шифрования.</translation>
     </message>
 </context>
 <context>
@@ -15034,6 +15792,26 @@ Reason: %1.</source>
         <source>Group chat whiteboards are not supported yet.</source>
         <translation>Доски для рисования в групповых чатах пока не поддерживаются.</translation>
     </message>
+    <message>
+        <source>No authenticated real JID for historical MUC sender %1</source>
+        <translation>Нет подтверждённого настоящего JID отправителя %1 из истории конференции</translation>
+    </message>
+    <message>
+        <source>Could not read cached room message</source>
+        <translation>Не удалось прочитать сообщение конференции из кэша</translation>
+    </message>
+    <message>
+        <source>Cannot create a room history decryption session</source>
+        <translation>Не удалось создать сеанс расшифровки истории конференции</translation>
+    </message>
+    <message>
+        <source>The encrypted file key was not sent without encryption.</source>
+        <translation>Ключ зашифрованного файла не отправлен, так как его нельзя передать без шифрования.</translation>
+    </message>
+    <message>
+        <source>Message NOT sent: %1</source>
+        <translation>Сообщение НЕ отправлено: %1</translation>
+    </message>
 </context>
 <context>
     <name>PsiActionList::Private</name>
@@ -15585,6 +16363,14 @@ Reason: %1.</source>
         <source>Encryption</source>
         <translation>Шифрование</translation>
     </message>
+    <message>
+        <source>About PsiMedia</source>
+        <translation>О PsiMedia</translation>
+    </message>
+    <message>
+        <source>About Psi&amp;Media</source>
+        <translation>О Psi&amp;Media</translation>
+    </message>
 </context>
 <context>
     <name>PsiChatDlg</name>
@@ -15777,6 +16563,46 @@ Reason: %1.</source>
     <message>
         <source>Whiteboard only</source>
         <translation>Только доска для рисования</translation>
+    </message>
+    <message>
+        <source>Delete locally</source>
+        <translation>Удалить локально</translation>
+    </message>
+    <message>
+        <source>Could not delete this message locally. Refresh history and try again.</source>
+        <translation>Не удалось удалить это сообщение локально. Обновите историю и повторите попытку.</translation>
+    </message>
+    <message>
+        <source>Cannot share files: the selected encryption method is unavailable.</source>
+        <translation>Невозможно отправить файлы. Выбранный способ шифрования недоступен.</translation>
+    </message>
+    <message>
+        <source>Encryption changed while uploading the file. Its key was not sent.</source>
+        <translation>Во время загрузки файла изменились настройки шифрования. Ключ файла не отправлен.</translation>
+    </message>
+    <message>
+        <source>Select encryption method</source>
+        <translation>Выберите способ шифрования</translation>
+    </message>
+    <message>
+        <source>The encrypted file was uploaded, but secure delivery is unavailable. Its key was not sent.</source>
+        <translation>Зашифрованный файл загружен, но защищённая передача недоступна. Ключ файла не отправлен.</translation>
+    </message>
+    <message>
+        <source>The chat changed while sending the file. Remaining messages were not sent.</source>
+        <translation>Во время отправки файла чат изменился. Оставшиеся сообщения не отправлены.</translation>
+    </message>
+    <message>
+        <source>OpenPGP</source>
+        <translation>OpenPGP</translation>
+    </message>
+    <message>
+        <source>OMEMO</source>
+        <translation>OMEMO</translation>
+    </message>
+    <message>
+        <source>Devices and fingerprints…</source>
+        <translation>Устройства и отпечатки…</translation>
     </message>
 </context>
 <context>
@@ -16385,6 +17211,74 @@ This device&apos;s identity key is already trusted. Only its encryption session 
         <translation>
 
 Ключ идентичности этого устройства уже является доверенным. Требуется восстановить только его сеанс шифрования.</translation>
+    </message>
+    <message>
+        <source>Review OMEMO devices — %1</source>
+        <translation>Проверка устройств OMEMO — %1</translation>
+    </message>
+    <message>
+        <source>Review new identity keys and session repair requests. Newly discovered devices are added to this list while it is open.</source>
+        <translation>Проверьте новые ключи идентификации и запросы на восстановление сеансов. Пока список открыт, в него добавляются новые обнаруженные устройства.</translation>
+    </message>
+    <message>
+        <source>Action</source>
+        <translation>Действие</translation>
+    </message>
+    <message>
+        <source>Trust / approve selected verifies the checked identities and authorizes session repair only for rows marked for repair. Repair cannot recover the missed message. Not now leaves unresolved identities unchanged.</source>
+        <translation>Кнопка «Доверять и одобрить выбранные» подтверждает отмеченные ключи и разрешает восстановление только для сеансов, отмеченных для восстановления. Пропущенное сообщение восстановить нельзя. Кнопка «Не сейчас» оставляет непроверенные ключи без изменений.</translation>
+    </message>
+    <message>
+        <source>Trust / approve selected</source>
+        <translation>Доверять и одобрить выбранные</translation>
+    </message>
+    <message>
+        <source>Verify identity</source>
+        <translation>Проверить подлинность</translation>
+    </message>
+    <message>
+        <source>Could not decrypt a message: the encryption session with this device may need repair (%1)</source>
+        <translation>Не удалось расшифровать сообщение. Возможно, требуется восстановить сеанс шифрования с этим устройством (%1)</translation>
+    </message>
+    <message>
+        <source>The selected encryption method does not support groupchat</source>
+        <translation>Выбранный способ шифрования не поддерживает групповые чаты</translation>
+    </message>
+    <message>
+        <source>Checking room encryption requirements</source>
+        <translation>Проверка требований к шифрованию конференции</translation>
+    </message>
+    <message>
+        <source>This encryption method requires a members-only room</source>
+        <translation>Для этого способа шифрования доступ в конференцию должен быть ограничен её членами</translation>
+    </message>
+    <message>
+        <source>This encryption method requires a non-anonymous room</source>
+        <translation>Для этого способа шифрования конференция должна быть неанонимной</translation>
+    </message>
+    <message>
+        <source>This account&apos;s server cannot publish OMEMO 2 keys for groupchat</source>
+        <translation>Сервер этой учётной записи не может публиковать ключи OMEMO 2 для групповых чатов</translation>
+    </message>
+    <message>
+        <source>The OMEMO 2 profile is not ready for groupchat</source>
+        <translation>Профиль OMEMO 2 не готов к работе в групповых чатах</translation>
+    </message>
+    <message>
+        <source>No encryption</source>
+        <translation>Без шифрования</translation>
+    </message>
+    <message>
+        <source>%1 (unavailable)</source>
+        <translation>%1 (недоступно)</translation>
+    </message>
+    <message>
+        <source>The selected encryption method is unavailable.</source>
+        <translation>Выбранный способ шифрования недоступен.</translation>
+    </message>
+    <message>
+        <source>Extra</source>
+        <translation>Дополнительно</translation>
     </message>
 </context>
 <context>
@@ -18508,6 +19402,106 @@ Thanks for your patience.</source>
         <source>Downloading…</source>
         <translation>Загрузка…</translation>
     </message>
+    <message>
+        <source>Local image is missing or too large</source>
+        <translation>Локальное изображение отсутствует или слишком велико</translation>
+    </message>
+    <message>
+        <source>Cannot decode image</source>
+        <translation>Не удалось декодировать изображение</translation>
+    </message>
+    <message>
+        <source>Unsupported image dimensions</source>
+        <translation>Неподдерживаемые размеры изображения</translation>
+    </message>
+    <message>
+        <source>Image file unavailable</source>
+        <translation>Файл изображения недоступен</translation>
+    </message>
+    <message>
+        <source>Cannot open encrypted media</source>
+        <translation>Не удалось открыть зашифрованный медиафайл</translation>
+    </message>
+    <message>
+        <source>Media authentication failed</source>
+        <translation>Не удалось подтвердить подлинность медиафайла</translation>
+    </message>
+    <message>
+        <source>Cannot verify media checksum</source>
+        <translation>Не удалось проверить контрольную сумму медиафайла</translation>
+    </message>
+    <message>
+        <source>Media checksum mismatch</source>
+        <translation>Контрольная сумма медиафайла не совпадает</translation>
+    </message>
+    <message>
+        <source>Legacy fingerprint (Curve25519): %1</source>
+        <translation>Отпечаток старого формата (Curve25519): %1</translation>
+    </message>
+    <message>
+        <source>Server capabilities unknown</source>
+        <translation>Возможности сервера неизвестны</translation>
+    </message>
+    <message>
+        <source>Unavailable locally</source>
+        <translation>Недоступно на этом устройстве</translation>
+    </message>
+    <message>
+        <source>Unavailable on this server</source>
+        <translation>Недоступно на этом сервере</translation>
+    </message>
+    <message>
+        <source>Awaiting publication</source>
+        <translation>Ожидание публикации</translation>
+    </message>
+    <message>
+        <source>Publishing keys…</source>
+        <translation>Публикация ключей…</translation>
+    </message>
+    <message>
+        <source>Ready</source>
+        <translation>Готово</translation>
+    </message>
+    <message>
+        <source>Publication failed</source>
+        <translation>Ошибка публикации</translation>
+    </message>
+    <message>
+        <source>The skin package exceeds its size or file count limit.</source>
+        <translation>Превышен допустимый размер пакета оформления или число файлов в нём.</translation>
+    </message>
+    <message>
+        <source>Could not write %1.</source>
+        <translation>Не удалось записать %1.</translation>
+    </message>
+    <message>
+        <source>Missing or unsupported skin image: %1</source>
+        <translation>Изображение оформления отсутствует или не поддерживается: %1</translation>
+    </message>
+    <message>
+        <source>Could not resolve skin image: %1</source>
+        <translation>Не удалось определить путь к изображению оформления: %1</translation>
+    </message>
+    <message>
+        <source>Could not read skin image: %1</source>
+        <translation>Не удалось прочитать изображение оформления: %1</translation>
+    </message>
+    <message>
+        <source>The skin contains an unsupported path reference: %1</source>
+        <translation>В оформлении указан неподдерживаемый путь: %1</translation>
+    </message>
+    <message>
+        <source>The selected skin is not valid.</source>
+        <translation>Выбранное оформление некорректно.</translation>
+    </message>
+    <message>
+        <source>The export directory already exists: %1</source>
+        <translation>Каталог для экспорта уже существует: %1</translation>
+    </message>
+    <message>
+        <source>Could not publish the exported skin directory.</source>
+        <translation>Не удалось разместить каталог с экспортированным оформлением.</translation>
+    </message>
 </context>
 <context>
     <name>QipXStatuses</name>
@@ -19613,6 +20607,14 @@ Reason: %1</source>
         <source>Set chat topic</source>
         <translation>Установить тему чата</translation>
     </message>
+    <message>
+        <source>Edit last sent message</source>
+        <translation>Изменить последнее отправленное сообщение</translation>
+    </message>
+    <message>
+        <source>Cancel message correction</source>
+        <translation>Отменить исправление сообщения</translation>
+    </message>
 </context>
 <context>
     <name>ShowChangeLogForm</name>
@@ -19813,6 +20815,90 @@ This allows all settings (icons, toolbar layout) to be picked up correctly. </so
     <message>
         <source>&lt;a href=&quot;https://psi-im.org/wiki/doku.php?id=en:plugins#skins_plugin&quot;&gt;Wiki (Online)&lt;/a&gt;</source>
         <translation>&lt;a href=&quot;https://psi-im.org/wiki/doku.php?id=en:plugins#skins_plugin&quot;&gt;Описание (в интернете)&lt;/a&gt;</translation>
+    </message>
+    <message>
+        <source>Name</source>
+        <translation>Имя</translation>
+    </message>
+    <message>
+        <source>Author</source>
+        <translation>Автор</translation>
+    </message>
+    <message>
+        <source>Version</source>
+        <translation>Версия</translation>
+    </message>
+    <message>
+        <source>Actions</source>
+        <translation>Действия</translation>
+    </message>
+    <message>
+        <source>Overwrite selected skin with the current settings</source>
+        <translation>Перезаписать выбранную тему текущими настройками </translation>
+    </message>
+    <message>
+        <source>Reset CSS-related settings to default skin values</source>
+        <translation>Сбросить настройки, связанные с CSS, до значений по умолчанию для данной темы оформления</translation>
+    </message>
+    <message>
+        <source>Reset CSS Style</source>
+        <translation>Сбросить стиль CSS</translation>
+    </message>
+    <message>
+        <source>Show skin information</source>
+        <translation>Информация о теме</translation>
+    </message>
+    <message>
+        <source>Apply skin</source>
+        <translation>Применить тему</translation>
+    </message>
+    <message>
+        <source>Remove skin</source>
+        <translation>Удалить тему</translation>
+    </message>
+    <message>
+        <source>Are you sure you want to delete the skin &quot;%1&quot;? This will permanently remove the skin file.</source>
+        <translation>Вы уверены, что хотите удалить тему «%1»? Это приведёт к окончательному удалению файла темы.</translation>
+    </message>
+    <message>
+        <source>Are you sure you want to reset all CSS-related options to their default values?</source>
+        <translation>Вы уверены, что хотите сбросить все параметры, связанные с CSS, до их значений по умолчанию?</translation>
+    </message>
+    <message>
+        <source>Default skin is invalid!</source>
+        <translation>Тема по умолчанию неправильная</translation>
+    </message>
+    <message>
+        <source>Reset %1 CSS-related option(s) to default values.</source>
+        <translation>Сбросить %1 CSS настроек, связанных до значений по умолчанию.</translation>
+    </message>
+    <message>
+        <source>Do you want to apply %1 skin?</source>
+        <translation>Применить оформление «%1»?</translation>
+    </message>
+    <message>
+        <source>Export the selected skin and its images for distribution</source>
+        <translation>Экспортировать выбранное оформление вместе с изображениями для распространения</translation>
+    </message>
+    <message>
+        <source>Export</source>
+        <translation>Экспорт</translation>
+    </message>
+    <message>
+        <source>Export Skin</source>
+        <translation>Экспорт оформления</translation>
+    </message>
+    <message>
+        <source>Could not encode the skin preview.</source>
+        <translation>Не удалось закодировать изображение предпросмотра оформления.</translation>
+    </message>
+    <message>
+        <source>Export Skin to Folder</source>
+        <translation>Экспортировать оформление в папку</translation>
+    </message>
+    <message>
+        <source>Skin exported to %1. Publish that directory to distribute it.</source>
+        <translation>Оформление экспортировано в %1. Чтобы поделиться им, опубликуйте эту папку.</translation>
     </message>
 </context>
 <context>
@@ -22812,6 +23898,10 @@ You should authenticate %1 as well by asking your own question.</source>
         <source>OTR encryption policy</source>
         <translation>Политика шифрования OTR</translation>
     </message>
+    <message>
+        <source>OTR policy for all accounts</source>
+        <translation>Правила OTR для всех учётных записей</translation>
+    </message>
 </context>
 <context>
     <name>psiotr::FingerprintWidget</name>
@@ -22941,6 +24031,22 @@ You should authenticate %1 as well by asking your own question.</source>
     <message>
         <source>Confirm action</source>
         <translation>Подтверждение действия</translation>
+    </message>
+    <message>
+        <source>Delete the OTR key for %1?
+
+Fingerprint: %2</source>
+        <translation>Удалить ключ OTR для %1?
+
+Отпечаток: %2</translation>
+    </message>
+    <message>
+        <source>Replace the OTR key for %1?
+
+Fingerprint: %2</source>
+        <translation>Заменить ключ OTR для %1?
+
+Отпечаток: %2</translation>
     </message>
 </context>
 <context>
@@ -23596,6 +24702,1587 @@ p, li { white-space: pre-wrap; }
     <message>
         <source>&lt;a href=&quot;https://psi-im.org/wiki/doku.php?id=en:plugins#yandex_narod_plugin&quot;&gt;wiki (online)&lt;/a&gt;</source>
         <translation>&lt;a href=&quot;https://psi-im.org/wiki/doku.php?id=en:plugins#yandex_narod_plugin&quot;&gt;описание (в интернете)&lt;/a&gt;</translation>
+    </message>
+</context>
+<context>
+    <name>CertItemPrivateLoaderPrivate</name>
+    <message>
+        <source>Error</source>
+        <translation>Ошибка</translation>
+    </message>
+    <message>
+        <source>Error accessing private key.
+Reason: %1</source>
+        <translation>Ошибка доступа к закрытому ключу.
+Причина: %1</translation>
+    </message>
+</context>
+<context>
+    <name>CertItemStore</name>
+    <message>
+        <source>(not usable)</source>
+        <translation>(непригоден для использования)</translation>
+    </message>
+</context>
+<context>
+    <name>CertItemStorePrivate</name>
+    <message>
+        <source>Incorrect passphrase.</source>
+        <translation>Неверная парольная фраза.</translation>
+    </message>
+    <message>
+        <source>Unable to open or read file.</source>
+        <translation>Не удалось открыть или прочитать файл.</translation>
+    </message>
+    <message>
+        <source>Unable to decode format.</source>
+        <translation>Не удалось распознать формат.</translation>
+    </message>
+    <message>
+        <source>Error</source>
+        <translation>Ошибка</translation>
+    </message>
+    <message>
+        <source>Error importing certificate and private key.
+Reason: %1</source>
+        <translation>Ошибка импорта сертификата и закрытого ключа.
+Причина: %1</translation>
+    </message>
+</context>
+<context>
+    <name>CertView</name>
+    <message>
+        <source>View Certificate</source>
+        <translation>Просмотреть сертификат</translation>
+    </message>
+</context>
+<context>
+    <name>CertViewDlg</name>
+    <message>
+        <source>Common Name (CN)</source>
+        <translation>Общее имя (CN)</translation>
+    </message>
+    <message>
+        <source>Email Address</source>
+        <translation>Адрес электронной почты</translation>
+    </message>
+    <message>
+        <source>PKCS#9 Email Address</source>
+        <translation>Адрес электронной почты PKCS#9</translation>
+    </message>
+    <message>
+        <source>Organization (O)</source>
+        <translation>Организация (O)</translation>
+    </message>
+    <message>
+        <source>Organizational Unit (OU)</source>
+        <translation>Подразделение (OU)</translation>
+    </message>
+    <message>
+        <source>Locality (L)</source>
+        <translation>Населённый пункт (L)</translation>
+    </message>
+    <message>
+        <source>State (ST)</source>
+        <translation>Регион (ST)</translation>
+    </message>
+    <message>
+        <source>Country Code (C)</source>
+        <translation>Код страны (C)</translation>
+    </message>
+    <message>
+        <source>Incorporation Locality</source>
+        <translation>Место регистрации</translation>
+    </message>
+    <message>
+        <source>Incorporation State</source>
+        <translation>Регион регистрации</translation>
+    </message>
+    <message>
+        <source>Incorporation Country</source>
+        <translation>Страна регистрации</translation>
+    </message>
+    <message>
+        <source>URI</source>
+        <translation>URL</translation>
+    </message>
+    <message>
+        <source>Domain Name</source>
+        <translation>Доменное имя</translation>
+    </message>
+    <message>
+        <source>IP Adddress</source>
+        <translation>IP-адрес</translation>
+    </message>
+    <message>
+        <source>XMPP Address (JID)</source>
+        <translation>Адрес XMPP (JID)</translation>
+    </message>
+    <message>
+        <source>%1: %2</source>
+        <translation>%1: %2</translation>
+    </message>
+    <message>
+        <source>Serial Number: %1</source>
+        <translation>Серийный номер: %1</translation>
+    </message>
+    <message>
+        <source>Subject</source>
+        <translation>Субъект</translation>
+    </message>
+    <message>
+        <source>Issuer</source>
+        <translation>Издатель</translation>
+    </message>
+    <message>
+        <source>Validity</source>
+        <translation>Срок действия</translation>
+    </message>
+    <message>
+        <source>Not before: %1</source>
+        <translation>Действителен с %1</translation>
+    </message>
+    <message>
+        <source>Not after:  %1</source>
+        <translation>Действителен до %1</translation>
+    </message>
+</context>
+<context>
+    <name>ChatMediaViewerSource</name>
+    <message>
+        <source>Account closed</source>
+        <translation>Учётная запись закрыта</translation>
+    </message>
+    <message>
+        <source>Chat media history unavailable</source>
+        <translation>История медиафайлов чата недоступна</translation>
+    </message>
+    <message>
+        <source>Cannot read chat media</source>
+        <translation>Не удалось прочитать медиафайлы чата</translation>
+    </message>
+    <message>
+        <source>This media is not in locally indexed chat history</source>
+        <translation>Этого файла нет в локальном индексе истории чата</translation>
+    </message>
+    <message>
+        <source>This file is no longer in the loaded chat messages</source>
+        <translation>Этого файла больше нет в загруженных сообщениях чата</translation>
+    </message>
+    <message>
+        <source>Media source unavailable</source>
+        <translation>Источник медиафайла недоступен</translation>
+    </message>
+    <message>
+        <source>Image exceeds the requested size limit</source>
+        <translation>Изображение превышает заданный предел размера</translation>
+    </message>
+</context>
+<context>
+    <name>FileSharingDeviceOpener</name>
+    <message>
+        <source>Copy link</source>
+        <translation>Копировать ссылку</translation>
+    </message>
+    <message>
+        <source>Copy video link</source>
+        <translation>Копировать ссылку на видео</translation>
+    </message>
+    <message>
+        <source>Download the complete file before playing it.</source>
+        <translation>Перед воспроизведением скачайте файл целиком.</translation>
+    </message>
+</context>
+<context>
+    <name>KeySelect</name>
+    <message>
+        <source>Storage Device Browser</source>
+        <translation>Обзор носителей</translation>
+    </message>
+    <message>
+        <source>Select an identity from a storage device below:</source>
+        <translation>Выберите удостоверение на одном из носителей:</translation>
+    </message>
+</context>
+<context>
+    <name>KeySelectDlg::Private</name>
+    <message>
+        <source>&amp;View</source>
+        <translation>&amp;Просмотреть</translation>
+    </message>
+    <message>
+        <source>Looking for devices...</source>
+        <translation>Поиск устройств…</translation>
+    </message>
+</context>
+<context>
+    <name>KeyStoreModel</name>
+    <message>
+        <source>(not available)</source>
+        <translation>(недоступно)</translation>
+    </message>
+</context>
+<context>
+    <name>MUCItemsTask</name>
+    <message>
+        <source>Invalid MUC affiliation response</source>
+        <translation>Некорректный ответ о принадлежности к конференции</translation>
+    </message>
+    <message>
+        <source>Unexpected affiliation in MUC response</source>
+        <translation>Неожиданный статус принадлежности в ответе конференции</translation>
+    </message>
+</context>
+<context>
+    <name>MediaViewer</name>
+    <message>
+        <source>Image</source>
+        <translation>Изображение</translation>
+    </message>
+    <message>
+        <source>Images</source>
+        <translation>Изображения</translation>
+    </message>
+    <message>
+        <source>Audio and video</source>
+        <translation>Аудио и видео</translation>
+    </message>
+    <message>
+        <source>Other files</source>
+        <translation>Другие файлы</translation>
+    </message>
+    <message>
+        <source>Downloaded</source>
+        <translation>Скачано</translation>
+    </message>
+    <message>
+        <source>Partially downloaded</source>
+        <translation>Скачано частично</translation>
+    </message>
+    <message>
+        <source>Remote</source>
+        <translation>На сервере</translation>
+    </message>
+    <message>
+        <source>Previous</source>
+        <translation>Предыдущее</translation>
+    </message>
+    <message>
+        <source>Next</source>
+        <translation>Далее</translation>
+    </message>
+    <message>
+        <source>Retry loading this item (including download if needed)</source>
+        <translation>Повторить загрузку этого элемента (при необходимости скачать заново)</translation>
+    </message>
+    <message>
+        <source>Rotate clockwise</source>
+        <translation>Повернуть по часовой стрелке</translation>
+    </message>
+    <message>
+        <source>Copy image</source>
+        <translation>Копировать изображение</translation>
+    </message>
+    <message>
+        <source>Save as…</source>
+        <translation>Сохранить как…</translation>
+    </message>
+    <message>
+        <source>Full screen</source>
+        <translation>На весь экран</translation>
+    </message>
+    <message>
+        <source>Exit full screen</source>
+        <translation>Выйти из полноэкранного режима</translation>
+    </message>
+    <message>
+        <source>Media</source>
+        <translation>Медиафайлы</translation>
+    </message>
+    <message>
+        <source>Loading… %1%</source>
+        <translation>Загрузка… %1%</translation>
+    </message>
+    <message>
+        <source>Loading…</source>
+        <translation>Загрузка…</translation>
+    </message>
+    <message>
+        <source>All files (*)</source>
+        <translation>Все файлы (*)</translation>
+    </message>
+    <message>
+        <source>Images (%1);;All files (*)</source>
+        <translation>Изображения (%1);;Все файлы (*)</translation>
+    </message>
+    <message>
+        <source>Save image</source>
+        <translation>Сохранить изображение</translation>
+    </message>
+    <message>
+        <source>Error</source>
+        <translation>Ошибка</translation>
+    </message>
+    <message>
+        <source>Could not save the image.</source>
+        <translation>Не удалось сохранить изображение.</translation>
+    </message>
+    <message>
+        <source>Show in folder</source>
+        <translation>Показать в папке</translation>
+    </message>
+    <message>
+        <source>Save as...</source>
+        <translation>Сохранить как...</translation>
+    </message>
+</context>
+<context>
+    <name>ModuleListModel</name>
+    <message>
+        <source>Module name cannot be blank.</source>
+        <translation>Имя модуля не может быть пустым.</translation>
+    </message>
+    <message>
+        <source>There is already a module with this name.</source>
+        <translation>Модуль с таким именем уже существует.</translation>
+    </message>
+</context>
+<context>
+    <name>OpenPgpEncryptionProvider</name>
+    <message>
+        <source>OpenPGP (OX)</source>
+        <translation>OpenPGP (OX)</translation>
+    </message>
+    <message>
+        <source>OpenPGP</source>
+        <translation>OpenPGP</translation>
+    </message>
+</context>
+<context>
+    <name>OpenPgpSession</name>
+    <message>
+        <source>Legacy OpenPGP protects only the body</source>
+        <translation>Устаревший вариант OpenPGP защищает только текст сообщения</translation>
+    </message>
+    <message>
+        <source>OpenPGP requires a single direct message body</source>
+        <translation>Для OpenPGP требуется одно текстовое тело личного сообщения</translation>
+    </message>
+    <message>
+        <source>Assign an OpenPGP key to this contact first</source>
+        <translation>Сначала назначьте этому контакту ключ OpenPGP</translation>
+    </message>
+    <message>
+        <source>OpenPGP encryption failed</source>
+        <translation>Ошибка шифрования OpenPGP</translation>
+    </message>
+    <message>
+        <source>This message is encrypted with OpenPGP.</source>
+        <translation>Это сообщение зашифровано с помощью OpenPGP.</translation>
+    </message>
+    <message>
+        <source>Invalid OpenPGP message</source>
+        <translation>Некорректное сообщение OpenPGP</translation>
+    </message>
+    <message>
+        <source>OpenPGP decryption failed</source>
+        <translation>Ошибка расшифровки OpenPGP</translation>
+    </message>
+    <message>
+        <source>The peer does not support full-content OpenPGP</source>
+        <translation>Собеседник не поддерживает шифрование всего содержимого с помощью OpenPGP</translation>
+    </message>
+    <message>
+        <source>Assign OpenPGP keys before sharing encrypted content</source>
+        <translation>Перед отправкой зашифрованных данных назначьте ключи OpenPGP</translation>
+    </message>
+    <message>
+        <source>OpenPGP signing and encryption failed</source>
+        <translation>Не удалось подписать и зашифровать сообщение с помощью OpenPGP</translation>
+    </message>
+    <message>
+        <source>Invalid signed OpenPGP message</source>
+        <translation>Некорректное подписанное сообщение OpenPGP</translation>
+    </message>
+    <message>
+        <source>OpenPGP signature verification failed</source>
+        <translation>Ошибка проверки подписи OpenPGP</translation>
+    </message>
+    <message>
+        <source>Invalid OpenPGP signcrypt payload or recipient</source>
+        <translation>Некорректное содержимое подписанного и зашифрованного сообщения OpenPGP или неверный получатель</translation>
+    </message>
+    <message>
+        <source>The signing key does not match the assigned OpenPGP key and XMPP user ID</source>
+        <translation>Ключ подписи не соответствует назначенному ключу OpenPGP и идентификатору пользователя XMPP</translation>
+    </message>
+</context>
+<context>
+    <name>Operation</name>
+    <message>
+        <source>Validated</source>
+        <translation>Проверено</translation>
+    </message>
+    <message>
+        <source>Root CA is marked to reject the specified purpose</source>
+        <translation>Корневой центр сертификации запрещает использование сертификата для указанной цели</translation>
+    </message>
+    <message>
+        <source>Certificate not trusted for the required purpose</source>
+        <translation>Сертификат не является доверенным для требуемой цели</translation>
+    </message>
+    <message>
+        <source>Invalid signature</source>
+        <translation>Недействительная подпись</translation>
+    </message>
+    <message>
+        <source>Invalid CA certificate</source>
+        <translation>Недействительный сертификат центра сертификации</translation>
+    </message>
+    <message>
+        <source>Invalid certificate purpose</source>
+        <translation>Недопустимое назначение сертификата</translation>
+    </message>
+    <message>
+        <source>Certificate is self-signed</source>
+        <translation>Сертификат самоподписанный</translation>
+    </message>
+    <message>
+        <source>Certificate has been revoked</source>
+        <translation>Сертификат отозван</translation>
+    </message>
+    <message>
+        <source>Maximum certificate chain length exceeded</source>
+        <translation>Превышена максимальная длина цепочки сертификатов</translation>
+    </message>
+    <message>
+        <source>Certificate has expired</source>
+        <translation>Срок действия сертификата истёк</translation>
+    </message>
+    <message>
+        <source>CA has expired</source>
+        <translation>Срок действия сертификата центра сертификации истёк</translation>
+    </message>
+    <message>
+        <source>General certificate validation error</source>
+        <translation>Общая ошибка проверки сертификата</translation>
+    </message>
+    <message>
+        <source>Invalid passphrase.</source>
+        <translation>Неверная парольная фраза.</translation>
+    </message>
+    <message>
+        <source>Bad input format.</source>
+        <translation>Некорректный формат входных данных.</translation>
+    </message>
+    <message>
+        <source>Signer key is expired.</source>
+        <translation>Срок действия ключа подписи истёк.</translation>
+    </message>
+    <message>
+        <source>Signer key is invalid.</source>
+        <translation>Ключ подписи недействителен.</translation>
+    </message>
+    <message>
+        <source>Encrypting key is expired.</source>
+        <translation>Срок действия ключа шифрования истёк.</translation>
+    </message>
+    <message>
+        <source>Encrypting key is untrusted.</source>
+        <translation>Нет доверия к ключу шифрования.</translation>
+    </message>
+    <message>
+        <source>Encrypting key is invalid.</source>
+        <translation>Ключ шифрования недействителен.</translation>
+    </message>
+    <message>
+        <source>Card was needed but not found.</source>
+        <translation>Необходимая карта не найдена.</translation>
+    </message>
+    <message>
+        <source>Certificate and private key don&apos;t match.</source>
+        <translation>Сертификат и закрытый ключ не соответствуют друг другу.</translation>
+    </message>
+    <message>
+        <source>General error.</source>
+        <translation>Общая ошибка.</translation>
+    </message>
+    <message>
+        <source>Invalid key: %1</source>
+        <translation>Недействительный ключ: %1</translation>
+    </message>
+    <message>
+        <source>Key not found</source>
+        <translation>Ключ не найден</translation>
+    </message>
+    <message>
+        <source>Unknown</source>
+        <translation>Неизвестно</translation>
+    </message>
+</context>
+<context>
+    <name>Pkcs11Config</name>
+    <message>
+        <source>PKCS#11 Module Configuration</source>
+        <translation>Настройка модулей PKCS#11</translation>
+    </message>
+    <message>
+        <source>General</source>
+        <translation>Общее</translation>
+    </message>
+    <message>
+        <source>Allow Loading of Root CAs</source>
+        <translation>Разрешить загрузку корневых сертификатов</translation>
+    </message>
+    <message>
+        <source>Allow Protected Authentication</source>
+        <translation>Разрешить защищённую аутентификацию</translation>
+    </message>
+    <message>
+        <source>Log Level:</source>
+        <translation>Уровень журналирования:</translation>
+    </message>
+    <message>
+        <source>Remember PIN</source>
+        <translation>Запомнить ПИН-код</translation>
+    </message>
+    <message>
+        <source>Until Session Ends</source>
+        <translation>До конца сеанса</translation>
+    </message>
+    <message>
+        <source>For a Time (in Seconds):</source>
+        <translation>На время (в секундах):</translation>
+    </message>
+    <message>
+        <source>PKCS#11 Modules</source>
+        <translation>Модули PKCS#11</translation>
+    </message>
+    <message>
+        <source>&amp;New</source>
+        <translation>&amp;Создать</translation>
+    </message>
+    <message>
+        <source>Rem&amp;ove</source>
+        <translation>&amp;Удалить</translation>
+    </message>
+    <message>
+        <source>File</source>
+        <translation>Файл</translation>
+    </message>
+    <message>
+        <source>Module File:</source>
+        <translation>Файл модуля:</translation>
+    </message>
+    <message>
+        <source>Browse For Module File...</source>
+        <translation>Выбрать файл модуля…</translation>
+    </message>
+    <message>
+        <source>Slot Events</source>
+        <translation>События слотов</translation>
+    </message>
+    <message>
+        <source>Method:</source>
+        <translation>Метод:</translation>
+    </message>
+    <message>
+        <source>Determine Automatically</source>
+        <translation>Определять автоматически</translation>
+    </message>
+    <message>
+        <source>Trigger</source>
+        <translation>По событию</translation>
+    </message>
+    <message>
+        <source>Polling</source>
+        <translation>Опрос</translation>
+    </message>
+    <message>
+        <source>Polling Interval</source>
+        <translation>Интервал опроса</translation>
+    </message>
+    <message>
+        <source>No Preference, Use Internal Default</source>
+        <translation>Использовать значение по умолчанию</translation>
+    </message>
+    <message>
+        <source>Custom (in Seconds):</source>
+        <translation>Задать вручную (в секундах):</translation>
+    </message>
+    <message>
+        <source>Advanced</source>
+        <translation>Дополнительно</translation>
+    </message>
+    <message>
+        <source>Certificates Stored As Private Objects</source>
+        <translation>Хранить сертификаты как закрытые объекты</translation>
+    </message>
+    <message>
+        <source>Private Key Modes</source>
+        <translation>Режимы закрытого ключа</translation>
+    </message>
+    <message>
+        <source>Sign</source>
+        <translation>Подпись</translation>
+    </message>
+    <message>
+        <source>Unwrap</source>
+        <translation>Развёртывание ключа</translation>
+    </message>
+    <message>
+        <source>Decrypt</source>
+        <translation>Расшифровка</translation>
+    </message>
+    <message>
+        <source>Sign Recover</source>
+        <translation>Подпись с восстановлением</translation>
+    </message>
+</context>
+<context>
+    <name>Pkcs11ConfigDlg::Private</name>
+    <message>
+        <source>Module Configuration</source>
+        <translation>Настройка модуля</translation>
+    </message>
+    <message>
+        <source>New Module</source>
+        <translation>Новый модуль</translation>
+    </message>
+    <message>
+        <source>New Module (%1)</source>
+        <translation>Новый модуль (%1)</translation>
+    </message>
+    <message>
+        <source>Select PKCS#11 Module</source>
+        <translation>Выберите модуль PKCS#11</translation>
+    </message>
+    <message>
+        <source>PKCS#11 Modules (*.*)</source>
+        <translation>Модули PKCS#11 (*.*)</translation>
+    </message>
+</context>
+<context>
+    <name>Prompter</name>
+    <message>
+        <source>password</source>
+        <translation>пароль</translation>
+    </message>
+    <message>
+        <source>passphrase</source>
+        <translation>парольную фразу</translation>
+    </message>
+    <message>
+        <source>PIN</source>
+        <translation>ПИН-код</translation>
+    </message>
+    <message>
+        <source>the &apos;%1&apos; token</source>
+        <translation>токена «%1»</translation>
+    </message>
+    <message>
+        <source>Enter %1 for %2</source>
+        <translation>Введите %1 для %2</translation>
+    </message>
+    <message>
+        <source>Enter %1 for %2:</source>
+        <translation>Введите %1 для %2:</translation>
+    </message>
+    <message>
+        <source>Enter %1:</source>
+        <translation>Введите %1:</translation>
+    </message>
+    <message>
+        <source>Please make %1 (of %2) available</source>
+        <translation>Обеспечьте доступ к %1 (%2)</translation>
+    </message>
+    <message>
+        <source>Please insert the &apos;%1&apos; token</source>
+        <translation>Вставьте токен «%1»</translation>
+    </message>
+    <message>
+        <source>%1 and click OK.</source>
+        <translation>%1 и нажмите «ОК».</translation>
+    </message>
+</context>
+<context>
+    <name>Prompter::Private</name>
+    <message>
+        <source>Prompt</source>
+        <translation>Запрос</translation>
+    </message>
+</context>
+<context>
+    <name>PsiRtt::Controller</name>
+    <message>
+        <source>Share text while typing (RTT)</source>
+        <translation>Передавать текст по мере ввода (RTT)</translation>
+    </message>
+    <message>
+        <source>Live text sharing is off. You can enable it at any time.</source>
+        <translation>Передача текста по мере ввода отключена. Её можно включить в любой момент.</translation>
+    </message>
+    <message>
+        <source>Sharing live text. The contact chooses separately whether to share back.</source>
+        <translation>Текст передаётся по мере ввода. Собеседник сам решает, передавать ли свой текст.</translation>
+    </message>
+    <message>
+        <source>Sharing enabled; waiting for the account to connect.</source>
+        <translation>Передача включена. Ожидание подключения учётной записи.</translation>
+    </message>
+    <message>
+        <source>Sharing enabled; the selected encryption method must protect extension content.</source>
+        <translation>Передача включена. Выбранный способ шифрования должен защищать содержимое расширений.</translation>
+    </message>
+    <message>
+        <source>Live text delivery paused. Check encryption and trust, then switch sharing off and on to retry.</source>
+        <translation>Передача текста приостановлена. Проверьте шифрование и доверие к устройствам, затем выключите и снова включите передачу.</translation>
+    </message>
+    <message>
+        <source>Sharing enabled; sending paused in this conversation mode.</source>
+        <translation>Передача включена, но приостановлена в этом режиме беседы.</translation>
+    </message>
+    <message>
+        <source>Sharing enabled; waiting for the contact&apos;s active device.</source>
+        <translation>Передача включена. Ожидание активного устройства собеседника.</translation>
+    </message>
+    <message>
+        <source>Sharing enabled; waiting for the contact&apos;s live text support.</source>
+        <translation>Передача включена. Ожидание поддержки RTT со стороны собеседника.</translation>
+    </message>
+    <message>
+        <source>When enabled, the other participant can read unfinished text.</source>
+        <translation>Если включить эту функцию, собеседник сможет читать текст до отправки сообщения.</translation>
+    </message>
+    <message>
+        <source> (waiting for refresh)</source>
+        <translation> (ожидание обновления)</translation>
+    </message>
+</context>
+<context>
+    <name>SignOperation</name>
+    <message>
+        <source>Error during sign operation.
+Reason: %1</source>
+        <translation>Ошибка при создании подписи.
+Причина: %1</translation>
+    </message>
+</context>
+<context>
+    <name>VerifyOperation</name>
+    <message>
+        <source>Error during verify operation.
+Reason: %1</source>
+        <translation>Ошибка при проверке подписи.
+Причина: %1</translation>
+    </message>
+    <message>
+        <source>Verification failed!
+Reason: %1</source>
+        <translation>Проверка не пройдена!
+Причина: %1</translation>
+    </message>
+</context>
+<context>
+    <name>XMPP::EncryptionManager</name>
+    <message>
+        <source>The selected encryption method is unavailable.</source>
+        <translation>Выбранный способ шифрования недоступен.</translation>
+    </message>
+</context>
+<context>
+    <name>XMPP::OmemoEncryption</name>
+    <message>
+        <source>No OMEMO profile is ready. Check the account&apos;s OMEMO setup.</source>
+        <translation>Ни один профиль OMEMO не готов. Проверьте настройки OMEMO учётной записи.</translation>
+    </message>
+    <message>
+        <source>No ready OMEMO profile is shared with the recipient.</source>
+        <translation>Нет готового к работе профиля OMEMO, общего с получателем.</translation>
+    </message>
+</context>
+<context>
+    <name>psiotr::OtrEncryptionProvider</name>
+    <message>
+        <source>The OTR session ended</source>
+        <translation>Сеанс OTR завершён</translation>
+    </message>
+    <message>
+        <source>OTR negotiation was cancelled</source>
+        <translation>Согласование OTR отменено</translation>
+    </message>
+    <message>
+        <source>Could not encrypt the message with OTR</source>
+        <translation>Не удалось зашифровать сообщение с помощью OTR</translation>
+    </message>
+    <message>
+        <source>OTR is disabled</source>
+        <translation>OTR отключён</translation>
+    </message>
+    <message>
+        <source>The OTR account is unavailable</source>
+        <translation>Учётная запись OTR недоступна</translation>
+    </message>
+    <message>
+        <source>The peer did not establish an OTR session</source>
+        <translation>Собеседник не установил сеанс OTR</translation>
+    </message>
+    <message>
+        <source>Could not start the OTR session</source>
+        <translation>Не удалось начать сеанс OTR</translation>
+    </message>
+    <message>
+        <source>OTR requires the session&apos;s selected recipient</source>
+        <translation>Для OTR нужен получатель, выбранный для этого сеанса</translation>
+    </message>
+    <message>
+        <source>OTR requires a direct message for the selected endpoint</source>
+        <translation>Для OTR требуется личное сообщение выбранному устройству</translation>
+    </message>
+    <message>
+        <source>OTR full-content delivery requires a compatible secure RTT peer</source>
+        <translation>Для передачи всего содержимого через OTR собеседник должен поддерживать защищённый RTT</translation>
+    </message>
+    <message>
+        <source>Could not encrypt the RTT packet with OTR</source>
+        <translation>Не удалось зашифровать пакет RTT с помощью OTR</translation>
+    </message>
+    <message>
+        <source>Missing encrypted body fallback</source>
+        <translation>Отсутствует запасной текст для зашифрованного сообщения</translation>
+    </message>
+    <message>
+        <source>OTR can encrypt only a single direct message text body</source>
+        <translation>OTR поддерживает шифрование только одного текстового блока личного сообщения</translation>
+    </message>
+    <message>
+        <source>The message sender does not match the OTR session</source>
+        <translation>Отправитель сообщения не соответствует сеансу OTR</translation>
+    </message>
+    <message>
+        <source>The stanza was not a valid OTR message</source>
+        <translation>Станза не содержит корректного сообщения OTR</translation>
+    </message>
+    <message>
+        <source>Authenticate contact</source>
+        <translation>Проверить подлинность собеседника</translation>
+    </message>
+    <message>
+        <source>Show secure session ID</source>
+        <translation>Показать идентификатор защищённого сеанса</translation>
+    </message>
+    <message>
+        <source>Show own fingerprint</source>
+        <translation>Показать свой отпечаток</translation>
+    </message>
+</context>
+<context>
+    <name>psiotr::OtrEncryptionProvider::Session</name>
+    <message>
+        <source>OTR requires the session&apos;s selected recipient</source>
+        <translation>Для OTR нужен получатель, выбранный для этого сеанса</translation>
+    </message>
+    <message>
+        <source>OTR requires a direct message for the selected endpoint</source>
+        <translation>Для OTR требуется личное сообщение выбранному устройству</translation>
+    </message>
+    <message>
+        <source>OTR full-content delivery requires a compatible secure RTT peer</source>
+        <translation>Для передачи всего содержимого через OTR собеседник должен поддерживать защищённый RTT</translation>
+    </message>
+    <message>
+        <source>Could not encrypt the RTT packet with OTR</source>
+        <translation>Не удалось зашифровать пакет RTT с помощью OTR</translation>
+    </message>
+    <message>
+        <source>Missing encrypted body fallback</source>
+        <translation>Отсутствует запасной текст для зашифрованного сообщения</translation>
+    </message>
+    <message>
+        <source>OTR can encrypt only a single direct message text body</source>
+        <translation>OTR поддерживает шифрование только одного текстового блока личного сообщения</translation>
+    </message>
+    <message>
+        <source>OTR is disabled</source>
+        <translation>OTR отключён</translation>
+    </message>
+    <message>
+        <source>The message sender does not match the OTR session</source>
+        <translation>Отправитель сообщения не соответствует сеансу OTR</translation>
+    </message>
+    <message>
+        <source>The stanza was not a valid OTR message</source>
+        <translation>Станза не является корректным сообщением OTR</translation>
+    </message>
+</context>
+<context>
+    <name>CapabilitiesDialog</name>
+    <message>
+        <source>Service information</source>
+        <translation>Сведения о службе</translation>
+    </message>
+    <message>
+        <source>Service items</source>
+        <translation>Элементы службы</translation>
+    </message>
+    <message>
+        <source>Typing and chat states</source>
+        <translation>Набор текста и состояния чата</translation>
+    </message>
+    <message>
+        <source>Ping</source>
+        <translation>Проверка связи</translation>
+    </message>
+    <message>
+        <source>Multi-user chat</source>
+        <translation>Групповой чат</translation>
+    </message>
+    <message>
+        <source>Software version</source>
+        <translation>Версия программы</translation>
+    </message>
+    <message>
+        <source>Entity capabilities</source>
+        <translation>Возможности клиента</translation>
+    </message>
+    <message>
+        <source>Entity capabilities 2</source>
+        <translation>Возможности клиента 2</translation>
+    </message>
+    <message>
+        <source>Delivery receipts</source>
+        <translation>Подтверждения доставки</translation>
+    </message>
+    <message>
+        <source>Entity time</source>
+        <translation>Локальное время клиента</translation>
+    </message>
+    <message>
+        <source>Avatar metadata</source>
+        <translation>Метаданные аватара</translation>
+    </message>
+    <message>
+        <source>Avatar data</source>
+        <translation>Данные аватара</translation>
+    </message>
+    <message>
+        <source>User nickname</source>
+        <translation>Псевдоним пользователя</translation>
+    </message>
+    <message>
+        <source>Jingle sessions</source>
+        <translation>Сеансы Jingle</translation>
+    </message>
+    <message>
+        <source>Jingle in-band transport</source>
+        <translation>Внутрипоточный транспорт Jingle</translation>
+    </message>
+    <message>
+        <source>Jingle file transfer</source>
+        <translation>Передача файлов через Jingle</translation>
+    </message>
+    <message>
+        <source>Jingle RTP media</source>
+        <translation>Медиаданные Jingle RTP</translation>
+    </message>
+    <message>
+        <source>Jingle SOCKS5 transport</source>
+        <translation>Транспорт Jingle SOCKS5</translation>
+    </message>
+    <message>
+        <source>Jingle audio calls</source>
+        <translation>Аудиозвонки Jingle</translation>
+    </message>
+    <message>
+        <source>Jingle ICE-UDP transport</source>
+        <translation>Транспорт Jingle ICE-UDP</translation>
+    </message>
+    <message>
+        <source>Jingle video calls</source>
+        <translation>Видеозвонки Jingle</translation>
+    </message>
+    <message>
+        <source>Out-of-band links</source>
+        <translation>Внепоточные ссылки</translation>
+    </message>
+    <message>
+        <source>Out-of-band transfer</source>
+        <translation>Внепоточная передача</translation>
+    </message>
+    <message>
+        <source>Jingle call setup</source>
+        <translation>Установление вызова Jingle</translation>
+    </message>
+    <message>
+        <source>Jingle DTLS security</source>
+        <translation>Защита Jingle с помощью DTLS</translation>
+    </message>
+    <message>
+        <source>Bookmarks</source>
+        <translation>Закладки</translation>
+    </message>
+    <message>
+        <source>Displayed-state synchronization</source>
+        <translation>Синхронизация состояния прочтения</translation>
+    </message>
+    <message>
+        <source>Displayed markers</source>
+        <translation>Отметки о прочтении</translation>
+    </message>
+    <message>
+        <source>Encrypted Jingle transport</source>
+        <translation>Зашифрованный транспорт Jingle</translation>
+    </message>
+    <message>
+        <source>OMEMO-encrypted Jingle transport</source>
+        <translation>Транспорт Jingle с шифрованием OMEMO</translation>
+    </message>
+    <message>
+        <source>Direct room invitations</source>
+        <translation>Прямые приглашения в конференции</translation>
+    </message>
+    <message>
+        <source>Roster exchange</source>
+        <translation>Обмен контактами</translation>
+    </message>
+    <message>
+        <source>Message corrections</source>
+        <translation>Исправление сообщений</translation>
+    </message>
+    <message>
+        <source>Message reactions</source>
+        <translation>Реакции на сообщения</translation>
+    </message>
+    <message>
+        <source>Multi-user Jingle</source>
+        <translation>Многопользовательские сеансы Jingle</translation>
+    </message>
+    <message>
+        <source>Message styling</source>
+        <translation>Оформление сообщений</translation>
+    </message>
+    <message>
+        <source>Legacy OMEMO device list</source>
+        <translation>Список устройств устаревшего OMEMO</translation>
+    </message>
+    <message>
+        <source>Message retraction</source>
+        <translation>Отзыв сообщений</translation>
+    </message>
+    <message>
+        <source>Message retraction (earlier version)</source>
+        <translation>Отзыв сообщений (ранняя версия)</translation>
+    </message>
+    <message>
+        <source>User tune</source>
+        <translation>Музыка пользователя</translation>
+    </message>
+    <message>
+        <source>Ad-hoc commands</source>
+        <translation>Команды по запросу</translation>
+    </message>
+    <message>
+        <source>User mood</source>
+        <translation>Настроение пользователя</translation>
+    </message>
+    <message>
+        <source>Data forms</source>
+        <translation>Формы данных</translation>
+    </message>
+    <message>
+        <source>SOCKS5 bytestreams</source>
+        <translation>Потоки байтов SOCKS5</translation>
+    </message>
+    <message>
+        <source>Message carbons</source>
+        <translation>Копии сообщений на других устройствах</translation>
+    </message>
+    <message>
+        <source>Stateless media sharing</source>
+        <translation>Обмен медиафайлами без сохранения состояния</translation>
+    </message>
+    <message>
+        <source>Message replies</source>
+        <translation>Ответы на сообщения</translation>
+    </message>
+    <message>
+        <source>Explicit encryption indication</source>
+        <translation>Явное указание шифрования</translation>
+    </message>
+    <message>
+        <source>Cryptographic hashes</source>
+        <translation>Криптографические хеши</translation>
+    </message>
+    <message>
+        <source>Geolocation</source>
+        <translation>Местоположение</translation>
+    </message>
+    <message>
+        <source>vCard profile</source>
+        <translation>Профиль vCard</translation>
+    </message>
+    <message>
+        <source>vCard 4 profile</source>
+        <translation>Профиль vCard 4</translation>
+    </message>
+    <message>
+        <source>Attention requests</source>
+        <translation>Запросы внимания</translation>
+    </message>
+    <message>
+        <source>User activity</source>
+        <translation>Занятие пользователя</translation>
+    </message>
+    <message>
+        <source>Stanza headers</source>
+        <translation>Заголовки станз</translation>
+    </message>
+    <message>
+        <source>Subscription ID header</source>
+        <translation>Заголовок с идентификатором подписки</translation>
+    </message>
+    <message>
+        <source>OMEMO device list</source>
+        <translation>Список устройств OMEMO</translation>
+    </message>
+    <message>
+        <source>Stanza forwarding</source>
+        <translation>Пересылка станз</translation>
+    </message>
+    <message>
+        <source>Result set management</source>
+        <translation>Управление набором результатов</translation>
+    </message>
+    <message>
+        <source>Message references</source>
+        <translation>Ссылки на сообщения</translation>
+    </message>
+    <message>
+        <source>Message fallback indication</source>
+        <translation>Указание запасного текста сообщения</translation>
+    </message>
+    <message>
+        <source>Abuse reporting</source>
+        <translation>Жалобы на нарушения</translation>
+    </message>
+    <message>
+        <source>Legacy OMEMO</source>
+        <translation>Устаревший OMEMO</translation>
+    </message>
+    <message>
+        <source>External service discovery</source>
+        <translation>Обнаружение внешних служб</translation>
+    </message>
+    <message>
+        <source>OMEMO 2</source>
+        <translation>OMEMO 2</translation>
+    </message>
+    <message>
+        <source>Formatted XHTML messages</source>
+        <translation>Форматированные сообщения XHTML</translation>
+    </message>
+    <message>
+        <source>Bits of binary</source>
+        <translation>Двоичные данные</translation>
+    </message>
+    <message>
+        <source>Last activity</source>
+        <translation>Последняя активность</translation>
+    </message>
+    <message>
+        <source>Stable stanza IDs</source>
+        <translation>Постоянные идентификаторы станз</translation>
+    </message>
+    <message>
+        <source>Legacy bookmarks</source>
+        <translation>Закладки старого формата</translation>
+    </message>
+    <message>
+        <source>Idle indication</source>
+        <translation>Индикация бездействия</translation>
+    </message>
+    <message>
+        <source>Message archive</source>
+        <translation>Архив сообщений</translation>
+    </message>
+    <message>
+        <source>Real-time text</source>
+        <translation>Передача текста в реальном времени</translation>
+    </message>
+    <message>
+        <source>Stateless file sharing</source>
+        <translation>Обмен файлами без сохранения состояния</translation>
+    </message>
+    <message>
+        <source>HTTP file upload</source>
+        <translation>Загрузка файлов по HTTP</translation>
+    </message>
+    <message>
+        <source>Stream management</source>
+        <translation>Управление потоком</translation>
+    </message>
+    <message>
+        <source>Contact blocking</source>
+        <translation>Блокировка контактов</translation>
+    </message>
+    <message>
+        <source>Off-the-record encryption</source>
+        <translation>Шифрование OTR</translation>
+    </message>
+    <message>
+        <source>Publish-subscribe</source>
+        <translation>Публикация и подписка</translation>
+    </message>
+    <message>
+        <source>Publish options</source>
+        <translation>Параметры публикации</translation>
+    </message>
+    <message>
+        <source>Microblogging</source>
+        <translation>Микроблоги</translation>
+    </message>
+    <message>
+        <source>OpenPGP for XMPP</source>
+        <translation>OpenPGP для XMPP</translation>
+    </message>
+    <message>
+        <source>OpenPGP instant messaging</source>
+        <translation>Обмен сообщениями через OpenPGP</translation>
+    </message>
+    <message>
+        <source>Legacy OpenPGP encryption</source>
+        <translation>Устаревшее шифрование OpenPGP</translation>
+    </message>
+    <message>
+        <source>Delayed delivery</source>
+        <translation>Отложенная доставка</translation>
+    </message>
+    <message>
+        <source>In-band bytestreams</source>
+        <translation>Внутрипоточная передача байтов</translation>
+    </message>
+    <message>
+        <source>In-band registration</source>
+        <translation>Внутрипоточная регистрация</translation>
+    </message>
+    <message>
+        <source>User search</source>
+        <translation>Поиск пользователей</translation>
+    </message>
+    <message>
+        <source>Security labels</source>
+        <translation>Метки безопасности</translation>
+    </message>
+    <message>
+        <source>Avatar conversion</source>
+        <translation>Преобразование аватаров</translation>
+    </message>
+    <message>
+        <source>Client capabilities</source>
+        <translation>Возможности клиента</translation>
+    </message>
+    <message>
+        <source>%1 (%2)</source>
+        <translation>%1 (%2)</translation>
+    </message>
+    <message>
+        <source>Account: %1</source>
+        <translation>Учётная запись: %1</translation>
+    </message>
+    <message>
+        <source>Client resource</source>
+        <translation>Ресурс клиента</translation>
+    </message>
+    <message>
+        <source>Filter by name, XEP or namespace</source>
+        <translation>Фильтр по названию, XEP или пространству имён</translation>
+    </message>
+    <message>
+        <source>Feature</source>
+        <translation>Возможность</translation>
+    </message>
+    <message>
+        <source>Specification</source>
+        <translation>Спецификация</translation>
+    </message>
+    <message>
+        <source>Namespace</source>
+        <translation>Пространство имён</translation>
+    </message>
+    <message>
+        <source>Verified capabilities. Advertised features do not prove protocol compliance.</source>
+        <translation>Сведения о возможностях проверены. Заявленная поддержка функций не гарантирует соответствия протоколу.</translation>
+    </message>
+    <message>
+        <source>Refresh</source>
+        <translation>Обновить</translation>
+    </message>
+    <message>
+        <source>Copy namespaces</source>
+        <translation>Копировать пространства имён</translation>
+    </message>
+    <message>
+        <source>Open XEP</source>
+        <translation>Открыть XEP</translation>
+    </message>
+    <message>
+        <source>No verified response yet. Use Refresh to try again.</source>
+        <translation>Проверенного ответа пока нет. Нажмите «Обновить», чтобы повторить запрос.</translation>
+    </message>
+    <message>
+        <source>The account is no longer available.</source>
+        <translation>Учётная запись больше недоступна.</translation>
+    </message>
+    <message>
+        <source>The capabilities announcement changed. Use Refresh to try again.</source>
+        <translation>Заявленные возможности изменились. Нажмите «Обновить», чтобы повторить запрос.</translation>
+    </message>
+    <message>
+        <source>Requesting capabilities...</source>
+        <translation>Запрос возможностей…</translation>
+    </message>
+    <message>
+        <source>No verified capabilities available in the cache.</source>
+        <translation>В кэше нет проверенных сведений о возможностях.</translation>
+    </message>
+    <message>
+        <source>No features advertised.</source>
+        <translation>Клиент не заявил о поддержке каких-либо функций.</translation>
+    </message>
+    <message numerus="yes">
+        <source>%n advertised feature(s)</source>
+        <translation>
+            <numerusform>Заявлена %n возможность</numerusform>
+            <numerusform>Заявлены %n возможности</numerusform>
+            <numerusform>Заявлено %n возможностей</numerusform>
+        </translation>
+    </message>
+    <message>
+        <source>Unknown feature</source>
+        <translation>Неизвестная возможность</translation>
+    </message>
+    <message>
+        <source>%1 (notifications)</source>
+        <translation>%1 (уведомления)</translation>
+    </message>
+</context>
+<context>
+    <name>ClientCapabilitiesPlugin</name>
+    <message>
+        <source>Client capabilities...</source>
+        <translation>Возможности клиента…</translation>
+    </message>
+</context>
+<context>
+    <name>PsiUpdater::SidebarUpdateBanner</name>
+    <message>
+        <source>Install Psi update</source>
+        <translation>Установить обновление Psi</translation>
+    </message>
+    <message>
+        <source>Restart after download</source>
+        <translation>Перезапустить после скачивания</translation>
+    </message>
+    <message>
+        <source>Update available</source>
+        <translation>Доступно обновление</translation>
+    </message>
+    <message>
+        <source>
+Downloading %1%</source>
+        <translation>
+Скачивание: %1%</translation>
+    </message>
+    <message>
+        <source>
+Downloading...</source>
+        <translation>
+Скачивание…</translation>
+    </message>
+    <message>
+        <source>Restart when ready</source>
+        <translation>Перезапустить по готовности</translation>
+    </message>
+    <message>
+        <source>
+Preparing update...</source>
+        <translation>
+Подготовка обновления…</translation>
+    </message>
+    <message>
+        <source>Update Psi
+Restart to install</source>
+        <translation>Обновить Psi
+Перезапустить для установки</translation>
+    </message>
+    <message>
+        <source>Update available
+Retry download</source>
+        <translation>Доступно обновление
+Повторить скачивание</translation>
+    </message>
+    <message>
+        <source>Psi update %1</source>
+        <translation>Обновление Psi %1</translation>
+    </message>
+    <message>
+        <source>Psi update %1
+%2</source>
+        <translation>Обновление Psi %1
+%2</translation>
+    </message>
+</context>
+<context>
+    <name>PsiUpdater::WindowsUpdateController</name>
+    <message>
+        <source>Updates are unavailable for this installation. Launch Psi via PsiLauncher.exe from a versioned installation. Windows Store builds and legacy installations cannot self-update.</source>
+        <translation>Для этой установки обновления недоступны. Запустите Psi через PsiLauncher.exe из каталога установленной версии. Сборки из Магазина Windows и старые варианты установки не поддерживают самообновление.</translation>
+    </message>
+    <message>
+        <source>An update check or download is already in progress.</source>
+        <translation>Уже выполняется проверка или скачивание обновления.</translation>
+    </message>
+    <message>
+        <source>An update is currently being installed.</source>
+        <translation>Уже выполняется установка обновления.</translation>
+    </message>
+    <message>
+        <source>No safe update URL is configured</source>
+        <translation>Не настроен безопасный адрес обновления</translation>
+    </message>
+    <message>
+        <source>Update server %1 did not respond within %2 seconds. Check your connection, proxy or firewall.</source>
+        <translation>Сервер обновлений %1 не ответил за отведённое время (%2 с). Проверьте подключение, прокси-сервер и брандмауэр.</translation>
+    </message>
+    <message>
+        <source>Update metadata exceeds the size limit.</source>
+        <translation>Размер метаданных обновления превышает допустимый предел.</translation>
+    </message>
+    <message>
+        <source>Could not fetch update metadata from %1 (HTTP %2): %3</source>
+        <translation>Не удалось получить метаданные обновления с %1 (HTTP %2): %3</translation>
+    </message>
+    <message>
+        <source>Empty update manifest</source>
+        <translation>Пустой манифест обновления</translation>
+    </message>
+    <message>
+        <source>Update manifest signature verification failed</source>
+        <translation>Не удалось проверить подпись манифеста обновления</translation>
+    </message>
+    <message>
+        <source>Invalid update manifest JSON</source>
+        <translation>Некорректный JSON в манифесте обновления</translation>
+    </message>
+    <message>
+        <source>Unsupported or unsafe update manifest</source>
+        <translation>Неподдерживаемый или небезопасный манифест обновления</translation>
+    </message>
+    <message>
+        <source>Public updates must use the trusted GitHub release namespace</source>
+        <translation>Общедоступные обновления должны размещаться в доверенном разделе выпусков на GitHub</translation>
+    </message>
+    <message>
+        <source>Missing installed version pointer</source>
+        <translation>Отсутствует указатель на установленную версию</translation>
+    </message>
+    <message>
+        <source>No updates available.
+Installed version: %1
+Latest published version: %2</source>
+        <translation>Обновлений нет.
+Установленная версия: %1
+Последняя опубликованная версия: %2</translation>
+    </message>
+    <message>
+        <source>Cannot create update staging directory</source>
+        <translation>Не удалось создать каталог для подготовки обновления</translation>
+    </message>
+    <message>
+        <source>Cannot remove interrupted package download</source>
+        <translation>Не удалось удалить недокачанный пакет обновления</translation>
+    </message>
+    <message>
+        <source>Cannot write downloaded update package</source>
+        <translation>Не удалось записать скачанный пакет обновления</translation>
+    </message>
+    <message>
+        <source>Update download failed (HTTP %1): %2</source>
+        <translation>Ошибка скачивания обновления (HTTP %1): %2</translation>
+    </message>
+    <message>
+        <source>Incomplete update download: received %1 of %2 bytes.</source>
+        <translation>Обновление скачано не полностью. Получено %1 из %2 байт.</translation>
+    </message>
+    <message>
+        <source>Downloaded ZIP SHA-256 mismatch: expected %1, received %2.</source>
+        <translation>Не совпадает SHA-256 скачанного ZIP-архива. Ожидалось %1, получено %2.</translation>
+    </message>
+    <message>
+        <source>Cannot write downloaded update ZIP: %1</source>
+        <translation>Не удалось записать скачанный ZIP-архив обновления: %1</translation>
+    </message>
+    <message>
+        <source>Cannot replace previously downloaded ZIP: %1</source>
+        <translation>Не удалось заменить ранее скачанный ZIP-архив: %1</translation>
+    </message>
+    <message>
+        <source>Cannot finalize verified update ZIP: %1</source>
+        <translation>Не удалось завершить подготовку проверенного ZIP-архива обновления: %1</translation>
+    </message>
+    <message>
+        <source>Cannot preserve prepared update state</source>
+        <translation>Не удалось сохранить состояние подготовленного обновления</translation>
+    </message>
+    <message>
+        <source>Prepared update helper has disappeared</source>
+        <translation>Программа установки подготовленного обновления не найдена</translation>
+    </message>
+    <message>
+        <source>Could not launch version switcher</source>
+        <translation>Не удалось запустить программу переключения версий</translation>
+    </message>
+</context>
+<context>
+    <name>SkinDownload</name>
+    <message>
+        <source>Could not prepare the skin installation.</source>
+        <translation>Не удалось подготовить установку оформления.</translation>
+    </message>
+    <message>
+        <source>The destination skin directory already exists: %1</source>
+        <translation>Каталог для установки оформления уже существует: %1</translation>
+    </message>
+    <message>
+        <source>The skin package manifest is invalid.</source>
+        <translation>Некорректный манифест пакета оформления.</translation>
+    </message>
+    <message>
+        <source>A skin package file exceeds its declared size.</source>
+        <translation>Размер файла в пакете оформления превышает заявленный.</translation>
+    </message>
+    <message>
+        <source>Could not install the skin in %1.</source>
+        <translation>Не удалось установить оформление в %1.</translation>
+    </message>
+    <message>
+        <source>Skin package file failed its integrity check: %1</source>
+        <translation>Файл пакета оформления не прошёл проверку целостности: %1</translation>
+    </message>
+    <message>
+        <source>The downloaded skin is not valid.</source>
+        <translation>Скачанное оформление некорректно.</translation>
+    </message>
+    <message>
+        <source>Could not write skin package file: %1</source>
+        <translation>Не удалось записать файл пакета оформления: %1</translation>
+    </message>
+</context>
+<context>
+    <name>XMPP::JT_Roster</name>
+    <message>
+        <source>Invalid roster delimiter result</source>
+        <translation>Некорректный ответ на запрос разделителя групп ростера</translation>
     </message>
 </context>
 </TS>
