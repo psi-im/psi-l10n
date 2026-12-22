@@ -32,7 +32,7 @@ def job(kind, body, mime=MIME):
     for _ in range(60):
         time.sleep(3)
         raw = request(path + '/' + quote(job_id, safe=':'))
-        if kind == 'downloads' and raw.lstrip().startswith(b'<'):
+        if kind == 'downloads' and raw.removeprefix(b'\xef\xbb\xbf').lstrip().startswith(b'<'):
             return raw
         attrs = json.loads(raw)['data']['attributes']
         if attrs['status'] == 'failed' or attrs.get('errors'):

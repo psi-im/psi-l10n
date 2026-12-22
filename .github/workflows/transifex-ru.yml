@@ -1,5 +1,7 @@
 name: Sync Russian translation with Transifex
 on:
+  push:
+    branches: [i18n/transifex-ru-check]
   workflow_dispatch:
     inputs:
       publish:
