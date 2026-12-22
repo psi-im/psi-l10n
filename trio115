@@ -1,0 +1,79 @@
+Αυτή η συσκευή~Ĉi tiu aparato~Kjo pajisje
+Δικό μου κλειδί~Propra ŝlosilo~Kyçi im
+ (ανενεργό)~ (neaktiva)~ (joaktiv)
+Αποτυχία λήψης μέσω Jingle: %1~Elŝuto per Jingle malsukcesis: %1~Shkarkimi përmes Jingle-it dështoi: %1
+Περιήγηση σε συσκευές αποθήκευσης~Foliumilo de memoraparatoj~Shfletues pajisjesh depozitimi
+Επιλέξτε μια ταυτότητα από μια από τις παρακάτω συσκευές αποθήκευσης:~Elektu identecon el unu el la jenaj memoraparatoj:~Zgjidhni një identitet nga një pajisje depozitimi më poshtë:
+&Προβολή~&Montri~&Shiheni
+Αναζήτηση συσκευών...~Serĉado de aparatoj...~Po kërkohen pajisje...
+(μη διαθέσιμο)~(nedisponebla)~(jo në dispozicion)
+Μη έγκυρη απάντηση για τη σχέση με το δωμάτιο MUC~Nevalida respondo pri aniĝo en MUC-babilejo~Përgjigje e pavlefshme për përkatësinë në MUC
+Απροσδόκητη σχέση μέλους στην απάντηση MUC~Neatendita aniĝostato en respondo de MUC~Përkatësi e papritur në përgjigjen MUC
+Δεν είναι διαθέσιμη η αναζήτηση μελών του δωματίου~Ne disponeblas malkovro de la membroj de la babilejo~S’mund të zbulohen anëtarët e dhomës
+Αδυναμία ανάκτησης της λίστας μελών του δωματίου MUC~Ne eblis ricevi la membroliston de la MUC-babilejo~S’u mor dot lista e anëtarëve të MUC-it
+Μια καταχώριση μέλους του δωματίου MUC δεν έχει πραγματικό JID~Al aniĝa ero de MUC mankas vera JID~Një zëri përkatësie në MUC i mungon JID-ja e vërtetë
+Αντικρουόμενα στοιχεία συμμετοχής στο δωμάτιο MUC για %1~Konfliktaj aniĝostatoj de %1 en MUC~Përkatësi kundërthënëse në MUC për %1
+Το στιγμιότυπο της λίστας μελών του δωματίου MUC δεν ισχύει πλέον~La momentfoto de la membraro de MUC ne plu validas~Gjendja e regjistruar e anëtarësisë në MUC s’vlen më
+Εργαλείο υπογραφής CMS~CMS-subskribilo~Nënshkrues CMS
+Κλειδοθήκη~Ŝlosilaro~Varg kyçesh
+Αρχές πιστοποίησης~Atestaj aŭtoritatoj~Autoritete
+Υπογραφή:~Subskribo:~Nënshkrim:
+&Υπογραφή~&Subskribi~&Nënshkruaje
+&Επαλήθευση~&Kontroli~&Verifikoje
+Φόρτωση ταυτότητας από &αρχείο...~Ŝargi identecon el &dosiero...~Ngarko identitet nga &kartelë...
+Φόρτωση ταυτότητας από &συσκευή αποθήκευσης...~Ŝargi identecon el &memoraparato...~Ngarko identitet nga &pajisje depozitimi...
+Σχετικά με το εργαλείο υπογραφής CMS~Pri la CMS-subskribilo~Mbi Nënshkruesin CMS
+Ρύθμιση μονάδων &PKCS#11...~Agordi modulojn &PKCS#11...~Formësoni module &PKCS#11...
+Φόρτωση αρχής &πιστοποίησης...~Ŝargi atestan &aŭtoritaton...~Ngarko &autoritet...
+Άνοιγμα αρχείου~Malfermi dosieron~Hap kartelë
+Ταυτότητες X.509 (*.p12 *.pfx)~Identecoj X.509 (*.p12 *.pfx)~Identitete X.509 (*.p12 *.pfx)
+Πιστοποιητικά X.509 (*.pem *.crt)~Atestiloj X.509 (*.pem *.crt)~Dëshmi X.509 (*.pem *.crt)
+Σφάλμα ανοίγματος του αρχείου πιστοποιητικού.~Eraro dum malfermo de la atestila dosiero.~Gabim gjatë hapjes së kartelës së dëshmisë.
+Ο χρήστης προστέθηκε~Uzanto aldonita~Përdoruesi u shtua
+Η υπογραφή έγινε από άγνωστο μέχρι τώρα χρήστη, ο οποίος προστέθηκε στην κλειδοθήκη ως «%1».~La subskribo estas de antaŭe nekonata uzanto, kiu nun estis aldonita al la ŝlosilaro kiel “%1”.~Nënshkrimi është bërë nga një përdorues i panjohur më parë, ndaj ai u shtua te vargu i kyçeve si “%1”.
+Δεν υπάρχει πάροχος που να υποστηρίζει την τυπική ρύθμιση PKCS#11.~Neniu disponebla provizanto subtenas la norman agordon de PKCS#11.~S’ka furnizues që mbulon formësimin standard PKCS#11.
+Εργαλείο υπογραφής CMS, έκδοση %1, από τον Justin Karneges~CMS-subskribilo, versio %1, de Justin Karneges~Nënshkrues CMS, version %1, nga Justin Karneges
+Απλό εργαλείο δημιουργίας και επαλήθευσης ψηφιακών υπογραφών.~Simpla ilo por krei kaj kontroli ciferecajn subskribojn.~Mjet i thjeshtë për krijim dhe verifikim nënshkrimesh dixhitale.
+Χρησιμοποιείται η έκδοση %1 του QCA~Uzante version %1 de QCA~Po përdoret QCA version %1
+Εικονίδια από τον Jason Kim~Bildsimboloj de Jason Kim~Ikona nga Jason Kim
+Επαλήθευση~Kontroli~Verifikoje
+Η υπογραφή επαληθεύτηκε επιτυχώς.~La subskribo estis sukcese kontrolita.~Nënshkrimi u verifikua me sukses.
+Αυτοϋπογεγραμμένο πιστοποιητικό~Memsubskribita atestilo~Dëshmi e vetënënshkruar
+<qt>Η υπογραφή ανήκει σε άγνωστο χρήστη και το πιστοποιητικό είναι αυτοϋπογεγραμμένο.<br>|<br>|<nobr>Κοινό όνομα: %1</nobr><br>|<nobr>Αποτύπωμα SHA1: %2</nobr><br>|<br>|Εμπιστεύεστε το πιστοποιητικό;</qt>~<qt>La subskribo estas de nekonata uzanto kaj la atestilo estas memsubskribita.<br>|<br>|<nobr>Komuna nomo: %1</nobr><br>|<nobr>Fingrospuro SHA1: %2</nobr><br>|<br>|Ĉu fidi la atestilon?</qt>~<qt>Nënshkrimi është bërë nga një përdorues i panjohur dhe dëshmia është e vetënënshkruar.<br>|<br>|<nobr>Emër i zakonshëm: %1</nobr><br>|<nobr>Shenja gishtash SHA1: %2</nobr><br>|<br>|T’i besohet dëshmisë?</qt>
+Δεν υπάρχει υποστήριξη CMS. Εγκαταστήστε κατάλληλο πρόσθετο QCA, όπως το qca-ossl.~Mankas subteno por CMS. Instalu taŭgan kromprogramon por QCA, ekzemple qca-ossl.~S’ka mbulim për CMS. Instaloni një shtojcë të përshtatshme QCA, për shembull qca-ossl.
+Έλεγχος για ενημερώσεις~Kontroli ĝisdatigojn~Kontrollo për përditësime
+Ενημέρωση του Psi~Ĝisdatigi Psi~Përditëso Psi-n
+Αφαίρεση των επιλεγμένων μηνυμάτων από αυτή τη συσκευή. Τα αρχεία στην κρυφή μνήμη διατηρούνται.~Forigi la elektitajn mesaĝojn de ĉi tiu aparato. La kaŝmemoraj dosieroj restas.~Hiqi mesazhet e përzgjedhura nga kjo pajisje. Kartelat në fshehtinë ruhen.
+Ανάκληση~Revoki~Tërhiqe
+Αίτημα ανάκλησης των επιλεγμένων μηνυμάτων που μπορούν να ανακληθούν.~Peti revokon de la elektitaj mesaĝoj, kiujn eblas revoki.~Kërko tërheqjen e atyre mesazheve të përzgjedhura që mund të tërhiqen.
+Πληκτρολογεί~Tajpante~Po shtyp
+Αναμονή ανανέωσης~Atendante refreŝigon~Po pritet rifreskimi
+Προεπισκόπηση εικόνας~Antaŭrigardi bildon~Parashihni figurën
+Αντιγραφή συνδέσμου αρχείου~Kopii ligilon al dosiero~Kopjo lidhjen e kartelës
+Αντιγραφή επιλεγμένων μηνυμάτων~Kopii elektitajn mesaĝojn~Kopjo mesazhet e përzgjedhura
+Ανάκληση μηνυμάτων~Revoki mesaĝojn~Tërhiq mesazhet
+Θα ανακληθούν μόνο όσα μηνύματα επιτρέπεται να ανακληθούν. Τα υπόλοιπα επιλεγμένα μηνύματα θα μείνουν αμετάβλητα.~Nur revokeblaj mesaĝoj estos revokitaj. La aliaj elektitaj mesaĝoj restos senŝanĝaj.~Do të tërhiqen vetëm mesazhet për të cilat lejohet kjo. Mesazhet e tjera të përzgjedhura do të mbeten të pandryshuara.
+Εκκαθάριση επιλογής~Malelekti ĉion~Hiqe përzgjedhjen
+Εμφάνιση προηγούμενων και επόμενων μηνυμάτων~Montri ĉirkaŭajn mesaĝojn~Shfaq mesazhet përreth
+Δεν ήταν δυνατή η φόρτωση ορισμένων μηνυμάτων από το τοπικό ιστορικό.~Ne eblis ŝargi kelkajn mesaĝojn el la loka historio.~Disa mesazhe s’u ngarkuan dot nga historiku vendor.
+Ήχος και βίντεο~Sono kaj video~Audio dhe video
+Άλλα αρχεία~Aliaj dosieroj~Kartela të tjera
+Ληφθέντα~Elŝutitaj~Të shkarkuara
+Μερικώς ληφθέντα~Parte elŝutitaj~Të shkarkuara pjesërisht
+Απομακρυσμένα~Foraj~Të largëta
+Νέα προσπάθεια φόρτωσης του στοιχείου (και λήψης, αν χρειάζεται)~Reprovi ŝargi ĉi tiun eron (kaj elŝuti ĝin, se necese)~Riprovo të ngarkosh këtë element (edhe ta shkarkosh, nëse duhet)
+Περιστροφή δεξιόστροφα~Turni dekstrume~Rrotulloje sipas akrepave të orës
+Αποθήκευση ως…~Konservi kiel…~Ruajeni si…
+Πλήρης οθόνη~Plena ekrano~Ekran i plotë
+Έξοδος από πλήρη οθόνη~Eliri plenekranan reĝimon~Dil nga mënyra ekran i plotë
+Πολυμέσα~Aŭdvidaĵoj~Media
+Φόρτωση… %1%~Ŝargado… %1%~Po ngarkohet… %1%
+Φόρτωση…~Ŝargado…~Po ngarkohet…
+Εικόνες (%1);;Όλα τα αρχεία (*)~Bildoj (%1);;Ĉiuj dosieroj (*)~Figura (%1);;Krejt kartelat (*)
+Αδυναμία αποθήκευσης της εικόνας.~Ne eblis konservi la bildon.~S’u ruajt dot figura.
+Εμφάνιση στον φάκελο~Montri en dosierujo~Shfaqe në dosje
+Αποθήκευση ως...~Konservi kiel...~Ruajeni si...
+Το όνομα της μονάδας δεν μπορεί να είναι κενό.~La nomo de la modulo ne povas esti malplena.~Emri i modulit s’mund të lihet i zbrazët.
+Υπάρχει ήδη μονάδα με αυτό το όνομα.~Jam ekzistas modulo kun ĉi tiu nomo.~Ka tashmë një modul me këtë emër.
+Αδυναμία αποθήκευσης κρυπτογραφημένων πολυμέσων~Ne eblas konservi ĉifritajn aŭdvidaĵojn~S’ruhen dot media të fshehtëzuara
+Αδυναμία διατήρησης πολυμέσων με επαληθευμένη γνησιότητα~Ne eblas reteni aŭtentikigitajn aŭdvidaĵojn~S’mbahen dot media me mirëfilltësi të verifikuar

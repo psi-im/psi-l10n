@@ -1,0 +1,54 @@
+Αδυναμία ανάκλησης μηνύματος ως συντονιστής: %1~Ne eblis revoki mesaĝon kiel moderiganto: %1~S’u tërhoq dot mesazhi si moderator: %1
+Αδυναμία αποκρυπτογράφησης μηνύματος %1 από %2: %3~Ne eblis malĉifri mesaĝon de tipo %1 de %2: %3~S’u shfshehtëzua dot mesazhi %1 nga %2: %3
+Το θέμα του δωματίου δεν στάλθηκε επειδή δεν υπάρχει ενεργή ροή XMPP.~La temo de la babilejo ne estis sendita pro manko de aktiva XMPP-fluo.~Tema e dhomës s’u dërgua, ngaqë s’ka rrjedhë XMPP aktive.
+Αποθήκευση των μηνυμάτων αυτού του δωματίου στη συσκευή, αν η καταγραφή ιστορικού είναι ενεργή για τον λογαριασμό.~Konservi la mesaĝojn de ĉi tiu babilejo en ĉi tiu aparato, se registrado de historio estas ŝaltita por la konto.~Ruaji mesazhet e kësaj dhome në këtë pajisje, nëse për llogarinë është aktivizuar mbajtja e historikut.
+Δεν είναι δυνατή η κοινή χρήση αρχείων επειδή η επιλεγμένη μέθοδος κρυπτογράφησης του δωματίου δεν είναι διαθέσιμη.~Ne eblas kundividi dosierojn, ĉar la elektita ĉifrometodo de la babilejo ne disponeblas.~S’ndahen dot kartela, ngaqë metoda e zgjedhur e fshehtëzimit të dhomës s’mund të përdoret.
+Η κρυπτογράφηση άλλαξε κατά τη μεταφόρτωση του αρχείου. Το κλειδί του δεν στάλθηκε.~La ĉifrado ŝanĝiĝis dum alŝuto de la dosiero. Ĝia ŝlosilo ne estis sendita.~Fshehtëzimi ndryshoi gjatë ngarkimit të kartelës. Kyçi i saj s’u dërgua.
+Επιλογή μεθόδου κρυπτογράφησης~Elekti ĉifrometodon~Zgjidhni metodë fshehtëzimi
+Το κρυπτογραφημένο αρχείο μεταφορτώθηκε, αλλά το δωμάτιο δεν είναι έτοιμο για ασφαλή παράδοση. Το κλειδί του δεν στάλθηκε.~La ĉifrita dosiero estis alŝutita, sed la babilejo ne estas preta por sekura livero. Ĝia ŝlosilo ne estis sendita.~Kartela e fshehtëzuar u ngarkua, por dhoma s’është gati për dorëzim të sigurt. Kyçi i saj s’u dërgua.
+Άλλαξαν τα μέλη του δωματίου ή η πολιτική κρυπτογράφησης~Ŝanĝiĝis la membraro de la babilejo aŭ la ĉifroreguloj~Ndryshuan anëtarët e dhomës ose rregullat e fshehtëzimit
+Δεν υπάρχει σύνδεση με το δωμάτιο~Mankas konekto al la babilejo~S’ka lidhje me dhomën
+Κρυπτογράφηση: %1 (%2)~Ĉifrado: %1 (%2)~Fshehtëzim: %1 (%2)
+Το κρυπτογραφημένο μήνυμα ΔΕΝ στάλθηκε: %1~La ĉifrita mesaĝo NE estis sendita: %1~Mesazhi i fshehtëzuar NUK u dërgua: %1
+Άλλαξε η επιλεγμένη κρυπτογράφηση του δωματίου~La elektita ĉifrometodo de la babilejo ŝanĝiĝis~Ndryshoi fshehtëzimi i zgjedhur për dhomën
+Δεν είναι γνωστό κανένα JID μέλους του δωματίου~Neniu JID de membro de la babilejo estas konata~S’dihet asnjë JID anëtari të dhomës
+Το κρυπτογραφημένο μήνυμα ΔΕΝ στάλθηκε επειδή άλλαξε η πολιτική κρυπτογράφησης του δωματίου~La ĉifrita mesaĝo NE estis sendita, ĉar la ĉifroreguloj de la babilejo ŝanĝiĝis~Mesazhi i fshehtëzuar NUK u dërgua, ngaqë ndryshuan rregullat e fshehtëzimit të dhomës
+Το κρυπτογραφημένο μήνυμα ΔΕΝ στάλθηκε επειδή δεν υπάρχει ενεργή ροή XMPP~La ĉifrita mesaĝo NE estis sendita pro manko de aktiva XMPP-fluo~Mesazhi i fshehtëzuar NUK u dërgua, ngaqë s’ka rrjedhë XMPP aktive
+Το κρυπτογραφημένο μήνυμα ΔΕΝ στάλθηκε επειδή η συνεδρία κρυπτογράφησης του δωματίου δεν είναι διαθέσιμη~La ĉifrita mesaĝo NE estis sendita, ĉar la ĉifroseanco de la babilejo ne disponeblas~Mesazhi i fshehtëzuar NUK u dërgua, ngaqë sesioni i fshehtëzimit të dhomës s’mund të përdoret
+Τα ακόλουθα απόντα μέλη δεν μπορούν να διαβάσουν κρυπτογραφημένα μηνύματα επειδή δεν έχουν δημοσιεύσει συσκευές κρυπτογράφησης: %1~La jenaj forestantaj membroj ne povas legi ĉifritajn mesaĝojn, ĉar ili ne publikigis ĉifroaparatojn: %1~Anëtarët vijues që mungojnë s’mund të lexojnë mesazhe të fshehtëzuara, ngaqë s’kanë publikuar pajisje fshehtëzimi: %1
+Θέμα δωματίου~Temo de la babilejo~Temë dhome
+Το θέμα του δωματίου δεν κρυπτογραφείται από άκρο σε άκρο. Να σταλεί ούτως ή άλλως;~La temo de la babilejo ne estas ĉifrita de fino al fino. Ĉu tamen sendi ĝin?~Tema e dhomës s’fshehtëzohet skaj më skaj. Të dërgohet sidoqoftë?
+Το θέμα του δωματίου δεν κρυπτογραφείται από άκρο σε άκρο.~La temo de la babilejo ne estas ĉifrita de fino al fino.~Tema e dhomës s’fshehtëzohet skaj më skaj.
+Επιστροφή στα αποτελέσματα~Reen al rezultoj~Mbrapsht te përfundimet
+Συνέχιση σάρωσης~Daŭrigi skanadon~Vazhdo skanimin
+Ακύρωση αιτήματος~Nuligi peton~Anulo kërkesën
+Τοπικό ιστορικό~Loka historio~Historik vendor
+Αρχείο διακομιστή~Servila arkivo~Arkiv shërbyesi
+Σάρωση αρχείου διακομιστή~Skani servilan arkivon~Skano arkivin e shërbyesit
+Η αναζήτηση στο αρχείο χρησιμοποιεί την αναζήτηση πλήρους κειμένου, αν ο διακομιστής δηλώνει ότι την υποστηρίζει. Η σάρωση ανακτά σελίδες περιορισμένου μεγέθους μέσω MAM και αναζητά τοπικά στα αναγνώσιμα μηνύματα.~Se la servilo anoncas subtenon por plenteksta serĉo, la arkivo uzas ĝin. Skanado legas limgrandajn paĝojn per MAM kaj serĉas loke en legeblaj mesaĝoj.~Arkivi përdor kërkimin në krejt tekstin kur shërbyesi njofton se e mbulon. Skanimi lexon faqe MAM me madhësi të kufizuar dhe kërkon lokalisht në mesazhet e lexueshme.
+Το αίτημα ακυρώθηκε~Peto nuligita~Kërkesa u anulua
+Το τοπικό ιστορικό άλλαξε. Κάντε ανανέωση για νέα αναζήτηση.~La loka historio ŝanĝiĝis. Refreŝigu por serĉi denove.~Historiku vendor ndryshoi. Rifreskojeni për të kërkuar sërish.
+Ο λογαριασμός είναι εκτός σύνδεσης. Το τοπικό ιστορικό παραμένει διαθέσιμο.~La konto estas eksterreta. La loka historio restas disponebla.~Llogaria është jashtë linje. Historiku vendor mund të përdoret ende.
+Το αρχείο του διακομιστή δεν είναι διαθέσιμο εκτός σύνδεσης ή για αυτή την επιλογή.~La servila arkivo ne disponeblas eksterrete aŭ por ĉi tiu elekto.~Arkivi i shërbyesit s’mund të përdoret jashtë linje ose për këtë përzgjedhje.
+Αδυναμία εντοπισμού των δυνατοτήτων του αρχείου: %1~Ne eblis ekscii la kapablojn de la arkivo: %1~S’u zbuluan dot aftësitë e arkivit: %1
+Αυτό το αρχείο δεν δηλώνει υποστήριξη για MAM.~Ĉi tiu arkivo ne anoncas subtenon por MAM.~Ky arkiv s’njofton mbulim për MAM.
+Η ανάκτηση δεν προχώρησε στην επόμενη σελίδα του αρχείου~La legado de la arkivo ne progresis al la sekva paĝo~S’u kalua te faqja pasuese e arkivit
+Φόρτωση αρχείου διακομιστή…~Ŝargado de la servila arkivo…~Po ngarkohet arkivi i shërbyesit…
+Συμφραζόμενα μηνύματος~Kunteksto de mesaĝo~Kontekst mesazhi
+Αποτελέσματα που φορτώθηκαν: %1~Ŝargitaj rezultoj: %1~Përfundime të ngarkuara: %1
+Μηνύματα που φορτώθηκαν: %1~Ŝargitaj mesaĝoj: %1~Mesazhe të ngarkuar: %1
+Γύρω στις %1.~Ĉirkaŭ %1.~Rreth datës %1.
+Η αναζήτηση πλήρους κειμένου στον διακομιστή δεν καλύπτει το περιεχόμενο κρυπτογραφημένων μηνυμάτων.~Servila plenteksta serĉo ne povas traserĉi la enhavon de ĉifritaj mesaĝoj.~Kërkimi në krejt tekstin në shërbyes s’mund të kërkojë në përmbajtjen e mesazheve të fshehtëzuara.
+Τοπική αναζήτηση στα αναγνώσιμα μηνύματα, μία σελίδα αρχείου περιορισμένου μεγέθους κάθε φορά.~Loka serĉo en legeblaj mesaĝoj, po unu limgranda arkivpaĝo.~Po kërkohet lokalisht në mesazhet e lexueshme, nga një faqe arkivi me madhësi të kufizuar.
+Ορισμένα κρυπτογραφημένα μηνύματα παραλείφθηκαν επειδή δεν ήταν διαθέσιμο το αποκρυπτογραφημένο κείμενο.~Kelkaj ĉifritaj mesaĝoj ne estis traserĉitaj, ĉar ilia malĉifrita teksto ne disponeblas.~Në disa mesazhe të fshehtëzuara s’u kërkua, ngaqë teksti i shfshehtëzuar s’ishte i disponueshëm.
+Δεν υπάρχουν νέα ορατά μηνύματα σε αυτή την ομάδα. Κάντε κύλιση ή συνεχίστε τη σάρωση.~Neniu nova videbla mesaĝo en ĉi tiu aro. Rulumu aŭ daŭrigu la skanadon.~S’ka mesazhe të reja të dukshme në këtë grup. Rrëshqitni ose vazhdoni skanimin.
+Κάντε κύλιση για φόρτωση περισσότερων.~Rulumu por ŝargi pli.~Rrëshqitni për të ngarkuar më tepër.
+Τέλος αναζήτησης.~Fino de ĉi tiu serĉo.~Fund i këtij kërkimi.
+Το αρχείο του διακομιστή δεν είναι διαθέσιμο εκτός σύνδεσης~La servila arkivo ne disponeblas eksterrete~Arkivi i shërbyesit s’mund të përdoret jashtë linje
+Αδυναμία ανάγνωσης του μη κρυπτογραφημένου κειμένου του τοπικού μηνύματος~Ne eblis legi la klartekston de la loka mesaĝo~S’u lexua dot teksti i pafshehtëzuar i mesazhit vendor
+Αδυναμία αποθήκευσης των αποτελεσμάτων αναζήτησης στο αρχείο~Ne eblis konservi la rezultojn de la arkivserĉo~S’u ruajtën dot përfundimet e kërkimit në arkiv
+Γυναίκα~Ina~Femër
+Φύλο:~Sekso:~Gjini:
+Άνδρας~Vira~Mashkull
+Αναγνωριστικό~Identigilo~ID
+Αντιγραφή παλαιού αποτυπώματος~Kopii malnovan fingrospuron~Kopjo shenjat e vjetra të gishtave

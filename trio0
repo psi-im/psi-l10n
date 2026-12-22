@@ -1,0 +1,61 @@
+Διατήρηση τοπικού ιστορικού μηνυμάτων~Konservi lokan mesaĝhistorion~Mbaj historik vendor mesazhesh
+Αποθήκευση των μηνυμάτων αυτού του δωματίου στη συσκευή, αν η καταγραφή ιστορικού είναι ενεργή για τον λογαριασμό.~Konservi la mesaĝojn de ĉi tiu babilejo en ĉi tiu aparato, se registrado de historio estas ŝaltita por la konto.~Ruaji mesazhet e kësaj dhome në këtë pajisje, nëse për llogarinë është aktivizuar mbajtja e historikut.
+Σφάλμα πρόσβασης στο ιδιωτικό κλειδί.|Αιτία: %1~Eraro dum aliro al la privata ŝlosilo.|Kialo: %1~Gabim gjatë hyrjes te kyçi privat.|Arsyeja: %1
+(μη χρησιμοποιήσιμο)~(neuzebla)~(i papërdorshëm)
+Λανθασμένη συνθηματική φράση.~Malĝusta pasfrazo.~Frazëkalim i pasaktë.
+Αδυναμία ανοίγματος ή ανάγνωσης του αρχείου.~Ne eblas malfermi aŭ legi la dosieron.~S’u hap ose s’u lexua dot kartela.
+Αδυναμία αποκωδικοποίησης της μορφής.~Ne eblas malkodi la formaton.~S’u shkodua dot formati.
+Σφάλμα εισαγωγής του πιστοποιητικού και του ιδιωτικού κλειδιού.|Αιτία: %1~Eraro dum importado de la atestilo kaj la privata ŝlosilo.|Kialo: %1~Gabim gjatë importimit të dëshmisë dhe kyçit privat.|Arsyeja: %1
+Προβολή πιστοποιητικού~Montri atestilon~Shihni dëshminë
+Κοινό όνομα (CN)~Komuna nomo (CN)~Emër i zakonshëm (CN)
+Διεύθυνση ηλεκτρονικού ταχυδρομείου~Retpoŝta adreso~Adresë email
+Διεύθυνση ηλεκτρονικού ταχυδρομείου PKCS#9~Retpoŝta adreso laŭ PKCS#9~Adresë email PKCS#9
+Οργανισμός (O)~Organizo (O)~Ent (O)
+Οργανωτική μονάδα (OU)~Organiza unuo (OU)~Njësi organizative (OU)
+Τοποθεσία (L)~Loko (L)~Vendndodhje (L)
+Πολιτεία ή περιφέρεια (ST)~Ŝtato aŭ provinco (ST)~Shtet ose provincë (ST)
+Κωδικός χώρας (C)~Landokodo (C)~Kod vendi (C)
+Τόπος σύστασης~Loko de registriĝo~Vend regjistrimi
+Πολιτεία σύστασης~Ŝtato de registriĝo~Shtet regjistrimi
+Χώρα σύστασης~Lando de registriĝo~Vend i regjistrimit të shoqërisë
+Όνομα τομέα~Domajna nomo~Emër përkatësie
+Διεύθυνση IP~IP-adreso~Adresë IP
+Διεύθυνση XMPP (JID)~XMPP-adreso (JID)~Adresë XMPP (JID)
+%1: %2~%1: %2~%1: %2
+Σειριακός αριθμός: %1~Seria numero: %1~Numër serial: %1
+Κάτοχος~Posedanto~Zotërues
+Εκδότης~Eldoninto~Lëshues
+Ισχύς~Valideco~Vlefshmëri
+Ισχύει από: %1~Validas ekde: %1~E vlefshme nga: %1
+Ισχύει έως: %1~Validas ĝis: %1~E vlefshme deri më: %1
+Το μήνυμα ΔΕΝ στάλθηκε: %1~La mesaĝo NE estis sendita: %1~Mesazhi NUK u dërgua: %1
+Ο λογαριασμός έκλεισε~Konto fermita~Llogaria u mbyll
+Το ιστορικό πολυμέσων της συζήτησης δεν είναι διαθέσιμο~La historio de aŭdvidaĵoj de la babilo ne disponeblas~S’ka historik mediash të fjalosjes
+Αδυναμία ανάγνωσης των πολυμέσων της συζήτησης~Ne eblas legi la aŭdvidaĵojn de la babilo~S’lexohen dot mediat e fjalosjes
+Αυτό το πολυμέσο δεν υπάρχει στο τοπικό ευρετήριο ιστορικού της συζήτησης~Ĉi tiu aŭdvidaĵo ne estas en la loka indekso de la babilhistorio~Kjo media s’gjendet në treguesin vendor të historikut të fjalosjes
+Το αρχείο δεν περιλαμβάνεται πλέον στα φορτωμένα μηνύματα της συζήτησης~Ĉi tiu dosiero ne plu estas en la ŝargitaj mesaĝoj de la babilo~Kjo kartelë s’gjendet më në mesazhet e ngarkuara të fjalosjes
+Η πηγή του πολυμέσου δεν είναι διαθέσιμη~La fonto de la aŭdvidaĵo ne disponeblas~Burimi i medias s’mund të përdoret
+Η εικόνα υπερβαίνει το καθορισμένο όριο μεγέθους~La bildo superas la petitan grandolimon~Figura tejkalon kufirin e kërkuar të madhësisë
+Το μήνυμα δεν κρυπτογραφήθηκε για τη συσκευή σας~Ĉi tiu mesaĝo ne estis ĉifrita por via aparato~Ky mesazh s’u fshehtëzua për pajisjen tuaj
+Απαίτηση κρυπτογραφημένης μεταφοράς αρχείων~Postuli ĉifritan dosiertransigon~Kërko medoemos shpërngulje të fshehtëzuar kartelash
+Απαιτείται κρυπτογραφημένη πηγή αρχείου. Σε κρυπτογραφημένες συζητήσεις, οι μεταφορτώσεις μέσω HTTP παραμένουν κρυπτογραφημένες ακόμη και με ανενεργή αυτή την επιλογή.~Postuli ĉifritan dosierfonton. En ĉifrita babilo alŝutoj per HTTP restas ĉifritaj eĉ kiam ĉi tiu opcio estas malŝaltita.~Kërko burim të fshehtëzuar kartele. Në një fjalosje të fshehtëzuar, ngarkimet përmes HTTP-së mbeten të fshehtëzuara edhe kur kjo mundësi s’është e zgjedhur.
+Το αρχείο δεν είναι διαθέσιμο για κοινή χρήση~La dosiero ne disponeblas por kundivido~Kartela s’mund të ndahet me të tjerë
+Το πολυμέσο υπερβαίνει το καθορισμένο όριο μεγέθους~La aŭdvidaĵo superas la petitan grandolimon~Media tejkalon kufirin e kërkuar të madhësisë
+Αντιγραφή συνδέσμου~Kopii ligilon~Kopjo lidhjen
+Αντιγραφή συνδέσμου βίντεο~Kopii ligilon al filmeto~Kopjo lidhjen e videos
+Κάντε λήψη ολόκληρου του αρχείου πριν από την αναπαραγωγή.~Elŝutu la tutan dosieron antaŭ ol ludi ĝin.~Shkarkojeni tërë kartelën para se ta luani.
+Η δημοσίευση του αρχείου βρίσκεται ήδη σε εξέλιξη~La dosiero jam estas publikigata~Kartela po publikohet tashmë
+Το αρχείο δεν έχει αξιοποιήσιμα μεταδεδομένα περιεχομένου~La dosiero ne havas uzeblajn metadatumojn pri la enhavo~Kartela s’ka tejtëdhëna të përdorshme për lëndën
+Δεν υπάρχει διαθέσιμη πηγή αρχείου~Neniu uzebla dosierfonto~S’ka burim të përdorshëm kartele
+Αδυναμία έναρξης λήψης του αρχείου~Ne eblas komenci elŝuton de la dosiero~S’niset dot shkarkimi i kartelës
+Ο λογαριασμός δεν είναι διαθέσιμος~La konto ne disponeblas~Llogaria s’mund të përdoret
+Η υπηρεσία μεταφόρτωσης μέσω HTTP δεν είναι διαθέσιμη~La servo por alŝuto per HTTP ne disponeblas~Shërbimi i ngarkimit përmes HTTP-së s’mund të përdoret
+Η δημοσίευση κρυπτογραφημένων αρχείων δεν είναι διαθέσιμη~Publikigo de ĉifritaj dosieroj ne disponeblas~S’mund të publikohen kartela të fshehtëzuara
+Το αρχείο είναι πολύ μεγάλο για κρυπτογραφημένη μεταφόρτωση μέσω HTTP~La dosiero estas tro granda por ĉifrita alŝuto per HTTP~Kartela është shumë e madhe për ngarkim të fshehtëzuar përmes HTTP-së
+Αδυναμία ανάγνωσης του αρχείου για κρυπτογραφημένη μεταφόρτωση~Ne eblas legi la dosieron por ĉifrita alŝuto~S’lexohet dot kartela për ngarkim të fshehtëzuar
+Η μεταφόρτωση μέσω HTTP δεν ολοκληρώθηκε~La alŝuto per HTTP ne finiĝis~Ngarkimi përmes HTTP-së s’përfundoi
+Αποτυχία μεταφόρτωσης μέσω HTTP: %1~Alŝuto per HTTP malsukcesis: %1~Ngarkimi përmes HTTP-së dështoi: %1
+Η κοινή χρήση κρυπτογραφημένων αρχείων απαιτεί διεύθυνση λήψης HTTPS~Kundivido de ĉifritaj dosieroj postulas HTTPS-adreson por elŝuto~Ndarja e kartelave të fshehtëzuara kërkon URL shkarkimi HTTPS
+Η κρυπτογραφημένη διεύθυνση HTTP δεν είναι έγκυρη~La ĉifrita HTTP-adreso ne validas~URL-ja HTTP e fshehtëzuar është e pavlefshme
+Εγκατάσταση θέματος~Instali haŭton~Instalo lëkurçen
+Μη έγκυρη προεπισκόπηση περιεχομένου.~Nevalida antaŭrigardo de enhavo.~Paraparje e pavlefshme lënde.

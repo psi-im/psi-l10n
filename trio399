@@ -1,0 +1,103 @@
+Αναφορά κατάχρησης~Raportado de misuzo~Raportim abuzimi
+Λογαριασμός: %1~Konto: %1~Llogari: %1
+Εντολές κατά περίπτωση~Laŭokazaj komandoj~Urdhra ad hoc
+Αιτήματα προσοχής~Petoj pri atento~Kërkesa për vëmendje
+Μετατροπή άβαταρ~Konvertado de avataroj~Shndërrim avatarësh
+Δεδομένα άβαταρ~Datumoj de avataro~Të dhëna avatari
+Μεταδεδομένα άβαταρ~Metadatumoj de avataro~Tejtëdhëna avatari
+Δυαδικά δεδομένα (BoB)~Duumaj datumoj (BoB)~Të dhëna dyore (BoB)
+Δυνατότητες πελάτη~Kapabloj de la kliento~Aftësi klienti
+Πόρος πελάτη~Risurco de la kliento~Burim klienti
+Αποκλεισμός επαφών~Blokado de kontaktoj~Bllokim kontaktesh
+Αντιγραφή χώρων ονομάτων~Kopii nomspacojn~Kopjo hapësirat e emrave
+Κρυπτογραφικές τιμές κατακερματισμού~Ĉifrikaj haketvaloroj~Hash-e kriptografike
+Φόρμες δεδομένων~Datumformularoj~Formularë të dhënash
+Καθυστερημένη παράδοση~Prokrastita livero~Dorëzim i vonuar
+Αποδείξεις παράδοσης~Konfirmoj de livero~Dëftesa dorëzimi
+Απευθείας προσκλήσεις σε δωμάτια~Rektaj invitoj al babilejoj~Ftesa të drejtpërdrejta për në dhoma
+Δείκτες ανάγνωσης~Markoj de legitaj mesaĝoj~Shenja leximi
+Συγχρονισμός κατάστασης ανάγνωσης~Sinkronigo de legostato~Njëkohësim gjendjeje leximi
+Κρυπτογραφημένη μεταφορά Jingle~Ĉifrita transporto per Jingle~Shpërngulje Jingle e fshehtëzuar
+Δυνατότητες οντότητας~Kapabloj de ento~Aftësi njësie
+Δυνατότητες οντότητας 2~Kapabloj de ento 2~Aftësi njësie 2
+Ώρα οντότητας~Loka horo de ento~Kohë njësie
+Ρητή ένδειξη κρυπτογράφησης~Eksplicita indiko de ĉifrado~Tregues i shprehur fshehtëzimi
+Εντοπισμός εξωτερικών υπηρεσιών~Malkovro de eksteraj servoj~Zbulim shërbimesh të jashtme
+Δυνατότητα~Kapablo~Aftësi
+Φιλτράρισμα κατά όνομα, XEP ή χώρο ονομάτων~Filtri laŭ nomo, XEP aŭ nomspaco~Filtro sipas emrit, XEP-it ose hapësirës së emrave
+Μηνύματα με μορφοποίηση XHTML~Mesaĝoj formatitaj per XHTML~Mesazhe të formatuara me XHTML
+Μεταφόρτωση αρχείων μέσω HTTP~Alŝuto de dosieroj per HTTP~Ngarkim kartelash përmes HTTP-së
+Ένδειξη αδράνειας~Indiko de neaktiveco~Tregues pasiviteti
+Ροές byte εντός καναλιού~Bajtfluoj ene de la kanalo~Rrjedha bajtesh brenda kanalit
+Εγγραφή εντός καναλιού~Registriĝo ene de la kanalo~Regjistrim brenda kanalit
+Ασφάλεια DTLS για Jingle~Sekureco per DTLS por Jingle~Siguri DTLS për Jingle
+Μεταφορά ICE-UDP για Jingle~Transporto ICE-UDP por Jingle~Shpërngulje ICE-UDP për Jingle
+Πολυμέσα RTP για Jingle~Aŭdvidaĵoj RTP por Jingle~Media RTP për Jingle
+Μεταφορά SOCKS5 για Jingle~Transporto SOCKS5 por Jingle~Shpërngulje SOCKS5 për Jingle
+Φωνητικές κλήσεις Jingle~Voĉvokoj per Jingle~Thirrje zanore Jingle
+Εγκατάσταση κλήσης Jingle~Starigo de voko per Jingle~Vendosje thirrjeje Jingle
+Μεταφορά αρχείων μέσω Jingle~Dosiertransigo per Jingle~Shpërngulje kartelash përmes Jingle-it
+Μεταφορά Jingle εντός καναλιού~Transporto Jingle ene de la kanalo~Shpërngulje Jingle brenda kanalit
+Συνεδρίες Jingle~Seancoj Jingle~Sesione Jingle
+Βιντεοκλήσεις Jingle~Videovokoj per Jingle~Thirrje video Jingle
+Τελευταία δραστηριότητα~Lasta aktiveco~Veprimtaria e fundit
+Λίστα συσκευών παλαιού OMEMO~Aparatolisto de malnova OMEMO~Listë pajisjesh për OMEMO-n e dikurshëm
+Κρυπτογράφηση με παλαιό OpenPGP~Ĉifrado per malnova OpenPGP~Fshehtëzim me OpenPGP-në e dikurshme
+Σελιδοδείκτες παλαιού τύπου~Malnovformataj legosignoj~Faqerojtës të formatit të vjetër
+Αρχείο μηνυμάτων~Mesaĝarkivo~Arkiv mesazhesh
+Αντίγραφα μηνυμάτων μεταξύ συσκευών~Kopioj de mesaĝoj inter aparatoj~Kopje mesazhesh mes pajisjeve
+Διορθώσεις μηνυμάτων~Korektoj de mesaĝoj~Ndreqje mesazhesh
+Ένδειξη εναλλακτικού περιεχομένου μηνύματος~Indiko de anstataŭa mesaĝenhavo~Tregues lënde zëvendësuese mesazhi
+Αντιδράσεις σε μηνύματα~Reagoj al mesaĝoj~Reagime ndaj mesazhesh
+Αναφορές σε μηνύματα~Referencoj en mesaĝoj~Referenca në mesazhe
+Απαντήσεις σε μηνύματα~Respondoj al mesaĝoj~Përgjigje mesazhesh
+Ανάκληση μηνυμάτων~Revoko de mesaĝoj~Tërheqje mesazhesh
+Ανάκληση μηνυμάτων (παλαιότερη έκδοση)~Revoko de mesaĝoj (pli frua versio)~Tërheqje mesazhesh (version i mëparshëm)
+Μορφοποίηση μηνυμάτων~Formatado de mesaĝoj~Formatim mesazhesh
+Μικροϊστολόγια~Mikroblogado~Mikroblogim
+Jingle πολλών χρηστών~Pluruzanta Jingle~Jingle për shumë përdorues
+Ομαδική συζήτηση~Grupa babilo~Fjalosje në grup
+Χώρος ονομάτων~Nomspaco~Hapësirë emrash
+Δεν δηλώθηκαν δυνατότητες.~Neniuj kapabloj anoncitaj.~S’është njoftuar ndonjë aftësi.
+Δεν υπάρχουν επαληθευμένες δυνατότητες στην κρυφή μνήμη.~Neniuj kontrolitaj kapabloj en la kaŝmemoro.~S’ka aftësi të verifikuara në fshehtinë.
+Δεν υπάρχει ακόμη επαληθευμένη απάντηση. Πατήστε «Ανανέωση» για νέα προσπάθεια.~Ankoraŭ ne estas kontrolita respondo. Alklaku “Refreŝigi” por reprovi.~Ende s’ka përgjigje të verifikuar. Klikoni “Rifreskoje” që të riprovoni.
+Λίστα συσκευών OMEMO~Aparatolisto de OMEMO~Listë pajisjesh OMEMO
+Μεταφορά Jingle με κρυπτογράφηση OMEMO~Transporto Jingle ĉifrita per OMEMO~Shpërngulje Jingle e fshehtëzuar me OMEMO
+Κρυπτογράφηση Off-the-Record (OTR)~Ĉifrado Off-the-Record (OTR)~Fshehtëzim Off-the-Record (OTR)
+Άνοιγμα XEP~Malfermi XEP~Hap XEP-in
+OpenPGP για XMPP~OpenPGP por XMPP~OpenPGP për XMPP
+Άμεσα μηνύματα με OpenPGP~Tujmesaĝado per OpenPGP~Shkëmbim mesazhesh të atypëratyshëm me OpenPGP
+Σύνδεσμοι εκτός καναλιού~Ligiloj ekster la kanalo~Lidhje jashtë kanalit
+Μεταφορά εκτός καναλιού~Transigo ekster la kanalo~Shpërngulje jashtë kanalit
+Επιλογές δημοσίευσης~Agordoj de publikigo~Mundësi publikimi
+Δημοσίευση και συνδρομή~Publikigo kaj abono~Publikim dhe pajtim
+Κείμενο σε πραγματικό χρόνο~Realtempa teksto~Tekst në kohë reale
+Αίτηση δυνατοτήτων...~Petado de kapabloj...~Po kërkohen aftësitë...
+Διαχείριση συνόλων αποτελεσμάτων~Administrado de rezultaroj~Administrim grupesh përfundimesh
+Ανταλλαγή καταλόγων επαφών~Interŝanĝo de kontaktolistoj~Shkëmbim listash kontaktesh
+Ροές byte μέσω SOCKS5~Bajtfluoj per SOCKS5~Rrjedha bajtesh përmes SOCKS5
+Ετικέτες ασφαλείας~Sekurecaj etikedoj~Etiketa sigurie
+Πληροφορίες υπηρεσίας~Informoj pri servo~Hollësi shërbimi
+Στοιχεία υπηρεσίας~Eroj de servo~Elemente shërbimi
+Έκδοση λογισμικού~Versio de la programaro~Version software-i
+Προδιαγραφή~Specifo~Specifikim
+Σταθερά αναγνωριστικά στροφών XMPP~Stabilaj identigiloj de XMPP-strofoj~ID të qëndrueshme strofash XMPP
+Προώθηση στροφών XMPP~Plusendo de XMPP-strofoj~Përcjellje strofash XMPP
+Κεφαλίδες στροφών XMPP~Ĉapoj de XMPP-strofoj~Krye strofash XMPP
+Κοινή χρήση αρχείων χωρίς διατήρηση κατάστασης~Kundivido de dosieroj sen konservado de stato~Ndarje kartelash pa ruajtur gjendjen
+Κοινή χρήση πολυμέσων χωρίς διατήρηση κατάστασης~Kundivido de aŭdvidaĵoj sen konservado de stato~Ndarje mediash pa ruajtur gjendjen
+Διαχείριση ροής~Administrado de fluo~Administrim rrjedhe
+Κεφαλίδα αναγνωριστικού συνδρομής~Ĉapo kun identigilo de abono~Krye ID-je pajtimi
+Ο λογαριασμός δεν είναι πλέον διαθέσιμος.~La konto ne plu disponeblas.~Llogaria s’mund të përdoret më.
+Οι δηλωμένες δυνατότητες άλλαξαν. Πατήστε «Ανανέωση» για νέα προσπάθεια.~La anoncitaj kapabloj ŝanĝiĝis. Alklaku “Refreŝigi” por reprovi.~Aftësitë e njoftuara ndryshuan. Klikoni “Rifreskoje” që të riprovoni.
+Ένδειξη πληκτρολόγησης και καταστάσεις συζήτησης~Indiko de tajpado kaj babilstatoj~Tregues shtypjeje dhe gjendje fjalosjeje
+Άγνωστη δυνατότητα~Nekonata kapablo~Aftësi e panjohur
+Δραστηριότητα χρήστη~Aktiveco de uzanto~Veprimtari përdoruesi
+Διάθεση χρήστη~Humoro de uzanto~Humor përdoruesi
+Ψευδώνυμο χρήστη~Kromnomo de uzanto~Nofkë përdoruesi
+Αναζήτηση χρηστών~Serĉado de uzantoj~Kërkim përdoruesish
+Μουσική που ακούει ο χρήστης~Muziko aŭskultata de la uzanto~Muzikë që dëgjon përdoruesi
+Οι δυνατότητες επαληθεύτηκαν. Η δήλωσή τους δεν αποδεικνύει συμμόρφωση με το πρωτόκολλο.~Kapabloj kontrolitaj. La anoncitaj kapabloj ne pruvas konformecon al la protokolo.~Aftësitë u verifikuan. Aftësitë e njoftuara nuk provojnë përputhje me protokollin.
+Προφίλ vCard 4~Profilo vCard 4~Profil vCard 4
+Προφίλ vCard~Profilo vCard~Profil vCard
+Δυνατότητες πελάτη...~Kapabloj de la kliento...~Aftësi klienti...

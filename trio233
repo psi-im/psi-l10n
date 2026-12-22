@@ -1,0 +1,89 @@
+Προεπισκόπηση πολυμέσων στις συζητήσεις~Montri antaŭrigardojn de aŭdvidaĵoj en babiloj~Shfaq paraparje mediash në fjalosje
+Προεπισκόπηση πολυμέσων στις ομαδικές συζητήσεις~Montri antaŭrigardojn de aŭdvidaĵoj en grupaj babiloj~Shfaq paraparje mediash në fjalosje në grup
+Ημιτελείς λήψεις κοινόχρηστων αρχείων~Parte elŝutitaj kundividitaj dosieroj~Kartela të ndara me të tjerë, të shkarkuara pjesërisht
+Διαγραφή μετά από αδράνεια:~Forigi post neaktiveco de:~Fshiji pas një periudhe pasiviteti prej:
+ ημ.~ tag.~ ditë
+Διαγραφή τώρα~Forigi nun~Fshiji tani
+Διαγραφή ανενεργών αρχείων που δεν έχουν ληφθεί πλήρως. Τα αρχεία που αναπαράγονται ή λαμβάνονται διατηρούνται.~Forigi neaktivajn parte elŝutitajn dosierojn. Dosieroj ludataj aŭ elŝutataj restas.~Fshi kartelat joaktive të shkarkuara pjesërisht. Kartelat që po luhen ose shkarkohen do të mbahen.
+Διαγραφή ημιτελών λήψεων…~Forigado de parte elŝutitaj dosieroj…~Po fshihen kartela të shkarkuara pjesërisht…
+Ελευθερώθηκε χώρος %1. Τα αρχεία σε χρήση διατηρήθηκαν.~Liberigita spaco: %1. Uzataj dosieroj restis.~U liruan %1. Kartelat në përdorim u mbajtën.
+Εμφάνιση εικόνων και ενσωματωμένων συσκευών αναπαραγωγής ήχου και βίντεο. Αν απενεργοποιηθεί, τα πολυμέσα εμφανίζονται ως κάρτες αρχείων και η λήψη γίνεται μόνο κατόπιν αιτήματος.~Montri bildojn kaj enkonstruitajn son- kaj videoludilojn. Se la opcio estas malŝaltita, aŭdvidaĵoj aperas kiel dosierkartoj kaj estas elŝutataj nur laŭpete.~Shfaq figura dhe luajtës të brendshëm audioje dhe videoje. Kur kjo mundësi është e çaktivizuar, mediat shfaqen si skeda kartelash dhe shkarkohen vetëm me kërkesë.
+Εικόνες, φωνητικά μηνύματα και άλλα πολυμέσα έως αυτό το μέγεθος από τις επαφές του καταλόγου σας ή τις άλλες συσκευές σας λαμβάνονται και εμφανίζονται αμέσως. Μεγαλύτερα αρχεία και αρχεία άλλων αποστολέων λαμβάνονται μόνο αν το ζητήσετε.~Bildoj, voĉmesaĝoj kaj aliaj aŭdvidaĵoj ĝis ĉi tiu grando de homoj en via kontaktolisto kaj de viaj aliaj aparatoj estas tuj elŝutataj kaj montrataj. Pli grandaj dosieroj kaj dosieroj de aliaj sendintoj estas elŝutataj nur laŭ via peto.~Figurat, mesazhet zanore dhe media të tjera deri në këtë madhësi nga kontaktet e listës suaj dhe nga pajisjet tuaja të tjera shkarkohen dhe shfaqen menjëherë. Kartelat më të mëdha dhe ato nga dërgues të tjerë shkarkohen vetëm kur e kërkoni.
+Εμφάνιση του πλήθους χαρακτήρων στο μήνυμα. Χρήσιμο όταν χρησιμοποιείτε πύλη SMS.~Montri la nombron de signoj en via mesaĝo. Tio povas utili ĉe uzado de SMS-transportilo.~Shfaq numrin e shenjave në mesazhin tuaj. Kjo mund të jetë e dobishme kur përdorni një portë SMS.
+Αν ενεργοποιηθεί, το Psi θα εμφανίζει τα εισερχόμενα μηνύματα με τη μορφοποίηση της επαφής μέσω της παρωχημένης επέκτασης XHTML-IM (XEP-0071).~Se ŝaltita, Psi montros ricevitajn mesaĝojn kun la aranĝo sendita de la kontakto per la malrekomendata etendaĵo XHTML-IM (XEP-0071).~Nëse aktivizohet, Psi do t’i shfaqë mesazhet ardhëse me formatimin e kontaktit, dhënë përmes zgjerimit të vjetruar XHTML-IM (XEP-0071).
+Αν ενεργοποιηθεί, το Psi θα περιλαμβάνει μορφοποίηση στα εξερχόμενα μηνύματα μέσω XHTML-IM (XEP-0071). Η επέκταση αυτή είναι παρωχημένη και έχει περιορισμένη υποστήριξη.~Se ŝaltita, Psi inkluzivos formatadon en sendataj mesaĝoj per XHTML-IM (XEP-0071). Tiu etendaĵo estas malrekomendata kaj malmulte subtenata.~Nëse aktivizohet, Psi do të përfshijë formatim në mesazhet dalëse përmes XHTML-IM (XEP-0071). Ky zgjerim është i vjetruar dhe mbulohet pak.
+Κλείσιμο καρτέλας~Fermi langeton~Mbylle skedën
+Απόσπαση καρτέλας~Apartigi langeton~Shkëpute skedën
+Καμία ενέργεια~Fari nenion~Mos bëj gjë
+Απόκρυψη καρτέλας~Kaŝi langeton~Fshihe skedën
+Δημοσιευμένα προφίλ:~Publikigitaj profiloj:~Profile të publikuara:
+Το Psi θα ελέγξει τη λίστα συσκευών και τις δέσμες κλειδιών OMEMO 2 αυτού του λογαριασμού. Αν η δέσμη αυτής της συσκευής έχει πρόβλημα, θα δημοσιευτεί ξανά. Συσκευές χωρίς δημοσιευμένη δέσμη σε κανένα από τα δύο προφίλ θα αφαιρεθούν από τις λίστες συσκευών και θα πάψουν να λαμβάνουν νέα κρυπτογραφημένα μηνύματα.~Psi kontrolos la aparatoliston kaj ŝlosilpakaĵojn de OMEMO 2 por ĉi tiu konto. Se la pakaĵo de ĉi tiu aparato estas difektita, ĝi estos republikigita. Aparatoj sen publikigita pakaĵo en iu ajn el la du profiloj estos forigitaj el la aparatolistoj kaj ne plu ricevos novajn ĉifritajn mesaĝojn.~Psi do të verifikojë listën e pajisjeve dhe paketat e kyçeve OMEMO 2 të kësaj llogarie. Nëse paketa e kësaj pajisjeje është e dëmtuar, do të ripublikohet. Pajisjet pa paketë të publikuar në asnjërin prej dy profileve do të hiqen nga listat e pajisjeve dhe s’do të marrin më mesazhe të reja të fshehtëzuara.
+Διαχείριση συσκευών και δημοσίευσης κλειδιών OMEMO~Administri aparatojn kaj publikigon de ŝlosiloj OMEMO~Administroni pajisjet dhe publikimin e kyçeve OMEMO
+Δεν υπάρχουν διαθέσιμες ρυθμίσεις κρυπτογράφησης για αυτόν τον λογαριασμό.~Neniuj ĉifroagordoj disponeblas por ĉi tiu konto.~S’ka rregullime fshehtëzimi për këtë llogari.
+Ρύθμιση μονάδας PKCS#11~Agordo de modulo PKCS#11~Formësim moduli PKCS#11
+Να επιτρέπεται η φόρτωση ριζικών αρχών πιστοποίησης~Permesi ŝargon de radikaj atestaj aŭtoritatoj~Lejo ngarkim autoritetesh rrënjë dëshmish
+Να επιτρέπεται η προστατευμένη ταυτοποίηση~Permesi protektitan aŭtentikigon~Lejo mirëfilltësim të mbrojtur
+Επίπεδο καταγραφής:~Nivelo de protokolado:~Shkallë regjistrimi:
+Απομνημόνευση PIN~Memori PIN-kodon~Mbaje mend PIN-in
+Έως τη λήξη της συνεδρίας~Ĝis la fino de la seanco~Deri në përfundim të sesionit
+Για διάστημα (σε δευτερόλεπτα):~Dum difinita tempo (en sekundoj):~Për një kohë (në sekonda):
+Μονάδες PKCS#11~Moduloj PKCS#11~Module PKCS#11
+Αρχείο μονάδας:~Dosiero de modulo:~Kartelë moduli:
+Αναζήτηση αρχείου μονάδας...~Elekti moduldosieron...~Shfletoni për kartelë moduli...
+Συμβάντα υποδοχής~Eventoj de fendo~Akte të folesë
+Μέθοδος:~Metodo:~Metodë:
+Αυτόματος προσδιορισμός~Aŭtomate determini~Përcaktoje automatikisht
+Ενεργοποίηση από συμβάν~Ekigo per evento~Aktivizim nga akti
+Περιοδικός έλεγχος~Perioda kontrolado~Kontroll periodik
+Διάστημα ελέγχου~Intervalo inter kontroloj~Interval kontrolli
+Χωρίς προτίμηση, χρήση εσωτερικής προεπιλογής~Sen prefero, uzi la internan aprioran valoron~Pa parapëlqim, përdor parazgjedhjen e brendshme
+Προσαρμοσμένο (σε δευτερόλεπτα):~Laŭmenda (en sekundoj):~Vetjake (në sekonda):
+Αποθήκευση πιστοποιητικών ως ιδιωτικών αντικειμένων~Atestiloj konservitaj kiel privataj objektoj~Dëshmi të depozituara si objekte private
+Τρόποι χρήσης ιδιωτικού κλειδιού~Reĝimoj de privata ŝlosilo~Mënyra kyçi privat
+Υπογραφή~Subskribi~Nënshkruaje
+Αποσυσκευασία κλειδιού~Malpaki ŝlosilon~Shpaketo kyçin
+Αποκρυπτογράφηση~Malĉifri~Shfshehtëzoje
+Υπογραφή με ανάκτηση μηνύματος~Subskribi kun reakiro de la mesaĝo~Nënshkruaje me rimarrje mesazhi
+Ρύθμιση μονάδας~Agordo de modulo~Formësim moduli
+Νέα μονάδα~Nova modulo~Modul i ri
+Νέα μονάδα (%1)~Nova modulo (%1)~Modul i ri (%1)
+Επιλογή μονάδας PKCS#11~Elekti modulon PKCS#11~Zgjidhni modul PKCS#11
+Μονάδες PKCS#11 (*.*)~Moduloj PKCS#11 (*.*)~Module PKCS#11 (*.*)
+Το μήνυμα του προσθέτου δεν στάλθηκε επειδή δεν ήταν δυνατή η κρυπτογράφησή του.~La mesaĝo de la kromprogramo ne estis sendita, ĉar ne eblis ĉifri ĝin.~Mesazhi i shtojcës s’u dërgua, ngaqë s’u fshehtëzua dot.
+κωδικός πρόσβασης~pasvorto~fjalëkalim
+συνθηματική φράση~pasfrazo~frazëkalim
+PIN~PIN~PIN
+το διακριτικό «%1»~la ĵetono “%1”~tokenin “%1”
+Εισαγωγή στοιχείου «%1» για %2~Enigu la jenon por %2: %1~Jepni %1 për %2
+Εισαγωγή στοιχείου «%1» για %2:~Por %2 enigu la jenon (%1):~Jepni %1 për %2:
+Εισαγωγή στοιχείου «%1»:~Enigu la jenon (%1):~Jepni %1:
+Καταστήστε διαθέσιμο το %1 (από %2)~Disponigu %1 (de %2)~Bëjeni të përdorshëm %1 (të %2)
+Εισαγάγετε το διακριτικό «%1»~Enmetu la ĵetonon “%1”~Futni tokenin “%1”
+%1 και πατήστε OK.~%1 kaj alklaku Akcepti.~%1 dhe klikoni mbi OK.
+Προτροπή~Invito al enigo~Kërkesë për të dhëna
+Δεν υπάρχει επαληθευμένο πραγματικό JID για τον αποστολέα %1 στο ιστορικό του δωματίου~Mankas aŭtentikigita vera JID por la sendinto %1 en la historio de la babilejo~S’ka JID të vërtetë të mirëfilltësuar për dërguesin %1 në historikun e dhomës
+Αδυναμία ανάγνωσης μηνύματος δωματίου από την κρυφή μνήμη~Ne eblis legi la kaŝmemorigitan mesaĝon de la babilejo~S’u lexua dot mesazhi i dhomës nga fshehtina
+Αδυναμία δημιουργίας συνεδρίας αποκρυπτογράφησης του ιστορικού δωματίου~Ne eblas krei seancon por malĉifri la historion de la babilejo~S’krijohet dot sesion shfshehtëzimi për historikun e dhomës
+Το κλειδί του κρυπτογραφημένου αρχείου δεν στάλθηκε επειδή δεν ήταν δυνατή η κρυπτογράφησή του.~La ŝlosilo de la ĉifrita dosiero ne estis sendita, ĉar ne eblis ĉifri la ŝlosilon.~Kyçi i kartelës së fshehtëzuar s’u dërgua, ngaqë s’u fshehtëzua dot kyçi.
+Σχετικά με το Psi&Media~Pri Psi&Media~Mbi Psi&Media
+Δεν είναι δυνατή η κοινή χρήση αρχείων επειδή η επιλεγμένη μέθοδος κρυπτογράφησης δεν είναι διαθέσιμη.~Ne eblas kundividi dosierojn, ĉar la elektita ĉifrometodo ne disponeblas.~S’ndahen dot kartela, ngaqë metoda e zgjedhur e fshehtëzimit s’mund të përdoret.
+Το κρυπτογραφημένο αρχείο μεταφορτώθηκε, αλλά δεν είναι διαθέσιμη η ασφαλής παράδοση. Το κλειδί του δεν στάλθηκε.~La ĉifrita dosiero estis alŝutita, sed sekura livero ne disponeblas. Ĝia ŝlosilo ne estis sendita.~Kartela e fshehtëzuar u ngarkua, por s’ka dorëzim të sigurt. Kyçi i saj s’u dërgua.
+Η συζήτηση άλλαξε κατά την αποστολή του αρχείου. Τα υπόλοιπα μηνύματα δεν στάλθηκαν.~La babilo ŝanĝiĝis dum sendado de la dosiero. La ceteraj mesaĝoj ne estis senditaj.~Fjalosja ndryshoi gjatë dërgimit të kartelës. Mesazhet e mbetura s’u dërguan.
+Συσκευές και αποτυπώματα…~Aparatoj kaj fingrospuroj…~Pajisje dhe shenja gishtash…
+Έλεγχος συσκευών OMEMO — %1~Kontroli aparatojn OMEMO — %1~Shqyrtoni pajisjet OMEMO — %1
+Ελέγξτε τα νέα κλειδιά ταυτότητας και τα αιτήματα επιδιόρθωσης συνεδριών. Όσο η λίστα είναι ανοιχτή, προστίθενται σε αυτήν οι συσκευές που εντοπίζονται.~Kontrolu novajn identecŝlosilojn kaj petojn pri riparo de seancoj. Nove trovitaj aparatoj aldoniĝas al la listo dum ĝi estas malfermita.~Shqyrtoni kyçet e reja të identitetit dhe kërkesat për ndreqje sesionesh. Pajisjet e sapozbuluara shtohen te lista sa kohë që ajo është e hapur.
+Η επιλογή «Εμπιστοσύνη / έγκριση επιλεγμένων» επαληθεύει τις επιλεγμένες ταυτότητες και επιτρέπει επιδιόρθωση συνεδρίας μόνο στις γραμμές με σχετική σήμανση. Η επιδιόρθωση δεν ανακτά το χαμένο μήνυμα. Με το «Όχι τώρα» οι εκκρεμείς ταυτότητες παραμένουν αμετάβλητες.~“Fidi / aprobi elektitajn” konfirmas la markitajn identecojn kaj permesas riparon de seanco nur por vicoj markitaj por riparo. Riparo ne povas reakiri la maltrafitan mesaĝon. “Ne nun” lasas la nepritraktitajn identecojn senŝanĝaj.~“Beso / mirato të përzgjedhurat” verifikon identitetet e shënuara dhe lejon ndreqje sesioni vetëm për rreshtat e shënuar për ndreqje. Ndreqja s’e rikthen dot mesazhin e humbur. “Jo tani” i lë të pandryshuara identitetet e pashqyrtuara.
+Εμπιστοσύνη / έγκριση επιλεγμένων~Fidi / aprobi elektitajn~Beso / mirato të përzgjedhurat
+Επαλήθευση ταυτότητας~Kontroli identecon~Verifiko identitetin
+Αδυναμία αποκρυπτογράφησης μηνύματος. Η συνεδρία κρυπτογράφησης με αυτή τη συσκευή ίσως χρειάζεται επιδιόρθωση (%1)~Ne eblis malĉifri mesaĝon. Eble necesas ripari la ĉifroseancon kun ĉi tiu aparato (%1)~S’u shfshehtëzua dot një mesazh. Sesioni i fshehtëzimit me këtë pajisje mund të ketë nevojë për ndreqje (%1)
+Η επιλεγμένη μέθοδος κρυπτογράφησης δεν υποστηρίζει ομαδικές συζητήσεις~La elektita ĉifrometodo ne subtenas grupan babilon~Metoda e zgjedhur e fshehtëzimit s’mbulon fjalosje në grup
+Έλεγχος απαιτήσεων κρυπτογράφησης δωματίου~Kontrolado de la ĉifropostuloj de la babilejo~Po kontrollohen domosdoshmëritë e fshehtëzimit të dhomës
+Αυτή η μέθοδος κρυπτογράφησης απαιτεί δωμάτιο μόνο για μέλη~Ĉi tiu ĉifrometodo postulas babilejon nur por membroj~Kjo metodë fshehtëzimi kërkon dhomë vetëm për anëtarë
+Αυτή η μέθοδος κρυπτογράφησης απαιτεί δωμάτιο χωρίς ανωνυμία~Ĉi tiu ĉifrometodo postulas neanoniman babilejon~Kjo metodë fshehtëzimi kërkon dhomë joanonime
+Ο διακομιστής αυτού του λογαριασμού δεν μπορεί να δημοσιεύσει κλειδιά OMEMO 2 για ομαδικές συζητήσεις~La servilo de ĉi tiu konto ne povas publikigi ŝlosilojn OMEMO 2 por grupa babilo~Shërbyesi i kësaj llogarie s’mund të publikojë kyçe OMEMO 2 për fjalosje në grup
+Το προφίλ OMEMO 2 δεν είναι έτοιμο για ομαδικές συζητήσεις~La profilo OMEMO 2 ne estas preta por grupa babilo~Profili OMEMO 2 s’është gati për fjalosje në grup
+Η επιλεγμένη μέθοδος κρυπτογράφησης δεν είναι διαθέσιμη.~La elektita ĉifrometodo ne disponeblas.~Metoda e zgjedhur e fshehtëzimit s’mund të përdoret.
+Πρόσθετες ενέργειες~Pliaj agoj~Veprime shtesë
+Κοινοποίηση κειμένου κατά την πληκτρολόγηση (RTT)~Kundividi tekston dum tajpado (RTT)~Ndaj tekstin teksa shtypet (RTT)
+Η κοινοποίηση κειμένου σε πραγματικό χρόνο είναι ανενεργή. Μπορείτε να την ενεργοποιήσετε ανά πάσα στιγμή.~Realtempa kundivido de teksto estas malŝaltita. Vi povas ŝalti ĝin iam ajn.~Ndarja e tekstit në kohë reale është e çaktivizuar. Mund ta aktivizoni kur të doni.
+Κοινοποιείτε κείμενο σε πραγματικό χρόνο. Η επαφή αποφασίζει ανεξάρτητα αν θα κοινοποιεί και το δικό της κείμενο.~Vi kundividas tekston en reala tempo. La kontakto mem decidas, ĉu ankaŭ kundividi sian tekston.~Po ndani tekst në kohë reale. Kontakti vendos më vete nëse do të ndajë edhe tekstin e vet.

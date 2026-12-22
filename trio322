@@ -1,0 +1,77 @@
+Η κοινοποίηση είναι ενεργή. Αναμονή σύνδεσης του λογαριασμού.~Kundivido ŝaltita. Atendante konekton de la konto.~Ndarja është aktivizuar. Po pritet lidhja e llogarisë.
+Η κοινοποίηση είναι ενεργή. Η επιλεγμένη μέθοδος κρυπτογράφησης πρέπει να προστατεύει το περιεχόμενο των επεκτάσεων.~Kundivido ŝaltita. La elektita ĉifrometodo devas protekti la enhavon de etendaĵoj.~Ndarja është aktivizuar. Metoda e zgjedhur e fshehtëzimit duhet të mbrojë lëndën e zgjerimeve.
+Η αποστολή κειμένου σε πραγματικό χρόνο διακόπηκε προσωρινά. Ελέγξτε την κρυπτογράφηση και την εμπιστοσύνη στις συσκευές και μετά απενεργοποιήστε και ενεργοποιήστε ξανά την κοινοποίηση για νέα προσπάθεια.~La sendo de realtempa teksto estas paŭzigita. Kontrolu ĉifradon kaj fidon, poste malŝaltu kaj reŝaltu kundividon por reprovi.~Dërgimi i tekstit në kohë reale u pezullua. Kontrolloni fshehtëzimin dhe besimin, mandej çaktivizoni dhe riaktivizoni ndarjen për të riprovuar.
+Η κοινοποίηση είναι ενεργή. Η αποστολή έχει ανασταλεί σε αυτόν τον τρόπο συζήτησης.~Kundivido ŝaltita. Sendo estas paŭzigita en ĉi tiu babilreĝimo.~Ndarja është aktivizuar. Dërgimi është pezulluar në këtë mënyrë fjalosjeje.
+Η κοινοποίηση είναι ενεργή. Αναμονή της ενεργής συσκευής της επαφής.~Kundivido ŝaltita. Atendante la aktivan aparaton de la kontakto.~Ndarja është aktivizuar. Po pritet pajisja aktive e kontaktit.
+Η κοινοποίηση είναι ενεργή. Αναμονή υποστήριξης κειμένου σε πραγματικό χρόνο από την επαφή.~Kundivido ŝaltita. Atendante subtenon por realtempa teksto ĉe la kontakto.~Ndarja është aktivizuar. Po pritet që kontakti të mbulojë tekstin në kohë reale.
+Αν ενεργοποιηθεί, ο συνομιλητής μπορεί να διαβάζει το κείμενο πριν ολοκληρώσετε την πληκτρολόγηση.~Se vi ŝaltas ĉi tion, la kunparolanto povas legi la tekston antaŭ ol vi fintajpas ĝin.~Kur kjo është e aktivizuar, bashkëbiseduesi mund ta lexojë tekstin para se të mbaroni së shkruari.
+ (αναμονή ανανέωσης)~ (atendante refreŝigon)~ (po pritet rifreskimi)
+Η τοπική εικόνα λείπει ή είναι πολύ μεγάλη~La loka bildo mankas aŭ estas tro granda~Figura vendore mungon ose është shumë e madhe
+Αδυναμία αποκωδικοποίησης εικόνας~Ne eblas malkodi la bildon~S’shkodohet dot figura
+Μη υποστηριζόμενες διαστάσεις εικόνας~Nesubtenataj bildodimensioj~Përmasa figure të pambuluara
+Το αρχείο εικόνας δεν είναι διαθέσιμο~La bilddosiero ne disponeblas~Kartela e figurës s’mund të përdoret
+Αδυναμία ανοίγματος κρυπτογραφημένων πολυμέσων~Ne eblas malfermi ĉifritajn aŭdvidaĵojn~S’hapen dot media të fshehtëzuara
+Αποτυχία ελέγχου γνησιότητας πολυμέσου~Kontrolo de aŭtenteco de la aŭdvidaĵo malsukcesis~Mirëfilltësimi i medias dështoi
+Αδυναμία επαλήθευσης του αθροίσματος ελέγχου του πολυμέσου~Ne eblas kontroli la kontrolsumon de la aŭdvidaĵo~S’verifikohet dot shuma e kontrollit e medias
+Το άθροισμα ελέγχου του πολυμέσου δεν ταιριάζει~La kontrolsumo de la aŭdvidaĵo ne kongruas~Shuma e kontrollit e medias s’përputhet
+Παλαιό αποτύπωμα (Curve25519): %1~Malnova fingrospuro (Curve25519): %1~Shenja gishtash të dikurshme (Curve25519): %1
+Άγνωστες δυνατότητες διακομιστή~Nekonataj kapabloj de la servilo~Aftësi të panjohura shërbyesi
+Μη διαθέσιμο τοπικά~Ne disponebla loke~Jo në dispozicion lokalisht
+Μη διαθέσιμο σε αυτόν τον διακομιστή~Ne disponebla en ĉi tiu servilo~Jo në dispozicion në këtë shërbyes
+Αναμονή δημοσίευσης~Atendante publikigon~Po pritet publikimi
+Δημοσίευση κλειδιών…~Publikigado de ŝlosiloj…~Po publikohen kyçe…
+Αποτυχία δημοσίευσης~Publikigo malsukcesis~Publikimi dështoi
+Αδυναμία δημοσίευσης του φακέλου του εξαχθέντος θέματος.~Ne eblis publikigi la dosierujon de la eksportita haŭto.~S’u publikua dot dosja e lëkurçes së eksportuar.
+Αδυναμία ανάγνωσης εικόνας θέματος: %1~Ne eblis legi bildon de la haŭto: %1~S’u lexua dot figurë lëkurçeje: %1
+Αδυναμία προσδιορισμού διαδρομής εικόνας θέματος: %1~Ne eblis determini la vojon al bildo de la haŭto: %1~S’u përcaktua dot shtegu i figurës së lëkurçes: %1
+Αδυναμία εγγραφής στο %1.~Ne eblis skribi al %1.~S’u shkrua dot %1.
+Η εικόνα του θέματος λείπει ή δεν υποστηρίζεται: %1~Mankanta aŭ nesubtenata bildo de la haŭto: %1~Figura e lëkurçes mungon ose s’mbulohet: %1
+Ο φάκελος εξαγωγής υπάρχει ήδη: %1~La eksporta dosierujo jam ekzistas: %1~Dosja e eksportimit ekziston tashmë: %1
+Το επιλεγμένο θέμα δεν είναι έγκυρο.~La elektita haŭto ne validas.~Lëkurçja e përzgjedhur është e pavlefshme.
+Το θέμα περιέχει αναφορά σε μη υποστηριζόμενη διαδρομή: %1~La haŭto enhavas referencon al nesubtenata vojo: %1~Lëkurçja përmban një referencë ndaj një shtegu të pambuluar: %1
+Το πακέτο θέματος υπερβαίνει το όριο μεγέθους ή πλήθους αρχείων.~La haŭtopakaĵo superas la limon de grando aŭ de nombro de dosieroj.~Paketa e lëkurçes tejkalon kufirin e madhësisë ose të numrit të kartelave.
+Ακύρωση διόρθωσης μηνύματος~Nuligi korekton de mesaĝo~Anulo ndreqjen e mesazhit
+Επεξεργασία τελευταίου απεσταλμένου μηνύματος~Redakti la lastan senditan mesaĝon~Përpunoni mesazhin e fundit të dërguar
+Σφάλμα κατά την υπογραφή.|Αιτία: %1~Eraro dum subskribo.|Kialo: %1~Gabim gjatë nënshkrimit.|Arsyeja: %1
+Δημιουργός~Aŭtoro~Autor
+Αντικατάσταση του επιλεγμένου θέματος με τις τρέχουσες ρυθμίσεις~Anstataŭigi la elektitan haŭton per la nunaj agordoj~Mbishkruaje lëkurçen e përzgjedhur me rregullimet e tanishme
+Επαναφορά των ρυθμίσεων CSS στις τιμές του προεπιλεγμένου θέματος~Restarigi la CSS-agordojn de la apriora haŭto~Riktheji rregullimet CSS te vlerat e lëkurçes parazgjedhje
+Επαναφορά στυλ CSS~Restarigi CSS-stilon~Rikthe stilin CSS
+Προβολή πληροφοριών θέματος~Montri informojn pri la haŭto~Shfaq hollësi të lëkurçes
+Εφαρμογή θέματος~Apliki haŭton~Zbato lëkurçen
+Αφαίρεση θέματος~Forigi haŭton~Hiqe lëkurçen
+Θέλετε σίγουρα να διαγράψετε το θέμα «%1»; Το αρχείο του θέματος θα διαγραφεί οριστικά.~Ĉu vi certe volas forigi la haŭton “%1”? La dosiero de la haŭto estos definitive forigita.~Jeni i sigurt se doni të fshini lëkurçen “%1”? Kartela e lëkurçes do të fshihet përgjithmonë.
+Θέλετε σίγουρα να επαναφέρετε όλες τις ρυθμίσεις CSS στις προεπιλεγμένες τιμές τους;~Ĉu vi certe volas restarigi la apriorajn valorojn de ĉiuj CSS-agordoj?~Jeni i sigurt se doni t’i riktheni krejt rregullimet CSS te vlerat e tyre parazgjedhje?
+Το προεπιλεγμένο θέμα δεν είναι έγκυρο!~La apriora haŭto ne validas!~Lëkurçja parazgjedhje është e pavlefshme!
+Ρυθμίσεις CSS που επανήλθαν στις προεπιλεγμένες τιμές: %1.~CSS-agordoj restarigitaj al aprioraj valoroj: %1.~Rregullime CSS të rikthyera te vlerat parazgjedhje: %1.
+Να εφαρμοστεί το θέμα «%1»;~Ĉu apliki la haŭton “%1”?~Të zbatohet lëkurçja “%1”?
+Αδυναμία κωδικοποίησης της προεπισκόπησης του θέματος.~Ne eblis kodi la antaŭrigardon de la haŭto.~S’u kodua dot paraparja e lëkurçes.
+Εξαγωγή θέματος~Eksporti haŭton~Eksporto lëkurçen
+Εξαγωγή θέματος σε φάκελο~Eksporti haŭton al dosierujo~Eksporto lëkurçen në dosje
+Εξαγωγή του επιλεγμένου θέματος και των εικόνων του για διανομή~Eksporti la elektitan haŭton kaj ĝiajn bildojn por distribuado~Eksporto për shpërndarje lëkurçen e përzgjedhur dhe figurat e saj
+Το θέμα εξήχθη στο %1. Δημοσιεύστε αυτόν τον φάκελο για να το διανείμετε.~La haŭto estis eksportita al %1. Publikigu tiun dosierujon por distribui ĝin.~Lëkurçja u eksportua te %1. Publikoni atë dosje për ta shpërndarë.
+Σφάλμα κατά την επαλήθευση.|Αιτία: %1~Eraro dum kontrolo.|Kialo: %1~Gabim gjatë verifikimit.|Arsyeja: %1
+Αποτυχία επαλήθευσης!|Αιτία: %1~Kontrolo malsukcesis!|Kialo: %1~Verifikimi dështoi!|Arsyeja: %1
+Κανένα προφίλ OMEMO δεν είναι έτοιμο. Ελέγξτε τις ρυθμίσεις OMEMO του λογαριασμού.~Neniu profilo OMEMO estas preta. Kontrolu la agordojn de OMEMO por la konto.~S’ka profil OMEMO gati. Kontrolloni rregullimet OMEMO të llogarisë.
+Δεν υπάρχει έτοιμο προφίλ OMEMO κοινό με τον παραλήπτη.~Vi kaj la ricevanto ne havas komunan pretan profilon OMEMO.~S’keni profil të gatshëm OMEMO të përbashkët me marrësin.
+Πολιτική OTR για όλους τους λογαριασμούς~Reguloj de OTR por ĉiuj kontoj~Rregulla OTR për krejt llogaritë
+Η συνεδρία OTR έληξε~La seanco OTR finiĝis~Sesioni OTR përfundoi
+Η διαπραγμάτευση OTR ακυρώθηκε~La intertraktado pri OTR estis nuligita~Negocimi OTR u anulua
+Το OTR είναι απενεργοποιημένο~OTR estas malŝaltita~OTR-ja është e çaktivizuar
+Ο λογαριασμός OTR δεν είναι διαθέσιμος~La konto OTR ne disponeblas~Llogaria OTR s’mund të përdoret
+Ο συνομιλητής δεν δημιούργησε συνεδρία OTR~La kunparolanto ne starigis seancon OTR~Bashkëbiseduesi s’vendosi sesion OTR
+Αδυναμία έναρξης της συνεδρίας OTR~Ne eblis komenci la seancon OTR~S’u nis dot sesioni OTR
+Ταυτοποίηση επαφής~Aŭtentikigi kontakton~Mirëfilltëso kontaktin
+Αδυναμία κρυπτογράφησης του πακέτου RTT με OTR~Ne eblis ĉifri la pakaĵon RTT per OTR~S’u fshehtëzua dot paketa RTT me OTR
+Λείπει το εναλλακτικό κείμενο για το κρυπτογραφημένο σώμα~Mankas anstataŭa teksto por la ĉifrita mesaĝkorpo~Mungon teksti zëvendësues për trupin e fshehtëzuar
+Το OTR μπορεί να κρυπτογραφήσει μόνο ένα σώμα κειμένου άμεσου μηνύματος~OTR povas ĉifri nur unu tekstokorpon de rekta mesaĝo~OTR-ja mund të fshehtëzojë vetëm një trup teksti të një mesazhi të drejtpërdrejtë
+Η αποστολή όλου του περιεχομένου με OTR απαιτεί συνομιλητή με συμβατή υποστήριξη ασφαλούς RTT~Por sendi la tutan enhavon per OTR necesas kunparolanto kun kongrua subteno por sekura RTT~Dërgimi i krejt lëndës me OTR kërkon që bashkëbiseduesi të mbulojë RTT të sigurt të përputhshëm
+Το OTR απαιτεί άμεσο μήνυμα προς το επιλεγμένο τελικό σημείο~OTR postulas rektan mesaĝon al la elektita finpunkto~OTR-ja kërkon mesazh të drejtpërdrejtë për pikën fundore të përzgjedhur
+Το OTR απαιτεί τον παραλήπτη που επιλέχθηκε για τη συνεδρία~OTR postulas la ricevanton elektitan por la seanco~OTR-ja kërkon marrësin e përzgjedhur për sesionin
+Προβολή δικού μου αποτυπώματος~Montri propran fingrospuron~Shfaq shenjat e mia të gishtave
+Προβολή αναγνωριστικού ασφαλούς συνεδρίας~Montri identigilon de sekura seanco~Shfaq ID-në e sesionit të sigurt
+Ο αποστολέας του μηνύματος δεν αντιστοιχεί στον συνομιλητή της συνεδρίας OTR~La sendinto de la mesaĝo ne kongruas kun la kunparolanto de la seanco OTR~Dërguesi i mesazhit s’përputhet me bashkëbiseduesin e sesionit OTR
+Να διαγραφεί το κλειδί OTR για %1;||Αποτύπωμα: %2~Ĉu forigi la ŝlosilon OTR por %1?||Fingrospuro: %2~Të fshihet kyçi OTR për %1?||Shenja gishtash: %2
+Να αντικατασταθεί το κλειδί OTR για %1;||Αποτύπωμα: %2~Ĉu anstataŭigi la ŝlosilon OTR por %1?||Fingrospuro: %2~Të zëvendësohet kyçi OTR për %1?||Shenja gishtash: %2
+%1 (ειδοποιήσεις)~%1 (sciigoj)~%1 (njoftime)
+%n δηλωμένη δυνατότητα^%n δηλωμένες δυνατότητες~%n anoncita kapablo^%n anoncitaj kapabloj~%n aftësi e njoftuar^%n aftësi të njoftuara

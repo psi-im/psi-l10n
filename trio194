@@ -1,0 +1,39 @@
+OpenPGP (OX)~OpenPGP (OX)~OpenPGP (OX)
+Το παλαιό OpenPGP προστατεύει μόνο το σώμα του μηνύματος~La malnova OpenPGP protektas nur la mesaĝkorpon~OpenPGP-ja e dikurshme mbron vetëm trupin e mesazhit
+Το OpenPGP απαιτεί ένα μόνο σώμα άμεσου μηνύματος~OpenPGP postulas rektan mesaĝon kun nur unu korpo~OpenPGP-ja kërkon mesazh të drejtpërdrejtë me një trup të vetëm
+Αντιστοιχίστε πρώτα ένα κλειδί OpenPGP σε αυτή την επαφή~Unue atribuu OpenPGP-ŝlosilon al ĉi tiu kontakto~Së pari, caktojini këtij kontakti një kyç OpenPGP
+Αποτυχία κρυπτογράφησης με OpenPGP~Ĉifrado per OpenPGP malsukcesis~Fshehtëzimi me OpenPGP dështoi
+Αυτό το μήνυμα είναι κρυπτογραφημένο με OpenPGP.~Ĉi tiu mesaĝo estas ĉifrita per OpenPGP.~Ky mesazh është fshehtëzuar me OpenPGP.
+Μη έγκυρο μήνυμα OpenPGP~Nevalida mesaĝo OpenPGP~Mesazh OpenPGP i pavlefshëm
+Αποτυχία αποκρυπτογράφησης με OpenPGP~Malĉifrado per OpenPGP malsukcesis~Shfshehtëzimi me OpenPGP dështoi
+Ο συνομιλητής δεν υποστηρίζει OpenPGP για ολόκληρο το περιεχόμενο~La kunparolanto ne subtenas OpenPGP por la tuta enhavo~Bashkëbiseduesi s’mbulon OpenPGP për krejt lëndën
+Αντιστοιχίστε κλειδιά OpenPGP πριν κοινοποιήσετε κρυπτογραφημένο περιεχόμενο~Atribuu OpenPGP-ŝlosilojn antaŭ ol kundividi ĉifritan enhavon~Caktoni kyçe OpenPGP para se të ndani lëndë të fshehtëzuar
+Αποτυχία υπογραφής και κρυπτογράφησης με OpenPGP~Subskribo kaj ĉifrado per OpenPGP malsukcesis~Nënshkrimi dhe fshehtëzimi me OpenPGP dështuan
+Μη έγκυρο υπογεγραμμένο μήνυμα OpenPGP~Nevalida subskribita mesaĝo OpenPGP~Mesazh i nënshkruar OpenPGP i pavlefshëm
+Αποτυχία επαλήθευσης υπογραφής OpenPGP~Kontrolo de OpenPGP-subskribo malsukcesis~Verifikimi i nënshkrimit OpenPGP dështoi
+Μη έγκυρο υπογεγραμμένο και κρυπτογραφημένο περιεχόμενο OpenPGP ή παραλήπτης~Nevalida subskribita kaj ĉifrita enhavo OpenPGP aŭ nevalida ricevanto~Lëndë e pavlefshme e nënshkruar dhe fshehtëzuar me OpenPGP ose marrës i pavlefshëm
+Το κλειδί υπογραφής δεν αντιστοιχεί στο εκχωρημένο κλειδί OpenPGP και στο αναγνωριστικό χρήστη XMPP~La subskriba ŝlosilo ne kongruas kun la atribuita OpenPGP-ŝlosilo kaj la XMPP-identigilo de la uzanto~Kyçi i nënshkrimit s’përputhet me kyçin OpenPGP të caktuar dhe ID-në XMPP të përdoruesit
+Επικυρώθηκε~Validigita~U vleftësua
+Η ριζική αρχή πιστοποίησης έχει οριστεί να απορρίπτει την καθορισμένη χρήση~La radika atesta aŭtoritato estas agordita por rifuzi la indikitan uzon~Autoriteti rrënjë i dëshmive është caktuar të hedhë poshtë përdorimin e treguar
+Το πιστοποιητικό δεν θεωρείται έμπιστο για την απαιτούμενη χρήση~La atestilo ne estas fidata por la postulata uzo~Dëshmia s’është e besuar për përdorimin e kërkuar
+Μη έγκυρη υπογραφή~Nevalida subskribo~Nënshkrim i pavlefshëm
+Μη έγκυρο πιστοποιητικό αρχής πιστοποίησης~Nevalida atestilo de atesta aŭtoritato~Dëshmi e pavlefshme autoriteti dëshmish
+Μη έγκυρη χρήση πιστοποιητικού~Nevalida celo de la atestilo~Qëllim i pavlefshëm dëshmie
+Το πιστοποιητικό είναι αυτοϋπογεγραμμένο~La atestilo estas memsubskribita~Dëshmia është e vetënënshkruar
+Το πιστοποιητικό έχει ανακληθεί~La atestilo estas revokita~Dëshmia është shfuqizuar
+Υπέρβαση του μέγιστου μήκους αλυσίδας πιστοποιητικών~La atestila ĉeno superas la maksimuman longon~U tejkalua gjatësia më e madhe e lejuar për vargun e dëshmive
+Το πιστοποιητικό έχει λήξει~La atestilo eksvalidiĝis~Dëshmia ka skaduar
+Το πιστοποιητικό της αρχής πιστοποίησης έχει λήξει~La atestilo de la atesta aŭtoritato eksvalidiĝis~Dëshmia e autoritetit të dëshmive ka skaduar
+Γενικό σφάλμα επικύρωσης πιστοποιητικού~Ĝenerala eraro dum validigo de atestilo~Gabim i përgjithshëm vleftësimi dëshmie
+Μη έγκυρη συνθηματική φράση.~Nevalida pasfrazo.~Frazëkalim i pavlefshëm.
+Εσφαλμένη μορφή εισόδου.~Malĝusta eniga formato.~Format i gabuar të dhënash hyrëse.
+Το κλειδί του υπογράφοντος έχει λήξει.~La ŝlosilo de la subskribinto eksvalidiĝis.~Kyçi i nënshkruesit ka skaduar.
+Το κλειδί του υπογράφοντος δεν είναι έγκυρο.~La ŝlosilo de la subskribinto ne validas.~Kyçi i nënshkruesit është i pavlefshëm.
+Το κλειδί κρυπτογράφησης έχει λήξει.~La ĉifroŝlosilo eksvalidiĝis.~Kyçi i fshehtëzimit ka skaduar.
+Το κλειδί κρυπτογράφησης δεν είναι έμπιστο.~La ĉifroŝlosilo ne estas fidata.~Kyçi i fshehtëzimit s’është i besuar.
+Το κλειδί κρυπτογράφησης δεν είναι έγκυρο.~La ĉifroŝlosilo ne validas.~Kyçi i fshehtëzimit është i pavlefshëm.
+Δεν βρέθηκε η απαιτούμενη κάρτα.~La bezonata karto ne estis trovita.~S’u gjet karta e nevojshme.
+Το πιστοποιητικό και το ιδιωτικό κλειδί δεν ταιριάζουν.~La atestilo kaj la privata ŝlosilo ne kongruas.~Dëshmia dhe kyçi privat s’përputhen.
+Γενικό σφάλμα.~Ĝenerala eraro.~Gabim i përgjithshëm.
+Μη έγκυρο κλειδί: %1~Nevalida ŝlosilo: %1~Kyç i pavlefshëm: %1
+Το κλειδί δεν βρέθηκε~Ŝlosilo ne trovita~S’u gjet kyç

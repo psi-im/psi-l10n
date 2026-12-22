@@ -1,0 +1,46 @@
+|Λήψη %1%~|Elŝutado %1%~|Po shkarkohet %1%
+|Λήψη...~|Elŝutado...~|Po shkarkohet...
+|Προετοιμασία ενημέρωσης...~|Preparado de ĝisdatigo...~|Po përgatitet përditësimi...
+Εγκατάσταση ενημέρωσης του Psi~Instali ĝisdatigon de Psi~Instalo përditësimin e Psi-së
+Ενημέρωση του Psi %1~Ĝisdatigo de Psi %1~Përditësim i Psi-së %1
+Ενημέρωση του Psi %1|%2~Ĝisdatigo de Psi %1|%2~Përditësim i Psi-së %1|%2
+Επανεκκίνηση μετά τη λήψη~Restartigi post elŝuto~Rinise pas shkarkimit
+Επανεκκίνηση όταν είναι έτοιμη η ενημέρωση~Restartigi kiam la ĝisdatigo pretos~Rinise kur të jetë gati
+Ενημέρωση του Psi|Επανεκκίνηση για εγκατάσταση~Ĝisdatigi Psi|Restartigi por instali~Përditëso Psi-n|Rinise për instalim
+Διαθέσιμη ενημέρωση~Ĝisdatigo disponeblas~Ka përditësim
+Διαθέσιμη ενημέρωση|Νέα προσπάθεια λήψης~Ĝisdatigo disponeblas|Reprovi elŝuton~Ka përditësim|Riprovo shkarkimin
+Βρίσκεται ήδη σε εξέλιξη έλεγχος ή λήψη ενημέρωσης.~Kontrolo aŭ elŝuto de ĝisdatigo jam okazas.~Po kryhet tashmë një kontroll ose shkarkim përditësimi.
+Γίνεται εγκατάσταση ενημέρωσης.~Ĝisdatigo estas instalata.~Po instalohet një përditësim.
+Αδυναμία δημιουργίας φακέλου προετοιμασίας ενημέρωσης~Ne eblas krei dosierujon por prepari la ĝisdatigon~S’krijohet dot dosja e përgatitjes së përditësimit
+Αδυναμία ολοκλήρωσης της επεξεργασίας του επαληθευμένου αρχείου ZIP ενημέρωσης: %1~Ne eblas fini la prilaboron de la kontrolita ZIP-dosiero de la ĝisdatigo: %1~S’përfundohet dot përpunimi i arkivit ZIP të verifikuar të përditësimit: %1
+Αδυναμία αποθήκευσης της κατάστασης της προετοιμασμένης ενημέρωσης~Ne eblas konservi la staton de la preparita ĝisdatigo~S’ruhet dot gjendja e përditësimit të përgatitur
+Αδυναμία αφαίρεσης του πακέτου του οποίου η λήψη διακόπηκε~Ne eblas forigi la parte elŝutitan pakaĵon~S’hiqet dot paketa e shkarkuar pjesërisht
+Αδυναμία αντικατάστασης του αρχείου ZIP που λήφθηκε προηγουμένως: %1~Ne eblas anstataŭigi la antaŭe elŝutitan ZIP-dosieron: %1~S’zëvendësohet dot arkivi ZIP i shkarkuar më parë: %1
+Αδυναμία εγγραφής του αρχείου ZIP ενημέρωσης που λήφθηκε: %1~Ne eblas skribi la elŝutitan ZIP-dosieron de la ĝisdatigo: %1~S’shkruhet dot arkivi ZIP i shkarkuar i përditësimit: %1
+Αδυναμία εγγραφής του πακέτου ενημέρωσης που λήφθηκε~Ne eblas skribi la elŝutitan ĝisdatigan pakaĵon~S’shkruhet dot paketa e shkarkuar e përditësimit
+Αδυναμία ανάκτησης μεταδεδομένων ενημέρωσης από %1 (HTTP %2): %3~Ne eblis ricevi ĝisdatigajn metadatumojn de %1 (HTTP %2): %3~S’u morën dot tejtëdhënat e përditësimit nga %1 (HTTP %2): %3
+Αδυναμία εκκίνησης του εργαλείου εναλλαγής εκδόσεων~Ne eblis lanĉi la versioŝanĝilon~S’u nis dot mjeti i ndërrimit të versioneve
+Το SHA-256 του αρχείου ZIP που λήφθηκε δεν ταιριάζει. Αναμενόταν %1, ελήφθη %2.~La SHA-256 de la elŝutita ZIP-dosiero ne kongruas. Atendita: %1, ricevita: %2.~SHA-256 e arkivit ZIP të shkarkuar s’përputhet. Pritej %1, u mor %2.
+Κενό δηλωτικό ενημέρωσης~Malplena ĝisdatiga manifesto~Manifest i zbrazët përditësimi
+Η λήψη της ενημέρωσης δεν ολοκληρώθηκε. Ελήφθησαν %1 από %2 byte.~La ĝisdatigo ne estis tute elŝutita. Ricevitaj %1 el %2 bajtoj.~Shkarkim i paplotë përditësimi. U morën %1 nga %2 bajte.
+Μη έγκυρο JSON στο δηλωτικό ενημέρωσης~Nevalida JSON en la ĝisdatiga manifesto~JSON i pavlefshëm në manifestin e përditësimit
+Λείπει η αναφορά στην εγκατεστημένη έκδοση~Mankas montrilo al la instalita versio~Mungon treguesi i versionit të instaluar
+Δεν έχει οριστεί ασφαλής διεύθυνση ενημέρωσης~Neniu sekura ĝisdatiga retadreso estas agordita~S’është caktuar URL e sigurt përditësimi
+Δεν υπάρχουν διαθέσιμες ενημερώσεις.|Εγκατεστημένη έκδοση: %1|Τελευταία δημοσιευμένη έκδοση: %2~Neniuj ĝisdatigoj disponeblas.|Instalita versio: %1|Plej nova publikigita versio: %2~S’ka përditësime.|Version i instaluar: %1|Versioni i fundit i publikuar: %2
+Το βοηθητικό πρόγραμμα που προετοιμάστηκε για την ενημέρωση δεν βρέθηκε~La preparita ĝisdatiga helpilo malaperis~S’gjendet më ndihmësi i përgatitur për përditësim
+Οι δημόσιες ενημερώσεις πρέπει να χρησιμοποιούν τον έμπιστο χώρο ονομάτων εκδόσεων του GitHub~Publikaj ĝisdatigoj devas uzi la fidatan nomspacon por eldonoj en GitHub~Përditësimet publike duhet të përdorin hapësirën e besuar të emrave për hedhjet në qarkullim në GitHub
+Μη υποστηριζόμενο ή μη ασφαλές δηλωτικό ενημέρωσης~Nesubtenata aŭ nesekura ĝisdatiga manifesto~Manifest përditësimi i pambuluar ose i pasigurt
+Αποτυχία λήψης ενημέρωσης (HTTP %1): %2~Elŝuto de ĝisdatigo malsukcesis (HTTP %1): %2~Shkarkimi i përditësimit dështoi (HTTP %1): %2
+Αποτυχία επαλήθευσης της υπογραφής του δηλωτικού ενημέρωσης~Kontrolo de la subskribo de la ĝisdatiga manifesto malsukcesis~Verifikimi i nënshkrimit të manifestit të përditësimit dështoi
+Τα μεταδεδομένα της ενημέρωσης υπερβαίνουν το όριο μεγέθους.~La ĝisdatigaj metadatumoj superas la grandolimon.~Tejtëdhënat e përditësimit tejkalojnë kufirin e madhësisë.
+Ο διακομιστής ενημερώσεων %1 δεν απάντησε εντός %2 δευτερολέπτων. Ελέγξτε τη σύνδεση, τον διαμεσολαβητή ή το τείχος προστασίας.~La ĝisdatiga servilo %1 ne respondis ene de %2 sekundoj. Kontrolu vian konekton, prokurilon aŭ fajroŝirmilon.~Shërbyesi i përditësimeve %1 s’u përgjigj brenda %2 sekondash. Kontrolloni lidhjen, ndërmjetësin ose firewall-in.
+Αυτή η εγκατάσταση δεν υποστηρίζει ενημερώσεις. Εκκινήστε το Psi μέσω του PsiLauncher.exe από εγκατάσταση με ξεχωριστούς φακέλους ανά έκδοση. Οι εκδόσεις του Windows Store και οι παλαιές εγκαταστάσεις δεν μπορούν να ενημερωθούν αυτόματα.~Ĝisdatigoj ne disponeblas por ĉi tiu instalaĵo. Lanĉu Psi per PsiLauncher.exe el instalaĵo kun apartaj dosierujoj por ĉiu versio. Eldonoj el Windows Store kaj malnovaj instalaĵoj ne povas ĝisdatigi sin mem.~S’ka përditësime për këtë instalim. Niseni Psi-n përmes PsiLauncher.exe nga një instalim me dosje të veçanta për versionet. Versionet nga Windows Store dhe instalimet e vjetra s’mund të vetëpërditësohen.
+Ένα αρχείο του πακέτου θέματος υπερβαίνει το δηλωμένο μέγεθός του.~Dosiero en la haŭtopakaĵo superas sian deklaritan grandon.~Një kartelë e paketës së lëkurçes tejkalon madhësinë e deklaruar.
+Αδυναμία εγκατάστασης του θέματος στο %1.~Ne eblis instali la haŭton en %1.~S’u instalua dot lëkurçja te %1.
+Αδυναμία προετοιμασίας της εγκατάστασης του θέματος.~Ne eblis prepari la instalon de la haŭto.~S’u përgatit dot instalimi i lëkurçes.
+Αδυναμία εγγραφής αρχείου του πακέτου θέματος: %1~Ne eblis skribi dosieron de la haŭtopakaĵo: %1~S’u shkrua dot kartela e paketës së lëkurçes: %1
+Αποτυχία ελέγχου ακεραιότητας αρχείου του πακέτου θέματος: %1~Kontrolo de integreco de dosiero en la haŭtopakaĵo malsukcesis: %1~Kontrolli i integritetit të kartelës së paketës së lëkurçes dështoi: %1
+Ο φάκελος προορισμού του θέματος υπάρχει ήδη: %1~La cela dosierujo de la haŭto jam ekzistas: %1~Dosja vendmbërritje e lëkurçes ekziston tashmë: %1
+Το θέμα που λήφθηκε δεν είναι έγκυρο.~La elŝutita haŭto ne validas.~Lëkurçja e shkarkuar është e pavlefshme.
+Το δηλωτικό του πακέτου θέματος δεν είναι έγκυρο.~La manifesto de la haŭtopakaĵo ne validas.~Manifesti i paketës së lëkurçes është i pavlefshëm.
+Μη έγκυρο αποτέλεσμα για το διαχωριστικό του καταλόγου επαφών~Nevalida rezulto por la apartigilo de la kontaktolisto~Përfundim i pavlefshëm për ndarësin e listës së kontakteve
