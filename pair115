@@ -1,0 +1,118 @@
+このデバイス~Ta naprava
+自分の鍵~Lastni ključ
+ (非アクティブ)~ (nedejaven)
+Jingle でのダウンロードに失敗しました: %1~Prejemanje prek protokola Jingle ni uspelo: %1
+ストレージデバイスの参照~Brskalnik po napravah za shranjevanje
+以下のストレージデバイスから使用する ID を選択してください:~Izberite identiteto iz ene od spodnjih naprav za shranjevanje:
+表示(&V)~&Prikaži
+デバイスを検索中...~Iskanje naprav ...
+(利用不可)~(ni na voljo)
+グループチャットの所属情報に対する応答が無効です~Neveljaven odgovor o pripadnosti klepetalnici MUC
+グループチャットの応答に予期しない所属区分が含まれています~Nepričakovana pripadnost v odgovoru MUC
+ルームのメンバー情報を取得する機能を利用できません~Ugotavljanje članstva v klepetalnici ni na voljo
+グループチャットのメンバー一覧を取得できませんでした~Seznama članov klepetalnice MUC ni bilo mogoče pridobiti
+グループチャットの所属情報に実際の JID がない項目があります~Vnosu o pripadnosti klepetalnici MUC manjka pravi JID
+%1 のグループチャット所属情報に矛盾があります~Nasprotujoči si podatki o pripadnosti klepetalnici MUC za %1
+取得済みのグループチャットのメンバー情報はもう有効ではありません~Posnetek članstva v klepetalnici MUC ni več veljaven
+CMS 署名ツール~Podpisovalnik CMS
+鍵リング~Zbirka ključev
+認証局~Overitelji
+署名:~Podpis:
+署名(&S)~Podpi&ši
+検証(&V)~Pre&veri
+ファイルから ID を読み込む(&F)...~Naloži identiteto iz &datoteke ...
+ストレージデバイスから ID を読み込む(&D)...~Naloži identiteto iz &naprave za shranjevanje ...
+CMS 署名ツールについて~O podpisovalniku CMS
+PKCS#11 モジュールの設定(&P)...~Nastavi module &PKCS#11 ...
+認証局を読み込む(&A)...~Naloži &overitelja ...
+ファイルを開く~Odpri datoteko
+X.509 ID (*.p12 *.pfx)~Identitete X.509 (*.p12 *.pfx)
+X.509 証明書 (*.pem *.crt)~Potrdila X.509 (*.pem *.crt)
+証明書ファイルを開けませんでした。~Napaka pri odpiranju datoteke s potrdilom.
+ユーザーを追加しました~Uporabnik je dodan
+この署名は未登録のユーザーによるものです。このユーザーを「%1」として鍵リングに追加しました。~Podpis je ustvaril doslej neznan uporabnik, zato je bil v zbirko ključev dodan kot »%1«.
+標準の PKCS#11 設定に対応するプロバイダーがありません。~Ni ponudnika, ki bi podpiral standardne nastavitve PKCS#11.
+CMS 署名ツール バージョン %1、作者 Justin Karneges~Podpisovalnik CMS, različica %1, avtor Justin Karneges
+デジタル署名を作成・検証するためのシンプルなツールです。~Preprosto orodje za ustvarjanje in preverjanje digitalnih podpisov.
+QCA バージョン %1 を使用~Uporablja QCA različice %1
+アイコン制作: Jason Kim~Ikone je izdelal Jason Kim
+検証~Preveri
+署名の検証に成功しました。~Podpis je bil uspešno preverjen.
+自己署名証明書~Samopodpisano potrdilo
+<qt>署名者は不明なユーザーで、証明書は自己署名されています。<br>|<br>|<nobr>コモンネーム: %1</nobr><br>|<nobr>SHA1 フィンガープリント: %2</nobr><br>|<br>|この証明書を信頼しますか？</qt>~<qt>Podpis je ustvaril neznan uporabnik, potrdilo pa je samopodpisano.<br>|<br>|<nobr>Splošno ime: %1</nobr><br>|<nobr>Prstni odtis SHA1: %2</nobr><br>|<br>|Ali zaupate temu potrdilu?</qt>
+CMS を利用できません。qca-ossl などの適切な QCA プラグインをインストールしてください。~Podpora za CMS ni na voljo. Namestite ustrezen vstavek za QCA, na primer qca-ossl.
+アップデートを確認~Preveri, ali so na voljo posodobitve
+Psi を更新~Posodobi Psi
+選択したメッセージをこのデバイスから削除します。キャッシュされたファイルは残ります。~Odstrani izbrana sporočila iz te naprave. Predpomnjene datoteke se ohranijo.
+送信を取り消す~Umakni
+選択したメッセージのうち、取り消し可能なものについて送信の取り消しを要求します。~Zahtevaj umik tistih izbranih sporočil, ki jih je mogoče umakniti.
+入力中~Pisanje
+更新待ち~Čakanje na osvežitev
+画像をプレビュー~Predogled slike
+ファイルのリンクをコピー~Kopiraj povezavo do datoteke
+選択したメッセージをコピー~Kopiraj izbrana sporočila
+メッセージの送信を取り消す~Umakni sporočila
+取り消し可能なメッセージのみ送信を取り消します。選択した他のメッセージは変更されません。~Umaknjena bodo le sporočila, ki jih je mogoče umakniti. Druga izbrana sporočila bodo ostala nespremenjena.
+選択を解除~Počisti izbor
+前後のメッセージを表示~Prikaži okoliška sporočila
+一部のメッセージをローカル履歴から読み込めませんでした。~Nekaterih sporočil ni bilo mogoče naložiti iz krajevne zgodovine.
+音声と動画~Zvok in video
+その他のファイル~Druge datoteke
+ダウンロード済み~Prejeto
+一部ダウンロード済み~Delno prejeto
+リモート~Oddaljeno
+この項目の読み込みを再試行します（必要に応じてダウンロードします）~Znova poskusi naložiti ta predmet in ga po potrebi prejeti
+右に回転~Zavrti v smeri urnega kazalca
+名前を付けて保存…~Shrani kot …
+全画面表示~Celozaslonski prikaz
+全画面表示を終了~Zapusti celozaslonski prikaz
+メディア~Predstavne vsebine
+読み込み中… %1%~Nalaganje … %1 %
+読み込み中…~Nalaganje …
+画像 (%1);;すべてのファイル (*)~Slike (%1);;Vse datoteke (*)
+画像を保存できませんでした。~Slike ni bilo mogoče shraniti.
+フォルダーに表示~Prikaži v mapi
+名前を付けて保存...~Shrani kot ...
+モジュール名は空にできません。~Ime modula ne sme biti prazno.
+同じ名前のモジュールがすでにあります。~Modul s tem imenom že obstaja.
+暗号化されたメディアを保存できません~Šifrirane predstavne vsebine ni mogoče shraniti
+認証済みのメディアを保持できません~Predstavne vsebine s preverjeno pristnostjo ni mogoče ohraniti
+OpenPGP (OX)~OpenPGP (OX)
+従来の OpenPGP では本文のみが保護されます~Starejši OpenPGP zaščiti le telo sporočila
+OpenPGP には本文が 1 つだけのダイレクトメッセージが必要です~OpenPGP zahteva neposredno sporočilo z enim samim telesom
+先にこのコンタクトに OpenPGP 鍵を割り当ててください~Najprej temu stiku dodelite ključ OpenPGP
+OpenPGP による暗号化に失敗しました~Šifriranje z OpenPGP ni uspelo
+このメッセージは OpenPGP で暗号化されています。~To sporočilo je šifrirano z OpenPGP.
+無効な OpenPGP メッセージです~Neveljavno sporočilo OpenPGP
+OpenPGP による復号に失敗しました~Dešifriranje z OpenPGP ni uspelo
+相手はメッセージ全体を保護する OpenPGP に対応していません~Sogovornik ne podpira OpenPGP za celotno vsebino
+暗号化したコンテンツを共有する前に OpenPGP 鍵を割り当ててください~Pred deljenjem šifrirane vsebine dodelite ključe OpenPGP
+OpenPGP による署名と暗号化に失敗しました~Podpisovanje in šifriranje z OpenPGP ni uspelo
+OpenPGP で署名されたメッセージが無効です~Neveljavno podpisano sporočilo OpenPGP
+OpenPGP 署名の検証に失敗しました~Preverjanje podpisa OpenPGP ni uspelo
+OpenPGP で署名・暗号化されたデータまたは宛先が無効です~Neveljavna podpisana in šifrirana vsebina OpenPGP ali neveljaven prejemnik
+署名鍵が割り当て済みの OpenPGP 鍵および XMPP ユーザー ID と一致しません~Podpisni ključ se ne ujema z dodeljenim ključem OpenPGP in uporabniškim ID-jem XMPP
+検証済み~Preverjeno
+ルート認証局は指定された用途を拒否するよう設定されています~Korenski overitelj je označen za zavrnitev navedene uporabe
+この証明書は要求された用途では信頼されていません~Potrdilo za zahtevani namen ni vredno zaupanja
+署名が無効です~Neveljaven podpis
+認証局の証明書が無効です~Neveljavno potrdilo overitelja
+証明書の用途が無効です~Neveljaven namen potrdila
+自己署名された証明書です~Potrdilo je samopodpisano
+証明書は失効しています~Potrdilo je bilo preklicano
+証明書チェーンの長さが上限を超えています~Presežena je največja dovoljena dolžina verige potrdil
+証明書の有効期限が切れています~Potrdilo je poteklo
+認証局の証明書の有効期限が切れています~Potrdilo overitelja je poteklo
+証明書の検証中にエラーが発生しました~Splošna napaka pri preverjanju potrdila
+パスフレーズが無効です。~Neveljavna geselna fraza.
+入力形式が正しくありません。~Napačen zapis vhodnih podatkov.
+署名者の鍵の有効期限が切れています。~Ključ podpisnika je potekel.
+署名者の鍵が無効です。~Ključ podpisnika ni veljaven.
+暗号化鍵の有効期限が切れています。~Šifrirni ključ je potekel.
+暗号化鍵は信頼されていません。~Šifrirni ključ ni vreden zaupanja.
+暗号化鍵が無効です。~Šifrirni ključ ni veljaven.
+必要なカードが見つかりませんでした。~Zahtevane kartice ni bilo mogoče najti.
+証明書と秘密鍵が一致しません。~Potrdilo in zasebni ključ se ne ujemata.
+エラーが発生しました。~Splošna napaka.
+無効な鍵: %1~Neveljaven ključ: %1
+鍵が見つかりません~Ključa ni mogoče najti

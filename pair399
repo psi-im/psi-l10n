@@ -1,0 +1,103 @@
+不正行為の報告~Prijava zlorabe
+アカウント: %1~Račun: %1
+アドホックコマンド~Ukazi na zahtevo
+注意を引くリクエスト~Zahteve za pozornost
+アバターの変換~Pretvorba uporabniških podob
+アバターデータ~Podatki uporabniške podobe
+アバターのメタデータ~Metapodatki uporabniške podobe
+バイナリデータ (BoB)~Dvojiški podatki (BoB)
+クライアントの対応機能~Zmožnosti odjemalca
+クライアントのリソース~Vir odjemalca
+コンタクトのブロック~Blokiranje stikov
+名前空間をコピー~Kopiraj imenske prostore
+暗号学的ハッシュ~Kriptografski izvlečki
+データフォーム~Podatkovni obrazci
+遅延配信~Zakasnjena dostava
+配信確認~Potrdila o dostavi
+ルームへの直接招待~Neposredna povabila v klepetalnice
+既読マーカー~Oznake prebranih sporočil
+既読状態の同期~Usklajevanje stanja prebranosti
+暗号化された Jingle トランスポート~Šifriran prenos Jingle
+エンティティの対応機能~Zmožnosti entitete
+エンティティの対応機能 2~Zmožnosti entitete 2
+エンティティの時刻~Čas entitete
+暗号化の明示~Izrecna oznaka šifriranja
+外部サービスの検出~Odkrivanje zunanjih storitev
+機能~Zmožnost
+名前、XEP、名前空間で絞り込み~Filtriraj po imenu, XEP-u ali imenskem prostoru
+XHTML で書式設定したメッセージ~Sporočila, oblikovana z XHTML
+HTTP ファイルアップロード~Pošiljanje datotek prek HTTP
+アイドル状態の表示~Oznaka nedejavnosti
+インバンドバイトストリーム~Bajtni tokovi znotraj kanala
+インバンド登録~Registracija znotraj kanala
+Jingle の DTLS 保護~Zaščita DTLS za Jingle
+Jingle の ICE-UDP トランスポート~Prenos ICE-UDP za Jingle
+Jingle の RTP メディア~Predstavne vsebine RTP za Jingle
+Jingle の SOCKS5 トランスポート~Prenos SOCKS5 za Jingle
+Jingle 音声通話~Glasovni klici Jingle
+Jingle 通話の確立~Vzpostavitev klica Jingle
+Jingle ファイル転送~Prenos datotek prek Jingle
+Jingle のインバンドトランスポート~Prenos Jingle znotraj kanala
+Jingle セッション~Seje Jingle
+Jingle ビデオ通話~Videoklici Jingle
+最後のアクティビティ~Zadnja dejavnost
+従来の OMEMO デバイス一覧~Seznam naprav za starejši OMEMO
+従来の OpenPGP 暗号化~Šifriranje s starejšim OpenPGP
+旧形式のブックマーク~Zaznamki v starejši obliki
+メッセージアーカイブ~Arhiv sporočil
+デバイス間でのメッセージの複製~Kopije sporočil med napravami
+メッセージの訂正~Popravki sporočil
+メッセージの代替内容の明示~Oznaka nadomestne vsebine sporočila
+メッセージへのリアクション~Odzivi na sporočila
+メッセージ内の参照~Sklici v sporočilih
+メッセージへの返信~Odgovori na sporočila
+メッセージの送信取り消し~Umik sporočil
+メッセージの送信取り消し（旧版）~Umik sporočil (starejša različica)
+メッセージの書式設定~Oblikovanje sporočil
+マイクロブログ~Mikrobloganje
+複数ユーザー向け Jingle~Večuporabniški Jingle
+グループチャット~Skupinski klepet
+名前空間~Imenski prostor
+通知された機能はありません。~Ni oglaševanih zmožnosti.
+キャッシュに検証済みの機能情報がありません。~V predpomnilniku ni preverjenih zmožnosti.
+検証済みの応答はまだありません。［更新］を押して再試行してください。~Preverjenega odgovora še ni. Za ponovni poskus kliknite »Osveži«.
+OMEMO デバイス一覧~Seznam naprav OMEMO
+OMEMO で暗号化された Jingle トランスポート~Prenos Jingle, šifriran z OMEMO
+オフレコ暗号化 (OTR)~Šifriranje Off-the-Record (OTR)
+XEP を開く~Odpri XEP
+XMPP 用 OpenPGP~OpenPGP za XMPP
+OpenPGP インスタントメッセージ~Neposredno sporočanje z OpenPGP
+アウトオブバンドリンク~Povezave zunaj kanala
+アウトオブバンド転送~Prenos zunaj kanala
+公開オプション~Možnosti objave
+公開・購読~Objavljanje in naročanje
+リアルタイムテキスト~Besedilo v realnem času
+対応機能を問い合わせ中...~Pridobivanje podatkov o zmožnostih ...
+検索結果セットの管理~Upravljanje naborov rezultatov
+名簿の交換~Izmenjava seznamov stikov
+SOCKS5 バイトストリーム~Bajtni tokovi SOCKS5
+セキュリティラベル~Varnostne oznake
+サービス情報~Podatki o storitvi
+サービス項目~Predmeti storitve
+ソフトウェアのバージョン~Različica programske opreme
+仕様~Specifikacija
+永続的なスタンザ ID~Stalni identifikatorji kitic XMPP
+スタンザの転送~Posredovanje kitic XMPP
+スタンザヘッダー~Glave kitic XMPP
+ステートレスなファイル共有~Deljenje datotek brez ohranjanja stanja
+ステートレスなメディア共有~Deljenje predstavnih vsebin brez ohranjanja stanja
+ストリーム管理~Upravljanje toka
+購読 ID ヘッダー~Glava z ID-jem naročnine
+このアカウントはもう利用できません。~Račun ni več na voljo.
+通知された機能情報が変わりました。［更新］を押して再試行してください。~Oglaševane zmožnosti so se spremenile. Za ponovni poskus kliknite »Osveži«.
+入力中の表示とチャット状態~Prikaz tipkanja in stanja klepeta
+不明な機能~Neznana zmožnost
+ユーザーの活動~Dejavnost uporabnika
+ユーザーの気分~Razpoloženje uporabnika
+ユーザーのニックネーム~Vzdevek uporabnika
+ユーザー検索~Iskanje uporabnikov
+ユーザーが聴いている曲~Skladba, ki jo posluša uporabnik
+機能情報を検証しました。機能の通知はプロトコルへの準拠を保証するものではありません。~Zmožnosti so preverjene. Oglaševane zmožnosti ne dokazujejo skladnosti s protokolom.
+vCard 4 プロファイル~Profil vCard 4
+vCard プロファイル~Profil vCard
+クライアントの対応機能...~Zmožnosti odjemalca ...

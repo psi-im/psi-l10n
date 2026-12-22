@@ -1,0 +1,89 @@
+チャットでメディアのプレビューを表示する~Prikaži predoglede predstavnih vsebin v klepetih
+グループチャットでメディアのプレビューを表示する~Prikaži predoglede predstavnih vsebin v skupinskih klepetih
+ダウンロードが未完了の共有ファイル~Delno prejete datoteke v skupni rabi
+最後に使用してから削除するまでの期間:~Izbriši po obdobju nedejavnosti:
+ 日~ d
+今すぐ削除~Izbriši zdaj
+使用していないダウンロード未完了のファイルを削除します。再生中またはダウンロード中のファイルは残ります。~Izbriši nedejavne delno prejete datoteke. Datoteke, ki se trenutno predvajajo ali prejemajo, se ohranijo.
+ダウンロード未完了のファイルを削除中…~Brisanje delno prejetih datotek …
+%1 の空き容量を確保しました。使用中のファイルは残しました。~Sproščen prostor: %1. Datoteke v uporabi so se ohranile.
+画像と埋め込みの音声・動画プレーヤーを表示します。無効にすると、メディアはファイルカードとして表示され、手動で操作したときだけダウンロードされます。~Prikaži slike in vdelane predvajalnike zvoka in videa. Če je možnost izključena, so predstavne vsebine prikazane kot kartice datotek in se prenesejo le na zahtevo.
+名簿にあるコンタクトや自分の他のデバイスから届いた画像、音声メッセージなどは、このサイズまで自動でダウンロードしてすぐに表示します。これより大きなファイルや他の送信者からのファイルは、手動で操作したときだけダウンロードします。~Slike, glasovna sporočila in druge predstavne vsebine do te velikosti, ki jih pošljejo osebe s seznama stikov ali vaše druge naprave, se takoj prenesejo in prikažejo. Večje datoteke in datoteke drugih pošiljateljev se prenesejo le na zahtevo.
+メッセージの文字数を表示します。SMS トランスポートを使うときに便利です。~Prikaži število znakov v sporočilu. To je lahko uporabno pri uporabi prehoda za SMS.
+有効にすると、非推奨の XHTML-IM 拡張機能 (XEP-0071) を通じて相手が指定した書式で受信メッセージを表示します。~Če je možnost vključena, Psi prikaže prejeta sporočila z oblikovanjem, ki ga je stik poslal z zastarelo razširitvijo XHTML-IM (XEP-0071).
+有効にすると、Psi は XHTML-IM (XEP-0071) を使って送信メッセージに書式を含めます。この拡張機能は非推奨で、対応するクライアントは少数です。~Če je možnost vključena, Psi v odhodna sporočila vključi oblikovanje z XHTML-IM (XEP-0071). Ta razširitev je zastarela in slabo podprta.
+タブを閉じる~Zapri zavihek
+タブを切り離す~Odpni zavihek
+何もしない~Ne naredi ničesar
+タブを隠す~Skrij zavihek
+公開済みのプロファイル:~Objavljeni profili:
+Psi はこのアカウントの OMEMO 2 デバイス一覧と鍵バンドルを確認します。このデバイスのバンドルが破損している場合は再公開します。どちらのプロファイルにもバンドルを公開していないデバイスは一覧から削除され、新しい暗号化メッセージを受信できなくなります。~Psi bo preveril seznam naprav in svežnje ključev OMEMO 2 tega računa. Če je sveženj te naprave poškodovan, bo znova objavljen. Naprave, ki nimajo objavljenega svežnja v nobenem od obeh profilov, bodo odstranjene s seznamov naprav in ne bodo več prejemale novih šifriranih sporočil.
+OMEMO デバイスと鍵の公開を管理~Upravljaj naprave in objavo ključev OMEMO
+このアカウントで利用できる暗号化設定はありません。~Za ta račun ni na voljo nastavitev šifriranja.
+PKCS#11 モジュールの設定~Nastavitve modula PKCS#11
+ルート認証局の読み込みを許可する~Dovoli nalaganje korenskih overiteljev
+保護された認証を許可する~Dovoli zaščiteno overjanje
+ログレベル:~Raven beleženja:
+PIN を記憶する~Zapomni si PIN
+セッションが終了するまで~Do konca seje
+指定した時間 (秒):~Za določen čas (v sekundah):
+PKCS#11 モジュール~Moduli PKCS#11
+モジュールファイル:~Datoteka modula:
+モジュールファイルを参照...~Prebrskaj za datoteko modula ...
+スロットイベント~Dogodki reže
+方式:~Način:
+自動判定~Določi samodejno
+トリガー~Sprožilec
+ポーリング~Periodično preverjanje
+ポーリング間隔~Razmik med preverjanji
+指定なし（内部の既定値を使用）~Brez posebne izbire, uporabi vgrajeno privzeto vrednost
+カスタム (秒):~Po meri (v sekundah):
+証明書を非公開オブジェクトとして保存する~Potrdila, shranjena kot zasebni predmeti
+秘密鍵の使用モード~Načini uporabe zasebnega ključa
+署名~Podpiši
+鍵のラップ解除~Odvij ključ
+復号~Dešifriraj
+メッセージ復元型署名~Podpiši z možnostjo obnovitve sporočila
+モジュールの設定~Nastavitve modula
+新しいモジュール~Nov modul
+新しいモジュール (%1)~Nov modul (%1)
+PKCS#11 モジュールを選択~Izberite modul PKCS#11
+PKCS#11 モジュール (*.*)~Moduli PKCS#11 (*.*)
+プラグインのメッセージを暗号化できなかったため、送信しませんでした。~Sporočilo vstavka ni bilo poslano, ker ga ni bilo mogoče šifrirati.
+パスワード~geslo
+パスフレーズ~geselna fraza
+PIN~PIN
+トークン「%1」~žeton »%1«
+%2 の%1を入力してください~Vnesite podatek »%1« za %2
+%2 の%1を入力してください:~Vnesite podatek »%1« za %2:
+%1を入力してください:~Vnesite podatek »%1«:
+%2 の %1 を使用できるようにしてください~Omogočite dostop do %1 (od %2)
+トークン「%1」を挿入してください~Vstavite žeton »%1«
+%1。その後、［OK］をクリックしてください。~%1 in kliknite »V redu«.
+入力のお願い~Poziv
+グループチャット履歴の送信者 %1 に対応する認証済みの実 JID がありません~Za pošiljatelja %1 iz zgodovine skupinskega klepeta ni overjenega pravega JID-ja
+キャッシュされたルームのメッセージを読み取れませんでした~Predpomnjenega sporočila klepetalnice ni bilo mogoče prebrati
+ルーム履歴の復号セッションを作成できません~Seje za dešifriranje zgodovine klepetalnice ni mogoče ustvariti
+暗号化ファイルの鍵を暗号化できなかったため、鍵は送信しませんでした。~Ključ šifrirane datoteke ni bil poslan, ker ga ni bilo mogoče šifrirati.
+Psi&Media について~O programu Psi&Media
+選択した暗号化方式を利用できないため、ファイルを共有できません。~Datotek ni mogoče deliti, ker izbrani način šifriranja ni na voljo.
+暗号化されたファイルをアップロードしましたが、安全に配信できません。ファイルの鍵は送信されませんでした。~Šifrirana datoteka je bila poslana na strežnik, vendar varna dostava ni na voljo. Ključ datoteke ni bil poslan.
+ファイルの送信中にチャットが変わりました。残りのメッセージは送信されませんでした。~Klepet se je med pošiljanjem datoteke spremenil. Preostala sporočila niso bila poslana.
+デバイスとフィンガープリント…~Naprave in prstni odtisi …
+OMEMO デバイスの確認 — %1~Pregled naprav OMEMO — %1
+新しい識別鍵とセッションの修復リクエストを確認してください。一覧を開いている間に新しく検出されたデバイスも追加されます。~Preglejte nove ključe identitete in zahteve za popravilo sej. Dokler je seznam odprt, se nanj dodajajo na novo odkrite naprave.
+「選択項目を信頼・承認」はチェックした識別情報を検証し、修復対象としてマークされた行に限りセッションの修復を許可します。修復しても受信できなかったメッセージは復元できません。「今はしない」を選ぶと、未確認の識別情報はそのまま残ります。~Možnost »Zaupaj izbranim in odobri« potrdi označene identitete in dovoli popravilo seje le v vrsticah, označenih za popravilo. S popravilom ni mogoče obnoviti zamujenega sporočila. Možnost »Ne zdaj« pusti nerešene identitete nespremenjene.
+選択項目を信頼・承認~Zaupaj izbranim in odobri
+本人確認~Preveri identiteto
+メッセージを復号できませんでした。このデバイスとの暗号化セッションを修復する必要があるかもしれません (%1)~Sporočila ni bilo mogoče dešifrirati. Morda bo treba popraviti sejo šifriranja s to napravo (%1)
+選択した暗号化方式はグループチャットに対応していません~Izbrani način šifriranja ne podpira skupinskega klepeta
+ルームの暗号化要件を確認中~Preverjanje zahtev za šifriranje v klepetalnici
+この暗号化方式にはメンバー専用のルームが必要です~Ta način šifriranja zahteva klepetalnico samo za člane
+この暗号化方式には匿名ではないルームが必要です~Ta način šifriranja zahteva klepetalnico, v kateri udeleženci niso anonimni
+このアカウントのサーバーはグループチャット用の OMEMO 2 鍵を公開できません~Strežnik tega računa ne more objaviti ključev OMEMO 2 za skupinski klepet
+OMEMO 2 プロファイルはまだグループチャットで使用できません~Profil OMEMO 2 še ni pripravljen za skupinski klepet
+選択した暗号化方式を利用できません。~Izbrani način šifriranja ni na voljo.
+その他~Dodatno
+入力中のテキストを共有する (RTT)~Deli besedilo med tipkanjem (RTT)
+リアルタイムのテキスト共有はオフです。いつでもオンにできます。~Deljenje besedila v realnem času je izključeno. Kadar koli ga lahko vključite.
+テキストをリアルタイムで共有しています。相手が自分の入力内容を共有するかどうかは、相手が別途選択します。~Besedilo delite v realnem času. Sogovornik se sam odloči, ali bo delil tudi svoje besedilo.

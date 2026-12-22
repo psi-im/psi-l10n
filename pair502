@@ -1,0 +1,46 @@
+|ダウンロード中 %1%~|Prejemanje: %1 %
+|ダウンロード中...~|Prejemanje ...
+|アップデートを準備中...~|Priprava posodobitve ...
+Psi のアップデートをインストール~Namesti posodobitev programa Psi
+Psi のアップデート %1~Posodobitev programa Psi %1
+Psi のアップデート %1|%2~Posodobitev programa Psi %1|%2
+ダウンロード後に再起動~Po prejemu znova zaženi
+準備ができたら再起動~Znova zaženi, ko bo posodobitev pripravljena
+Psi を更新|再起動してインストール~Posodobi Psi|Znova zaženi za namestitev
+アップデートがあります~Na voljo je posodobitev
+アップデートがあります|ダウンロードを再試行~Na voljo je posodobitev|Znova poskusi prejeti posodobitev
+アップデートの確認またはダウンロードがすでに進行中です。~Preverjanje ali prejemanje posodobitev že poteka.
+アップデートをインストール中です。~Namestitev posodobitve že poteka.
+アップデートの準備用フォルダーを作成できません~Mape za pripravo posodobitve ni mogoče ustvariti
+検証済みのアップデート用 ZIP ファイルの処理を完了できません: %1~Obdelave preverjenega arhiva ZIP s posodobitvijo ni mogoče dokončati: %1
+準備したアップデートの状態を保存できません~Stanja pripravljene posodobitve ni mogoče shraniti
+ダウンロードが中断されたパッケージを削除できません~Delno prejetega paketa ni mogoče odstraniti
+以前にダウンロードした ZIP ファイルを置き換えられません: %1~Prej prejetega arhiva ZIP ni mogoče zamenjati: %1
+ダウンロードしたアップデート用 ZIP ファイルを書き込めません: %1~Prejetega arhiva ZIP s posodobitvijo ni mogoče zapisati: %1
+ダウンロードした更新パッケージを書き込めません~Prejetega posodobitvenega paketa ni mogoče zapisati
+%1 からアップデートのメタデータを取得できませんでした (HTTP %2): %3~Metapodatkov posodobitve ni bilo mogoče pridobiti z naslova %1 (HTTP %2): %3
+バージョン切り替えツールを起動できませんでした~Programa za preklop med različicami ni bilo mogoče zagnati
+ダウンロードした ZIP ファイルの SHA-256 が一致しません。期待値: %1、受信値: %2。~SHA-256 prejetega arhiva ZIP se ne ujema. Pričakovano: %1, prejeto: %2.
+アップデートのマニフェストが空です~Prazen manifest posodobitve
+アップデートのダウンロードが未完了です。%2 バイト中 %1 バイトを受信しました。~Posodobitev ni bila prejeta v celoti. Prejetih je bilo %1 od %2 bajtov.
+アップデートのマニフェストの JSON が無効です~Neveljaven zapis JSON v manifestu posodobitve
+インストール済みバージョンへの参照がありません~Manjka kazalec na nameščeno različico
+安全なアップデート用 URL が設定されていません~Varen naslov URL za posodobitve ni nastavljen
+アップデートはありません。|インストール済みのバージョン: %1|公開されている最新バージョン: %2~Ni razpoložljivih posodobitev.|Nameščena različica: %1|Najnovejša objavljena različica: %2
+準備していた更新用ヘルパーが見つかりません~Pripravljenega pomožnega programa za posodobitev ni več mogoče najti
+公開アップデートには信頼済みの GitHub リリース名前空間を使用する必要があります~Javne posodobitve morajo uporabljati zaupanja vreden imenski prostor za izdaje na GitHubu
+アップデートのマニフェストが未対応の形式か、安全ではありません~Nepodprt ali nevaren manifest posodobitve
+アップデートのダウンロードに失敗しました (HTTP %1): %2~Prejemanje posodobitve ni uspelo (HTTP %1): %2
+アップデートのマニフェストの署名検証に失敗しました~Preverjanje podpisa manifesta posodobitve ni uspelo
+アップデートのメタデータがサイズ上限を超えています。~Metapodatki posodobitve presegajo omejitev velikosti.
+更新サーバー %1 から %2 秒以内に応答がありませんでした。接続、プロキシ、ファイアウォールを確認してください。~Strežnik za posodobitve %1 se ni odzval v %2 sekundah. Preverite povezavo, posredniški strežnik ali požarni zid.
+このインストール形式ではアップデートを利用できません。バージョンごとにフォルダーが分かれたインストール先から PsiLauncher.exe で Psi を起動してください。Windows ストア版と旧形式のインストールでは自動更新できません。~Za to namestitev posodobitve niso na voljo. Zaženite Psi prek programa PsiLauncher.exe iz namestitve z ločenimi mapami za različice. Izdaje iz trgovine Windows in starejše namestitve se ne morejo posodobiti same.
+スキンパッケージ内のファイルが宣言されたサイズを超えています。~Datoteka v paketu preobleke presega navedeno velikost.
+%1 にスキンをインストールできませんでした。~Preobleke ni bilo mogoče namestiti v %1.
+スキンのインストールを準備できませんでした。~Namestitve preobleke ni bilo mogoče pripraviti.
+スキンパッケージのファイルを書き込めませんでした: %1~Datoteke paketa preobleke ni bilo mogoče zapisati: %1
+スキンパッケージ内のファイルの整合性を確認できませんでした: %1~Preverjanje celovitosti datoteke v paketu preobleke ni uspelo: %1
+スキンのインストール先フォルダーはすでに存在します: %1~Ciljna mapa preobleke že obstaja: %1
+ダウンロードしたスキンは無効です。~Prejeta preobleka ni veljavna.
+スキンパッケージのマニフェストが無効です。~Manifest paketa preobleke ni veljaven.
+名簿の区切り文字の取得結果が無効です~Neveljaven rezultat poizvedbe po ločilu seznama stikov

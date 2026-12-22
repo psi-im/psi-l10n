@@ -1,0 +1,61 @@
+メッセージ履歴をこのデバイスに保存する~Shrani zgodovino sporočil v tej napravi
+アカウントで履歴の記録が有効な場合、このルームのメッセージをこのデバイスに保存します。~Sporočila iz te klepetalnice shrani v tej napravi, če je za račun omogočeno beleženje zgodovine.
+秘密鍵にアクセスできませんでした。|理由: %1~Napaka pri dostopu do zasebnega ključa.|Razlog: %1
+(使用不可)~(ni uporabno)
+パスフレーズが正しくありません。~Napačna geselna fraza.
+ファイルを開けないか、読み取れません。~Datoteke ni mogoče odpreti ali prebrati.
+この形式をデコードできません。~Zapisa ni mogoče dekodirati.
+証明書と秘密鍵をインポートできませんでした。|理由: %1~Napaka pri uvozu potrdila in zasebnega ključa.|Razlog: %1
+証明書を表示~Prikaži potrdilo
+コモンネーム (CN)~Splošno ime (CN)
+メールアドレス~E-poštni naslov
+PKCS#9 メールアドレス~E-poštni naslov po PKCS#9
+組織名 (O)~Organizacija (O)
+組織単位名 (OU)~Organizacijska enota (OU)
+市区町村名 (L)~Kraj (L)
+都道府県名 (ST)~Pokrajina (ST)
+国コード (C)~Koda države (C)
+法人登記地の市区町村~Kraj registracije
+法人登記地の州・都道府県~Pokrajina registracije
+法人登記国~Država registracije
+ドメイン名~Ime domene
+IP アドレス~Naslov IP
+XMPP アドレス (JID)~Naslov XMPP (JID)
+%1: %2~%1: %2
+シリアル番号: %1~Serijska številka: %1
+サブジェクト~Imetnik
+発行者~Izdajatelj
+有効期間~Veljavnost
+有効期間の開始: %1~Velja od: %1
+有効期間の終了: %1~Velja do: %1
+メッセージは送信されませんでした: %1~Sporočilo NI bilo poslano: %1
+アカウントが閉じられました~Račun je zaprt
+チャットのメディア履歴を利用できません~Zgodovina predstavnih vsebin klepeta ni na voljo
+チャットのメディアを読み取れません~Predstavnih vsebin klepeta ni mogoče prebrati
+このメディアはデバイス上のチャット履歴の索引にありません~Te predstavne vsebine ni v krajevnem kazalu zgodovine klepeta
+読み込み済みのチャットメッセージにこのファイルはもうありません~Te datoteke ni več med naloženimi sporočili klepeta
+メディアの取得元を利用できません~Vir predstavne vsebine ni na voljo
+画像が指定のサイズ上限を超えています~Slika presega določeno omejitev velikosti
+このメッセージはこのデバイス向けに暗号化されていません~To sporočilo ni bilo šifrirano za vašo napravo
+ファイル転送に暗号化を必須とする~Zahtevaj šifriran prenos datotek
+暗号化されたファイルの取得元を必須とします。暗号化されたチャットでは、この項目をオフにしても HTTP でアップロードするファイルは暗号化されます。~Zahtevaj šifriran vir datoteke. V šifriranem klepetu ostane pošiljanje datotek prek HTTP šifrirano tudi, če ta možnost ni označena.
+このファイルは共有できません~Datoteka ni na voljo za deljenje
+メディアが指定のサイズ上限を超えています~Predstavna vsebina presega določeno omejitev velikosti
+リンクをコピー~Kopiraj povezavo
+動画のリンクをコピー~Kopiraj povezavo do videa
+ファイル全体をダウンロードしてから再生してください。~Pred predvajanjem prejmite celotno datoteko.
+このファイルはすでに公開処理中です~Objavljanje datoteke že poteka
+ファイルの内容を示す有効なメタデータがありません~Datoteka nima uporabnih metapodatkov o vsebini
+利用可能なファイルの取得元がありません~Ni uporabnega vira datoteke
+ファイルのダウンロードを開始できません~Prejemanja datoteke ni mogoče začeti
+アカウントを利用できません~Račun ni na voljo
+HTTP アップロードサービスを利用できません~Storitev pošiljanja datotek prek HTTP ni na voljo
+暗号化されたファイルを公開できません~Objavljanje šifriranih datotek ni na voljo
+ファイルが大きすぎるため、暗号化して HTTP でアップロードできません~Datoteka je prevelika za šifrirano pošiljanje prek HTTP
+暗号化してアップロードするファイルを読み取れません~Datoteke za šifrirano pošiljanje ni mogoče prebrati
+HTTP アップロードが完了しませんでした~Pošiljanje prek HTTP se ni končalo
+HTTP アップロードに失敗しました: %1~Pošiljanje prek HTTP ni uspelo: %1
+暗号化されたファイルを共有するには HTTPS のダウンロード URL が必要です~Za deljenje šifrirane datoteke je potreben naslov HTTPS za prejem
+暗号化された HTTP URL が無効です~Šifrirani naslov HTTP ni veljaven
+スキンをインストール~Namesti preobleko
+コンテンツのプレビューが無効です。~Neveljaven predogled vsebine.

@@ -1,0 +1,54 @@
+モデレーターとしてメッセージを取り消せませんでした: %1~Sporočila ni bilo mogoče umakniti v vlogi moderatorja: %1
+%2 からの %1 メッセージを復号できませんでした: %3~Sporočila vrste %1 od %2 ni bilo mogoče dešifrirati: %3
+有効な XMPP ストリームがないため、ルームのトピックは送信されませんでした。~Tema klepetalnice ni bila poslana, ker ni dejavnega toka XMPP.
+アカウントで履歴の記録が有効な場合、このルームのメッセージをこのデバイスに保存します。~Sporočila iz te klepetalnice shrani v tej napravi, če je za račun omogočeno beleženje zgodovine.
+ルームで選択した暗号化方式を利用できないため、ファイルを共有できません。~Datotek ni mogoče deliti, ker izbrani način šifriranja v klepetalnici ni na voljo.
+ファイルのアップロード中に暗号化の設定が変わりました。ファイルの鍵は送信されませんでした。~Med pošiljanjem datoteke se je šifriranje spremenilo. Ključ datoteke ni bil poslan.
+暗号化方式を選択~Izberite način šifriranja
+暗号化されたファイルをアップロードしましたが、ルームで安全に配信する準備が整っていません。ファイルの鍵は送信されませんでした。~Šifrirana datoteka je bila poslana na strežnik, vendar klepetalnica ni pripravljena na varno dostavo. Ključ datoteke ni bil poslan.
+ルームのメンバー構成または暗号化ポリシーが変わりました~Članstvo v klepetalnici ali pravila šifriranja so se spremenila
+ルームに接続していません~Povezava s klepetalnico ni vzpostavljena
+暗号化: %1 (%2)~Šifriranje: %1 (%2)
+暗号化されたメッセージは送信されませんでした: %1~Šifrirano sporočilo NI bilo poslano: %1
+ルームで選択した暗号化方式が変わりました~Izbira šifriranja v klepetalnici se je spremenila
+ルームのメンバーの JID が 1 件も判明していません~Noben JID članov klepetalnice ni znan
+ルームの暗号化ポリシーが変わったため、暗号化されたメッセージは送信されませんでした~Šifrirano sporočilo NI bilo poslano, ker so se spremenila pravila šifriranja v klepetalnici
+有効な XMPP ストリームがないため、暗号化されたメッセージは送信されませんでした~Šifrirano sporočilo NI bilo poslano, ker ni dejavnega toka XMPP
+ルームの暗号化セッションを利用できないため、暗号化されたメッセージは送信されませんでした~Šifrirano sporočilo NI bilo poslano, ker seja šifriranja v klepetalnici ni na voljo
+次の不在のメンバーは暗号化用デバイスを公開していないため、暗号化されたメッセージを読めません: %1~Naslednji odsotni člani ne morejo brati šifriranih sporočil, ker niso objavili nobene naprave za šifriranje: %1
+ルームのトピック~Tema klepetalnice
+ルームのトピックはエンドツーエンドで暗号化されません。それでも送信しますか？~Tema klepetalnice ni šifrirana od konca do konca. Jo želite kljub temu poslati?
+ルームのトピックはエンドツーエンドで暗号化されません。~Tema klepetalnice ni šifrirana od konca do konca.
+検索結果に戻る~Nazaj na rezultate
+スキャンを続ける~Nadaljuj pregledovanje
+リクエストをキャンセル~Prekliči zahtevo
+ローカル履歴~Krajevna zgodovina
+サーバーアーカイブ~Arhiv na strežniku
+サーバーアーカイブをスキャン~Preglej arhiv na strežniku
+サーバーが全文検索に対応している場合は、その機能でアーカイブを検索します。スキャンでは、MAM で件数を制限して 1 ページずつ取得し、読み取れるメッセージをデバイス上で検索します。~Če strežnik oglašuje podporo za iskanje po celotnem besedilu, jo iskanje po arhivu uporabi. Pri pregledovanju se prek MAM berejo strani omejene velikosti, iskanje po berljivih sporočilih pa poteka krajevno.
+リクエストをキャンセルしました~Zahteva je preklicana
+ローカル履歴が変わりました。更新して再検索してください。~Krajevna zgodovina se je spremenila. Osvežite jo za ponovno iskanje.
+アカウントはオフラインです。ローカル履歴は引き続き利用できます。~Račun ni povezan. Krajevna zgodovina je še vedno na voljo.
+オフラインか、現在の選択ではサーバーアーカイブを利用できません。~Arhiv na strežniku ni na voljo brez povezave ali za to izbiro.
+アーカイブの対応機能を取得できませんでした: %1~Zmožnosti arhiva ni bilo mogoče ugotoviti: %1
+このアーカイブは MAM への対応を通知していません。~Ta arhiv ne oglašuje podpore za MAM.
+アーカイブの次のページに進めませんでした~Pregled arhiva ni napredoval na naslednjo stran
+サーバーアーカイブを読み込み中…~Nalaganje arhiva s strežnika…
+前後のメッセージ~Sobesedilo sporočila
+検索結果を %1 件読み込みました~Število naloženih rezultatov: %1
+メッセージを %1 件読み込みました~Število naloženih sporočil: %1
+%1 頃。~Okoli %1.
+サーバーの全文検索では暗号化されたメッセージの本文を検索できません。~Iskanje po celotnem besedilu na strežniku ne more preiskati vsebine šifriranih sporočil.
+アーカイブを一定件数ずつ取得し、読み取れるメッセージをデバイス上で検索しています。~Krajevno iskanje po berljivih sporočilih poteka po posameznih straneh arhiva omejene velikosti.
+一部の暗号化されたメッセージは平文を取得できないため、検索対象から除外しました。~Nekatera šifrirana sporočila niso bila preiskana, ker njihovo dešifrirano besedilo ni na voljo.
+今回取得した範囲に新しく表示できるメッセージはありません。スクロールするか、スキャンを続けてください。~V tem sklopu ni novih vidnih sporočil. Pomaknite se po seznamu ali nadaljujte pregledovanje.
+スクロールしてさらに読み込みます。~Za več zadetkov se pomaknite po seznamu.
+検索はここまでです。~Konec iskanja.
+オフラインではサーバーアーカイブを利用できません~Arhiv na strežniku ni na voljo brez povezave
+デバイス上のメッセージの平文を読み取れませんでした~Krajevnega sporočila ni bilo mogoče prebrati v nešifrirani obliki
+アーカイブの検索結果を保存できませんでした~Rezultatov iskanja po arhivu ni bilo mogoče shraniti
+女性~Ženski
+性別:~Spol:
+男性~Moški
+ID~ID
+旧形式のフィンガープリントをコピー~Kopiraj stari prstni odtis

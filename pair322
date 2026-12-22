@@ -1,0 +1,77 @@
+共有はオンです。アカウントの接続を待っています。~Deljenje je vključeno. Čakanje na povezavo računa.
+共有はオンです。選択した暗号化方式で拡張機能の内容を保護する必要があります。~Deljenje je vključeno. Izbrani način šifriranja mora zaščititi vsebino razširitev.
+リアルタイムのテキスト送信を一時停止しました。暗号化と信頼の設定を確認し、共有をいったんオフにしてからオンに戻してください。~Pošiljanje besedila v realnem času je začasno ustavljeno. Preverite šifriranje in zaupanje, nato izključite in znova vključite deljenje za ponovni poskus.
+共有はオンですが、このチャットモードでは送信を一時停止しています。~Deljenje je vključeno. Pošiljanje je v tem načinu klepeta začasno ustavljeno.
+共有はオンです。相手のアクティブなデバイスを待っています。~Deljenje je vključeno. Čakanje na dejavno napravo stika.
+共有はオンです。相手側でリアルタイムテキストが利用可能になるのを待っています。~Deljenje je vključeno. Čakanje na podporo za besedilo v realnem času pri sogovorniku.
+オンにすると、書き終える前のテキストを相手が読めるようになります。~Če vključite to možnost, lahko sogovornik bere besedilo, še preden ga dokončate.
+ (更新待ち)~ (čakanje na osvežitev)
+ローカル画像が見つからないか、大きすぎます~Krajevna slika manjka ali je prevelika
+画像をデコードできません~Slike ni mogoče dekodirati
+サポートされていない画像サイズです~Nepodprte mere slike
+画像ファイルを利用できません~Slikovna datoteka ni na voljo
+暗号化されたメディアを開けません~Šifrirane predstavne vsebine ni mogoče odpreti
+メディアの認証に失敗しました~Preverjanje pristnosti predstavne vsebine ni uspelo
+メディアのチェックサムを検証できません~Kontrolne vsote predstavne vsebine ni mogoče preveriti
+メディアのチェックサムが一致しません~Kontrolna vsota predstavne vsebine se ne ujema
+旧形式のフィンガープリント (Curve25519): %1~Stari prstni odtis (Curve25519): %1
+サーバーの対応機能は不明です~Zmožnosti strežnika niso znane
+このデバイスでは利用できません~Krajevno ni na voljo
+このサーバーでは利用できません~Na tem strežniku ni na voljo
+公開待ち~Čakanje na objavo
+鍵を公開中…~Objavljanje ključev …
+公開に失敗しました~Objava ni uspela
+エクスポートしたスキンのフォルダーを公開できませんでした。~Mape z izvoženo preobleko ni bilo mogoče objaviti.
+スキンの画像を読み取れませんでした: %1~Slike preobleke ni bilo mogoče prebrati: %1
+スキンの画像のパスを特定できませんでした: %1~Poti do slike preobleke ni bilo mogoče določiti: %1
+%1 に書き込めませんでした。~Zapisovanje v %1 ni uspelo.
+スキンの画像が見つからないか、サポートされていません: %1~Slika preobleke manjka ali ni podprta: %1
+エクスポート先のフォルダーはすでに存在します: %1~Mapa za izvoz že obstaja: %1
+選択したスキンは無効です。~Izbrana preobleka ni veljavna.
+スキンにサポートされていないパスへの参照が含まれています: %1~Preobleka vsebuje sklic na nepodprto pot: %1
+スキンパッケージのサイズまたはファイル数が上限を超えています。~Paket preobleke presega omejitev velikosti ali števila datotek.
+メッセージの編集をキャンセル~Prekliči popravljanje sporočila
+最後に送信したメッセージを編集~Uredi zadnje poslano sporočilo
+署名中にエラーが発生しました。|理由: %1~Napaka pri podpisovanju.|Razlog: %1
+作者~Avtor
+現在の設定で選択したスキンを上書きする~Prepiši izbrano preobleko s trenutnimi nastavitvami
+CSS 関連の設定を既定のスキンの値に戻す~Ponastavi nastavitve CSS na vrednosti privzete preobleke
+CSS スタイルをリセット~Ponastavi slog CSS
+スキンの情報を表示~Prikaži podatke o preobleki
+スキンを適用~Uveljavi preobleko
+スキンを削除~Odstrani preobleko
+スキン「%1」を削除しますか？スキンのファイルは完全に削除されます。~Ali res želite izbrisati preobleko »%1«? Datoteka preobleke bo trajno izbrisana.
+CSS 関連のすべての設定を既定値に戻しますか？~Ali res želite vse nastavitve CSS ponastaviti na privzete vrednosti?
+既定のスキンが無効です！~Privzeta preobleka ni veljavna!
+CSS 関連の設定 %1 件を既定値に戻しました。~Število nastavitev CSS, ponastavljenih na privzete vrednosti: %1.
+スキン「%1」を適用しますか？~Ali želite uveljaviti preobleko »%1«?
+スキンのプレビューをエンコードできませんでした。~Predogleda preobleke ni bilo mogoče kodirati.
+スキンをエクスポート~Izvozi preobleko
+スキンをフォルダーにエクスポート~Izvozi preobleko v mapo
+選択したスキンとその画像を配布用にエクスポートする~Izvozi izbrano preobleko in njene slike za nadaljnjo distribucijo
+スキンを %1 にエクスポートしました。配布するにはこのフォルダーを公開してください。~Preobleka je izvožena v %1. Za distribucijo objavite to mapo.
+検証中にエラーが発生しました。|理由: %1~Napaka pri preverjanju.|Razlog: %1
+検証に失敗しました！|理由: %1~Preverjanje ni uspelo!|Razlog: %1
+使用できる OMEMO プロファイルがありません。アカウントの OMEMO 設定を確認してください。~Noben profil OMEMO ni pripravljen. Preverite nastavitve OMEMO za ta račun.
+受信者と共通で使用できる OMEMO プロファイルがありません。~S prejemnikom nimata skupnega profila OMEMO, pripravljenega za uporabo.
+すべてのアカウントの OTR ポリシー~Pravila OTR za vse račune
+OTR セッションが終了しました~Seja OTR se je končala
+OTR のネゴシエーションがキャンセルされました~Pogajanje OTR je bilo preklicano
+OTR は無効です~OTR je izključen
+OTR アカウントを利用できません~Račun OTR ni na voljo
+相手が OTR セッションを確立しませんでした~Sogovornik ni vzpostavil seje OTR
+OTR セッションを開始できませんでした~Seje OTR ni bilo mogoče začeti
+コンタクトを認証~Overi stik
+RTT パケットを OTR で暗号化できませんでした~Paketa RTT ni bilo mogoče šifrirati z OTR
+暗号化された本文の代替テキストがありません~Manjka nadomestno besedilo za šifrirano telo sporočila
+OTR で暗号化できるのはダイレクトメッセージのテキスト本文 1 つだけです~OTR lahko šifrira le eno besedilno telo neposrednega sporočila
+OTR で内容全体を送信するには、相手が安全な RTT に対応している必要があります~Za pošiljanje celotne vsebine prek OTR mora sogovornik podpirati združljiv varni RTT
+OTR では選択した接続先へのダイレクトメッセージが必要です~OTR zahteva neposredno sporočilo za izbrano končno točko
+OTR ではセッションで選択した宛先を使用する必要があります~OTR zahteva prejemnika, izbranega za to sejo
+自分のフィンガープリントを表示~Prikaži lastni prstni odtis
+安全なセッションの ID を表示~Prikaži ID varne seje
+メッセージの送信者が OTR セッションの相手と一致しません~Pošiljatelj sporočila se ne ujema s sogovornikom v seji OTR
+%1 の OTR 鍵を削除しますか？||フィンガープリント: %2~Ali želite izbrisati ključ OTR za %1?||Prstni odtis: %2
+%1 の OTR 鍵を置き換えますか？||フィンガープリント: %2~Ali želite zamenjati ključ OTR za %1?||Prstni odtis: %2
+%1 (通知)~%1 (obvestila)
+通知された機能: %n 件~%n oglaševana zmožnost^%n oglaševani zmožnosti^%n oglaševane zmožnosti^%n oglaševanih zmožnosti
