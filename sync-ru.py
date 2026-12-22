@@ -162,7 +162,8 @@ def run(args):
         fresh = entries(pull())
         if remote.keys() != fresh.keys() or any(forms(m) != forms(fresh[k]) for k,m in remote.items()):
             raise SystemExit('Translations changed during preparation. Run again.')
-        upload(ET.tostring(delta, encoding='utf-8', xml_declaration=True))
+        upload(b'<?xml version="1.0" encoding="utf-8"?>\n<!DOCTYPE TS>\n' +
+               ET.tostring(delta, encoding='utf-8', short_empty_elements=False))
         after = entries(pull())
         print('AUDIT remaining empty', sum(not any(forms(m)) for m in after.values()))
         print('AUDIT prior changes', sum(any(forms(m)) and (k not in after or forms(m)!=forms(after[k])) for k,m in remote.items()))
