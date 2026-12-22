@@ -173,7 +173,7 @@ def planned():
                 assert s and ph(s)==ph(k[1]) and s.count('\n')==k[1].count('\n'),(lng,k)
     for ctx,source,ukrainian in [('ImageViewer','All files (*)','Усі файли (*)'),('ImageViewer','Error','Помилка'),('OptionsTabSecurity','Ready','Готово')]:
         k=(ctx,source,'','no')
-        result['ru'][k]=fields(ru[k])
+        result['ru'][k]=({'Error':'Ошибка','All files (*)':'Все файлы (*)','Ready':'Готов'}[source],)
         result['uk'][k]=(ukrainian,)
     return result
 
