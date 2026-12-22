@@ -1,0 +1,102 @@
+Firmador CMS~Firma CMS~Assinador CMS
+Anillo de claves~Portachiavi~Chaveiro
+Autoridades de certificación~Autorità di certificazione~Autoridades certificadoras
+Firma:~Firma:~Assinatura:
+&Firmar~&Firma~&Assinar
+&Verificar~&Verifica~&Verificar
+Cargar identidad desde un &archivo…~Carica identità da &file…~Carregar identidade de um &arquivo…
+Cargar identidad desde un &dispositivo de almacenamiento…~Carica identità da un &dispositivo di archiviazione…~Carregar identidade de um &dispositivo de armazenamento…
+Acerca del firmador CMS~Informazioni su Firma CMS~Sobre o Assinador CMS
+Configurar módulos &PKCS#11…~Configura moduli &PKCS#11…~Configurar módulos &PKCS#11…
+Cargar &autoridad de certificación…~Carica &autorità di certificazione…~Carregar &autoridade certificadora…
+Abrir archivo~Apri file~Abrir arquivo
+Identidades X.509 (*.p12 *.pfx)~Identità X.509 (*.p12 *.pfx)~Identidades X.509 (*.p12 *.pfx)
+Certificados X.509 (*.pem *.crt)~Certificati X.509 (*.pem *.crt)~Certificados X.509 (*.pem *.crt)
+Error al abrir el archivo del certificado.~Errore durante l'apertura del file del certificato.~Erro ao abrir o arquivo do certificado.
+Usuario añadido~Utente aggiunto~Usuário adicionado
+Se ha añadido al anillo de claves como «%1» al usuario desconocido que creó esta firma.~L'autore della firma era sconosciuto ed è stato aggiunto al portachiavi come «%1».~O autor desta assinatura era desconhecido e foi adicionado ao chaveiro como “%1”.
+Ningún proveedor disponible admite la configuración estándar de PKCS#11.~Nessun fornitore disponibile supporta la configurazione standard PKCS#11.~Nenhum provedor disponível oferece suporte à configuração padrão do PKCS#11.
+Firmador CMS, versión %1, de Justin Karneges~Firma CMS versione %1 di Justin Karneges~Assinador CMS versão %1, de Justin Karneges
+Una herramienta sencilla para crear y verificar firmas digitales.~Un semplice strumento per creare e verificare firme digitali.~Uma ferramenta simples para criar e verificar assinaturas digitais.
+Se usa QCA versión %1~In uso QCA versione %1~Usando QCA versão %1
+Iconos de Jason Kim~Icone di Jason Kim~Ícones de Jason Kim
+Verificar~Verifica~Verificar
+Firma verificada correctamente.~Firma verificata correttamente.~Assinatura verificada com sucesso.
+Certificado autofirmado~Certificato autofirmato~Certificado autoassinado
+<qt>El autor de la firma es desconocido y el certificado está autofirmado.<br>|<br>|<nobr>Nombre común: %1</nobr><br>|<nobr>Huella SHA1: %2</nobr><br>|<br>|¿Confiar en el certificado?</qt>~<qt>La firma è di un utente sconosciuto e il certificato è autofirmato.<br>|<br>|<nobr>Nome comune: %1</nobr><br>|<nobr>Impronta SHA1: %2</nobr><br>|<br>|Considerare attendibile il certificato?</qt>~<qt>O autor da assinatura é desconhecido e o certificado é autoassinado.<br>|<br>|<nobr>Nome comum: %1</nobr><br>|<nobr>Impressão digital SHA1: %2</nobr><br>|<br>|Confiar no certificado?</qt>
+No hay soporte para CMS. Instala un complemento de QCA adecuado, como qca-ossl.~Supporto CMS non disponibile. Installa un plugin QCA adatto, ad esempio qca-ossl.~Não há suporte a CMS. Instale um plugin QCA adequado, como qca-ossl.
+Buscar actualizaciones~Controlla aggiornamenti~Verificar se há atualizações
+Actualizar Psi~Aggiorna Psi~Atualizar o Psi
+Eliminar los mensajes seleccionados de este dispositivo. Se conservarán los archivos de la caché.~Elimina i messaggi selezionati da questo dispositivo. I file nella cache verranno conservati.~Remover as mensagens selecionadas deste dispositivo. Os arquivos em cache serão mantidos.
+Retirar~Ritira~Retirar
+Solicitar la retirada de los mensajes seleccionados que se puedan retirar.~Richiedi il ritiro dei messaggi selezionati per cui è consentito.~Solicitar a retirada das mensagens selecionadas que permitem essa ação.
+Escribiendo~Sta scrivendo~Digitando
+Esperando actualización~In attesa di aggiornamento~Aguardando atualização
+Vista previa de la imagen~Anteprima immagine~Prévia da imagem
+Copiar enlace del archivo~Copia collegamento al file~Copiar link do arquivo
+Copiar mensajes seleccionados~Copia messaggi selezionati~Copiar mensagens selecionadas
+Retirar mensajes~Ritira messaggi~Retirar mensagens
+Solo se retirarán los mensajes que lo permitan. Los demás mensajes seleccionados no cambiarán.~Verranno ritirati solo i messaggi per cui è consentito. Gli altri messaggi selezionati resteranno invariati.~Só serão retiradas as mensagens que permitem essa ação. As demais mensagens selecionadas permanecerão inalteradas.
+Quitar selección~Deseleziona tutto~Limpar seleção
+Mostrar mensajes anteriores y posteriores~Mostra i messaggi precedenti e successivi~Mostrar mensagens anteriores e posteriores
+No se pudieron cargar algunos mensajes del historial local.~Impossibile caricare alcuni messaggi dalla cronologia locale.~Não foi possível carregar algumas mensagens do histórico local.
+Audio y vídeo~Audio e video~Áudio e vídeo
+Otros archivos~Altri file~Outros arquivos
+Descargado~Scaricato~Baixado
+Descargado parcialmente~Scaricato in parte~Baixado parcialmente
+Remoto~Remoto~Remoto
+Volver a cargar este elemento y descargarlo si es necesario~Riprova a caricare questo elemento, scaricandolo se necessario~Tentar carregar este item novamente, baixando-o se necessário
+Girar a la derecha~Ruota in senso orario~Girar no sentido horário
+Guardar como…~Salva con nome…~Salvar como…
+Pantalla completa~Schermo intero~Tela cheia
+Salir de pantalla completa~Esci da schermo intero~Sair da tela cheia
+Multimedia~Contenuti multimediali~Mídia
+Cargando… %1%~Caricamento… %1%~Carregando… %1%
+Cargando…~Caricamento…~Carregando…
+Imágenes (%1);;Todos los archivos (*)~Immagini (%1);;Tutti i file (*)~Imagens (%1);;Todos os arquivos (*)
+No se pudo guardar la imagen.~Impossibile salvare l'immagine.~Não foi possível salvar a imagem.
+Mostrar en la carpeta~Mostra nella cartella~Mostrar na pasta
+Guardar como…~Salva con nome…~Salvar como…
+El nombre del módulo no puede estar vacío.~Il nome del modulo non può essere vuoto.~O nome do módulo não pode ficar em branco.
+Ya existe un módulo con este nombre.~Esiste già un modulo con questo nome.~Já existe um módulo com esse nome.
+No se puede almacenar el contenido multimedia cifrado~Impossibile salvare il contenuto multimediale cifrato~Não foi possível armazenar a mídia criptografada
+No se puede conservar el contenido multimedia autenticado~Impossibile conservare il contenuto multimediale autenticato~Não foi possível manter a mídia autenticada
+OpenPGP (OX)~OpenPGP (OX)~OpenPGP (OX)
+OpenPGP clásico solo protege el cuerpo del mensaje~OpenPGP tradizionale protegge solo il corpo del messaggio~O OpenPGP legado protege apenas o corpo da mensagem
+OpenPGP requiere un mensaje directo con un único cuerpo~OpenPGP richiede un messaggio diretto con un solo corpo~O OpenPGP exige uma mensagem direta com um único corpo
+Asigna primero una clave OpenPGP a este contacto~Assegna prima una chiave OpenPGP a questo contatto~Primeiro atribua uma chave OpenPGP a este contato
+Error de cifrado OpenPGP~Cifratura OpenPGP non riuscita~Falha na criptografia OpenPGP
+Este mensaje está cifrado con OpenPGP.~Questo messaggio è cifrato con OpenPGP.~Esta mensagem está criptografada com OpenPGP.
+Mensaje OpenPGP no válido~Messaggio OpenPGP non valido~Mensagem OpenPGP inválida
+Error de descifrado OpenPGP~Decifratura OpenPGP non riuscita~Falha ao descriptografar com OpenPGP
+El interlocutor no admite el cifrado de todo el contenido con OpenPGP~L'interlocutore non supporta la cifratura dell'intero contenuto con OpenPGP~O contato não oferece suporte à criptografia de todo o conteúdo com OpenPGP
+Asigna claves OpenPGP antes de compartir contenido cifrado~Assegna le chiavi OpenPGP prima di condividere contenuti cifrati~Atribua chaves OpenPGP antes de compartilhar conteúdo criptografado
+No se pudo firmar y cifrar con OpenPGP~Firma e cifratura OpenPGP non riuscite~Falha ao assinar e criptografar com OpenPGP
+Mensaje firmado con OpenPGP no válido~Messaggio firmato con OpenPGP non valido~Mensagem assinada com OpenPGP inválida
+Error al verificar la firma OpenPGP~Verifica della firma OpenPGP non riuscita~Falha na verificação da assinatura OpenPGP
+Contenido firmado y cifrado con OpenPGP o destinatario no válido~Contenuto firmato e cifrato con OpenPGP o destinatario non valido~Conteúdo assinado e criptografado com OpenPGP ou destinatário inválido
+La clave de firma no coincide con la clave OpenPGP asignada y el ID de usuario XMPP~La chiave di firma non corrisponde alla chiave OpenPGP assegnata e all'ID utente XMPP~A chave de assinatura não corresponde à chave OpenPGP atribuída e ao ID de usuário XMPP
+Validado~Convalidato~Validado
+La autoridad raíz rechaza el uso indicado~L'autorità radice non consente l'uso indicato~A autoridade raiz rejeita o uso especificado
+El certificado no es de confianza para el uso requerido~Certificato non attendibile per l'uso richiesto~O certificado não é confiável para o uso solicitado
+Firma no válida~Firma non valida~Assinatura inválida
+Certificado de autoridad no válido~Certificato dell'autorità non valido~Certificado da autoridade certificadora inválido
+Uso del certificado no válido~Uso del certificato non valido~Finalidade do certificado inválida
+El certificado está autofirmado~Il certificato è autofirmato~O certificado é autoassinado
+El certificado se ha revocado~Il certificato è stato revocato~O certificado foi revogado
+Se superó la longitud máxima de la cadena de certificados~Superata la lunghezza massima della catena di certificati~Limite de comprimento da cadeia de certificados excedido
+El certificado ha caducado~Il certificato è scaduto~O certificado expirou
+El certificado de la autoridad ha caducado~Il certificato dell'autorità è scaduto~O certificado da autoridade certificadora expirou
+Error general al validar el certificado~Errore generale di convalida del certificato~Erro geral de validação do certificado
+Frase de contraseña no válida.~Frase segreta non valida.~Frase secreta inválida.
+Formato de entrada incorrecto.~Formato di input errato.~Formato de entrada inválido.
+La clave de firma ha caducado.~La chiave di firma è scaduta.~A chave de assinatura expirou.
+La clave de firma no es válida.~La chiave di firma non è valida.~A chave de assinatura é inválida.
+La clave de cifrado ha caducado.~La chiave di cifratura è scaduta.~A chave de criptografia expirou.
+La clave de cifrado no es de confianza.~La chiave di cifratura non è attendibile.~A chave de criptografia não é confiável.
+La clave de cifrado no es válida.~La chiave di cifratura non è valida.~A chave de criptografia é inválida.
+No se encontró la tarjeta necesaria.~Scheda richiesta non trovata.~O cartão necessário não foi encontrado.
+El certificado y la clave privada no coinciden.~Il certificato e la chiave privata non corrispondono.~O certificado e a chave privada não correspondem.
+Error general.~Errore generale.~Erro geral.
+Clave no válida: %1~Chiave non valida: %1~Chave inválida: %1
+Clave no encontrada~Chiave non trovata~Chave não encontrada

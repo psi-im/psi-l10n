@@ -1,0 +1,61 @@
+Guardar el historial local de mensajes~Conserva la cronologia locale dei messaggi~Manter o histórico local de mensagens
+Guardar en este dispositivo los mensajes de esta sala si la cuenta tiene activado el historial.~Salva i messaggi di questa stanza sul dispositivo se la cronologia è attiva per l'account.~Salvar as mensagens desta sala neste dispositivo se o histórico estiver ativado para a conta.
+Error al acceder a la clave privada.|Motivo: %1~Errore di accesso alla chiave privata.|Motivo: %1~Erro ao acessar a chave privada.|Motivo: %1
+(no utilizable)~(inutilizzabile)~(não utilizável)
+Frase de contraseña incorrecta.~Frase segreta errata.~Frase secreta incorreta.
+No se puede abrir o leer el archivo.~Impossibile aprire o leggere il file.~Não foi possível abrir ou ler o arquivo.
+No se puede descodificar el formato.~Impossibile decodificare il formato.~Não foi possível decodificar o formato.
+Error al importar el certificado y la clave privada.|Motivo: %1~Errore durante l'importazione del certificato e della chiave privata.|Motivo: %1~Erro ao importar o certificado e a chave privada.|Motivo: %1
+Ver certificado~Visualizza certificato~Ver certificado
+Nombre común (CN)~Nome comune (CN)~Nome comum (CN)
+Correo electrónico~Indirizzo email~Endereço de e-mail
+Correo electrónico PKCS#9~Indirizzo email PKCS#9~Endereço de e-mail PKCS#9
+Organización (O)~Organizzazione (O)~Organização (O)
+Unidad organizativa (OU)~Unità organizzativa (OU)~Unidade organizacional (OU)
+Localidad (L)~Località (L)~Localidade (L)
+Estado o provincia (ST)~Stato o provincia (ST)~Estado (ST)
+Código de país (C)~Codice paese (C)~Código do país (C)
+Localidad de constitución~Località di costituzione~Município de constituição
+Estado de constitución~Stato di costituzione~Estado de constituição
+País de constitución~Paese di costituzione~País de constituição
+Nombre de dominio~Nome di dominio~Nome de domínio
+Dirección IP~Indirizzo IP~Endereço IP
+Dirección XMPP (JID)~Indirizzo XMPP (JID)~Endereço XMPP (JID)
+%1: %2~%1: %2~%1: %2
+Número de serie: %1~Numero di serie: %1~Número de série: %1
+Titular~Titolare~Titular
+Emisor~Emittente~Emissor
+Validez~Validità~Validade
+Válido desde: %1~Valido dal: %1~Válido a partir de: %1
+Válido hasta: %1~Valido fino al: %1~Válido até: %1
+Mensaje NO enviado: %1~Messaggio NON inviato: %1~Mensagem NÃO enviada: %1
+Cuenta cerrada~Account chiuso~Conta fechada
+Historial multimedia de la conversación no disponible~Cronologia multimediale della chat non disponibile~Histórico de mídia do bate-papo indisponível
+No se pueden leer los archivos multimedia de la conversación~Impossibile leggere i contenuti multimediali della chat~Não foi possível ler a mídia do bate-papo
+Este archivo no figura en el índice local del historial~Questo contenuto non è indicizzato nella cronologia locale della chat~Esta mídia não está no índice local do histórico do bate-papo
+Este archivo ya no está en los mensajes cargados~Questo file non è più tra i messaggi caricati nella chat~Este arquivo não está mais nas mensagens carregadas
+Origen multimedia no disponible~Origine del contenuto multimediale non disponibile~Origem da mídia indisponível
+La imagen supera el límite de tamaño solicitado~L'immagine supera il limite di dimensione richiesto~A imagem excede o limite de tamanho solicitado
+Este mensaje no se cifró para tu dispositivo~Questo messaggio non è stato cifrato per il tuo dispositivo~Esta mensagem não foi criptografada para o seu dispositivo
+Exigir el cifrado de las transferencias de archivos~Richiedi la cifratura dei trasferimenti di file~Exigir criptografia na transferência de arquivos
+Exigir un origen de archivo cifrado. En las conversaciones cifradas, las subidas por HTTP siguen cifradas aunque se desmarque esta opción.~Richiede un'origine cifrata per il file. Nelle chat cifrate i file caricati via HTTP restano cifrati anche se si disattiva questa opzione.~Exigir uma origem de arquivo criptografada. Em conversas criptografadas, os envios por HTTP continuam criptografados mesmo com esta opção desmarcada.
+El archivo no está disponible para compartir~Il file non è disponibile per la condivisione~O arquivo não está disponível para compartilhamento
+El archivo multimedia supera el límite de tamaño solicitado~Il contenuto multimediale supera il limite di dimensione richiesto~A mídia excede o limite de tamanho solicitado
+Copiar enlace~Copia collegamento~Copiar link
+Copiar enlace del vídeo~Copia collegamento al video~Copiar link do vídeo
+Descarga el archivo completo antes de reproducirlo.~Scarica tutto il file prima di riprodurlo.~Baixe o arquivo inteiro antes de reproduzi-lo.
+El archivo ya se está publicando~Pubblicazione del file già in corso~O arquivo já está sendo publicado
+El archivo no contiene metadatos de contenido utilizables~Il file non contiene metadati utilizzabili sul contenuto~O arquivo não contém metadados de conteúdo utilizáveis
+No hay ningún origen de archivo disponible~Nessuna origine utilizzabile per il file~Nenhuma origem disponível para o arquivo
+No se puede iniciar la descarga del archivo~Impossibile avviare il download del file~Não foi possível iniciar o download do arquivo
+La cuenta no está disponible~L'account non è disponibile~A conta está indisponível
+El servicio de subida por HTTP no está disponible~Servizio di caricamento HTTP non disponibile~O serviço de envio por HTTP está indisponível
+La publicación de archivos cifrados no está disponible~Pubblicazione di file cifrati non disponibile~A publicação de arquivos criptografados está indisponível
+El archivo es demasiado grande para subirlo cifrado por HTTP~Il file è troppo grande per il caricamento cifrato via HTTP~O arquivo é grande demais para envio criptografado por HTTP
+No se puede leer el archivo para subirlo cifrado~Impossibile leggere il file per il caricamento cifrato~Não foi possível ler o arquivo para envio criptografado
+No se completó la subida por HTTP~Caricamento HTTP incompleto~O envio por HTTP não foi concluído
+Error al subir por HTTP: %1~Caricamento HTTP non riuscito: %1~Falha no envio por HTTP: %1
+Para compartir archivos cifrados se necesita una URL de descarga HTTPS~Per condividere file cifrati è necessario un URL di download HTTPS~O compartilhamento de arquivos criptografados exige uma URL de download HTTPS
+La URL HTTP cifrada no es válida~L'URL HTTP cifrato non è valido~A URL HTTP criptografada é inválida
+Instalar piel~Installa skin~Instalar skin
+Vista previa del contenido no válida.~Anteprima del contenuto non valida.~Prévia de conteúdo inválida.

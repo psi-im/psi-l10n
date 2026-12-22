@@ -1,0 +1,122 @@
+Mensajes con formato XHTML~Messaggi formattati in XHTML~Mensagens formatadas em XHTML
+Subida de archivos por HTTP~Caricamento di file via HTTP~Envio de arquivos via HTTP
+Indicación de inactividad~Indicazione di inattività~Indicação de inatividade
+Flujos de bytes en banda~Flussi di byte in banda~Fluxos de bytes em banda
+Registro en banda~Registrazione in banda~Registro em banda
+Seguridad DTLS de Jingle~Sicurezza DTLS per Jingle~Segurança DTLS do Jingle
+Transporte ICE-UDP de Jingle~Trasporto ICE-UDP per Jingle~Transporte ICE-UDP do Jingle
+Contenido multimedia RTP de Jingle~Contenuti multimediali RTP per Jingle~Mídia RTP do Jingle
+Transporte SOCKS5 de Jingle~Trasporto SOCKS5 per Jingle~Transporte SOCKS5 do Jingle
+Llamadas de voz con Jingle~Chiamate vocali con Jingle~Chamadas de voz via Jingle
+Establecimiento de llamadas Jingle~Instaurazione di chiamate Jingle~Estabelecimento de chamadas Jingle
+Transferencia de archivos con Jingle~Trasferimento di file con Jingle~Transferência de arquivos via Jingle
+Transporte en banda de Jingle~Trasporto in banda per Jingle~Transporte em banda do Jingle
+Sesiones Jingle~Sessioni Jingle~Sessões Jingle
+Videollamadas con Jingle~Videochiamate con Jingle~Videochamadas via Jingle
+Última actividad~Ultima attività~Última atividade
+Lista de dispositivos de OMEMO clásico~Elenco dei dispositivi OMEMO tradizionale~Lista de dispositivos do OMEMO legado
+Cifrado OpenPGP clásico~Cifratura OpenPGP tradizionale~Criptografia OpenPGP legada
+Marcadores clásicos~Segnalibri tradizionali~Favoritos legados
+Archivo de mensajes~Archivio dei messaggi~Arquivo de mensagens
+Copias de mensajes entre dispositivos~Copie dei messaggi tra dispositivi~Cópias de mensagens entre dispositivos
+Corrección de mensajes~Correzione dei messaggi~Correção de mensagens
+Indicación de contenido alternativo en mensajes~Indicazione del contenuto alternativo nei messaggi~Indicação de conteúdo alternativo nas mensagens
+Reacciones a mensajes~Reazioni ai messaggi~Reações a mensagens
+Referencias en mensajes~Riferimenti nei messaggi~Referências em mensagens
+Respuestas a mensajes~Risposte ai messaggi~Respostas a mensagens
+Retirada de mensajes~Ritiro dei messaggi~Retratação de mensagens
+Retirada de mensajes (versión anterior)~Ritiro dei messaggi (versione precedente)~Retratação de mensagens (versão anterior)
+Formato de mensajes~Formattazione dei messaggi~Formatação de mensagens
+Microblogueo~Microblogging~Microblogging
+Jingle multiusuario~Jingle multiutente~Jingle multiusuário
+Conversación en grupo~Conferenza~Bate-papo em grupo
+Espacio de nombres~Spazio dei nomi~Espaço de nomes
+No se ha anunciado ninguna función.~Nessuna funzionalità dichiarata.~Nenhum recurso anunciado.
+No hay capacidades verificadas en la caché.~Nessuna funzionalità verificata nella cache.~Não há recursos verificados no cache.
+Aún no hay una respuesta verificada. Pulsa Actualizar para volver a intentarlo.~Nessuna risposta verificata finora. Premi Aggiorna per riprovare.~Ainda não há resposta verificada. Clique em Atualizar para tentar novamente.
+Lista de dispositivos OMEMO~Elenco dei dispositivi OMEMO~Lista de dispositivos OMEMO
+Transporte Jingle cifrado con OMEMO~Trasporto Jingle cifrato con OMEMO~Transporte Jingle criptografado com OMEMO
+Cifrado Off-the-Record (OTR)~Cifratura Off-the-Record (OTR)~Criptografia Off-the-Record (OTR)
+Abrir XEP~Apri XEP~Abrir XEP
+OpenPGP para XMPP~OpenPGP per XMPP~OpenPGP para XMPP
+Mensajería instantánea con OpenPGP~Messaggistica istantanea con OpenPGP~Mensagens instantâneas com OpenPGP
+Enlaces fuera de banda~Collegamenti fuori banda~Links fora de banda
+Transferencia fuera de banda~Trasferimento fuori banda~Transferência fora de banda
+Opciones de publicación~Opzioni di pubblicazione~Opções de publicação
+Publicación y suscripción~Pubblicazione e sottoscrizione~Publicação e assinatura
+Texto en tiempo real~Testo in tempo reale~Texto em tempo real
+Solicitando capacidades...~Richiesta delle funzionalità...~Solicitando recursos...
+Gestión de conjuntos de resultados~Gestione degli insiemi di risultati~Gerenciamento de conjuntos de resultados
+Intercambio de listas de contactos~Scambio di liste contatti~Troca de listas de contatos
+Flujos de bytes SOCKS5~Flussi di byte SOCKS5~Fluxos de bytes SOCKS5
+Etiquetas de seguridad~Etichette di sicurezza~Rótulos de segurança
+Información del servicio~Informazioni sul servizio~Informações do serviço
+Elementos del servicio~Elementi del servizio~Itens do serviço
+Versión del software~Versione del software~Versão do software
+Especificación~Specifica~Especificação
+Identificadores estables de stanzas XMPP~Identificatori stabili delle stanza XMPP~Identificadores estáveis de stanzas XMPP
+Reenvío de stanzas XMPP~Inoltro delle stanza XMPP~Encaminhamento de stanzas XMPP
+Cabeceras de stanzas XMPP~Intestazioni delle stanza XMPP~Cabeçalhos de stanzas XMPP
+Intercambio de archivos sin estado~Condivisione di file senza stato~Compartilhamento de arquivos sem estado
+Intercambio de contenido multimedia sin estado~Condivisione di contenuti multimediali senza stato~Compartilhamento de mídia sem estado
+Gestión del flujo~Gestione del flusso~Gerenciamento do fluxo
+Cabecera de ID de suscripción~Intestazione dell’ID di sottoscrizione~Cabeçalho de ID de assinatura
+La cuenta ya no está disponible.~L’account non è più disponibile.~A conta não está mais disponível.
+Ha cambiado el anuncio de capacidades. Pulsa Actualizar para volver a intentarlo.~Le funzionalità dichiarate sono cambiate. Premi Aggiorna per riprovare.~O anúncio de recursos mudou. Clique em Atualizar para tentar novamente.
+Indicador de escritura y estados de conversación~Indicatore di digitazione e stati della chat~Indicador de digitação e estados do bate-papo
+Función desconocida~Funzionalità sconosciuta~Recurso desconhecido
+Actividad del usuario~Attività dell’utente~Atividade do usuário
+Estado de ánimo del usuario~Umore dell’utente~Humor do usuário
+Apodo del usuario~Soprannome dell’utente~Apelido do usuário
+Búsqueda de usuarios~Ricerca utenti~Pesquisa de usuários
+Música que escucha el usuario~Brano ascoltato dall’utente~Música que o usuário está ouvindo
+Capacidades verificadas. Las funciones anunciadas no garantizan el cumplimiento del protocolo.~Funzionalità verificate. Le funzionalità dichiarate non garantiscono la conformità al protocollo.~Recursos verificados. Os recursos anunciados não garantem a conformidade com o protocolo.
+Perfil vCard 4~Profilo vCard 4~Perfil vCard 4
+Perfil vCard~Profilo vCard~Perfil vCard
+Capacidades del cliente...~Funzionalità del client...~Recursos do cliente...
+|Descargando %1%~|Download al %1%~|Baixando %1%
+|Descargando...~|Download in corso...~|Baixando...
+|Preparando actualización...~|Preparazione dell’aggiornamento...~|Preparando atualização...
+Instalar actualización de Psi~Installa aggiornamento di Psi~Instalar atualização do Psi
+Actualización de Psi %1~Aggiornamento di Psi %1~Atualização do Psi %1
+Actualización de Psi %1|%2~Aggiornamento di Psi %1|%2~Atualização do Psi %1|%2
+Reiniciar tras la descarga~Riavvia dopo il download~Reiniciar após o download
+Reiniciar cuando esté listo~Riavvia quando è pronto~Reiniciar quando estiver pronto
+Actualizar Psi|Reiniciar para instalar~Aggiorna Psi|Riavvia per installare~Atualizar o Psi|Reiniciar para instalar
+Actualización disponible~Aggiornamento disponibile~Atualização disponível
+Actualización disponible|Reintentar descarga~Aggiornamento disponibile|Riprova il download~Atualização disponível|Tentar baixar novamente
+Ya se están buscando o descargando actualizaciones.~È già in corso la ricerca o il download di aggiornamenti.~Já há uma verificação ou um download de atualização em andamento.
+Se está instalando una actualización.~È in corso l’installazione di un aggiornamento.~Uma atualização está sendo instalada.
+No se puede crear la carpeta de preparación de la actualización~Impossibile creare la cartella di preparazione dell’aggiornamento~Não é possível criar a pasta de preparação da atualização
+No se puede finalizar el ZIP verificado de la actualización: %1~Impossibile finalizzare il file ZIP verificato dell’aggiornamento: %1~Não é possível finalizar o ZIP verificado da atualização: %1
+No se puede guardar el estado de la actualización preparada~Impossibile salvare lo stato dell’aggiornamento preparato~Não é possível salvar o estado da atualização preparada
+No se puede eliminar el paquete descargado parcialmente~Impossibile eliminare il pacchetto scaricato parzialmente~Não é possível remover o pacote baixado parcialmente
+No se puede reemplazar el ZIP descargado anteriormente: %1~Impossibile sostituire il file ZIP scaricato in precedenza: %1~Não é possível substituir o ZIP baixado anteriormente: %1
+No se puede guardar el ZIP de actualización descargado: %1~Impossibile salvare il file ZIP dell’aggiornamento scaricato: %1~Não é possível gravar o ZIP de atualização baixado: %1
+No se puede guardar el paquete de actualización descargado~Impossibile salvare il pacchetto di aggiornamento scaricato~Não é possível gravar o pacote de atualização baixado
+No se pudieron obtener los metadatos de actualización de %1 (HTTP %2): %3~Impossibile recuperare i metadati dell’aggiornamento da %1 (HTTP %2): %3~Não foi possível obter os metadados da atualização de %1 (HTTP %2): %3
+No se pudo iniciar el selector de versiones~Impossibile avviare il selettore di versione~Não foi possível iniciar o seletor de versões
+El SHA-256 del ZIP descargado no coincide. Se esperaba %1 y se recibió %2.~L’hash SHA-256 del file ZIP scaricato non corrisponde. Valore previsto: %1, ricevuto: %2.~O SHA-256 do ZIP baixado não confere. Valor esperado: %1, recebido: %2.
+Manifiesto de actualización vacío~Manifesto di aggiornamento vuoto~Manifesto de atualização vazio
+Descarga de actualización incompleta. Se han recibido %1 de %2 bytes.~Download dell’aggiornamento incompleto. Ricevuti %1 di %2 byte.~Download da atualização incompleto. Recebidos %1 de %2 bytes.
+JSON del manifiesto de actualización no válido~JSON del manifesto di aggiornamento non valido~JSON inválido no manifesto de atualização
+Falta la referencia a la versión instalada~Manca il riferimento alla versione installata~Falta a referência à versão instalada
+No se ha configurado una URL de actualización segura~Nessun URL sicuro configurato per gli aggiornamenti~Nenhuma URL segura de atualização configurada
+No hay actualizaciones disponibles.|Versión instalada: %1|Última versión publicada: %2~Nessun aggiornamento disponibile.|Versione installata: %1|Ultima versione pubblicata: %2~Não há atualizações disponíveis.|Versão instalada: %1|Última versão publicada: %2
+Ya no se encuentra el asistente preparado para la actualización~L’utilità predisposta per l’aggiornamento non è più disponibile~O utilitário preparado para a atualização não foi mais encontrado
+Las actualizaciones públicas deben usar el espacio de nombres de confianza de GitHub Releases~Gli aggiornamenti pubblici devono usare lo spazio dei nomi attendibile di GitHub Releases~As atualizações públicas devem usar o espaço de nomes confiável do GitHub Releases
+Manifiesto de actualización no admitido o inseguro~Manifesto di aggiornamento non supportato o non sicuro~Manifesto de atualização incompatível ou inseguro
+Error al descargar la actualización (HTTP %1): %2~Download dell’aggiornamento non riuscito (HTTP %1): %2~Falha ao baixar a atualização (HTTP %1): %2
+Error al verificar la firma del manifiesto de actualización~Verifica della firma del manifesto di aggiornamento non riuscita~Falha ao verificar a assinatura do manifesto de atualização
+Los metadatos de la actualización superan el límite de tamaño.~I metadati dell’aggiornamento superano il limite di dimensioni.~Os metadados da atualização excedem o limite de tamanho.
+El servidor de actualizaciones %1 no respondió en %2 segundos. Comprueba la conexión, el proxy o el cortafuegos.~Il server degli aggiornamenti %1 non ha risposto entro %2 secondi. Controlla la connessione, il proxy o il firewall.~O servidor de atualizações %1 não respondeu em %2 segundos. Verifique sua conexão, o proxy ou o firewall.
+Esta instalación no admite actualizaciones. Inicia Psi mediante PsiLauncher.exe desde una instalación con carpetas por versión. Las versiones de la Tienda Windows y las instalaciones antiguas no se pueden actualizar automáticamente.~Gli aggiornamenti non sono disponibili per questa installazione. Avvia Psi tramite PsiLauncher.exe da un’installazione con cartelle separate per versione. Le versioni di Windows Store e le vecchie installazioni non possono aggiornarsi automaticamente.~Não há atualizações disponíveis para esta instalação. Inicie o Psi pelo PsiLauncher.exe em uma instalação com pastas por versão. As versões da Windows Store e as instalações antigas não podem se atualizar automaticamente.
+Un archivo del paquete de la piel supera el tamaño declarado.~Un file del pacchetto della skin supera la dimensione dichiarata.~Um arquivo do pacote da skin excede o tamanho declarado.
+No se pudo instalar la piel en %1.~Impossibile installare la skin in %1.~Não foi possível instalar a skin em %1.
+No se pudo preparar la instalación de la piel.~Impossibile preparare l’installazione della skin.~Não foi possível preparar a instalação da skin.
+No se pudo guardar el archivo del paquete de la piel: %1~Impossibile scrivere il file del pacchetto della skin: %1~Não foi possível gravar o arquivo do pacote da skin: %1
+El archivo del paquete de la piel no superó la comprobación de integridad: %1~Il file del pacchetto della skin non ha superato il controllo di integrità: %1~Falha na verificação de integridade do arquivo do pacote da skin: %1
+La carpeta de destino de la piel ya existe: %1~La cartella di destinazione della skin esiste già: %1~A pasta de destino da skin já existe: %1
+La piel descargada no es válida.~La skin scaricata non è valida.~A skin baixada é inválida.
+El manifiesto del paquete de la piel no es válido.~Il manifesto del pacchetto della skin non è valido.~O manifesto do pacote da skin é inválido.
+Resultado no válido al consultar el delimitador de la lista de contactos~Risultato non valido per il delimitatore della lista contatti~Resultado inválido ao consultar o delimitador da lista de contatos

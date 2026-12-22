@@ -1,0 +1,70 @@
+No se pudo retirar el mensaje como moderador: %1~Impossibile ritirare il messaggio come moderatore: %1~Não foi possível retirar a mensagem como moderador: %1
+No se pudo descifrar el mensaje %1 de %2: %3~Impossibile decifrare il messaggio %1 di %2: %3~Não foi possível descriptografar a mensagem %1 de %2: %3
+No se envió el tema de la sala. No hay ningún flujo XMPP activo.~Argomento della stanza non inviato. Nessun flusso XMPP attivo.~O assunto da sala não foi enviado. Não há fluxo XMPP ativo.
+Guardar en este dispositivo los mensajes de esta sala si la cuenta tiene activado el historial.~Salva i messaggi di questa stanza sul dispositivo se la cronologia è attiva per l'account.~Salvar as mensagens desta sala neste dispositivo se o histórico estiver ativado para a conta.
+No se pueden compartir archivos. El método de cifrado elegido para la sala no está disponible.~Impossibile condividere file. Il metodo di cifratura scelto per la stanza non è disponibile.~Não é possível compartilhar arquivos. O método de criptografia escolhido para a sala está indisponível.
+El cifrado cambió durante la subida del archivo. No se envió la clave del archivo.~La cifratura è cambiata durante il caricamento del file. La chiave del file non è stata inviata.~A criptografia mudou durante o envio do arquivo. A chave do arquivo não foi enviada.
+Seleccionar método de cifrado~Scegli il metodo di cifratura~Selecionar método de criptografia
+Se subió el archivo cifrado, pero la sala no está preparada para la entrega segura. No se envió la clave.~Il file cifrato è stato caricato, ma la stanza non è pronta per la consegna sicura. La chiave non è stata inviata.~O arquivo criptografado foi enviado ao servidor, mas a sala não está pronta para a entrega segura. A chave não foi enviada.
+Han cambiado los miembros o la política de cifrado de la sala~Sono cambiati i membri o i criteri di cifratura della stanza~Os membros ou a política de criptografia da sala mudaram
+No hay conexión con la sala~Nessuna connessione alla stanza~Sem conexão com a sala
+Cifrado: %1 (%2)~Cifratura: %1 (%2)~Criptografia: %1 (%2)
+Mensaje cifrado NO enviado: %1~Messaggio cifrato NON inviato: %1~Mensagem criptografada NÃO enviada: %1
+Ha cambiado el método de cifrado elegido para la sala~Il metodo di cifratura scelto per la stanza è cambiato~O método de criptografia selecionado para a sala mudou
+Se desconocen los JID de los miembros de la sala~Nessun JID noto per i membri della stanza~Nenhum JID conhecido dos membros da sala
+Mensaje cifrado NO enviado. Ha cambiado la política de cifrado de la sala~Messaggio cifrato NON inviato. I criteri di cifratura della stanza sono cambiati~Mensagem criptografada NÃO enviada. A política de criptografia da sala mudou
+Mensaje cifrado NO enviado. No hay ningún flujo XMPP activo~Messaggio cifrato NON inviato. Nessun flusso XMPP attivo~Mensagem criptografada NÃO enviada. Não há fluxo XMPP ativo
+Mensaje cifrado NO enviado. La sesión de cifrado de la sala no está disponible~Messaggio cifrato NON inviato. La sessione di cifratura della stanza non è disponibile~Mensagem criptografada NÃO enviada. A sessão de criptografia da sala está indisponível
+Los siguientes miembros ausentes no podrán leer los mensajes cifrados porque no han publicado ningún dispositivo de cifrado: %1~I seguenti membri assenti non potranno leggere i messaggi cifrati perché non hanno pubblicato alcun dispositivo di cifratura: %1~Os seguintes membros ausentes não poderão ler mensagens criptografadas porque não publicaram nenhum dispositivo de criptografia: %1
+Tema de la sala~Argomento della stanza~Assunto da sala
+El tema de la sala no se cifra de extremo a extremo. ¿Enviarlo de todos modos?~L'argomento della stanza non è cifrato da un capo all'altro. Inviarlo comunque?~O assunto da sala não tem criptografia de ponta a ponta. Enviar mesmo assim?
+El tema de la sala no se cifra de extremo a extremo.~L'argomento della stanza non è cifrato da un capo all'altro.~O assunto da sala não tem criptografia de ponta a ponta.
+Volver a los resultados~Torna ai risultati~Voltar aos resultados
+Seguir examinando~Continua la scansione~Continuar a varredura
+Cancelar solicitud~Annulla richiesta~Cancelar solicitação
+Historial local~Cronologia locale~Histórico local
+Archivo del servidor~Archivio del server~Arquivo do servidor
+Examinar el archivo del servidor~Scansiona l'archivio del server~Examinar o arquivo do servidor
+Si el servidor anuncia la búsqueda de texto completo, se usa para buscar en el archivo. Al examinarlo, se leen páginas MAM de tamaño limitado y se buscan coincidencias localmente en los mensajes legibles.~La ricerca nell'archivio usa la ricerca a testo intero se il server la dichiara disponibile. La scansione legge pagine MAM di dimensioni limitate e cerca localmente nei messaggi leggibili.~A pesquisa no arquivo usa a busca de texto completo quando o servidor anuncia esse recurso. A varredura lê páginas MAM de tamanho limitado e pesquisa localmente as mensagens legíveis.
+Solicitud cancelada~Richiesta annullata~Solicitação cancelada
+El historial local ha cambiado. Actualiza los resultados para repetir la búsqueda.~La cronologia locale è cambiata. Aggiorna per ripetere la ricerca.~O histórico local mudou. Atualize para pesquisar novamente.
+Cuenta desconectada. El historial local sigue disponible.~Account non in linea. La cronologia locale è ancora disponibile.~A conta está desconectada. O histórico local continua disponível.
+El archivo del servidor no está disponible sin conexión o para esta selección.~L'archivio del server non è disponibile fuori linea o per questa selezione.~O arquivo do servidor não está disponível sem conexão ou para esta seleção.
+No se pudieron determinar las funciones del archivo: %1~Impossibile rilevare le funzionalità dell'archivio: %1~Não foi possível identificar os recursos do arquivo: %1
+Este archivo no anuncia compatibilidad con MAM.~Questo archivio non dichiara il supporto per MAM.~Este arquivo não anuncia suporte ao MAM.
+No se pudo avanzar a la página siguiente del archivo~Impossibile passare alla pagina successiva dell'archivio~Não foi possível avançar para a próxima página do arquivo
+Cargando el archivo del servidor…~Caricamento dell'archivio del server…~Carregando o arquivo do servidor…
+Contexto del mensaje~Contesto del messaggio~Contexto da mensagem
+Resultados cargados: %1~Risultati caricati: %1~Resultados carregados: %1
+Mensajes cargados: %1~Messaggi caricati: %1~Mensagens carregadas: %1
+En torno al %1.~Intorno al %1.~Por volta de %1.
+La búsqueda de texto completo del servidor no puede buscar en el contenido de los mensajes cifrados.~La ricerca a testo intero sul server non può esaminare il contenuto dei messaggi cifrati.~A pesquisa de texto completo no servidor não abrange o conteúdo das mensagens criptografadas.
+Buscando localmente en los mensajes legibles, una página del archivo cada vez.~Ricerca locale nei messaggi leggibili, una pagina dell'archivio alla volta.~Pesquisando localmente as mensagens legíveis, uma página do arquivo por vez.
+Se omitieron algunos mensajes cifrados porque no se disponía del texto descifrado.~Alcuni messaggi cifrati sono stati esclusi dalla ricerca perché il testo in chiaro non era disponibile.~Algumas mensagens criptografadas ficaram fora da pesquisa porque o texto descriptografado não estava disponível.
+No hay mensajes nuevos visibles en este lote. Desplázate o sigue examinando el archivo.~Nessun nuovo messaggio visibile in questo gruppo. Scorri o continua la scansione.~Não há mensagens novas visíveis neste lote. Role a tela ou continue a varredura.
+Desplázate para cargar más.~Scorri per caricare altri risultati.~Role a tela para carregar mais.
+Fin de la búsqueda.~Fine della ricerca.~Fim da pesquisa.
+El archivo del servidor no está disponible sin conexión~L'archivio del server non è disponibile fuori linea~O arquivo do servidor não está disponível sem conexão
+No se pudo leer el texto sin cifrar del mensaje local~Impossibile leggere il testo in chiaro del messaggio locale~Não foi possível ler o texto em claro da mensagem local
+No se pudieron guardar los resultados de la búsqueda en el archivo~Impossibile salvare i risultati della ricerca nell'archivio~Não foi possível salvar os resultados da pesquisa no arquivo
+Femenino~Femminile~Feminino
+Género:~Genere:~Gênero:
+Masculino~Maschile~Masculino
+ID~ID~ID
+Copiar huella antigua~Copia impronta precedente~Copiar impressão digital antiga
+Este dispositivo~Questo dispositivo~Este dispositivo
+Clave propia~Chiave personale~Chave própria
+ (inactivo)~ (inattivo)~ (inativo)
+Error en la descarga por Jingle: %1~Download tramite Jingle non riuscito: %1~Falha no download via Jingle: %1
+Explorador de dispositivos de almacenamiento~Esplora dispositivi di archiviazione~Explorador de dispositivos de armazenamento
+Selecciona una identidad de uno de los dispositivos siguientes:~Seleziona un'identità da uno dei dispositivi di archiviazione elencati:~Selecione uma identidade em um dos dispositivos de armazenamento abaixo:
+&Ver~&Visualizza~&Exibir
+Buscando dispositivos…~Ricerca dispositivi…~Procurando dispositivos…
+(no disponible)~(non disponibile)~(indisponível)
+Respuesta de afiliación MUC no válida~Risposta di affiliazione MUC non valida~Resposta de afiliação MUC inválida
+Afiliación inesperada en la respuesta MUC~Affiliazione inattesa nella risposta MUC~Afiliação inesperada na resposta MUC
+No se pueden consultar los miembros de la sala~Impossibile consultare i membri della stanza~A consulta aos membros da sala está indisponível
+No se pudo obtener la lista de miembros de la sala~Impossibile ottenere l'elenco dei membri della stanza~Não foi possível obter a lista de membros da sala
+Falta el JID real en una entrada de afiliación MUC~Una voce di affiliazione MUC non ha un JID reale~Uma entrada de afiliação MUC não tem JID real
+Afiliaciones MUC contradictorias para %1~Affiliazioni MUC in conflitto per %1~Afiliações MUC conflitantes para %1
+La lista de miembros de la sala ya no es válida~L'elenco dei membri della stanza non è più valido~A lista de membros da sala não é mais válida

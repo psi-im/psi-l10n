@@ -1,0 +1,89 @@
+Mostrar vistas previas multimedia en las conversaciones~Mostra anteprime multimediali nelle chat~Mostrar prévias de mídia nos bate-papos
+Mostrar vistas previas multimedia en las salas~Mostra anteprime multimediali nelle conferenze~Mostrar prévias de mídia nos bate-papos em grupo
+Archivos compartidos incompletos~File condivisi incompleti~Arquivos compartilhados incompletos
+Eliminar tras un periodo de inactividad de:~Elimina dopo un periodo di inattività di:~Excluir após um período de inatividade de:
+ d~ g~ d
+Eliminar ahora~Elimina ora~Excluir agora
+Eliminar archivos incompletos inactivos. Se conservarán los que se estén reproduciendo o descargando.~Elimina i file incompleti inattivi. I file in riproduzione o in fase di download verranno conservati.~Excluir arquivos incompletos inativos. Os arquivos em reprodução ou em processo de download serão mantidos.
+Eliminando archivos incompletos…~Eliminazione dei file incompleti…~Excluindo arquivos incompletos…
+Se han liberado %1. Se han conservado los archivos en uso.~Spazio liberato: %1. I file in uso sono stati conservati.~Espaço liberado: %1. Os arquivos em uso foram mantidos.
+Mostrar imágenes y reproductores de audio y vídeo integrados. Si se desactiva, los archivos multimedia se muestran como fichas y solo se descargan a petición del usuario.~Mostra immagini e lettori audio e video integrati. Se l’opzione è disattivata, i contenuti multimediali vengono mostrati come schede di file e scaricati solo su richiesta.~Mostrar imagens e reprodutores de áudio e vídeo integrados. Se a opção estiver desativada, as mídias aparecerão como cartões de arquivo e só serão baixadas a pedido do usuário.
+Las imágenes, los mensajes de voz y otros archivos multimedia de tus contactos y de tus otros dispositivos se descargan y muestran de inmediato si no superan este tamaño. Los archivos más grandes y los de otros remitentes solo se descargan cuando lo solicitas.~Le immagini, i messaggi vocali e gli altri contenuti multimediali provenienti dalla tua lista contatti e dagli altri tuoi dispositivi vengono scaricati e mostrati subito fino a questa dimensione. I file più grandi e quelli di altri mittenti vengono scaricati solo su richiesta.~Imagens, mensagens de voz e outras mídias da sua lista de contatos e dos seus outros dispositivos são baixadas e exibidas de imediato até este tamanho. Arquivos maiores e os de outros remetentes só são baixados quando você solicita.
+Mostrar el número de caracteres del mensaje. Puede ser útil si se utiliza un transporte SMS.~Mostra il numero di caratteri del messaggio. Può essere utile se si usa un trasporto SMS.~Mostrar o número de caracteres da mensagem. Pode ser útil ao usar um transporte de SMS.
+Si se activa, Psi mostrará los mensajes recibidos con el formato del contacto, proporcionado mediante la extensión obsoleta XHTML-IM (XEP-0071).~Se l’opzione è attiva, Psi mostra i messaggi ricevuti con la formattazione del contatto, fornita tramite l’estensione obsoleta XHTML-IM (XEP-0071).~Se ativada, esta opção faz o Psi exibir as mensagens recebidas com a formatação do contato, fornecida pela extensão obsoleta XHTML-IM (XEP-0071).
+Si se activa, Psi incluirá formato en los mensajes enviados mediante XHTML-IM (XEP-0071). Esta extensión está obsoleta y tiene poca compatibilidad.~Se l’opzione è attiva, Psi include la formattazione nei messaggi inviati tramite XHTML-IM (XEP-0071). Questa estensione è obsoleta e poco supportata.~Se ativada, esta opção faz o Psi incluir formatação nas mensagens enviadas usando XHTML-IM (XEP-0071). Essa extensão é obsoleta e tem pouco suporte.
+Cerrar pestaña~Chiudi scheda~Fechar aba
+Separar pestaña~Stacca scheda~Destacar aba
+No hacer nada~Non fare nulla~Não fazer nada
+Ocultar pestaña~Nascondi scheda~Ocultar aba
+Perfiles publicados:~Profili pubblicati:~Perfis publicados:
+Psi comprobará la lista de dispositivos y los paquetes de claves OMEMO 2 de esta cuenta. Si el paquete de este dispositivo está dañado, se volverá a publicar. Los dispositivos sin un paquete publicado en ninguno de los dos perfiles se eliminarán de las listas de dispositivos y dejarán de recibir mensajes cifrados nuevos.~Psi verificherà l’elenco dei dispositivi e i pacchetti di chiavi OMEMO 2 di questo account. Se il pacchetto di questo dispositivo è danneggiato, verrà ripubblicato. I dispositivi senza un pacchetto pubblicato in nessuno dei due profili verranno rimossi dagli elenchi e non riceveranno più nuovi messaggi cifrati.~O Psi verificará a lista de dispositivos e os pacotes de chaves OMEMO 2 desta conta. Se o pacote deste dispositivo estiver danificado, ele será publicado novamente. Os dispositivos sem pacote publicado em nenhum dos dois perfis serão removidos das listas de dispositivos e deixarão de receber novas mensagens criptografadas.
+Gestionar dispositivos y publicación de claves OMEMO~Gestisci dispositivi e pubblicazione delle chiavi OMEMO~Gerenciar dispositivos e publicação de chaves OMEMO
+No hay opciones de cifrado para esta cuenta.~Non sono disponibili impostazioni di cifratura per questo account.~Não há configurações de criptografia disponíveis para esta conta.
+Configuración del módulo PKCS#11~Configurazione del modulo PKCS#11~Configuração do módulo PKCS#11
+Permitir la carga de autoridades de certificación raíz~Consenti il caricamento delle CA radice~Permitir o carregamento de ACs raiz
+Permitir autenticación protegida~Consenti autenticazione protetta~Permitir autenticação protegida
+Nivel de registro:~Livello di registrazione:~Nível de registro:
+Recordar PIN~Ricorda PIN~Lembrar PIN
+Hasta que termine la sesión~Fino al termine della sessione~Até o fim da sessão
+Durante un tiempo (en segundos):~Per un periodo di tempo (in secondi):~Por um período (em segundos):
+Módulos PKCS#11~Moduli PKCS#11~Módulos PKCS#11
+Archivo del módulo:~File del modulo:~Arquivo do módulo:
+Buscar archivo del módulo...~Cerca file del modulo...~Procurar arquivo do módulo...
+Eventos de ranura~Eventi dello slot~Eventos do slot
+Método:~Metodo:~Método:
+Determinar automáticamente~Determina automaticamente~Determinar automaticamente
+Por evento~Su evento~Por evento
+Sondeo~Interrogazione periodica~Consulta periódica
+Intervalo de sondeo~Intervallo di interrogazione~Intervalo de consulta
+Sin preferencia, usar el valor interno predeterminado~Nessuna preferenza, usa il valore predefinito interno~Sem preferência, usar o padrão interno
+Personalizado (en segundos):~Personalizzato (in secondi):~Personalizado (em segundos):
+Certificados guardados como objetos privados~Certificati memorizzati come oggetti privati~Certificados armazenados como objetos privados
+Modos de la clave privada~Modalità della chiave privata~Modos da chave privada
+Firmar~Firma~Assinar
+Desencapsular clave~Decapsula chiave~Desencapsular chave
+Descifrar~Decifra~Descriptografar
+Firmar con recuperación del mensaje~Firma con recupero del messaggio~Assinar com recuperação da mensagem
+Configuración del módulo~Configurazione del modulo~Configuração do módulo
+Nuevo módulo~Nuovo modulo~Novo módulo
+Nuevo módulo (%1)~Nuovo modulo (%1)~Novo módulo (%1)
+Seleccionar módulo PKCS#11~Seleziona modulo PKCS#11~Selecionar módulo PKCS#11
+Módulos PKCS#11 (*.*)~Moduli PKCS#11 (*.*)~Módulos PKCS#11 (*.*)
+No se envió el mensaje del complemento porque no se pudo cifrar.~Il messaggio del plugin non è stato inviato perché non è stato possibile cifrarlo.~A mensagem do plugin não foi enviada porque não foi possível criptografá-la.
+contraseña~password~senha
+frase de contraseña~frase segreta~frase secreta
+PIN~PIN~PIN
+el dispositivo «%1»~il token «%1»~o token “%1”
+Introducir %1 para %2~Inserisci %1 per %2~Digite %1 para %2
+Introducir %1 para %2:~Inserisci %1 per %2:~Digite %1 para %2:
+Introducir %1:~Inserisci %1:~Digite %1:
+Habilita %1 (de %2)~Rendi disponibile %1 (di %2)~Disponibilize %1 (de %2)
+Inserta el dispositivo «%1»~Inserisci il token «%1»~Insira o token “%1”
+%1 y pulsa Aceptar.~%1 e fai clic su OK.~%1 e clique em OK.
+Solicitud~Richiesta~Solicitação
+No hay un JID real autenticado para el remitente %1 del historial de la sala~Nessun JID reale autenticato per il mittente %1 nella cronologia della conferenza~Não há JID real autenticado para o remetente %1 no histórico da sala
+No se pudo leer el mensaje de la sala guardado en caché~Impossibile leggere il messaggio della stanza nella cache~Não foi possível ler a mensagem da sala em cache
+No se puede crear una sesión para descifrar el historial de la sala~Impossibile creare una sessione per decifrare la cronologia della stanza~Não é possível criar uma sessão para descriptografar o histórico da sala
+No se envió la clave del archivo cifrado porque no se pudo cifrar la clave.~La chiave del file cifrato non è stata inviata perché non è stato possibile cifrarla.~A chave do arquivo criptografado não foi enviada porque não foi possível criptografar a chave.
+Acerca de Psi&Media~Informazioni su Psi&Media~Sobre o Psi&Media
+No se pueden compartir archivos porque el método de cifrado seleccionado no está disponible.~Impossibile condividere file perché il metodo di cifratura selezionato non è disponibile.~Não é possível compartilhar arquivos porque o método de criptografia selecionado está indisponível.
+Se ha subido el archivo cifrado, pero el envío seguro no está disponible. No se ha enviado la clave.~Il file cifrato è stato caricato, ma l’invio sicuro non è disponibile. La chiave non è stata inviata.~O arquivo criptografado foi enviado ao servidor, mas a entrega segura está indisponível. A chave não foi enviada.
+La conversación cambió durante el envío del archivo. No se enviaron los mensajes restantes.~La chat è cambiata durante l’invio del file. I messaggi rimanenti non sono stati inviati.~O bate-papo mudou durante o envio do arquivo. As mensagens restantes não foram enviadas.
+Dispositivos y huellas…~Dispositivi e impronte…~Dispositivos e impressões digitais…
+Revisar dispositivos OMEMO — %1~Esamina dispositivi OMEMO — %1~Revisar dispositivos OMEMO — %1
+Revisa las nuevas claves de identidad y las solicitudes de reparación de sesión. Los dispositivos detectados mientras la lista esté abierta se añadirán a ella.~Esamina le nuove chiavi di identità e le richieste di riparazione delle sessioni. I dispositivi rilevati mentre l’elenco è aperto vengono aggiunti all’elenco.~Revise as novas chaves de identidade e as solicitações de reparo de sessão. Os dispositivos descobertos enquanto a lista estiver aberta serão adicionados a ela.
+«Confiar / aprobar selección» verifica las identidades seleccionadas y autoriza la reparación de la sesión solo en las filas marcadas para ello. La reparación no permite recuperar el mensaje perdido. «Ahora no» deja sin cambios las identidades pendientes.~«Considera attendibili / approva selezione» verifica le identità selezionate e autorizza la riparazione della sessione solo per le righe contrassegnate a tale scopo. La riparazione non consente di recuperare il messaggio perso. «Non ora» lascia invariate le identità in sospeso.~“Confiar / aprovar seleção” verifica as identidades selecionadas e autoriza o reparo da sessão apenas nas linhas marcadas para reparo. O reparo não recupera a mensagem perdida. “Agora não” mantém as identidades pendentes inalteradas.
+Confiar / aprobar selección~Considera attendibili / approva selezione~Confiar / aprovar seleção
+Verificar identidad~Verifica identità~Verificar identidade
+No se pudo descifrar un mensaje. Puede que sea necesario reparar la sesión de cifrado con este dispositivo (%1)~Impossibile decifrare un messaggio. Potrebbe essere necessario riparare la sessione di cifratura con questo dispositivo (%1)~Não foi possível descriptografar uma mensagem. Talvez seja necessário reparar a sessão de criptografia com este dispositivo (%1)
+El método de cifrado seleccionado no admite conversaciones en grupo~Il metodo di cifratura selezionato non supporta le conferenze~O método de criptografia selecionado não aceita bate-papos em grupo
+Comprobando los requisitos de cifrado de la sala~Verifica dei requisiti di cifratura della stanza~Verificando os requisitos de criptografia da sala
+Este método de cifrado requiere una sala exclusiva para miembros~Questo metodo di cifratura richiede una stanza riservata ai membri~Este método de criptografia exige uma sala exclusiva para membros
+Este método de cifrado requiere una sala no anónima~Questo metodo di cifratura richiede una stanza non anonima~Este método de criptografia exige uma sala não anônima
+El servidor de esta cuenta no puede publicar claves OMEMO 2 para conversaciones en grupo~Il server di questo account non può pubblicare chiavi OMEMO 2 per le conferenze~O servidor desta conta não pode publicar chaves OMEMO 2 para bate-papos em grupo
+El perfil OMEMO 2 no está listo para conversaciones en grupo~Il profilo OMEMO 2 non è pronto per le conferenze~O perfil OMEMO 2 não está pronto para bate-papos em grupo
+El método de cifrado seleccionado no está disponible.~Il metodo di cifratura selezionato non è disponibile.~O método de criptografia selecionado está indisponível.
+Más opciones~Altre opzioni~Mais opções
+Compartir texto al escribir (RTT)~Condividi il testo durante la digitazione (RTT)~Compartilhar texto ao digitar (RTT)
+El envío de texto en tiempo real está desactivado. Puedes activarlo en cualquier momento.~La condivisione del testo in tempo reale è disattivata. Puoi attivarla in qualsiasi momento.~O compartilhamento de texto em tempo real está desativado. Você pode ativá-lo a qualquer momento.
+Estás compartiendo texto en tiempo real. Tu contacto decide por su cuenta si también quiere compartir el suyo.~Stai condividendo il testo in tempo reale. Il contatto decide autonomamente se condividere il proprio.~Você está compartilhando texto em tempo real. O contato decide se também quer compartilhar o dele.

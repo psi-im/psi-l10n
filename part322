@@ -1,0 +1,104 @@
+Envío activado. Esperando a que se conecte la cuenta.~Condivisione attiva. In attesa della connessione dell’account.~Compartilhamento ativado. Aguardando a conexão da conta.
+Envío activado. El método de cifrado seleccionado debe proteger el contenido de las extensiones.~Condivisione attiva. Il metodo di cifratura selezionato deve proteggere il contenuto delle estensioni.~Compartilhamento ativado. O método de criptografia selecionado deve proteger o conteúdo das extensões.
+Envío de texto en tiempo real en pausa. Comprueba el cifrado y la confianza en los dispositivos, desactiva el envío y vuelve a activarlo para reintentar.~Invio del testo in tempo reale sospeso. Controlla la cifratura e l’attendibilità dei dispositivi, poi disattiva e riattiva la condivisione per riprovare.~Envio de texto em tempo real pausado. Verifique a criptografia e a confiança nos dispositivos, depois desative e reative o compartilhamento para tentar novamente.
+Envío activado, pero en pausa en este modo de conversación.~Condivisione attiva. Invio sospeso in questa modalità di chat.~Compartilhamento ativado. Envio pausado neste modo de bate-papo.
+Envío activado. Esperando al dispositivo activo del contacto.~Condivisione attiva. In attesa del dispositivo attivo del contatto.~Compartilhamento ativado. Aguardando o dispositivo ativo do contato.
+Envío activado. Esperando a que el contacto admita texto en tiempo real.~Condivisione attiva. In attesa che il contatto supporti il testo in tempo reale.~Compartilhamento ativado. Aguardando suporte a texto em tempo real por parte do contato.
+Si se activa, la otra persona podrá leer el texto antes de que termines de escribirlo.~Se attivi questa opzione, l’altra persona potrà leggere il testo prima che tu finisca di scriverlo.~Se você ativar esta opção, a outra pessoa poderá ler o texto antes de você terminar de digitar.
+ (esperando actualización)~ (in attesa di aggiornamento)~ (aguardando atualização)
+Falta la imagen local o es demasiado grande~L’immagine locale manca o è troppo grande~A imagem local está ausente ou é grande demais
+No se puede decodificar la imagen~Impossibile decodificare l’immagine~Não é possível decodificar a imagem
+Dimensiones de imagen no admitidas~Dimensioni dell’immagine non supportate~Dimensões de imagem incompatíveis
+Archivo de imagen no disponible~File immagine non disponibile~Arquivo de imagem indisponível
+No se puede abrir el contenido multimedia cifrado~Impossibile aprire il contenuto multimediale cifrato~Não é possível abrir a mídia criptografada
+Error de autenticación del contenido multimedia~Autenticazione del contenuto multimediale non riuscita~Falha na autenticação da mídia
+No se puede verificar la suma de comprobación del archivo multimedia~Impossibile verificare la somma di controllo del file multimediale~Não é possível verificar a soma de verificação da mídia
+La suma de comprobación del archivo multimedia no coincide~La somma di controllo del file multimediale non corrisponde~A soma de verificação da mídia não confere
+Huella antigua (Curve25519): %1~Impronta precedente (Curve25519): %1~Impressão digital antiga (Curve25519): %1
+Se desconocen las capacidades del servidor~Funzionalità del server sconosciute~Recursos do servidor desconhecidos
+No disponible localmente~Non disponibile in locale~Indisponível localmente
+No disponible en este servidor~Non disponibile su questo server~Indisponível neste servidor
+Pendiente de publicación~In attesa di pubblicazione~Aguardando publicação
+Publicando claves…~Pubblicazione delle chiavi…~Publicando chaves…
+Error de publicación~Pubblicazione non riuscita~Falha na publicação
+No se pudo publicar la carpeta de la piel exportada.~Impossibile pubblicare la cartella della skin esportata.~Não foi possível publicar a pasta da skin exportada.
+No se pudo leer la imagen de la piel: %1~Impossibile leggere l’immagine della skin: %1~Não foi possível ler a imagem da skin: %1
+No se pudo determinar la ruta de la imagen de la piel: %1~Impossibile determinare il percorso dell’immagine della skin: %1~Não foi possível determinar o caminho da imagem da skin: %1
+No se pudo escribir %1.~Impossibile scrivere %1.~Não foi possível gravar %1.
+Falta la imagen de la piel o no es compatible: %1~Immagine della skin mancante o non supportata: %1~Imagem da skin ausente ou incompatível: %1
+La carpeta de exportación ya existe: %1~La cartella di esportazione esiste già: %1~A pasta de exportação já existe: %1
+La piel seleccionada no es válida.~La skin selezionata non è valida.~A skin selecionada é inválida.
+La piel contiene una referencia a una ruta no admitida: %1~La skin contiene un riferimento a un percorso non supportato: %1~A skin contém uma referência a um caminho incompatível: %1
+El paquete de la piel supera el límite de tamaño o de número de archivos.~Il pacchetto della skin supera il limite di dimensioni o di numero di file.~O pacote da skin excede o limite de tamanho ou de número de arquivos.
+Cancelar corrección del mensaje~Annulla correzione del messaggio~Cancelar correção da mensagem
+Editar el último mensaje enviado~Modifica l’ultimo messaggio inviato~Editar a última mensagem enviada
+Error al firmar.|Motivo: %1~Errore durante la firma.|Motivo: %1~Erro ao assinar.|Motivo: %1
+Autor~Autore~Autor
+Sobrescribir la piel seleccionada con la configuración actual~Sovrascrivi la skin selezionata con le impostazioni correnti~Sobrescrever a skin selecionada com as configurações atuais
+Restablecer las opciones de CSS a los valores de la piel predeterminada~Ripristina le impostazioni CSS della skin predefinita~Restaurar as configurações de CSS da skin padrão
+Restablecer estilo CSS~Ripristina stile CSS~Restaurar estilo CSS
+Mostrar información de la piel~Mostra informazioni sulla skin~Mostrar informações da skin
+Aplicar piel~Applica skin~Aplicar skin
+Eliminar piel~Rimuovi skin~Remover skin
+¿Seguro que quieres eliminar la piel «%1»? Se borrará definitivamente el archivo de la piel.~Vuoi eliminare la skin «%1»? Il file della skin verrà eliminato definitivamente.~Tem certeza de que deseja excluir a skin “%1”? O arquivo da skin será excluído permanentemente.
+¿Seguro que quieres restablecer todas las opciones de CSS a sus valores predeterminados?~Vuoi ripristinare i valori predefiniti di tutte le opzioni CSS?~Tem certeza de que deseja restaurar os valores padrão de todas as opções de CSS?
+¡La piel predeterminada no es válida!~La skin predefinita non è valida!~A skin padrão é inválida!
+Opciones de CSS restablecidas a sus valores predeterminados: %1.~Opzioni CSS ripristinate ai valori predefiniti: %1.~Opções de CSS restauradas para os valores padrão: %1.
+¿Quieres aplicar la piel %1?~Vuoi applicare la skin %1?~Deseja aplicar a skin %1?
+No se pudo codificar la vista previa de la piel.~Impossibile codificare l’anteprima della skin.~Não foi possível codificar a prévia da skin.
+Exportar piel~Esporta skin~Exportar skin
+Exportar piel a una carpeta~Esporta skin in una cartella~Exportar skin para uma pasta
+Exportar la piel seleccionada y sus imágenes para distribuirlas~Esporta la skin selezionata e le sue immagini per la distribuzione~Exportar a skin selecionada e suas imagens para distribuição
+Piel exportada a %1. Publica esa carpeta para distribuirla.~Skin esportata in %1. Pubblica la cartella per distribuirla.~Skin exportada para %1. Publique essa pasta para distribuí-la.
+Error durante la verificación.|Motivo: %1~Errore durante la verifica.|Motivo: %1~Erro durante a verificação.|Motivo: %1
+¡Error de verificación!|Motivo: %1~Verifica non riuscita!|Motivo: %1~Falha na verificação!|Motivo: %1
+Ningún perfil OMEMO está listo. Comprueba la configuración de OMEMO de la cuenta.~Nessun profilo OMEMO è pronto. Controlla la configurazione OMEMO dell’account.~Nenhum perfil OMEMO está pronto. Verifique a configuração do OMEMO da conta.
+No hay ningún perfil OMEMO listo en común con el destinatario.~Non ci sono profili OMEMO pronti in comune con il destinatario.~Não há nenhum perfil OMEMO pronto em comum com o destinatário.
+Política de OTR para todas las cuentas~Criteri OTR per tutti gli account~Política de OTR para todas as contas
+La sesión OTR ha finalizado~La sessione OTR è terminata~A sessão OTR terminou
+Se canceló la negociación OTR~La negoziazione OTR è stata annullata~A negociação OTR foi cancelada
+OTR está desactivado~OTR è disattivato~O OTR está desativado
+La cuenta OTR no está disponible~L’account OTR non è disponibile~A conta OTR está indisponível
+El interlocutor no estableció una sesión OTR~L’interlocutore non ha stabilito una sessione OTR~O interlocutor não estabeleceu uma sessão OTR
+No se pudo iniciar la sesión OTR~Impossibile avviare la sessione OTR~Não foi possível iniciar a sessão OTR
+Autenticar contacto~Autentica contatto~Autenticar contato
+No se pudo cifrar el paquete RTT con OTR~Impossibile cifrare il pacchetto RTT con OTR~Não foi possível criptografar o pacote RTT com OTR
+Falta el texto alternativo del cuerpo cifrado~Manca il testo alternativo per il corpo cifrato~Falta o texto alternativo do corpo criptografado
+OTR solo puede cifrar un único cuerpo de texto de un mensaje directo~OTR può cifrare un solo corpo di testo di un messaggio diretto~O OTR só pode criptografar um único corpo de texto de uma mensagem direta
+Para enviar todo el contenido con OTR, el interlocutor debe admitir RTT seguro~Per inviare tutto il contenuto con OTR, l’interlocutore deve supportare RTT sicuro~Para enviar todo o conteúdo com OTR, o interlocutor precisa oferecer suporte a RTT seguro
+OTR requiere un mensaje directo dirigido al destino seleccionado~OTR richiede un messaggio diretto per la destinazione selezionata~O OTR exige uma mensagem direta para o destino selecionado
+OTR requiere el destinatario seleccionado para la sesión~OTR richiede il destinatario selezionato per la sessione~O OTR exige o destinatário selecionado para a sessão
+Mostrar mi huella~Mostra la mia impronta~Mostrar minha impressão digital
+Mostrar ID de sesión segura~Mostra ID della sessione sicura~Mostrar ID da sessão segura
+El remitente del mensaje no coincide con el interlocutor de la sesión OTR~Il mittente del messaggio non corrisponde all’interlocutore della sessione OTR~O remetente da mensagem não corresponde ao interlocutor da sessão OTR
+¿Eliminar la clave OTR de %1?||Huella: %2~Eliminare la chiave OTR di %1?||Impronta: %2~Excluir a chave OTR de %1?||Impressão digital: %2
+¿Reemplazar la clave OTR de %1?||Huella: %2~Sostituire la chiave OTR di %1?||Impronta: %2~Substituir a chave OTR de %1?||Impressão digital: %2
+%1 (notificaciones)~%1 (notifiche)~%1 (notificações)
+%n función anunciada^%n funciones anunciadas^%n funciones anunciadas~%n funzionalità dichiarata^%n funzionalità dichiarate^%n funzionalità dichiarate~%n recurso anunciado^%n recursos anunciados^%n recursos anunciados
+Denuncia de abusos~Segnalazione di abusi~Denúncia de abuso
+Cuenta: %1~Account: %1~Conta: %1
+Comandos ad hoc~Comandi ad hoc~Comandos ad hoc
+Solicitudes de atención~Richieste di attenzione~Pedidos de atenção
+Conversión de avatares~Conversione degli avatar~Conversão de avatares
+Datos del avatar~Dati dell’avatar~Dados do avatar
+Metadatos del avatar~Metadati dell’avatar~Metadados do avatar
+Datos binarios (BoB)~Dati binari (BoB)~Dados binários (BoB)
+Capacidades del cliente~Funzionalità del client~Recursos do cliente
+Recurso del cliente~Risorsa del client~Recurso do cliente
+Bloqueo de contactos~Blocco dei contatti~Bloqueio de contatos
+Copiar espacios de nombres~Copia spazi dei nomi~Copiar espaços de nomes
+Hashes criptográficos~Hash crittografici~Hashes criptográficos
+Formularios de datos~Moduli dati~Formulários de dados
+Entrega diferida~Consegna differita~Entrega adiada
+Confirmaciones de entrega~Conferme di consegna~Confirmações de entrega
+Invitaciones directas a salas~Inviti diretti alle stanze~Convites diretos para salas
+Indicadores de lectura~Indicatori di lettura~Indicadores de leitura
+Sincronización del estado de lectura~Sincronizzazione dello stato di lettura~Sincronização do estado de leitura
+Transporte Jingle cifrado~Trasporto Jingle cifrato~Transporte Jingle criptografado
+Capacidades de la entidad~Funzionalità dell’entità~Recursos da entidade
+Capacidades de la entidad 2~Funzionalità dell’entità 2~Recursos da entidade 2
+Hora de la entidad~Ora dell’entità~Hora da entidade
+Indicación explícita de cifrado~Indicazione esplicita della cifratura~Indicação explícita de criptografia
+Descubrimiento de servicios externos~Individuazione di servizi esterni~Descoberta de serviços externos
+Función~Funzionalità~Recurso
+Filtrar por nombre, XEP o espacio de nombres~Filtra per nome, XEP o spazio dei nomi~Filtrar por nome, XEP ou espaço de nomes
