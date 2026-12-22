@@ -1,0 +1,161 @@
+"""Fill missing Russian Qt translations for Psi+ and verify the round trip."""
+import argparse
+import copy
+import getpass
+import json
+import os
+import re
+import secrets
+import time
+import urllib.error
+import urllib.request
+import xml.etree.ElementTree as ET
+from pathlib import Path
+from urllib.parse import quote
+
+API = 'https://rest.api.transifex.com/'
+RESOURCE = 'o:tehnick:p:psi-plus:r:full'
+LANGUAGE = 'l:ru'
+MIME = 'application/vnd.api+json'
+
+
+def request(path, body=None, mime=MIME):
+    req = urllib.request.Request(API + path, data=body, headers={'Accept': MIME, 'Content-Type': mime})
+    req.add_unredirected_header('Authorization', 'Bearer ' + token)
+    with urllib.request.urlopen(req, timeout=60) as response:
+        return response.read()
+
+
+def job(kind, body, mime=MIME):
+    path = 'resource_translations_async_' + kind
+    job_id = json.loads(request(path, body, mime))['data']['id']
+    for _ in range(60):
+        time.sleep(3)
+        raw = request(path + '/' + quote(job_id, safe=':'))
+        if kind == 'downloads' and raw.lstrip().startswith(b'<'):
+            return raw
+        attrs = json.loads(raw)['data']['attributes']
+        if attrs['status'] == 'failed' or attrs.get('errors'):
+            raise SystemExit('Transifex rejected the job. Check the resource and language permissions.')
+        if kind == 'uploads' and attrs['status'] == 'succeeded':
+            print('Upload completed', attrs.get('details'))
+            return
+    raise SystemExit('Polling timed out. Pull again before retrying.')
+
+
+def pull():
+    data = {'type': 'resource_translations_async_downloads',
+            'attributes': {'file_type': 'default', 'mode': 'default', 'pseudo': False},
+            'relationships': {'resource': {'data': {'type': 'resources', 'id': RESOURCE}},
+                              'language': {'data': {'type': 'languages', 'id': LANGUAGE}}}}
+    return ET.fromstring(job('downloads', json.dumps({'data': data}).encode()))
+
+
+def upload(content):
+    boundary = secrets.token_hex(24)
+    parts = []
+    for name, value in [('resource', RESOURCE.encode()), ('language', LANGUAGE.encode()),
+                        ('file_type', b'default'), ('content', content)]:
+        head = f'--{boundary}\r\nContent-Disposition: form-data; name="{name}"'
+        if name == 'content':
+            head += '; filename="psi_ru.ts"\r\nContent-Type: application/octet-stream'
+        parts.append((head + '\r\n\r\n').encode() + value + b'\r\n')
+    parts.append(f'--{boundary}--\r\n'.encode())
+    job('uploads', b''.join(parts), 'multipart/form-data; boundary=' + boundary)
+
+
+def entries(root):
+    if root.tag != 'TS' or root.get('language', '').split('_')[0] != 'ru':
+        raise SystemExit('Expected a Russian Qt TS catalog.')
+    result = {}
+    for ctx in root.findall('context'):
+        for msg in ctx.findall('message'):
+            tr = msg.find('translation')
+            if tr is not None and tr.get('type') in ('obsolete', 'vanished'):
+                continue
+            key = (ctx.findtext('name'), msg.findtext('source'), msg.findtext('comment', ''), msg.get('numerus', 'no'))
+            if key in result:
+                raise SystemExit('Duplicate catalog entry')
+            result[key] = msg
+    return result
+
+
+def forms(msg):
+    tr = msg.find('translation')
+    if tr is None:
+        return ()
+    if len(tr):
+        return tuple(n.text or '' for n in tr)
+    return (tr.text or '',)
+
+
+def prepare(server, local):
+    delta = ET.Element('TS', version='2.1', language='ru')
+    groups = {}
+    for key, msg in server.items():
+        if key not in local or any(forms(msg)):
+            continue
+        candidate = local[key]
+        fields = forms(candidate)
+        if not fields or candidate.find('translation').get('type') or not all(fields):
+            continue
+        if len(fields) != (3 if key[3] == 'yes' else 1):
+            raise SystemExit('Unexpected plural count')
+        def placeholders(s):
+            return sorted(re.findall(r'%L?(?:n|[0-9]+)', s))
+        if any(placeholders(f) != placeholders(key[1]) for f in fields):
+            raise SystemExit('Placeholder mismatch')
+        if key[0] not in groups:
+            groups[key[0]] = ET.SubElement(delta, 'context')
+            ET.SubElement(groups[key[0]], 'name').text = key[0]
+        groups[key[0]].append(copy.deepcopy(candidate))
+    return delta
+
+
+def run(args):
+    local_root = ET.parse(args.catalog).getroot()
+    local = entries(local_root)
+    remote = entries(pull())
+    if not remote or not remote.keys() & local.keys():
+        raise SystemExit('No matching Transifex keys')
+    delta = prepare(remote, local)
+    updates = entries(delta)
+    print('Server entries:', len(remote), 'empty matches to fill:', len(updates))
+    if args.publish and updates:
+        fresh = entries(pull())
+        if remote.keys() != fresh.keys() or any(forms(m) != forms(fresh[k]) for k,m in remote.items()):
+            raise SystemExit('Translations changed during preparation. Run again.')
+        upload(ET.tostring(delta, encoding='utf-8', xml_declaration=True))
+        after = entries(pull())
+        expected = {k:forms(m) for k,m in remote.items() if any(forms(m))}
+        expected.update({k:forms(m) for k,m in updates.items()})
+        if any(k not in after or forms(after[k]) != values for k,values in expected.items()):
+            raise SystemExit('Round-trip mismatch. Review before retrying.')
+        print('Verified previous and uploaded translations:', len(expected))
+        remote = after
+    imported = 0
+    for key in remote.keys() & local.keys():
+        msg = remote[key]
+        tr = msg.find('translation')
+        if not forms(msg) or not all(forms(msg)) or tr.get('type') or forms(msg) == forms(local[key]):
+            continue
+        target = local[key]
+        target.remove(target.find('translation'))
+        target.append(copy.deepcopy(tr))
+        imported += 1
+    print('Server translations imported into output:', imported)
+    ET.ElementTree(local_root).write('merged_ru.ts', encoding='utf-8', xml_declaration=True)
+
+
+if __name__ == '__main__':
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('catalog', type=Path, nargs='?', default=Path('psi_ru.ts'))
+    parser.add_argument('--publish', action='store_true')
+    args = parser.parse_args()
+    token = os.environ.get('TX_TOKEN') or (getpass.getpass('Transifex API token: ') if os.isatty(0) else '')
+    if not token:
+        raise SystemExit('Missing TX_TOKEN')
+    try:
+        run(args)
+    except urllib.error.HTTPError as exc:
+        raise SystemExit(f'Transifex HTTP {exc.code}') from None

@@ -1,0 +1,28 @@
+name: Sync Russian translation with Transifex
+on:
+  workflow_dispatch:
+    inputs:
+      publish:
+        type: boolean
+        default: false
+        description: Fill empty Russian translations and verify by downloading again
+permissions:
+  contents: read
+concurrency: transifex-ru
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    environment: transifex
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Sync and verify
+        env:
+          TX_TOKEN: ${{ secrets.TX_TOKEN }}
+        run: python3 sync-ru.py translations/psi_ru.ts ${{ inputs.publish && '--publish' || '' }}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: merged-ru
+          path: merged_ru.ts
