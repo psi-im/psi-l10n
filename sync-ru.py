@@ -92,20 +92,12 @@ def fields(msg):
     return tuple(n.text or '' for n in tr) if len(tr) else (tr.text or '',)
 
 import base64,zlib
-out=Path('after')
-out.mkdir(exist_ok=True)
+Path('after').mkdir(exist_ok=True)
 stats=stat()
-for lang in ['be','uk','zh_CN']:
+for lang in ['es','it','pt_BR']:
     raw=fetch(lang)
-    server=index(raw)
-    base=index(Path('translations/psi_'+lang+'.ts').read_bytes())
-    delta=[]
-    for k,m in server.items():
-        if k in base and fields(base[k])==fields(m) and base[k].find('translation').get('type') is None:continue
-        delta.append((k,fields(m),m.find('translation').get('type')))
-    print('PROOF',lang,len(server),stats[lang]['translated_strings'],len(delta),Counter(k[2] for k in delta))
-    (out/(lang+'.ts')).write_bytes(raw)
-    blob=base64.b64encode(zlib.compress(json.dumps(delta,ensure_ascii=False).encode())).decode()
-    print('AUDIT',lang,len(blob),hashlib.sha256(blob.encode()).hexdigest())
-    for i in range(0,len(blob),3000):
-        print('CAT64',lang,blob[i:i+3000])
+    Path('after/'+lang+'.ts').write_bytes(raw)
+    todo=[k for k,m in index(raw).items() if not any(fields(m))]
+    print('AUDIT',lang,len(todo),stats[lang]['translated_strings'],Counter(len(fields(m)) for k,m in index(raw).items() if k[3]=='yes'))
+    blob=base64.b64encode(zlib.compress(json.dumps(todo).encode())).decode()
+    for i in range(0,len(blob),3000):print('CAT64',lang,blob[i:i+3000])
