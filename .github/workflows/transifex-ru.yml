@@ -27,4 +27,6 @@ jobs:
       - uses: actions/upload-artifact@v4
         with:
           name: merged-ru
-          path: merged_ru.ts
+          path: |
+            merged_ru.ts
+            before_ru.ts

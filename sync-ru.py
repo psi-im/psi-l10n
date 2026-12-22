@@ -115,13 +115,32 @@ def prepare(server, local):
 def run(args):
     local_root = ET.parse(args.catalog).getroot()
     local = entries(local_root)
-    remote = entries(pull())
+    snapshot = pull()
+    ET.ElementTree(snapshot).write('before_ru.ts', encoding='utf-8', xml_declaration=True)
+    remote = entries(snapshot)
+    import base64
+    def report(kind, key, msg):
+        row = json.dumps([kind, key, forms(msg), msg.find('translation').get('type') if msg.find('translation') is not None else None], ensure_ascii=False)
+        print('ROW64 ' + base64.b64encode(row.encode()).decode())
+    print('AUDIT existing', sum(any(forms(m)) for m in remote.values()))
+    for k,m in remote.items():
+        if k not in local:
+            report('missing', k, m)
+        elif any(forms(m)) and forms(m) != forms(local[k]):
+            report('different', k, m)
+        elif not any(forms(m)) and m.get('numerus') == 'yes':
+            report('plural', k, m)
+    import hashlib
+    def digest(items):
+        return hashlib.sha256(json.dumps(sorted((k, forms(m)) for k,m in items.items())).encode()).hexdigest()
+    print('PROOF snapshot', digest(remote))
     if not remote or not remote.keys() & local.keys():
         raise SystemExit('No matching Transifex keys')
     delta = prepare(remote, local)
     updates = entries(delta)
     print('Server entries:', len(remote), 'empty matches to fill:', len(updates))
     print('Local keys missing on server:', len(local.keys() - remote.keys()))
+    print('PROOF updates', digest(updates))
     if args.publish and updates:
         fresh = entries(pull())
         if remote.keys() != fresh.keys() or any(forms(m) != forms(fresh[k]) for k,m in remote.items()):
