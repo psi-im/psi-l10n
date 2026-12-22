@@ -8455,6 +8455,14 @@ Razón: %1</translation>
         <source>Legacy OMEMO</source>
         <translation>OMEMO heredado</translation>
     </message>
+    <message>
+        <source>Could not start the vCard update.</source>
+        <translation>No se pudo iniciar la actualización de la vCard.</translation>
+    </message>
+    <message>
+        <source>The server did not confirm the update.</source>
+        <translation>El servidor no confirmó la actualización.</translation>
+    </message>
 </context>
 <context>
     <name>InvateDialog</name>
@@ -15578,6 +15586,16 @@ Motivo: %1.</translation>
     <message>
         <source>Message NOT sent: %1</source>
         <translation>Mensaje NO enviado: %1</translation>
+    </message>
+    <message>
+        <source>Avatar</source>
+        <translation>Avatar</translation>
+    </message>
+    <message>
+        <source>Unable to update the avatar for %1.
+%2</source>
+        <translation>No se pudo actualizar el avatar de %1.
+%2</translation>
     </message>
 </context>
 <context>
@@ -25999,6 +26017,59 @@ Versión instalada: %1
     <message>
         <source>Invalid roster delimiter result</source>
         <translation>Resultado no válido al consultar el delimitador de la lista de contactos</translation>
+    </message>
+</context>
+<context>
+    <name>AvatarFactory</name>
+    <message>
+        <source>Could not load the image.</source>
+        <translation>No se pudo cargar la imagen.</translation>
+    </message>
+    <message>
+        <source>Could not encode the image.</source>
+        <translation>No se pudo codificar la imagen.</translation>
+    </message>
+</context>
+<context>
+    <name>VCardRequest</name>
+    <message>
+        <source>Disconnected before the vCard could be retrieved.</source>
+        <translation>Se perdió la conexión antes de obtener la vCard.</translation>
+    </message>
+</context>
+<context>
+    <name>SeasonalSnowPlugin</name>
+    <message>
+        <source>Snowflake size</source>
+        <translation>Tamaño de los copos de nieve</translation>
+    </message>
+    <message>
+        <source>Snow intensity</source>
+        <translation>Intensidad de la nevada</translation>
+    </message>
+    <message>
+        <source>Frame rate</source>
+        <translation>Fotogramas por segundo</translation>
+    </message>
+    <message>
+        <source>Turn off snow (right-click for presets)</source>
+        <translation>Desactivar la nieve (clic derecho para elegir un ajuste predefinido)</translation>
+    </message>
+    <message>
+        <source>Turn on snow (right-click for presets)</source>
+        <translation>Activar la nieve (clic derecho para elegir un ajuste predefinido)</translation>
+    </message>
+    <message>
+        <source>Off</source>
+        <translation>Desactivado</translation>
+    </message>
+    <message>
+        <source>Light snow</source>
+        <translation>Nevada ligera</translation>
+    </message>
+    <message>
+        <source>Heavy snow</source>
+        <translation>Nevada intensa</translation>
     </message>
 </context>
 </TS>

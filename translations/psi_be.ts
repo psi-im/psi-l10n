@@ -8423,6 +8423,14 @@ Reason: %1</source>
         <source>Legacy OMEMO</source>
         <translation>Састарэлы OMEMO</translation>
     </message>
+    <message>
+        <source>Could not start the vCard update.</source>
+        <translation>Не ўдалося пачаць абнаўленне візітоўкі.</translation>
+    </message>
+    <message>
+        <source>The server did not confirm the update.</source>
+        <translation>Сервер не пацвердзіў абнаўленне.</translation>
+    </message>
 </context>
 <context>
     <name>InvateDialog</name>
@@ -15537,6 +15545,16 @@ Reason: %1.</source>
     <message>
         <source>Message NOT sent: %1</source>
         <translation>Паведамленьне НЕ адпраўленае: %1</translation>
+    </message>
+    <message>
+        <source>Avatar</source>
+        <translation>Увасабленьне</translation>
+    </message>
+    <message>
+        <source>Unable to update the avatar for %1.
+%2</source>
+        <translation>Не ўдалося абнавіць аватар для %1.
+%2</translation>
     </message>
 </context>
 <context>
@@ -25941,6 +25959,59 @@ Latest published version: %2</source>
     <message>
         <source>Invalid roster delimiter result</source>
         <translation>Хібны адказ на запыт разьдзяляльніка групаў сьпісу суразмоўцаў</translation>
+    </message>
+</context>
+<context>
+    <name>AvatarFactory</name>
+    <message>
+        <source>Could not load the image.</source>
+        <translation>Не ўдалося загрузіць выяву.</translation>
+    </message>
+    <message>
+        <source>Could not encode the image.</source>
+        <translation>Не ўдалося закадаваць выяву.</translation>
+    </message>
+</context>
+<context>
+    <name>VCardRequest</name>
+    <message>
+        <source>Disconnected before the vCard could be retrieved.</source>
+        <translation>Злучэнне разарвана да атрымання візітоўкі.</translation>
+    </message>
+</context>
+<context>
+    <name>SeasonalSnowPlugin</name>
+    <message>
+        <source>Snowflake size</source>
+        <translation>Памер сняжынак</translation>
+    </message>
+    <message>
+        <source>Snow intensity</source>
+        <translation>Інтэнсіўнасць снегападу</translation>
+    </message>
+    <message>
+        <source>Frame rate</source>
+        <translation>Частата кадраў</translation>
+    </message>
+    <message>
+        <source>Turn off snow (right-click for presets)</source>
+        <translation>Выключыць снег (правая кнопка мышы — выбар рэжыму)</translation>
+    </message>
+    <message>
+        <source>Turn on snow (right-click for presets)</source>
+        <translation>Уключыць снег (правая кнопка мышы — выбар рэжыму)</translation>
+    </message>
+    <message>
+        <source>Off</source>
+        <translation>Выключана</translation>
+    </message>
+    <message>
+        <source>Light snow</source>
+        <translation>Слабы снег</translation>
+    </message>
+    <message>
+        <source>Heavy snow</source>
+        <translation>Моцны снег</translation>
     </message>
 </context>
 </TS>

@@ -8557,6 +8557,14 @@ Reason: %1</source>
         <source>Legacy OMEMO</source>
         <translation>旧版 OMEMO</translation>
     </message>
+    <message>
+        <source>Could not start the vCard update.</source>
+        <translation>无法开始更新电子名片。</translation>
+    </message>
+    <message>
+        <source>The server did not confirm the update.</source>
+        <translation>服务器未确认更新。</translation>
+    </message>
 </context>
 <context>
     <name>InvateDialog</name>
@@ -15757,6 +15765,16 @@ Reason: %1.</source>
     <message>
         <source>Message NOT sent: %1</source>
         <translation>消息未发送：%1</translation>
+    </message>
+    <message>
+        <source>Avatar</source>
+        <translation>头像</translation>
+    </message>
+    <message>
+        <source>Unable to update the avatar for %1.
+%2</source>
+        <translation>无法更新 %1 的头像。
+%2</translation>
     </message>
 </context>
 <context>
@@ -26214,6 +26232,59 @@ Latest published version: %2</source>
     <message>
         <source>Invalid roster delimiter result</source>
         <translation>返回的联系人列表分隔符无效</translation>
+    </message>
+</context>
+<context>
+    <name>AvatarFactory</name>
+    <message>
+        <source>Could not load the image.</source>
+        <translation>无法加载图像。</translation>
+    </message>
+    <message>
+        <source>Could not encode the image.</source>
+        <translation>无法编码图像。</translation>
+    </message>
+</context>
+<context>
+    <name>VCardRequest</name>
+    <message>
+        <source>Disconnected before the vCard could be retrieved.</source>
+        <translation>获取电子名片前连接已断开。</translation>
+    </message>
+</context>
+<context>
+    <name>SeasonalSnowPlugin</name>
+    <message>
+        <source>Snowflake size</source>
+        <translation>雪花大小</translation>
+    </message>
+    <message>
+        <source>Snow intensity</source>
+        <translation>降雪强度</translation>
+    </message>
+    <message>
+        <source>Frame rate</source>
+        <translation>帧率</translation>
+    </message>
+    <message>
+        <source>Turn off snow (right-click for presets)</source>
+        <translation>关闭降雪（右键单击可选择预设）</translation>
+    </message>
+    <message>
+        <source>Turn on snow (right-click for presets)</source>
+        <translation>开启降雪（右键单击可选择预设）</translation>
+    </message>
+    <message>
+        <source>Off</source>
+        <translation>关闭</translation>
+    </message>
+    <message>
+        <source>Light snow</source>
+        <translation>小雪</translation>
+    </message>
+    <message>
+        <source>Heavy snow</source>
+        <translation>大雪</translation>
     </message>
 </context>
 </TS>
