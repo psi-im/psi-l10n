@@ -191,7 +191,7 @@ def sync(lang,proposals):
     print('PROOF',lang,'previous changed',len(changed),'not verified',len(failed),failed[:3])
     assert not changed and not failed
 
-LANGS=['zh_CN']
+LANGS=['be']
 if __name__=='__main__':
     src=fetch('en')
     assert hashlib.sha256(src).hexdigest()=='7593e8d7ae3b448cca2be63261a5fb85274e8528548aa8fa478a57fab0723a7a'
