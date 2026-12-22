@@ -1,4 +1,4 @@
-"""Append new avatar and snow messages with full before/after snapshot comparison."""
+"""Synchronize new vCard and snow translations while preserving existing values."""
 import argparse
 import copy
 import getpass
@@ -91,33 +91,6 @@ def fields(msg):
     if tr is None:return ()
     return tuple(n.text or '' for n in tr) if len(tr) else (tr.text or '',)
 
-def snapshot(folder):
-    out=Path(folder)
-    out.mkdir(exist_ok=True)
-    stats=stat()
-    print('AUDIT langs',len(stats),sorted(stats),flush=True)
-    assert len(stats)>=30
-    (out/'stats.json').write_text(json.dumps(stats))
-    def save(lang):
-        assert re.fullmatch('[a-zA-Z0-9_@-]+',lang)
-        for i in range(3):
-            try:
-                raw=fetch(lang)
-                ET.fromstring(raw)
-                (out/(lang+'.ts')).write_bytes(raw)
-                return
-            except Exception as exc:
-                if i==2:raise
-                time.sleep(6)
-    save('en')
-    source=(out/'en.ts').read_bytes()
-    src=index(source)
-    print('PROOF en',hashlib.sha256(source).hexdigest(),len(src),Counter(m.find('translation').get('type') if m.find('translation') is not None else '-' for m in src.values()),flush=True)
-    print('AUDIT sample',repr(source[:180]),flush=True)
-    with ThreadPoolExecutor(5) as workers:
-        list(workers.map(save,sorted(set(stats)-{'en'})))
-    print('AUDIT saved',folder,len(list(out.glob('*.ts'))),flush=True)
-    return stats
 def values(path):
     out={}
     for k,m in index(path.read_bytes()).items():
@@ -154,66 +127,70 @@ def multipart(raw,source,lang='ru'):
     payload+=(f'--{bound}\r\nContent-Disposition: form-data; name="content"; filename="psi.ts"\r\nContent-Type: application/octet-stream\r\n\r\n').encode()
     payload+=raw+f'\r\n--{bound}--\r\n'.encode()
     return job('uploads',payload,'multipart/form-data; boundary='+bound,source=source)
-from xml.sax.saxutils import escape
-def extend(raw,keys):
-    old=index(raw)
-    assert set(keys).isdisjoint(old)
-    assert {k[:2] for k in old}.isdisjoint(k[:2] for k in keys)
-    grouped={}
-    for ctx,s,comment,num in keys:
-        assert not comment and s and num in ('yes','no')
-        msg=ET.Element('message',{'numerus':'yes'} if num=='yes' else {})
-        ET.SubElement(msg,'source').text=s
-        tr=ET.SubElement(msg,'translation')
-        if num=='yes':
-            tr.set('type','unfinished')
-            for _ in range(2): ET.SubElement(tr,'numerusform')
-        else:tr.text=s
-        grouped.setdefault(ctx,[]).append(ET.tostring(msg,encoding='unicode',short_empty_elements=False))
-    def patch(match):
-        c=match.group()
-        name=ET.fromstring(c).findtext('name')
-        return c[:-10]+''.join(grouped.pop(name,[]))+'</context>'
-    xml=re.sub(r'<context>.*?</context>',patch,raw.decode(),flags=re.S)
-    extra=''.join('<context><name>'+escape(name)+'</name>'+''.join(messages)+'</context>' for name,messages in grouped.items())
-    result=xml.replace('</TS>',extra+'</TS>').encode()
-    new=index(result)
-    assert new.keys()==old.keys()|set(keys)
-    for k,m in old.items():
-        assert ET.tostring(m)==ET.tostring(new[k]),k
-    return result
+def check(k,vs,lang):
+    ph=lambda z:sorted(re.findall('%[n0-9]+',z))
+    assert len(vs)==((1 if lang=='ja' else 4) if k[3]=='yes' else 1)
+    for v in vs:
+        assert v and ph(v)==ph(k[1]) and v.count('\n')==k[1].count('\n'),(k,v)
+        assert re.findall(r'</?[a-zA-Z][^>]*>',v)==re.findall(r'</?[a-zA-Z][^>]*>',k[1]),k
+        assert v.count(';;')==k[1].count(';;')
+        assert v.count('&')==k[1].count('&'),(k,v)
+        assert v.startswith(' ')==k[1].startswith(' ') and v.endswith(' ')==k[1].endswith(' '),(k,v)
+def extras(lang):
+    data=json.loads(Path('new15.json').read_text())[lang]
+    ks=json.loads(Path('extras15.json').read_text())
+    assert len(ks)==len(data)==15
+    out={tuple(k):(v,) for k,v in zip(ks,data)}
+    for k,vs in out.items():check(k,vs,lang)
+    return out
+def sync(lang,proposals):
+    out=Path('after')
+    out.mkdir(exist_ok=True)
+    old=fetch(lang)
+    (out/(lang+'-before.ts')).write_bytes(old)
+    baseline=index(old)
+    delta=ET.Element('TS',version='2.1',language=lang)
+    groups={}
+    pending={}
+    assert not (proposals.keys()-baseline.keys())
+    for k,vals in proposals.items():
+        if any(fields(baseline[k])): continue
+        if k[0] not in groups:
+            groups[k[0]]=ET.SubElement(delta,'context')
+            ET.SubElement(groups[k[0]],'name').text=k[0]
+        msg=copy.deepcopy(baseline[k])
+        groups[k[0]].append(msg)
+        tr=msg.find('translation')
+        if tr is None:tr=ET.SubElement(msg,'translation')
+        tr.clear()
+        if k[3]!='yes':tr.text=vals[0]
+        else:
+            for v in vals:ET.SubElement(tr,'numerusform').text=v
+        pending[k]=vals
+    print('AUDIT',lang,'to fill',len(pending))
+    if pending:
+        live=index(fetch(lang))
+        assert live.keys()==baseline.keys() and all(fields(live[k])==fields(m) for k,m in baseline.items())
+        raw=b'<?xml version="1.0" encoding="utf-8"?>\n<!DOCTYPE TS>\n'+ET.tostring(delta,encoding='utf-8')
+        (out/(lang+'-delta.ts')).write_bytes(raw)
+        try:result=multipart(raw,False,lang)
+        except urllib.error.HTTPError as e:
+            print('ERROR',lang,e.code)
+            raise
+        assert not result['translations_updated']
+    raw=fetch(lang)
+    (out/(lang+'.ts')).write_bytes(raw)
+    now=index(raw)
+    changed=[k for k,m in baseline.items() if any(fields(m)) and fields(now[k])!=fields(m)]
+    failed=[k for k,v in pending.items() if fields(now[k])!=v]
+    for k in failed[:3]:print('DIFF',k,fields(now[k]))
+    print('PROOF',lang,'previous changed',len(changed),'not verified',len(failed),failed[:3])
+    assert not changed and not failed
 
-def identities(data):
-    return {e['id']:(e['attributes']['key'],e['attributes']['context'],e['attributes']['strings']) for e in data}
-
-def main():
-    keys=set(map(tuple,json.loads(Path('extras15.json').read_text())))
-    assert len(keys)==15
-    root=Path('after/before'); root.mkdir(parents=True,exist_ok=True)
-    stats=snapshot(root)
-    raw=(root/'en.ts').read_bytes()
-    assert hashlib.sha256(raw).hexdigest()=='7593e8d7ae3b448cca2be63261a5fb85274e8528548aa8fa478a57fab0723a7a'
-    candidate=extend(raw,sorted(keys))
-    Path('candidate.ts').write_bytes(candidate)
-    oldsrc=list(pages('resource_strings',{'filter[resource]':RESOURCE}))
-    (root/'keys.json').write_text(json.dumps(oldsrc))
-    old=identities(oldsrc)
-    assert len(old)==5314
-    assert fetch('en')==raw
-    print('PROOF candidate verified existing source',len(index(raw)),'additions',len(keys))
-    try:
-        result=multipart(candidate,True)
-    except urllib.error.HTTPError as exc:
-        print('ERROR source upload HTTP',exc.code)
-        raise
-    newstats=snapshot('after')
-    newdata=list(pages('resource_strings',{'filter[resource]':RESOURCE}))
-    Path('after/keys.json').write_text(json.dumps(newdata))
-    new=identities(newdata)
-    missing=[i for i in old if i not in new or new[i]!=old[i]]
-    print('PROOF ids',len(old),len(new),'missing or changed',len(missing))
-    print('PROOF counts',[(lang,s['translated_strings'],newstats[lang]['translated_strings']) for lang,s in stats.items() if lang!='en' and newstats[lang]['translated_strings']<s['translated_strings']])
-    verify(root,'after')
-    assert not missing and len(new)==len(old)+len(keys)
-    assert not result['strings_deleted']
-if __name__=='__main__':main()
+if __name__=='__main__':
+    assert hashlib.sha256(fetch('en')).hexdigest()=='814471a61ca2d7a459acb16c91b48af27c6ce713b9f51b4d617850253e0b8920'
+    langs=[l for l in json.loads(Path('new15.json').read_text()) if l not in ('el','eo','sq')]
+    with ThreadPoolExecutor(3) as pool:
+        list(pool.map(lambda l:sync(l,extras(l)),langs))
+    for l,s in stat().items():
+        if l in langs:print('PROOF',l,s['translated_strings'],s['total_strings'])
