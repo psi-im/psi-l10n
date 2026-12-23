@@ -23,8 +23,8 @@ jobs:
           endpoint = "https://rest.api.transifex.com/projects/" + project
           mime = "application/vnd.api+json"
 
-          def request(method="GET", data=None):
-              req = Request(endpoint, data, {"Accept": mime, "Content-Type": mime}, method=method)
+          def project_name():
+              req = Request(endpoint, headers={"Accept": mime})
               req.add_unredirected_header("Authorization", "Bearer " + os.environ["TX_TOKEN"])
               with urlopen(req, timeout=30) as response:
                   result = json.load(response)["data"]
@@ -32,14 +32,7 @@ jobs:
                   raise RuntimeError("Unexpected project identity")
               return result["attributes"]["name"]
 
-          current = request()
-          print("Shared translation project:", repr(current))
-          target = "Psi and Psi+"
-          if current not in ("Psi+", target):
-              raise RuntimeError("Project name changed since review")
-          if current != target:
-              data = {"type": "projects", "id": project, "attributes": {"name": target}}
-              request("PATCH", json.dumps({"data": data}).encode())
-          if request() != target:
+          expected = "Psi and Psi+"
+          if project_name() != expected:
               raise RuntimeError("Project name verification failed")
-          print("Verified display name and unchanged project ID:", target, project)
+          print("Verified display name and unchanged project ID:", expected, project)
