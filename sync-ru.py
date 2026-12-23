@@ -136,26 +136,12 @@ def check(k,vs,lang):
         assert v.count(';;')==k[1].count(';;')
         assert v.count('&')==k[1].count('&'),(k,v)
         assert v.startswith(' ')==k[1].startswith(' ') and v.endswith(' ')==k[1].endswith(' '),(k,v)
-LANGS=['sk','cs','de']
+LANGS=['cs','de']
 def planned(lang):
-    keys=json.loads(Path('todo.json').read_text())+json.loads(Path('extras15.json').read_text())
-    sources=list(dict.fromkeys(k[1] for k in keys[:564]))+[k[1] for k in keys[564:]]+['Save image','Bookmarks']
-    lines=[]
-    for i in [0,61,115,233,322,399,502]:
-        assert len(lines)==i
-        lines.extend(Path('west'+str(i)).read_text().splitlines())
-    assert len(lines)==len(sources)==565
-    vals={}
-    for s,line in zip(sources,lines):
-        row=line.split('~')
-        assert len(row)==3
-        vals[s]=tuple(row[LANGS.index(lang)].replace('|','\n').split('^'))
-    out={tuple(k):vals[k[1]] for k in keys}
-    if lang=='sk':
-        out[('MediaViewer','Save image','','no')]=vals['Save image']
-        out[('CapabilitiesDialog','Bookmarks','','no')]=vals['Bookmarks']
-    for k,v in out.items():check(k,v,lang)
-    return out
+    import base64,zlib
+    proposals={tuple(k):tuple(v) for k,v in json.loads(zlib.decompress(base64.b64decode(Path('extra'+lang+'.b64').read_bytes())))}
+    for k,v in proposals.items():check(k,v,lang)
+    return proposals
 def sync(lang,proposals):
     out=Path('after')
     out.mkdir(exist_ok=True)
@@ -211,7 +197,7 @@ if __name__=='__main__':
     out=Path('after')
     out.mkdir(exist_ok=True)
     stats=stat()
-    for lang in ['sk','cs','de']:
+    for lang in ['cs','de']:
         raw=fetch(lang)
         server=index(raw)
         base=index(Path('translations/psi_'+lang+'.ts').read_bytes())
