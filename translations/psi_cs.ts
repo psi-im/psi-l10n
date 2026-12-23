@@ -284,59 +284,59 @@ https://github.com/psi-plus/psi-plus-l10n&lt;/a&gt; for further details!</source
     </message>
     <message>
         <source>psi-im.org</source>
-        <translation type="unfinished"></translation>
+        <translation>psi-im.org</translation>
     </message>
     <message>
         <source>xmpp:psi-dev@conference.jabber.ru?join</source>
-        <translation type="unfinished"></translation>
+        <translation>xmpp:psi-dev@conference.jabber.ru?join</translation>
     </message>
     <message>
         <source>psi-dev@conference.jabber.ru</source>
-        <translation type="unfinished"></translation>
+        <translation>psi-dev@conference.jabber.ru</translation>
     </message>
     <message>
         <source>Developer and Plugins Author</source>
-        <translation type="unfinished"></translation>
+        <translation>Vývojář a autor doplňků</translation>
     </message>
     <message>
         <source>Developer and Language Coordinator</source>
-        <translation type="unfinished"></translation>
+        <translation>Vývojář a koordinátor překladů</translation>
     </message>
     <message>
         <source>Past Developer and Plugins Author</source>
-        <translation type="unfinished"></translation>
+        <translation>Bývalý vývojář a autor doplňků</translation>
     </message>
     <message>
         <source>Past Psi+ Developer</source>
-        <translation type="unfinished"></translation>
+        <translation>Bývalý vývojář Psi+</translation>
     </message>
     <message>
         <source>Past Psi+ Developer and Designer</source>
-        <translation type="unfinished"></translation>
+        <translation>Bývalý vývojář a designér Psi+</translation>
     </message>
     <message>
         <source>Past Psi+ Developer and Ubuntu Packager</source>
-        <translation type="unfinished"></translation>
+        <translation>Bývalý vývojář Psi+ a správce balíčků pro Ubuntu</translation>
     </message>
     <message>
         <source>Russian Translator</source>
-        <translation type="unfinished"></translation>
+        <translation>Překladatel do ruštiny</translation>
     </message>
     <message>
         <source>Past Psi+ Ubuntu Packager</source>
-        <translation type="unfinished"></translation>
+        <translation>Bývalý správce balíčků Psi+ pro Ubuntu</translation>
     </message>
     <message>
         <source>Past Psi+ Mandriva Linux Packager</source>
-        <translation type="unfinished"></translation>
+        <translation>Bývalý správce balíčků Psi+ pro Mandriva Linux</translation>
     </message>
     <message>
         <source>Past Psi+ Designer</source>
-        <translation type="unfinished"></translation>
+        <translation>Bývalý designér Psi+</translation>
     </message>
     <message>
         <source>Psimedia Developer</source>
-        <translation type="unfinished"></translation>
+        <translation>Vývojář Psimedia</translation>
     </message>
 </context>
 <context>
@@ -688,17 +688,19 @@ Pokud tohle nastavíš, nebudeš moci najít svoje heslo v konfiguračních soub
     <message>
         <source>yourname@server.test</source>
         <extracomment>Like email</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>yourname@server.test</translation>
     </message>
     <message>
         <source>&lt;b&gt;Attention!&lt;/b&gt;
                 &lt;br/&gt;
                 When you enable this option you will not be able to find your password in config files. Only hash text will be there. So if you forget your password, it will be lost if you have not make a backup somewhere else.</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;b&gt;Pozor!&lt;/b&gt;
+                &lt;br/&gt;
+                Po zapnutí této volby se bude v konfiguračních souborech ukládat pouze otisk hesla. Pokud heslo zapomenete a nemáte ho uložené jinde, nebude možné ho obnovit.</translation>
     </message>
     <message>
         <source>SRV lookup:</source>
-        <translation type="unfinished"></translation>
+        <translation>Vyhledávání záznamů SRV:</translation>
     </message>
 </context>
 <context>
@@ -797,15 +799,15 @@ Pokud tohle nastavíš, nebudeš moci najít svoje heslo v konfiguračních soub
     </message>
     <message>
         <source>Check this option to use a compressed connection to the XMPP server, if the server supports it.</source>
-        <translation type="unfinished"></translation>
+        <translation>Tuto volbu zaškrtněte, chcete-li používat komprimované připojení k serveru XMPP, pokud je server podporuje.</translation>
     </message>
     <message>
         <source>Use this option for manual configuration of your XMPP host if it is not the same as the host you are connecting to.  This option is mostly useful if you have some sort of proxy route on your local machine (i.e. you connect to localhost), but your account is registered on an external server.</source>
-        <translation type="unfinished"></translation>
+        <translation>Pokud se název hostitele XMPP liší od názvu počítače, ke kterému se připojujete, nastavte ho zde ručně. To se hodí zejména v případě, že se připojujete přes místní proxy server (např. k localhostu), ale účet máte na externím serveru.</translation>
     </message>
     <message>
         <source>You can have multiple clients connected to the XMPP server with your single account.  Each login is distinguished by a &quot;resource&quot; name, which you can specify in this field.</source>
-        <translation type="unfinished"></translation>
+        <translation>K serveru XMPP se můžete pod jedním účtem připojit z více klientů současně. Jednotlivá přihlášení se rozlišují názvem „zdroje“, který můžete zadat zde.</translation>
     </message>
     <message>
         <source>This option sets the user (and realm) you want to authenticate as. This overrides the XMPP address you are logging in as.</source>
@@ -813,7 +815,7 @@ Pokud tohle nastavíš, nebudeš moci najít svoje heslo v konfiguračních soub
     </message>
     <message>
         <source>&lt;p&gt;You can have multiple clients connected to the XMPP server with your single account.  In such a situation, the client with the highest priority (that is specified in this field) will be the one that will receive all incoming events.&lt;/p&gt;&lt;p&gt;For example, if you have a permanent connection to the Internet at your work location, and have a dial-up at home, you can have your XMPP client permanently running at work with a low priority, and you can still use the same account from home, using a client with higher priority to temporary &quot;disable&quot; the lower priority client at work.&lt;/p&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;p&gt;K serveru XMPP se můžete pod jedním účtem připojit z více klientů současně. Všechny příchozí události pak obdrží klient s nejvyšší prioritou. Prioritu nastavíte v tomto poli.&lt;/p&gt;&lt;p&gt;Pokud máte například v práci trvalé připojení k internetu a doma vytáčené, můžete v práci nechat trvale spuštěného klienta XMPP s nízkou prioritou. Když se doma přihlásíte ke stejnému účtu s vyšší prioritou, dočasně tak „vyřadíte“ klienta v práci.&lt;/p&gt;</translation>
     </message>
     <message>
         <source>Username:</source>
@@ -893,39 +895,39 @@ Pokud tohle nastavíš, nebudeš moci najít svoje heslo v konfiguračních soub
     </message>
     <message>
         <source>Use the same proxy for HTTP upload as one configured for XMPP connection. Otherwise use application default proxy.</source>
-        <translation type="unfinished"></translation>
+        <translation>Pro nahrávání přes HTTP použít stejný proxy server jako pro připojení XMPP. Jinak se použije výchozí proxy server aplikace.</translation>
     </message>
     <message>
         <source>Direct TLS</source>
-        <translation type="unfinished"></translation>
+        <translation>Přímé TLS</translation>
     </message>
     <message>
         <source>Direct TLS is only available in combination with manual host/port.</source>
-        <translation type="unfinished"></translation>
+        <translation>Přímé TLS lze použít pouze při ručním nastavení hostitele a portu.</translation>
     </message>
     <message>
         <source>TLS error</source>
-        <translation type="unfinished"></translation>
+        <translation>Chyba TLS</translation>
     </message>
     <message>
         <source>Cannot enable TLS.  Plugin not found.</source>
-        <translation type="unfinished"></translation>
+        <translation>Nelze zapnout TLS. Doplněk nebyl nalezen.</translation>
     </message>
     <message>
         <source>Check this option to use an encrypted SSL connection to the XMPP server.  You may use this option if your server supports it and a QCA provider with TLS support is installed. For more information, check the Psi homepage.</source>
-        <translation type="unfinished"></translation>
+        <translation>Zaškrtnutím této volby zapnete šifrované připojení SSL k serveru XMPP. Server musí SSL podporovat a musíte mít nainstalovaný modul QCA s podporou TLS. Další informace najdete na domovské stránce Psi.</translation>
     </message>
     <message>
         <source>Where the SRV records of the server are looked up when connecting through the proxy: locally, or with the DNS server set in the proxy settings, so that no DNS query leaves this computer.</source>
-        <translation type="unfinished"></translation>
+        <translation>Kde se při připojení přes proxy vyhledávají záznamy SRV serveru. Vyhledávat lze místně nebo pomocí serveru DNS nastaveného pro proxy, aby z počítače neodcházely přímé dotazy DNS.</translation>
     </message>
     <message>
         <source>Local</source>
-        <translation type="unfinished"></translation>
+        <translation>Místně</translation>
     </message>
     <message>
         <source>Remote, with the DNS server of the proxy</source>
-        <translation type="unfinished"></translation>
+        <translation>Vzdáleně přes server DNS proxy serveru</translation>
     </message>
 </context>
 <context>
@@ -1065,11 +1067,11 @@ Zdůvodnění: %1</translation>
     </message>
     <message>
         <source>Direct TLS</source>
-        <translation type="unfinished"></translation>
+        <translation>Přímé TLS</translation>
     </message>
     <message>
         <source>Direct TLS is only available in combination with manual host/port.</source>
-        <translation type="unfinished"></translation>
+        <translation>Přímé TLS lze použít pouze při ručním nastavení hostitele a portu.</translation>
     </message>
 </context>
 <context>
@@ -1182,7 +1184,7 @@ ukládat historii pro tento kontakt.</translation>
     </message>
     <message>
         <source>This Psi profile is already running...&lt;br&gt;Please wait...</source>
-        <translation type="unfinished"></translation>
+        <translation>Tento profil Psi je již spuštěn…&lt;br&gt;Čekejte prosím…</translation>
     </message>
 </context>
 <context>
@@ -1693,7 +1695,7 @@ Seznam výjimek pro JIDy má dva módy:
     </message>
     <message>
         <source>&lt;a href=&quot;https://psi-im.org/wiki/doku.php?id=en:plugins#autoreply_plugin&quot;&gt;Wiki (Online)&lt;/a&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;a href=&quot;https://psi-im.org/wiki/doku.php?id=en:plugins#autoreply_plugin&quot;&gt;Wiki (Online)&lt;/a&gt;</translation>
     </message>
 </context>
 <context>
@@ -1707,27 +1709,27 @@ Seznam výjimek pro JIDy má dva módy:
     <name>AvCallManagerPrivate</name>
     <message>
         <source>The Jingle offer did not match the incoming call proposal.</source>
-        <translation type="unfinished"></translation>
+        <translation>Nabídka Jingle neodpovídá návrhu příchozího hovoru.</translation>
     </message>
     <message>
         <source>Call answered on another device.</source>
-        <translation type="unfinished"></translation>
+        <translation>Hovor byl přijat na jiném zařízení.</translation>
     </message>
     <message>
         <source>Call declined on another device.</source>
-        <translation type="unfinished"></translation>
+        <translation>Hovor byl odmítnut na jiném zařízení.</translation>
     </message>
     <message>
         <source>Call was declined.</source>
-        <translation type="unfinished"></translation>
+        <translation>Hovor byl odmítnut.</translation>
     </message>
     <message>
         <source>Call was cancelled.</source>
-        <translation type="unfinished"></translation>
+        <translation>Hovor byl zrušen.</translation>
     </message>
     <message>
         <source>Call was finished.</source>
-        <translation type="unfinished"></translation>
+        <translation>Hovor byl ukončen.</translation>
     </message>
 </context>
 <context>
@@ -1772,83 +1774,83 @@ Seznam výjimek pro JIDy má dva módy:
     </message>
     <message>
         <source>The requested media type is not supported by the current media backend.</source>
-        <translation type="unfinished"></translation>
+        <translation>Používaný multimediální modul nepodporuje požadovaný typ média.</translation>
     </message>
     <message>
         <source>The contact has no device to call.</source>
-        <translation type="unfinished"></translation>
+        <translation>Kontakt nemá žádné zařízení, na které lze zavolat.</translation>
     </message>
     <message>
         <source>Unable to send the call proposal.</source>
-        <translation type="unfinished"></translation>
+        <translation>Nelze odeslat návrh hovoru.</translation>
     </message>
     <message>
         <source>Unable to create a Jingle call session.</source>
-        <translation type="unfinished"></translation>
+        <translation>Nelze vytvořit relaci hovoru Jingle.</translation>
     </message>
     <message>
         <source>Unable to create the requested RTP media.</source>
-        <translation type="unfinished"></translation>
+        <translation>Nelze vytvořit požadované datové proudy RTP.</translation>
     </message>
     <message>
         <source>Unable to initialize the media backend.</source>
-        <translation type="unfinished"></translation>
+        <translation>Nelze inicializovat multimediální modul.</translation>
     </message>
     <message>
         <source>No offered RTP media type was accepted.</source>
-        <translation type="unfinished"></translation>
+        <translation>Nebyl přijat žádný z nabízených typů médií RTP.</translation>
     </message>
     <message>
         <source>Unable to accept the incoming call proposal.</source>
-        <translation type="unfinished"></translation>
+        <translation>Nelze přijmout návrh příchozího hovoru.</translation>
     </message>
     <message>
         <source>A media file was selected as call input but no file is configured.</source>
-        <translation type="unfinished"></translation>
+        <translation>Jako vstup hovoru byl zvolen multimediální soubor, ale žádný soubor není nastaven.</translation>
     </message>
     <message>
         <source>No microphone is available.</source>
-        <translation type="unfinished"></translation>
+        <translation>Není k dispozici žádný mikrofon.</translation>
     </message>
     <message>
         <source>Unable to add a microphone to this session.</source>
-        <translation type="unfinished"></translation>
+        <translation>K této relaci nelze přidat mikrofon.</translation>
     </message>
     <message>
         <source>No camera is available.</source>
-        <translation type="unfinished"></translation>
+        <translation>Není k dispozici žádná kamera.</translation>
     </message>
     <message>
         <source>Wait for screen sharing to connect before enabling the camera.</source>
-        <translation type="unfinished"></translation>
+        <translation>Před zapnutím kamery počkejte na připojení sdílené obrazovky.</translation>
     </message>
     <message>
         <source>Unable to add a camera to this call.</source>
-        <translation type="unfinished"></translation>
+        <translation>K tomuto hovoru nelze přidat kameru.</translation>
     </message>
     <message>
         <source>Wait for the camera to connect before sharing your screen.</source>
-        <translation type="unfinished"></translation>
+        <translation>Před sdílením obrazovky počkejte na připojení kamery.</translation>
     </message>
     <message>
         <source>The media backend cannot add screen sharing to this call.</source>
-        <translation type="unfinished"></translation>
+        <translation>Multimediální modul nemůže do tohoto hovoru přidat sdílení obrazovky.</translation>
     </message>
     <message>
         <source>The peer did not accept any usable RTP media.</source>
-        <translation type="unfinished"></translation>
+        <translation>Protistrana nepřijala žádný použitelný datový proud RTP.</translation>
     </message>
     <message>
         <source>Screen sharing was declined or could not connect.</source>
-        <translation type="unfinished"></translation>
+        <translation>Sdílení obrazovky bylo odmítnuto nebo se nepodařilo navázat spojení.</translation>
     </message>
     <message>
         <source>Call was terminated.</source>
-        <translation type="unfinished"></translation>
+        <translation>Hovor byl ukončen.</translation>
     </message>
     <message>
         <source>Call was rejected or negotiation failed.</source>
-        <translation type="unfinished"></translation>
+        <translation>Hovor byl odmítnut nebo se nepodařilo dohodnout parametry spojení.</translation>
     </message>
 </context>
 <context>
@@ -1924,7 +1926,9 @@ Pro výměnu zpráv se používají standardní zprávy, takže tento zásuvný 
         <source>Play Battleship with your friends.
 This is a paper board game where you try to sink the opponent&apos;s ships.
 To invite a friend for a game, you can use contact menu item or the button on the toolbar in a chat window.</source>
-        <translation type="unfinished"></translation>
+        <translation>Zahrajte si s přáteli lodě.
+V této hře na papíře se snažíte potopit soupeřovy lodě.
+Přítele můžete pozvat z nabídky kontaktu nebo tlačítkem na nástrojové liště v okně chatu.</translation>
     </message>
 </context>
 <context>
@@ -1973,6 +1977,14 @@ To invite a friend for a game, you can use contact menu item or the button on th
         <source>Name:</source>
         <translation>Jméno:</translation>
     </message>
+    <message>
+        <source>Keep local message history</source>
+        <translation>Uchovávat místní historii zpráv</translation>
+    </message>
+    <message>
+        <source>Store this room\&apos;s messages on this device when account history logging is enabled.</source>
+        <translation>Ukládat zprávy z této místnosti do tohoto zařízení, pokud je pro účet zapnuté zaznamenávání historie.</translation>
+    </message>
 </context>
 <context>
     <name>BookmarkManageDlg</name>
@@ -2006,11 +2018,11 @@ To invite a friend for a game, you can use contact menu item or the button on th
     </message>
     <message>
         <source>Bookmark error</source>
-        <translation type="unfinished"></translation>
+        <translation>Chyba záložky</translation>
     </message>
     <message>
         <source>The bookmark changes could not be submitted.</source>
-        <translation type="unfinished"></translation>
+        <translation>Změny záložek se nepodařilo odeslat.</translation>
     </message>
 </context>
 <context>
@@ -2048,79 +2060,79 @@ To invite a friend for a game, you can use contact menu item or the button on th
     <name>CallDlg</name>
     <message>
         <source>Call</source>
-        <translation type="unfinished"></translation>
+        <translation>Hovor</translation>
     </message>
     <message>
         <source>Whiteboard</source>
-        <translation type="unfinished"></translation>
+        <translation>Tabule</translation>
     </message>
     <message>
         <source>%1 — %2</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 — %2</translation>
     </message>
     <message>
         <source>Call failed</source>
-        <translation type="unfinished"></translation>
+        <translation>Hovor se nezdařil</translation>
     </message>
     <message>
         <source>The contact cannot be called.</source>
-        <translation type="unfinished"></translation>
+        <translation>Tomuto kontaktu nelze zavolat.</translation>
     </message>
     <message>
         <source>Unable to accept the whiteboard invitation.</source>
-        <translation type="unfinished"></translation>
+        <translation>Nelze přijmout pozvánku ke sdílení tabule.</translation>
     </message>
     <message>
         <source>The contact does not support whiteboards.</source>
-        <translation type="unfinished"></translation>
+        <translation>Kontakt nepodporuje sdílení tabule.</translation>
     </message>
     <message>
         <source>Unable to send the whiteboard invitation.</source>
-        <translation type="unfinished"></translation>
+        <translation>Nelze odeslat pozvánku ke sdílení tabule.</translation>
     </message>
     <message>
         <source>Unable to create a whiteboard.</source>
-        <translation type="unfinished"></translation>
+        <translation>Nelze vytvořit tabuli.</translation>
     </message>
     <message>
         <source>The invitation was declined or failed</source>
-        <translation type="unfinished"></translation>
+        <translation>Pozvánka byla odmítnuta nebo se ji nepodařilo doručit</translation>
     </message>
     <message>
         <source>Audio and video are not available.</source>
-        <translation type="unfinished"></translation>
+        <translation>Zvuk ani video nejsou k dispozici.</translation>
     </message>
     <message>
         <source>Call error</source>
-        <translation type="unfinished"></translation>
+        <translation>Chyba hovoru</translation>
     </message>
     <message>
         <source>Unable to add a whiteboard to this call.</source>
-        <translation type="unfinished"></translation>
+        <translation>K tomuto hovoru nelze přidat tabuli.</translation>
     </message>
     <message>
         <source>End-to-end encrypted with OMEMO; the whiteboard goes through the server</source>
-        <translation type="unfinished"></translation>
+        <translation>Hovor je koncově šifrován pomocí OMEMO, data tabule procházejí přes server</translation>
     </message>
     <message>
         <source>End-to-end encrypted, verified with OMEMO</source>
-        <translation type="unfinished"></translation>
+        <translation>Koncově šifrováno a ověřeno pomocí OMEMO</translation>
     </message>
     <message>
         <source>Encrypted, but the contact&apos;s OMEMO device is not trusted</source>
-        <translation type="unfinished"></translation>
+        <translation>Šifrováno, ale zařízení OMEMO kontaktu není důvěryhodné</translation>
     </message>
     <message>
         <source>Not end-to-end encrypted: the whiteboard goes through the server</source>
-        <translation type="unfinished"></translation>
+        <translation>Bez koncového šifrování: data tabule procházejí přes server</translation>
     </message>
     <message>
         <source>Encrypted, not verified end-to-end</source>
-        <translation type="unfinished"></translation>
+        <translation>Šifrováno, bez koncového ověření</translation>
     </message>
     <message>
         <source>Refused: the encryption could not be verified with a trusted OMEMO device of the contact. See Options &gt; Security.</source>
-        <translation type="unfinished"></translation>
+        <translation>Odmítnuto: šifrování se nepodařilo ověřit pomocí důvěryhodného zařízení OMEMO kontaktu. Viz Nastavení &gt; Zabezpečení.</translation>
     </message>
 </context>
 <context>
@@ -2194,7 +2206,7 @@ To invite a friend for a game, you can use contact menu item or the button on th
     <name>CallStage</name>
     <message>
         <source>Show %1 on the main stage</source>
-        <translation type="unfinished"></translation>
+        <translation>Zobrazit %1 v hlavní části okna</translation>
     </message>
 </context>
 <context>
@@ -2202,43 +2214,44 @@ To invite a friend for a game, you can use contact menu item or the button on th
     <message>
         <source>Audio call
 Turn on your camera or share your screen</source>
-        <translation type="unfinished"></translation>
+        <translation>Zvukový hovor
+Zapněte kameru nebo sdílejte obrazovku</translation>
     </message>
     <message>
         <source>Shared screen</source>
-        <translation type="unfinished"></translation>
+        <translation>Sdílená obrazovka</translation>
     </message>
     <message>
         <source>Camera</source>
-        <translation type="unfinished"></translation>
+        <translation>Kamera</translation>
     </message>
     <message>
         <source>Choose microphone</source>
-        <translation type="unfinished"></translation>
+        <translation>Vybrat mikrofon</translation>
     </message>
     <message>
         <source>Choose camera</source>
-        <translation type="unfinished"></translation>
+        <translation>Vybrat kameru</translation>
     </message>
     <message>
         <source>HD · 2 Mbps</source>
-        <translation type="unfinished"></translation>
+        <translation>HD · 2 Mb/s</translation>
     </message>
     <message>
         <source>Balanced · 1 Mbps</source>
-        <translation type="unfinished"></translation>
+        <translation>Vyvážená · 1 Mb/s</translation>
     </message>
     <message>
         <source>Low bandwidth · 400 kbps</source>
-        <translation type="unfinished"></translation>
+        <translation>Nízký datový tok · 400 kb/s</translation>
     </message>
     <message>
         <source>Video quality</source>
-        <translation type="unfinished"></translation>
+        <translation>Kvalita videa</translation>
     </message>
     <message>
         <source>Call</source>
-        <translation type="unfinished"></translation>
+        <translation>Hovor</translation>
     </message>
     <message>
         <source>Close</source>
@@ -2246,51 +2259,51 @@ Turn on your camera or share your screen</source>
     </message>
     <message>
         <source>Close call window</source>
-        <translation type="unfinished"></translation>
+        <translation>Zavřít okno hovoru</translation>
     </message>
     <message>
         <source>Mute microphone</source>
-        <translation type="unfinished"></translation>
+        <translation>Ztlumit mikrofon</translation>
     </message>
     <message>
         <source>Unmute microphone</source>
-        <translation type="unfinished"></translation>
+        <translation>Zrušit ztlumení mikrofonu</translation>
     </message>
     <message>
         <source>Turn camera off</source>
-        <translation type="unfinished"></translation>
+        <translation>Vypnout kameru</translation>
     </message>
     <message>
         <source>Turn camera on</source>
-        <translation type="unfinished"></translation>
+        <translation>Zapnout kameru</translation>
     </message>
     <message>
         <source>Cancel screen selection</source>
-        <translation type="unfinished"></translation>
+        <translation>Zrušit výběr obrazovky</translation>
     </message>
     <message>
         <source>Cancel selected screen: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Zrušit výběr obrazovky: %1</translation>
     </message>
     <message>
         <source>Stop sharing: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Ukončit sdílení: %1</translation>
     </message>
     <message>
         <source>Share a display or window</source>
-        <translation type="unfinished"></translation>
+        <translation>Sdílet obrazovku nebo okno</translation>
     </message>
     <message>
         <source>Hide whiteboard</source>
-        <translation type="unfinished"></translation>
+        <translation>Skrýt tabuli</translation>
     </message>
     <message>
         <source>Show whiteboard</source>
-        <translation type="unfinished"></translation>
+        <translation>Zobrazit tabuli</translation>
     </message>
     <message>
         <source>End call (%1 elapsed)</source>
-        <translation type="unfinished"></translation>
+        <translation>Ukončit hovor (délka %1)</translation>
     </message>
     <message>
         <source>Cancel</source>
@@ -2298,47 +2311,47 @@ Turn on your camera or share your screen</source>
     </message>
     <message>
         <source>Cancel call</source>
-        <translation type="unfinished"></translation>
+        <translation>Zrušit hovor</translation>
     </message>
     <message>
         <source>Selecting screen…</source>
-        <translation type="unfinished"></translation>
+        <translation>Výběr obrazovky…</translation>
     </message>
     <message>
         <source>Screen selected: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Vybraná obrazovka: %1</translation>
     </message>
     <message>
         <source>Connecting screen…</source>
-        <translation type="unfinished"></translation>
+        <translation>Připojování obrazovky…</translation>
     </message>
     <message>
         <source>Sharing: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Sdílíte: %1</translation>
     </message>
     <message>
         <source>Connected</source>
-        <translation type="unfinished"></translation>
+        <translation>Připojeno</translation>
     </message>
     <message>
         <source>Connected · waiting for video</source>
-        <translation type="unfinished"></translation>
+        <translation>Připojeno · čekání na video</translation>
     </message>
     <message>
         <source>Join whiteboard</source>
-        <translation type="unfinished"></translation>
+        <translation>Připojit se k tabuli</translation>
     </message>
     <message>
         <source>Invite</source>
-        <translation type="unfinished"></translation>
+        <translation>Pozvat</translation>
     </message>
     <message>
         <source>Accept call</source>
-        <translation type="unfinished"></translation>
+        <translation>Přijmout hovor</translation>
     </message>
     <message>
         <source>Session ended</source>
-        <translation type="unfinished"></translation>
+        <translation>Relace ukončena</translation>
     </message>
     <message>
         <source>Call ended</source>
@@ -2346,23 +2359,23 @@ Turn on your camera or share your screen</source>
     </message>
     <message>
         <source>Whiteboard</source>
-        <translation type="unfinished"></translation>
+        <translation>Tabule</translation>
     </message>
     <message>
         <source>Calls are not available with this contact</source>
-        <translation type="unfinished"></translation>
+        <translation>S tímto kontaktem nelze volat</translation>
     </message>
     <message>
         <source>No devices available</source>
-        <translation type="unfinished"></translation>
+        <translation>Nejsou k dispozici žádná zařízení</translation>
     </message>
     <message>
         <source>System default (%1)</source>
-        <translation type="unfinished"></translation>
+        <translation>Výchozí zařízení systému (%1)</translation>
     </message>
     <message>
         <source>Device unavailable; using %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Zařízení není k dispozici, používá se %1</translation>
     </message>
 </context>
 <context>
@@ -2388,7 +2401,7 @@ Turn on your camera or share your screen</source>
     </message>
     <message>
         <source>You need to pass verification</source>
-        <translation type="unfinished"></translation>
+        <translation>Musíte projít ověřením</translation>
     </message>
     <message>
         <source>AccountLabel</source>
@@ -2662,6 +2675,10 @@ Opravdu zavřít toto okno?</translation>
         <source>%1 encryption is enabled</source>
         <translation>Šifrování %1 je zapnuté</translation>
     </message>
+    <message>
+        <source>Message NOT sent: %1</source>
+        <translation>Zpráva NEBYLA odeslána: %1</translation>
+    </message>
 </context>
 <context>
     <name>ChatEdit</name>
@@ -2683,7 +2700,7 @@ Opravdu zavřít toto okno?</translation>
     </message>
     <message>
         <source>Audio recording failed</source>
-        <translation type="unfinished"></translation>
+        <translation>Záznam zvuku se nezdařil</translation>
     </message>
 </context>
 <context>
@@ -2694,73 +2711,73 @@ Opravdu zavřít toto okno?</translation>
     </message>
     <message>
         <source>Reply to %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Odpovědět uživateli %1</translation>
     </message>
 </context>
 <context>
     <name>ChatTimestamp</name>
     <message>
         <source>just now</source>
-        <translation type="unfinished"></translation>
+        <translation>právě teď</translation>
     </message>
     <message>
         <source>1 minute ago</source>
-        <translation type="unfinished"></translation>
+        <translation>před 1 minutou</translation>
     </message>
     <message numerus="yes">
         <source>%n minutes ago</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
-            <numerusform></numerusform>
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>před %n minutou</numerusform>
+            <numerusform>před %n minutami</numerusform>
+            <numerusform>před %n minutami</numerusform>
         </translation>
     </message>
     <message>
         <source>1 hour ago</source>
-        <translation type="unfinished"></translation>
+        <translation>před 1 hodinou</translation>
     </message>
     <message numerus="yes">
         <source>%n hours ago</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
-            <numerusform></numerusform>
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>před %n hodinou</numerusform>
+            <numerusform>před %n hodinami</numerusform>
+            <numerusform>před %n hodinami</numerusform>
         </translation>
     </message>
     <message>
         <source>1 day ago</source>
-        <translation type="unfinished"></translation>
+        <translation>před 1 dnem</translation>
     </message>
     <message numerus="yes">
         <source>%n days ago</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
-            <numerusform></numerusform>
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>před %n dnem</numerusform>
+            <numerusform>před %n dny</numerusform>
+            <numerusform>před %n dny</numerusform>
         </translation>
     </message>
     <message>
         <source>1 month ago</source>
-        <translation type="unfinished"></translation>
+        <translation>před 1 měsícem</translation>
     </message>
     <message numerus="yes">
         <source>%n months ago</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
-            <numerusform></numerusform>
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>před %n měsícem</numerusform>
+            <numerusform>před %n měsíci</numerusform>
+            <numerusform>před %n měsíci</numerusform>
         </translation>
     </message>
     <message>
         <source>1 year ago</source>
-        <translation type="unfinished"></translation>
+        <translation>před 1 rokem</translation>
     </message>
     <message numerus="yes">
         <source>%n years ago</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
-            <numerusform></numerusform>
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>před %n rokem</numerusform>
+            <numerusform>před %n lety</numerusform>
+            <numerusform>před %n lety</numerusform>
         </translation>
     </message>
 </context>
@@ -2908,13 +2925,15 @@ Pro výměnu zpráv se používají standardní zprávy, takže tento zásuvný 
     </message>
     <message>
         <source>&lt;a href=&quot;https://psi-im.org/wiki/doku.php?id=en:plugins#chess_plugin&quot;&gt;Wiki (Online)&lt;/a&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;a href=&quot;https://psi-im.org/wiki/doku.php?id=en:plugins#chess_plugin&quot;&gt;Wiki (Online)&lt;/a&gt;</translation>
     </message>
     <message>
         <source>Play chess with your friends.
 The plugin is compatible with a similar plugin for Tkabber.
 To invite a friend for a game, you can use contact menu item or the button on the toolbar in a chat window.</source>
-        <translation type="unfinished"></translation>
+        <translation>Zahrajte si s přáteli šachy.
+Doplněk je kompatibilní s podobným doplňkem pro Tkabber.
+Přítele můžete pozvat z nabídky kontaktu nebo tlačítkem na nástrojové liště v okně chatu.</translation>
     </message>
 </context>
 <context>
@@ -3149,7 +3168,7 @@ Můžete si položky prohlédnout před tím, než je smažete.</translation>
     </message>
     <message>
         <source>&lt;a href=&quot;https://psi-im.org/wiki/doku.php?id=en:plugins#cleaner_plugin&quot;&gt;Wiki (Online)&lt;/a&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;a href=&quot;https://psi-im.org/wiki/doku.php?id=en:plugins#cleaner_plugin&quot;&gt;Wiki (Online)&lt;/a&gt;</translation>
     </message>
 </context>
 <context>
@@ -3283,83 +3302,83 @@ Můžete nastavit vše ručně, nebo si vybrat některou z předdefinovaných mo
     <name>CodeBlockWidget</name>
     <message>
         <source>Choose syntax highlighting language</source>
-        <translation type="unfinished"></translation>
+        <translation>Vybrat jazyk pro zvýraznění syntaxe</translation>
     </message>
     <message>
         <source>Code language</source>
-        <translation type="unfinished"></translation>
+        <translation>Jazyk kódu</translation>
     </message>
     <message>
         <source>Copy code</source>
-        <translation type="unfinished"></translation>
+        <translation>Kopírovat kód</translation>
     </message>
     <message>
         <source>Word wrap</source>
-        <translation type="unfinished"></translation>
+        <translation>Zalamování řádků</translation>
     </message>
     <message>
         <source>Wrap long lines</source>
-        <translation type="unfinished"></translation>
+        <translation>Zalamovat dlouhé řádky</translation>
     </message>
     <message>
         <source>Disable word wrap</source>
-        <translation type="unfinished"></translation>
+        <translation>Vypnout zalamování řádků</translation>
     </message>
     <message>
         <source>Open code in window</source>
-        <translation type="unfinished"></translation>
+        <translation>Otevřít kód v okně</translation>
     </message>
     <message>
         <source>Open code in a separate window</source>
-        <translation type="unfinished"></translation>
+        <translation>Otevřít kód v samostatném okně</translation>
     </message>
     <message>
         <source>Format</source>
-        <translation type="unfinished"></translation>
+        <translation>Formátovat</translation>
     </message>
     <message>
         <source>Format JSON or XML for reading</source>
-        <translation type="unfinished"></translation>
+        <translation>Zformátovat JSON nebo XML pro snazší čtení</translation>
     </message>
     <message>
         <source>Run</source>
-        <translation type="unfinished"></translation>
+        <translation>Spustit</translation>
     </message>
     <message>
         <source>Run received code?</source>
-        <translation type="unfinished"></translation>
+        <translation>Spustit přijatý kód?</translation>
     </message>
     <message>
         <source>Executing code from a message can read, modify or delete local data. Only continue if you have reviewed the code and trust its source.</source>
-        <translation type="unfinished"></translation>
+        <translation>Kód ze zprávy může při spuštění číst, měnit nebo mazat místní data. Pokračujte pouze v případě, že jste kód zkontrolovali a důvěřujete jeho zdroji.</translation>
     </message>
     <message>
         <source>I understand and accept the risk of running code from an unverified source.</source>
-        <translation type="unfinished"></translation>
+        <translation>Rozumím riziku spuštění kódu z neověřeného zdroje a přijímám ho.</translation>
     </message>
     <message>
         <source>Plain text</source>
-        <translation type="unfinished"></translation>
+        <translation>Prostý text</translation>
     </message>
     <message>
         <source>Syntax highlighting: %1. Click to choose another language.</source>
-        <translation type="unfinished"></translation>
+        <translation>Zvýraznění syntaxe: %1. Kliknutím vyberete jiný jazyk.</translation>
     </message>
     <message>
         <source>Format for reading (toggle original)</source>
-        <translation type="unfinished"></translation>
+        <translation>Formátovat pro snazší čtení (přepnout na originál a zpět)</translation>
     </message>
     <message>
         <source>Format available for valid JSON or XML, up to 2 MiB</source>
-        <translation type="unfinished"></translation>
+        <translation>Formátování je k dispozici pro platný JSON nebo XML do 2 MiB</translation>
     </message>
     <message>
         <source>Original</source>
-        <translation type="unfinished"></translation>
+        <translation>Originál</translation>
     </message>
     <message>
         <source>Code</source>
-        <translation type="unfinished"></translation>
+        <translation>Kód</translation>
     </message>
 </context>
 <context>
@@ -3431,7 +3450,7 @@ Pozn.: aby modul pracoval správně, Nástrojová lišta skupinového chatu mus�
     </message>
     <message>
         <source>&lt;a href=&quot;https://psi-im.org/wiki/doku.php?id=en:plugins#conference_logger_plugin&quot;&gt;Wiki (Online)&lt;/a&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;a href=&quot;https://psi-im.org/wiki/doku.php?id=en:plugins#conference_logger_plugin&quot;&gt;Wiki (Online)&lt;/a&gt;</translation>
     </message>
 </context>
 <context>
@@ -3542,11 +3561,11 @@ Pozn.: aby modul pracoval správně, Nástrojová lišta skupinového chatu mus�
     </message>
     <message>
         <source>&amp;XMPP Console</source>
-        <translation type="unfinished"></translation>
+        <translation>Konzole &amp;XMPP</translation>
     </message>
     <message>
         <source>Blocked Contacts...</source>
-        <translation type="unfinished"></translation>
+        <translation>Blokované kontakty…</translation>
     </message>
     <message>
         <source>Blocked Contacts</source>
@@ -3554,11 +3573,11 @@ Pozn.: aby modul pracoval správně, Nástrojová lišta skupinového chatu mus�
     </message>
     <message>
         <source>Server blocklist (XEP-0191)</source>
-        <translation type="unfinished"></translation>
+        <translation>Seznam blokovaných kontaktů na serveru (XEP-0191)</translation>
     </message>
     <message>
         <source>Block JID...</source>
-        <translation type="unfinished"></translation>
+        <translation>Blokovat JID…</translation>
     </message>
     <message>
         <source>Unblock</source>
@@ -3566,11 +3585,11 @@ Pozn.: aby modul pracoval správně, Nástrojová lišta skupinového chatu mus�
     </message>
     <message>
         <source>Block JID</source>
-        <translation type="unfinished"></translation>
+        <translation>Blokovat JID</translation>
     </message>
     <message>
         <source>XMPP address:</source>
-        <translation type="unfinished"></translation>
+        <translation>Adresa XMPP:</translation>
     </message>
 </context>
 <context>
@@ -3905,11 +3924,11 @@ Pokračovat?</translation>
     <name>DesktopUtil</name>
     <message>
         <source>Choose another player…</source>
-        <translation type="unfinished"></translation>
+        <translation>Vybrat jiný přehrávač…</translation>
     </message>
     <message>
         <source>External media player</source>
-        <translation type="unfinished"></translation>
+        <translation>Externí přehrávač médií</translation>
     </message>
     <message>
         <source>Player:</source>
@@ -3917,11 +3936,11 @@ Pokračovat?</translation>
     </message>
     <message>
         <source>Choose media player executable</source>
-        <translation type="unfinished"></translation>
+        <translation>Vybrat spustitelný soubor přehrávače médií</translation>
     </message>
     <message>
         <source>Could not start the media player. Choose another player and try again.</source>
-        <translation type="unfinished"></translation>
+        <translation>Přehrávač médií se nepodařilo spustit. Vyberte jiný přehrávač a zkuste to znovu.</translation>
     </message>
 </context>
 <context>
@@ -4183,7 +4202,11 @@ Pokračovat?</translation>
     <name>EDBSqLite</name>
     <message>
         <source>Unable to decrypt archived message</source>
-        <translation type="unfinished"></translation>
+        <translation>Archivovanou zprávu nelze dešifrovat</translation>
+    </message>
+    <message>
+        <source>This message was not encrypted for your device</source>
+        <translation>Tato zpráva nebyla zašifrována pro vaše zařízení</translation>
     </message>
 </context>
 <context>
@@ -4305,23 +4328,23 @@ Pokračovat?</translation>
     <name>EmojiRegistry</name>
     <message>
         <source>Smileys &amp; Emotion</source>
-        <translation type="unfinished"></translation>
+        <translation>Smajlíci &amp; emoce</translation>
     </message>
     <message>
         <source>People &amp; Body</source>
-        <translation type="unfinished"></translation>
+        <translation>Lidé &amp; tělo</translation>
     </message>
     <message>
         <source>Animals &amp; Nature</source>
-        <translation type="unfinished"></translation>
+        <translation>Zvířata &amp; příroda</translation>
     </message>
     <message>
         <source>Food &amp; Drink</source>
-        <translation type="unfinished"></translation>
+        <translation>Jídlo &amp; pití</translation>
     </message>
     <message>
         <source>Travel &amp; Places</source>
-        <translation type="unfinished"></translation>
+        <translation>Cestování &amp; místa</translation>
     </message>
     <message>
         <source>Activities</source>
@@ -4329,15 +4352,15 @@ Pokračovat?</translation>
     </message>
     <message>
         <source>Objects</source>
-        <translation type="unfinished"></translation>
+        <translation>Předměty</translation>
     </message>
     <message>
         <source>Symbols</source>
-        <translation type="unfinished"></translation>
+        <translation>Symboly</translation>
     </message>
     <message>
         <source>Flags</source>
-        <translation type="unfinished"></translation>
+        <translation>Vlajky</translation>
     </message>
 </context>
 <context>
@@ -5104,7 +5127,10 @@ Toto nastavení má účinek pouze je-li akceptovat-výchozí vypnuto.</translat
 This plugin gives you access to advanced application options, which do not have a graphical user interface.
 
 Importantly: a large part of the options are important system settings. These require extra attention and properunderstanding of the results when changing the option.</source>
-        <translation type="unfinished"></translation>
+        <translation>Tento doplněk usnadňuje změnu některých pokročilých nastavení Psi.
+Zpřístupňuje pokročilé volby aplikace, které nemají grafické uživatelské rozhraní.
+
+Upozornění: Mnohé z těchto voleb jsou důležitá systémová nastavení. Měňte je opatrně a pouze tehdy, když rozumíte důsledkům změny.</translation>
     </message>
     <message>
         <source>Allow groupchat highlight events</source>
@@ -5128,15 +5154,15 @@ Importantly: a large part of the options are important system settings. These re
     </message>
     <message>
         <source>Other Colors:</source>
-        <translation type="unfinished"></translation>
+        <translation>Další barvy:</translation>
     </message>
     <message>
         <source>&lt;a href=&quot;https://psi-im.org/wiki/doku.php?id=en:skins_css&quot;&gt;CSS for Psi&lt;/a&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;a href=&quot;https://psi-im.org/wiki/doku.php?id=en:skins_css&quot;&gt;CSS pro Psi&lt;/a&gt;</translation>
     </message>
     <message>
         <source>&lt;a href=&quot;https://psi-im.org/wiki/doku.php?id=en:plugins#extended_options_plugin&quot;&gt;Wiki (Online)&lt;/a&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;a href=&quot;https://psi-im.org/wiki/doku.php?id=en:plugins#extended_options_plugin&quot;&gt;Wiki (Online)&lt;/a&gt;</translation>
     </message>
 </context>
 <context>
@@ -5333,12 +5359,28 @@ nedostupná.  Pokud jsi za firewallem, je nutné se ujistit,
         <source>requires compliant client</source>
         <translation>vyžaduje vyhovujícího klienta</translation>
     </message>
+    <message>
+        <source>Require encrypted file transfer</source>
+        <translation>Vyžadovat šifrovaný přenos souborů</translation>
+    </message>
+    <message>
+        <source>Require an encrypted file source. In an encrypted chat, HTTP uploads remain encrypted even when this option is unchecked.</source>
+        <translation>Vyžadovat šifrovaný zdroj souboru. V šifrovaném chatu zůstává nahrávání přes HTTP šifrované i při vypnuté volbě.</translation>
+    </message>
+    <message>
+        <source>The file is unavailable for sharing</source>
+        <translation>Soubor není dostupný ke sdílení</translation>
+    </message>
 </context>
 <context>
     <name>FileShareDownloader</name>
     <message>
         <source>The file is larger than the automatic download limit</source>
-        <translation type="unfinished"></translation>
+        <translation>Soubor překračuje limit pro automatické stahování</translation>
+    </message>
+    <message>
+        <source>Media exceeds the requested size limit</source>
+        <translation>Médium překračuje požadovaný limit velikosti</translation>
     </message>
 </context>
 <context>
@@ -5358,55 +5400,75 @@ nedostupná.  Pokud jsi za firewallem, je nutné se ujistit,
         <source>Failed to publish on HttpUpload service</source>
         <translation type="vanished">Nepovedlo se publikovat na službě HttpUpload</translation>
     </message>
+    <message>
+        <source>The file is unavailable for sharing</source>
+        <translation>Soubor není dostupný ke sdílení</translation>
+    </message>
+    <message>
+        <source>The file is already being published</source>
+        <translation>Soubor se již zveřejňuje</translation>
+    </message>
+    <message>
+        <source>The file has no usable content metadata</source>
+        <translation>Soubor nemá použitelná metadata o obsahu</translation>
+    </message>
+    <message>
+        <source>No usable file source</source>
+        <translation>Žádný použitelný zdroj souboru</translation>
+    </message>
 </context>
 <context>
     <name>FileSharingMediaSave</name>
     <message>
         <source>Download source disappeared</source>
-        <translation type="unfinished"></translation>
+        <translation>Zdroj stahování již není k dispozici</translation>
     </message>
     <message>
         <source>Download failed</source>
-        <translation type="unfinished"></translation>
+        <translation>Stahování se nezdařilo</translation>
     </message>
     <message>
         <source>Download cancelled</source>
-        <translation type="unfinished"></translation>
+        <translation>Stahování zrušeno</translation>
     </message>
     <message>
         <source>Unexpected media size</source>
-        <translation type="unfinished"></translation>
+        <translation>Neočekávaná velikost média</translation>
     </message>
     <message>
         <source>Cannot read media data</source>
-        <translation type="unfinished"></translation>
+        <translation>Nelze číst multimediální data</translation>
     </message>
     <message>
         <source>Media download ended before validation</source>
-        <translation type="unfinished"></translation>
+        <translation>Stahování média skončilo před ověřením</translation>
     </message>
     <message>
         <source>Incomplete media download</source>
-        <translation type="unfinished"></translation>
+        <translation>Médium nebylo staženo celé</translation>
+    </message>
+    <message>
+        <source>Cannot start file download</source>
+        <translation>Nelze zahájit stahování souboru</translation>
     </message>
 </context>
 <context>
     <name>FileSharingPublication</name>
     <message>
         <source>Published in the private PubSub catalog</source>
-        <translation type="unfinished"></translation>
+        <translation>Zveřejněno v soukromém katalogu PubSub</translation>
     </message>
     <message>
         <source>PubSub publication failed: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Zveřejnění přes PubSub se nezdařilo: %1</translation>
     </message>
     <message>
         <source>Reusing an HTTP upload after checking its availability</source>
-        <translation type="unfinished"></translation>
+        <translation>Po ověření dostupnosti se znovu použije soubor nahraný přes HTTP</translation>
     </message>
     <message>
         <source>Could not open the file for HTTP upload</source>
-        <translation type="unfinished"></translation>
+        <translation>Soubor nelze otevřít pro nahrání přes HTTP</translation>
     </message>
     <message>
         <source>Published on HttpUpload service</source>
@@ -5415,6 +5477,42 @@ nedostupná.  Pokud jsi za firewallem, je nutné se ujistit,
     <message>
         <source>Failed to publish on HttpUpload service: %1</source>
         <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>The account is unavailable</source>
+        <translation>Účet není dostupný</translation>
+    </message>
+    <message>
+        <source>HTTP upload service is unavailable</source>
+        <translation>Služba nahrávání přes HTTP není dostupná</translation>
+    </message>
+    <message>
+        <source>Encrypted file publication is unavailable</source>
+        <translation>Zveřejňování šifrovaných souborů není dostupné</translation>
+    </message>
+    <message>
+        <source>The file is too large for encrypted HTTP upload</source>
+        <translation>Soubor je příliš velký pro šifrované nahrání přes HTTP</translation>
+    </message>
+    <message>
+        <source>Cannot read the file for encrypted upload</source>
+        <translation>Soubor nelze přečíst pro šifrované nahrání</translation>
+    </message>
+    <message>
+        <source>HTTP upload did not finish</source>
+        <translation>Nahrávání přes HTTP se nedokončilo</translation>
+    </message>
+    <message>
+        <source>HTTP upload failed: %1</source>
+        <translation>Nahrávání přes HTTP selhalo: %1</translation>
+    </message>
+    <message>
+        <source>Encrypted file sharing requires an HTTPS download URL</source>
+        <translation>Sdílení šifrovaných souborů vyžaduje adresu HTTPS pro stažení</translation>
+    </message>
+    <message>
+        <source>The encrypted HTTP URL is invalid</source>
+        <translation>Šifrovaná adresa HTTP je neplatná</translation>
     </message>
 </context>
 <context>
@@ -5673,7 +5771,15 @@ Zdůvodnění: %3</translation>
     </message>
     <message>
         <source>&lt;a href=&quot;https://psi-im.org/wiki/doku.php?id=en:plugins#content_downloader_plugin&quot;&gt;Wiki (Online)&lt;/a&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;a href=&quot;https://psi-im.org/wiki/doku.php?id=en:plugins#content_downloader_plugin&quot;&gt;Wiki (Online)&lt;/a&gt;</translation>
+    </message>
+    <message>
+        <source>Install Skin</source>
+        <translation>Nainstalovat skin</translation>
+    </message>
+    <message>
+        <source>Invalid content preview.</source>
+        <translation>Neplatný náhled obsahu.</translation>
     </message>
 </context>
 <context>
@@ -6043,19 +6149,19 @@ Zdůvodnění: %1</translation>
     </message>
     <message>
         <source>%1 is not in the room</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 není v místnosti</translation>
     </message>
     <message>
         <source>Insert nickname</source>
-        <translation type="unfinished"></translation>
+        <translation>Vložit přezdívku</translation>
     </message>
     <message>
         <source>Copy nickname</source>
-        <translation type="unfinished"></translation>
+        <translation>Kopírovat přezdívku</translation>
     </message>
     <message>
         <source>Copy last known address</source>
-        <translation type="unfinished"></translation>
+        <translation>Kopírovat poslední známou adresu</translation>
     </message>
     <message>
         <source>User Info</source>
@@ -6063,27 +6169,115 @@ Zdůvodnění: %1</translation>
     </message>
     <message>
         <source>Open Chat Window</source>
-        <translation type="unfinished"></translation>
+        <translation>Otevřít okno chatu</translation>
     </message>
     <message>
         <source>This archive cannot position messages by index. Older history remains available by scrolling.</source>
-        <translation type="unfinished"></translation>
+        <translation>Tento archiv neumožňuje vyhledat pozici zprávy podle indexu. Ke starším zprávám se dostanete posouváním.</translation>
     </message>
     <message>
         <source>Hide participants</source>
-        <translation type="unfinished"></translation>
+        <translation>Skrýt účastníky</translation>
     </message>
     <message>
         <source>Show participants</source>
-        <translation type="unfinished"></translation>
+        <translation>Zobrazit účastníky</translation>
     </message>
     <message>
         <source>Account is offline</source>
-        <translation type="unfinished"></translation>
+        <translation>Účet je offline</translation>
     </message>
     <message>
         <source>Archive response omitted the requested index</source>
-        <translation type="unfinished"></translation>
+        <translation>V odpovědi archivu chybí požadovaný index</translation>
+    </message>
+    <message>
+        <source>Could not retract a message as moderator: %1</source>
+        <translation>Zprávu se nepodařilo odvolat jako moderátor: %1</translation>
+    </message>
+    <message>
+        <source>Could not decrypt %1 message from %2: %3</source>
+        <translation>Zprávu %1 od %2 se nepodařilo dešifrovat: %3</translation>
+    </message>
+    <message>
+        <source>Encryption</source>
+        <translation>Šifrování</translation>
+    </message>
+    <message>
+        <source>The room topic was not sent: no active XMPP stream.</source>
+        <translation>Téma místnosti nebylo odesláno, protože není aktivní žádný proud XMPP.</translation>
+    </message>
+    <message>
+        <source>Keep local message history</source>
+        <translation>Uchovávat místní historii zpráv</translation>
+    </message>
+    <message>
+        <source>Store this room&apos;s messages on this device when account history logging is enabled.</source>
+        <translation>Ukládat zprávy z této místnosti do tohoto zařízení, pokud je pro účet zapnuté zaznamenávání historie.</translation>
+    </message>
+    <message>
+        <source>Cannot share files: the selected room encryption method is unavailable.</source>
+        <translation>Soubory nelze sdílet, protože zvolený způsob šifrování místnosti není dostupný.</translation>
+    </message>
+    <message>
+        <source>Encryption changed while uploading the file. Its key was not sent.</source>
+        <translation>Během nahrávání souboru se změnilo šifrování. Klíč k souboru nebyl odeslán.</translation>
+    </message>
+    <message>
+        <source>Select encryption method</source>
+        <translation>Vybrat způsob šifrování</translation>
+    </message>
+    <message>
+        <source>Encrypted file was uploaded, but the room is not ready for secure delivery. Its key was not sent.</source>
+        <translation>Šifrovaný soubor byl nahrán, ale místnost není připravena na bezpečné doručení. Klíč k souboru nebyl odeslán.</translation>
+    </message>
+    <message>
+        <source>Room membership or encryption policy changed</source>
+        <translation>Změnilo se členství v místnosti nebo pravidla šifrování</translation>
+    </message>
+    <message>
+        <source>The room is not connected</source>
+        <translation>Nejste připojeni k místnosti</translation>
+    </message>
+    <message>
+        <source>Encryption: %1</source>
+        <translation>Šifrování: %1</translation>
+    </message>
+    <message>
+        <source>Encryption: %1 (%2)</source>
+        <translation>Šifrování: %1 (%2)</translation>
+    </message>
+    <message>
+        <source>Encrypted message was NOT sent: %1</source>
+        <translation>Šifrovaná zpráva NEBYLA odeslána: %1</translation>
+    </message>
+    <message>
+        <source>The room encryption selection changed</source>
+        <translation>Zvolený způsob šifrování místnosti se změnil</translation>
+    </message>
+    <message>
+        <source>The room has no known member JIDs</source>
+        <translation>Není známa žádná adresa JID člena místnosti</translation>
+    </message>
+    <message>
+        <source>Encrypted message was NOT sent: the room encryption policy changed</source>
+        <translation>Šifrovaná zpráva NEBYLA odeslána, protože se změnila pravidla šifrování místnosti</translation>
+    </message>
+    <message>
+        <source>Encrypted message was NOT sent: no active XMPP stream</source>
+        <translation>Šifrovaná zpráva NEBYLA odeslána, protože není aktivní žádný proud XMPP</translation>
+    </message>
+    <message>
+        <source>Encrypted message was NOT sent: the room encryption session is unavailable</source>
+        <translation>Šifrovaná zpráva NEBYLA odeslána, protože šifrovací relace místnosti není dostupná</translation>
+    </message>
+    <message>
+        <source>Encrypted messages cannot be read by the following absent members because they have no published encryption devices: %1</source>
+        <translation>Tito nepřítomní členové nemohou číst šifrované zprávy, protože nezveřejnili žádná zařízení pro šifrování: %1</translation>
+    </message>
+    <message>
+        <source>Plugins</source>
+        <translation>Zásuvné moduly</translation>
     </message>
 </context>
 <context>
@@ -6098,7 +6292,15 @@ Zdůvodnění: %1</translation>
     </message>
     <message>
         <source>Room membership lost; attempting to rejoin.</source>
-        <translation type="unfinished"></translation>
+        <translation>Členství v místnosti zaniklo. Probíhá pokus o opětovný vstup.</translation>
+    </message>
+    <message>
+        <source>Room Topic</source>
+        <translation>Téma místnosti</translation>
+    </message>
+    <message>
+        <source>The room topic is not end-to-end encrypted. Send it anyway?</source>
+        <translation>Téma místnosti není chráněno koncovým šifrováním. Přesto ho odeslat?</translation>
     </message>
 </context>
 <context>
@@ -6427,7 +6629,7 @@ Hra je prohraná.</translation>
     </message>
     <message>
         <source>Show kick messages caused by some technical problems like client&apos;s connection loss for example.</source>
-        <translation type="unfinished"></translation>
+        <translation>Zobrazovat zprávy o vykázání z místnosti z technických důvodů, například při ztrátě spojení klienta.</translation>
     </message>
     <message>
         <source>Show technical kicks</source>
@@ -6566,7 +6768,7 @@ Hra je prohraná.</translation>
     </message>
     <message>
         <source>A thoroughfare within the locality, or a crossing of two thoroughfares</source>
-        <translation type="unfinished"></translation>
+        <translation>Ulice v obci nebo křižovatka dvou ulic</translation>
     </message>
     <message>
         <source>Text:</source>
@@ -6781,7 +6983,8 @@ Pro výměnu zpráv se používají standardní zprávy, takže tento zásuvný 
     <message>
         <source>Play gomoku with your friends.
 To invite a friend for a game, you can use contact menu item or the button on the toolbar in a chat window.</source>
-        <translation type="unfinished"></translation>
+        <translation>Zahrajte si s přáteli gomoku.
+Přítele můžete pozvat z nabídky kontaktu nebo tlačítkem na nástrojové liště v okně chatu.</translation>
     </message>
 </context>
 <context>
@@ -6871,7 +7074,7 @@ To invite a friend for a game, you can use contact menu item or the button on th
     </message>
     <message>
         <source>Hide participants</source>
-        <translation type="unfinished"></translation>
+        <translation>Skrýt účastníky</translation>
     </message>
 </context>
 <context>
@@ -6945,6 +7148,10 @@ To invite a friend for a game, you can use contact menu item or the button on th
         <source>Any Script</source>
         <translation>Jakýkoliv skript</translation>
     </message>
+    <message>
+        <source>The room topic is not end-to-end encrypted.</source>
+        <translation>Téma místnosti není chráněno koncovým šifrováním.</translation>
+    </message>
 </context>
 <context>
     <name>HTMLTextMenu</name>
@@ -7005,7 +7212,7 @@ To invite a friend for a game, you can use contact menu item or the button on th
     </message>
     <message>
         <source>Group chats</source>
-        <translation type="unfinished"></translation>
+        <translation>Skupinové chaty</translation>
     </message>
 </context>
 <context>
@@ -7126,6 +7333,106 @@ To invite a friend for a game, you can use contact menu item or the button on th
         <source>No matches were found</source>
         <translation>Žádně shody nenalezeny</translation>
     </message>
+    <message>
+        <source>Back to results</source>
+        <translation>Zpět k výsledkům</translation>
+    </message>
+    <message>
+        <source>Continue scanning</source>
+        <translation>Pokračovat v prohledávání</translation>
+    </message>
+    <message>
+        <source>Cancel request</source>
+        <translation>Zrušit požadavek</translation>
+    </message>
+    <message>
+        <source>Local history</source>
+        <translation>Místní historie</translation>
+    </message>
+    <message>
+        <source>Server archive</source>
+        <translation>Archiv na serveru</translation>
+    </message>
+    <message>
+        <source>Scan server archive</source>
+        <translation>Prohledat archiv na serveru</translation>
+    </message>
+    <message>
+        <source>Server archive uses advertised full-text search when available. Scan reads bounded MAM pages and matches readable messages locally.</source>
+        <translation>Pokud server nabízí fulltextové vyhledávání, archiv ho využije. Při prohledávání se přes MAM načítají stránky omezené velikosti a v čitelných zprávách se hledá místně.</translation>
+    </message>
+    <message>
+        <source>Request cancelled</source>
+        <translation>Požadavek byl zrušen</translation>
+    </message>
+    <message>
+        <source>Local history changed. Refresh to search again.</source>
+        <translation>Místní historie se změnila. Obnovte ji a zopakujte hledání.</translation>
+    </message>
+    <message>
+        <source>Account is offline. Local history is still available.</source>
+        <translation>Účet je odpojen. Místní historie je stále dostupná.</translation>
+    </message>
+    <message>
+        <source>Server archive is unavailable while offline or for this selection.</source>
+        <translation>Archiv na serveru není dostupný bez připojení nebo pro tento výběr.</translation>
+    </message>
+    <message>
+        <source>Could not discover archive capabilities: %1</source>
+        <translation>Nepodařilo se zjistit možnosti archivu: %1</translation>
+    </message>
+    <message>
+        <source>This archive does not advertise MAM.</source>
+        <translation>Tento archiv neoznamuje podporu MAM.</translation>
+    </message>
+    <message>
+        <source>Archive pagination did not advance</source>
+        <translation>Nepodařilo se přejít na další stránku archivu</translation>
+    </message>
+    <message>
+        <source>Loading server archive…</source>
+        <translation>Načítání archivu ze serveru…</translation>
+    </message>
+    <message>
+        <source>Message context</source>
+        <translation>Kontext zprávy</translation>
+    </message>
+    <message>
+        <source>%1 results loaded</source>
+        <translation>Načtené výsledky: %1</translation>
+    </message>
+    <message>
+        <source>%1 messages loaded</source>
+        <translation>Načtené zprávy: %1</translation>
+    </message>
+    <message>
+        <source>Around %1.</source>
+        <translation>Přibližně %1.</translation>
+    </message>
+    <message>
+        <source>Server full-text search cannot search encrypted message bodies.</source>
+        <translation>Fulltextové vyhledávání na serveru nedokáže prohledávat obsah šifrovaných zpráv.</translation>
+    </message>
+    <message>
+        <source>Matching readable messages locally, one bounded archive page at a time.</source>
+        <translation>Čitelné zprávy se prohledávají místně po jednotlivých stránkách archivu s omezenou velikostí.</translation>
+    </message>
+    <message>
+        <source>Some encrypted messages have no available plaintext and were not searched.</source>
+        <translation>Některé šifrované zprávy nebyly prohledány, protože jejich dešifrovaný text není dostupný.</translation>
+    </message>
+    <message>
+        <source>No new visible messages in this batch. Scroll or continue scanning.</source>
+        <translation>V této dávce nejsou žádné nové viditelné zprávy. Posuňte zobrazení nebo pokračujte v prohledávání.</translation>
+    </message>
+    <message>
+        <source>Scroll to load more.</source>
+        <translation>Posunutím načtete další.</translation>
+    </message>
+    <message>
+        <source>End of this search.</source>
+        <translation>Konec hledání.</translation>
+    </message>
 </context>
 <context>
     <name>HistoryImport</name>
@@ -7169,23 +7476,23 @@ Pokračovat?</translation>
     </message>
     <message>
         <source>Upgrade history</source>
-        <translation type="unfinished"></translation>
+        <translation>Aktualizovat historii</translation>
     </message>
     <message>
         <source>The history database needs to be upgraded. This can take some time for a large history. Psi will continue starting after the upgrade finishes. Continue?</source>
-        <translation type="unfinished"></translation>
+        <translation>Databázi historie je nutné aktualizovat. U rozsáhlé historie to může chvíli trvat. Po dokončení aktualizace bude Psi pokračovat ve spouštění. Pokračovat?</translation>
     </message>
     <message>
         <source>Upgrading history…</source>
-        <translation type="unfinished"></translation>
+        <translation>Aktualizace historie…</translation>
     </message>
     <message>
         <source>Upgrading history (record %1)…</source>
-        <translation type="unfinished"></translation>
+        <translation>Aktualizace historie (záznam %1)…</translation>
     </message>
     <message>
         <source>The history upgrade failed. Changes were rolled back; Psi cannot continue.</source>
-        <translation type="unfinished"></translation>
+        <translation>Aktualizace historie se nezdařila. Změny byly vráceny zpět. Psi nemůže pokračovat.</translation>
     </message>
 </context>
 <context>
@@ -7218,22 +7525,22 @@ V kontextovém menu nebo ve volbách zásuvného modulu můžeš vybrat nebo zru
     </message>
     <message>
         <source>&lt;a href=&quot;https://psi-im.org/wiki/doku.php?id=en:plugins#history_keeper_plugin&quot;&gt;Wiki (Online)&lt;/a&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;a href=&quot;https://psi-im.org/wiki/doku.php?id=en:plugins#history_keeper_plugin&quot;&gt;Wiki (Online)&lt;/a&gt;</translation>
     </message>
 </context>
 <context>
     <name>HistorySync</name>
     <message>
         <source>Account is offline</source>
-        <translation type="unfinished"></translation>
+        <translation>Účet je offline</translation>
     </message>
     <message>
         <source>Archive catch-up repeated a cursor</source>
-        <translation type="unfinished"></translation>
+        <translation>Při synchronizaci archivu se opakoval kurzor</translation>
     </message>
     <message>
         <source>Archive response omitted the requested index</source>
-        <translation type="unfinished"></translation>
+        <translation>V odpovědi archivu chybí požadovaný index</translation>
     </message>
     <message>
         <source>Unable to decrypt archived message</source>
@@ -7241,19 +7548,55 @@ V kontextovém menu nebo ve volbách zásuvného modulu můžeš vybrat nebo zru
     </message>
     <message>
         <source>Invalid archive page</source>
-        <translation type="unfinished"></translation>
+        <translation>Neplatná stránka archivu</translation>
     </message>
     <message>
         <source>Could not repair cached archive page</source>
-        <translation type="unfinished"></translation>
+        <translation>Stránku archivu v mezipaměti se nepodařilo opravit</translation>
     </message>
     <message>
         <source>Archive catch-up did not advance</source>
-        <translation type="unfinished"></translation>
+        <translation>Synchronizace archivu nepokročila</translation>
     </message>
     <message>
         <source>Could not persist archive page</source>
-        <translation type="unfinished"></translation>
+        <translation>Stránku archivu se nepodařilo uložit</translation>
+    </message>
+    <message>
+        <source>Could not read cached archive page</source>
+        <translation>Stránku archivu se nepodařilo načíst z mezipaměti</translation>
+    </message>
+    <message>
+        <source>Could not read cached archive message</source>
+        <translation>Zprávu z archivu se nepodařilo načíst z mezipaměti</translation>
+    </message>
+    <message>
+        <source>Invalid archive message</source>
+        <translation>Neplatná zpráva v archivu</translation>
+    </message>
+    <message>
+        <source>Invalid archive conversation</source>
+        <translation>Neplatná konverzace v archivu</translation>
+    </message>
+    <message>
+        <source>Could not check locally deleted messages</source>
+        <translation>Místně smazané zprávy se nepodařilo zkontrolovat</translation>
+    </message>
+    <message>
+        <source>Cached archive positions changed</source>
+        <translation>Pozice v archivu uložené v mezipaměti se změnily</translation>
+    </message>
+    <message>
+        <source>Server archive is unavailable while offline</source>
+        <translation>Archiv na serveru není bez připojení dostupný</translation>
+    </message>
+    <message>
+        <source>Could not read local message plaintext</source>
+        <translation>Nepodařilo se přečíst nešifrovaný text místní zprávy</translation>
+    </message>
+    <message>
+        <source>Could not persist archive search results</source>
+        <translation>Nepodařilo se uložit výsledky hledání v archivu</translation>
     </message>
 </context>
 <context>
@@ -7729,7 +8072,9 @@ V kontextovém menu nebo ve volbách zásuvného modulu můžeš vybrat nebo zru
         <source>This plugin is designed to send images to roster contacts.
 Your contact&apos;s client must be support XEP-0071: XHTML-IM and support the data:URI scheme.
 Note: To work correctly, the option options.ui.chat.central-toolbar  must be set to true.</source>
-        <translation type="unfinished"></translation>
+        <translation>Tento doplněk umožňuje posílat obrázky lidem ze seznamu kontaktů.
+Klient příjemce musí podporovat XEP-0071: XHTML-IM a schéma URI data:.
+Poznámka: Aby doplněk fungoval správně, musí být volba options.ui.chat.central-toolbar nastavena na true.</translation>
     </message>
     <message>
         <source>An image from the clipboard is sent</source>
@@ -7741,7 +8086,7 @@ Note: To work correctly, the option options.ui.chat.central-toolbar  must be set
     </message>
     <message>
         <source>&lt;a href=&quot;https://psi-im.org/wiki/doku.php?id=en:plugins#image_plugin&quot;&gt;Wiki (Online)&lt;/a&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;a href=&quot;https://psi-im.org/wiki/doku.php?id=en:plugins#image_plugin&quot;&gt;Wiki (Online)&lt;/a&gt;</translation>
     </message>
 </context>
 <context>
@@ -7938,6 +8283,18 @@ Note: To work correctly, the option options.ui.chat.central-toolbar  must be set
         <source>Status</source>
         <translation>Stav</translation>
     </message>
+    <message>
+        <source>Female</source>
+        <translation>Žena</translation>
+    </message>
+    <message>
+        <source>Gender:</source>
+        <translation>Pohlaví:</translation>
+    </message>
+    <message>
+        <source>Male</source>
+        <translation>Muž</translation>
+    </message>
 </context>
 <context>
     <name>InfoDlg</name>
@@ -8112,6 +8469,78 @@ Příčina: %1</translation>
         <source>Details</source>
         <translation>Detaily</translation>
     </message>
+    <message>
+        <source>Device</source>
+        <translation>Zařízení</translation>
+    </message>
+    <message>
+        <source>ID</source>
+        <translation>ID</translation>
+    </message>
+    <message>
+        <source>Profile</source>
+        <translation>Profil</translation>
+    </message>
+    <message>
+        <source>Trust</source>
+        <translation>Důvěra</translation>
+    </message>
+    <message>
+        <source>Fingerprint</source>
+        <translation>Otisk klíče</translation>
+    </message>
+    <message>
+        <source>Do not trust</source>
+        <translation>Nedůvěřovat</translation>
+    </message>
+    <message>
+        <source>Copy fingerprint</source>
+        <translation>Kopírovat otisk klíče</translation>
+    </message>
+    <message>
+        <source>Copy legacy fingerprint</source>
+        <translation>Kopírovat původní otisk klíče</translation>
+    </message>
+    <message>
+        <source>OMEMO</source>
+        <translation>OMEMO</translation>
+    </message>
+    <message>
+        <source>Could not save the trust decision.</source>
+        <translation>Rozhodnutí o důvěryhodnosti se nepodařilo uložit.</translation>
+    </message>
+    <message>
+        <source>This device</source>
+        <translation>Toto zařízení</translation>
+    </message>
+    <message>
+        <source>Local</source>
+        <translation>Místně</translation>
+    </message>
+    <message>
+        <source>Own key</source>
+        <translation>Vlastní klíč</translation>
+    </message>
+    <message>
+        <source>Unnamed device</source>
+        <translation>Nepojmenované zařízení</translation>
+    </message>
+    <message>
+        <source> (inactive)</source>
+        <translation> (neaktivní)</translation>
+    </message>
+    <message>
+        <source>Legacy OMEMO</source>
+        <translation>Původní OMEMO</translation>
+    </message>
+    <message>
+        <source>Could not start the vCard update.</source>
+        <translation>Nepodařilo se zahájit aktualizaci vizitky.</translation>
+    </message>
+    <message>
+        <source>The server did not confirm the update.</source>
+        <translation>Server nepotvrdil aktualizaci.</translation>
+    </message>
 </context>
 <context>
     <name>InvateDialog</name>
@@ -8215,7 +8644,7 @@ abyste si zahráli. Chce hrát %2.</translation>
     </message>
     <message>
         <source>Battleship Game Plugin - Invite</source>
-        <translation type="unfinished"></translation>
+        <translation>Lodě – pozvánka ke hře</translation>
     </message>
 </context>
 <context>
@@ -8352,7 +8781,11 @@ abyste si zahráli. Chce hrát %2.</translation>
     </message>
     <message>
         <source>Jingle file transfer is disabled</source>
-        <translation type="unfinished"></translation>
+        <translation>Přenos souborů přes Jingle je vypnutý</translation>
+    </message>
+    <message>
+        <source>Jingle download failed: %1</source>
+        <translation>Stahování přes Jingle selhalo: %1</translation>
     </message>
 </context>
 <context>
@@ -8429,7 +8862,13 @@ Currently, the plugin is able to:
 * Enable clickable @nick, *tag, #message_id and other control elements to insert them into the typing area
 
 Note: To work correctly, the option options.html.chat.render    must be set to true. </source>
-        <translation type="unfinished"></translation>
+        <translation>Tento doplněk usnadňuje práci s mikroblogovací službou Juick.
+V současnosti nabízí tyto funkce: 
+* Barevně zvýrazňuje @nick, *tag a #message_id ve zprávách od robota juick@juick.com
+* Rozpoznává &gt;citace ve zprávách
+* Kliknutím na @nick, *tag, #message_id a další ovládací prvky vložíte příslušný text do pole pro psaní zpráv
+
+Poznámka: Aby doplněk fungoval správně, musí být volba options.html.chat.render nastavena na true. </translation>
     </message>
 </context>
 <context>
@@ -8806,6 +9245,26 @@ Zdůvodnění: %1</translation>
         <source>Failed to perform operation: </source>
         <translation>Nepovedlo se provést operaci: </translation>
     </message>
+    <message>
+        <source>Room membership discovery is unavailable</source>
+        <translation>Zjišťování členství v místnosti není dostupné</translation>
+    </message>
+    <message>
+        <source>Could not retrieve the MUC membership list</source>
+        <translation>Nepodařilo se získat seznam členů místnosti MUC</translation>
+    </message>
+    <message>
+        <source>A MUC affiliation entry has no real JID</source>
+        <translation>V záznamu o členství v místnosti MUC chybí skutečná adresa JID</translation>
+    </message>
+    <message>
+        <source>Conflicting MUC affiliations for %1</source>
+        <translation>Rozporné údaje o členství %1 v místnosti MUC</translation>
+    </message>
+    <message>
+        <source>The MUC membership snapshot is no longer valid</source>
+        <translation>Získané údaje o členství v místnosti MUC již neplatí</translation>
+    </message>
 </context>
 <context>
     <name>MUCReasonsEditor</name>
@@ -8966,11 +9425,169 @@ Příchozí událost(i) od:</translation>
     </message>
     <message>
         <source>Disable Sounds</source>
-        <translation type="unfinished"></translation>
+        <translation>Vypnout zvuky</translation>
     </message>
     <message>
         <source>Enable Sounds</source>
-        <translation type="unfinished"></translation>
+        <translation>Zapnout zvuky</translation>
+    </message>
+    <message>
+        <source>CMS Signer</source>
+        <translation>Podepisování CMS</translation>
+    </message>
+    <message>
+        <source>Keyring</source>
+        <translation>Svazek klíčů</translation>
+    </message>
+    <message>
+        <source>Authorities</source>
+        <translation>Certifikační autority</translation>
+    </message>
+    <message>
+        <source>Text:</source>
+        <translation>Text:</translation>
+    </message>
+    <message>
+        <source>Signature:</source>
+        <translation>Podpis:</translation>
+    </message>
+    <message>
+        <source>&amp;Sign</source>
+        <translation>&amp;Podepsat</translation>
+    </message>
+    <message>
+        <source>&amp;Verify</source>
+        <translation>&amp;Ověřit</translation>
+    </message>
+    <message>
+        <source>&amp;File</source>
+        <translation>&amp;Soubor</translation>
+    </message>
+    <message>
+        <source>Load Identity From &amp;File...</source>
+        <translation>Načíst identitu ze &amp;souboru...</translation>
+    </message>
+    <message>
+        <source>Load Identity From &amp;Storage Device...</source>
+        <translation>Načíst identitu z úložného &amp;zařízení...</translation>
+    </message>
+    <message>
+        <source>&amp;Quit</source>
+        <translation>U&amp;končit</translation>
+    </message>
+    <message>
+        <source>About CMS Signer</source>
+        <translation>O nástroji pro podepisování CMS</translation>
+    </message>
+    <message>
+        <source>Configure &amp;PKCS#11 Modules...</source>
+        <translation>Nastavit moduly &amp;PKCS#11...</translation>
+    </message>
+    <message>
+        <source>Load &amp;Authority...</source>
+        <translation>Načíst certifikační &amp;autoritu...</translation>
+    </message>
+    <message>
+        <source>&amp;View</source>
+        <translation>&amp;Zobrazit</translation>
+    </message>
+    <message>
+        <source>Re&amp;name</source>
+        <translation>Přejme&amp;novat</translation>
+    </message>
+    <message>
+        <source>Rem&amp;ove</source>
+        <translation>&amp;Odstranit</translation>
+    </message>
+    <message>
+        <source>Open File</source>
+        <translation>Otevřít soubor</translation>
+    </message>
+    <message>
+        <source>X.509 Identities (*.p12 *.pfx)</source>
+        <translation>Identity X.509 (*.p12 *.pfx)</translation>
+    </message>
+    <message>
+        <source>X.509 Certificates (*.pem *.crt)</source>
+        <translation>Certifikáty X.509 (*.pem *.crt)</translation>
+    </message>
+    <message>
+        <source>Error</source>
+        <translation>Chyba</translation>
+    </message>
+    <message>
+        <source>Error opening certificate file.</source>
+        <translation>Chyba při otevírání souboru certifikátu.</translation>
+    </message>
+    <message>
+        <source>User added</source>
+        <translation>Uživatel byl přidán</translation>
+    </message>
+    <message>
+        <source>This signature was made by a previously unknown user, and so the user has now been added to the keyring as &quot;%1&quot;.</source>
+        <translation>Tento podpis vytvořil dosud neznámý uživatel, který byl proto přidán do svazku klíčů jako „%1“.</translation>
+    </message>
+    <message>
+        <source>No provider available supporting standard PKCS#11 configuration.</source>
+        <translation>Není dostupný poskytovatel podporující standardní nastavení PKCS#11.</translation>
+    </message>
+    <message>
+        <source>CMS Signer version %1 by Justin Karneges</source>
+        <translation>Podepisování CMS, verze %1, autor Justin Karneges</translation>
+    </message>
+    <message>
+        <source>A simple tool for creating and verifying digital signatures.</source>
+        <translation>Jednoduchý nástroj pro vytváření a ověřování digitálních podpisů.</translation>
+    </message>
+    <message>
+        <source>Using QCA version %1</source>
+        <translation>Používá se QCA verze %1</translation>
+    </message>
+    <message>
+        <source>Icons by Jason Kim</source>
+        <translation>Autor ikon: Jason Kim</translation>
+    </message>
+    <message>
+        <source>Verify</source>
+        <translation>Ověřit</translation>
+    </message>
+    <message>
+        <source>Signature verified successfully.</source>
+        <translation>Podpis byl úspěšně ověřen.</translation>
+    </message>
+    <message>
+        <source>Self-signed certificate</source>
+        <translation>Certifikát podepsaný vlastním klíčem</translation>
+    </message>
+    <message>
+        <source>&lt;qt&gt;The signature is made by an unknown user, and the certificate is self-signed.&lt;br&gt;
+&lt;br&gt;
+&lt;nobr&gt;Common Name: %1&lt;/nobr&gt;&lt;br&gt;
+&lt;nobr&gt;SHA1 Fingerprint: %2&lt;/nobr&gt;&lt;br&gt;
+&lt;br&gt;
+Trust the certificate?&lt;/qt&gt;</source>
+        <translation>&lt;qt&gt;Podpis vytvořil neznámý uživatel a certifikát je podepsán vlastním klíčem.&lt;br&gt;
+&lt;br&gt;
+&lt;nobr&gt;Obecný název: %1&lt;/nobr&gt;&lt;br&gt;
+&lt;nobr&gt;Otisk SHA1: %2&lt;/nobr&gt;&lt;br&gt;
+&lt;br&gt;
+Důvěřovat certifikátu?&lt;/qt&gt;</translation>
+    </message>
+    <message>
+        <source>No support for CMS is available.  Please install an appropriate QCA plugin, such as qca-ossl.</source>
+        <translation>Podpora CMS není dostupná. Nainstalujte vhodný modul QCA, například qca-ossl.</translation>
+    </message>
+    <message>
+        <source>About PsiMedia</source>
+        <translation>O PsiMedia</translation>
+    </message>
+    <message>
+        <source>Check for updates</source>
+        <translation>Vyhledat aktualizace</translation>
+    </message>
+    <message>
+        <source>Update Psi</source>
+        <translation>Aktualizovat Psi</translation>
     </message>
 </context>
 <context>
@@ -9034,27 +9651,27 @@ Rusko, Tambov, 2005 (denis@silversoft.net)</translation>
     </message>
     <message>
         <source>Add reaction</source>
-        <translation type="unfinished"></translation>
+        <translation>Přidat reakci</translation>
     </message>
     <message>
         <source>More actions</source>
-        <translation type="unfinished"></translation>
+        <translation>Další akce</translation>
     </message>
     <message>
         <source>Retract message</source>
-        <translation type="unfinished"></translation>
+        <translation>Odvolat zprávu</translation>
     </message>
     <message>
         <source>Archive response omitted the requested index</source>
-        <translation type="unfinished"></translation>
+        <translation>V odpovědi archivu chybí požadovaný index</translation>
     </message>
     <message>
         <source>Select message</source>
-        <translation type="unfinished"></translation>
+        <translation>Vybrat zprávu</translation>
     </message>
     <message>
         <source>Me</source>
-        <translation type="unfinished"></translation>
+        <translation>Já</translation>
     </message>
     <message>
         <source>Message</source>
@@ -9062,23 +9679,23 @@ Rusko, Tambov, 2005 (denis@silversoft.net)</translation>
     </message>
     <message>
         <source>Read</source>
-        <translation type="unfinished"></translation>
+        <translation>Přečteno</translation>
     </message>
     <message>
         <source>Delivered</source>
-        <translation type="unfinished"></translation>
+        <translation>Doručeno</translation>
     </message>
     <message>
         <source>Not encrypted</source>
-        <translation type="unfinished"></translation>
+        <translation>Nešifrováno</translation>
     </message>
     <message>
         <source>Encrypted</source>
-        <translation type="unfinished"></translation>
+        <translation>Šifrováno</translation>
     </message>
     <message>
         <source>Encrypted with %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Šifrováno pomocí %1</translation>
     </message>
     <message>
         <source>The message was corrected</source>
@@ -9090,24 +9707,25 @@ Rusko, Tambov, 2005 (denis@silversoft.net)</translation>
     </message>
     <message>
         <source>Received</source>
-        <translation type="unfinished"></translation>
+        <translation>Přijato</translation>
     </message>
     <message>
         <source>Sent</source>
-        <translation type="unfinished"></translation>
+        <translation>Odesláno</translation>
     </message>
     <message>
         <source>Unknown size</source>
-        <translation type="unfinished"></translation>
+        <translation>Neznámá velikost</translation>
     </message>
     <message>
         <source>Type: %1
 Size: %2</source>
-        <translation type="unfinished"></translation>
+        <translation>Typ: %1
+Velikost: %2</translation>
     </message>
     <message>
         <source>Download file</source>
-        <translation type="unfinished"></translation>
+        <translation>Stáhnout soubor</translation>
     </message>
     <message>
         <source>Open file</source>
@@ -9115,11 +9733,11 @@ Size: %2</source>
     </message>
     <message>
         <source>Show in file manager</source>
-        <translation type="unfinished"></translation>
+        <translation>Zobrazit ve správci souborů</translation>
     </message>
     <message>
         <source>Copy file path</source>
-        <translation type="unfinished"></translation>
+        <translation>Kopírovat cestu k souboru</translation>
     </message>
     <message>
         <source>Open in browser</source>
@@ -9127,23 +9745,23 @@ Size: %2</source>
     </message>
     <message>
         <source>Cancel download</source>
-        <translation type="unfinished"></translation>
+        <translation>Zrušit stahování</translation>
     </message>
     <message>
         <source>Could not create a temporary directory</source>
-        <translation type="unfinished"></translation>
+        <translation>Dočasný adresář se nepodařilo vytvořit</translation>
     </message>
     <message>
         <source>Contact</source>
-        <translation type="unfinished"></translation>
+        <translation>Kontakt</translation>
     </message>
     <message>
         <source>Message retracted</source>
-        <translation type="unfinished"></translation>
+        <translation>Zpráva odvolána</translation>
     </message>
     <message>
         <source>Referenced message is not available locally</source>
-        <translation type="unfinished"></translation>
+        <translation>Odkazovaná zpráva není místně dostupná</translation>
     </message>
     <message>
         <source>Quote</source>
@@ -9151,11 +9769,11 @@ Size: %2</source>
     </message>
     <message>
         <source>The message has no reply identifier assigned by its sender or room.</source>
-        <translation type="unfinished"></translation>
+        <translation>Odesílatel ani místnost nepřiřadili zprávě identifikátor pro odpověď.</translation>
     </message>
     <message>
         <source>Edit message</source>
-        <translation type="unfinished"></translation>
+        <translation>Upravit zprávu</translation>
     </message>
     <message>
         <source>Forward</source>
@@ -9163,27 +9781,87 @@ Size: %2</source>
     </message>
     <message>
         <source>Copy image</source>
-        <translation type="unfinished"></translation>
+        <translation>Kopírovat obrázek</translation>
     </message>
     <message>
         <source>View image</source>
-        <translation type="unfinished"></translation>
+        <translation>Zobrazit obrázek</translation>
     </message>
     <message>
         <source>Copy image link</source>
-        <translation type="unfinished"></translation>
+        <translation>Kopírovat odkaz na obrázek</translation>
     </message>
     <message>
         <source>Open link</source>
-        <translation type="unfinished"></translation>
+        <translation>Otevřít odkaz</translation>
     </message>
     <message>
         <source>Copy link address</source>
-        <translation type="unfinished"></translation>
+        <translation>Kopírovat adresu odkazu</translation>
     </message>
     <message>
         <source>%1 selected</source>
-        <translation type="unfinished"></translation>
+        <translation>Vybráno: %1</translation>
+    </message>
+    <message>
+        <source>Delete locally</source>
+        <translation>Smazat místně</translation>
+    </message>
+    <message>
+        <source>Remove this message from this device. Cached files are kept.</source>
+        <translation>Odstranit tuto zprávu z tohoto zařízení. Soubory v mezipaměti zůstanou zachovány.</translation>
+    </message>
+    <message>
+        <source>Remove selected messages from this device. Cached files are kept.</source>
+        <translation>Odstranit vybrané zprávy z tohoto zařízení. Soubory v mezipaměti zůstanou zachovány.</translation>
+    </message>
+    <message>
+        <source>Retract</source>
+        <translation>Odvolat</translation>
+    </message>
+    <message>
+        <source>Request retraction for eligible selected messages.</source>
+        <translation>Požádat o odvolání vybraných zpráv, které lze odvolat.</translation>
+    </message>
+    <message>
+        <source>Typing</source>
+        <translation>Píše</translation>
+    </message>
+    <message>
+        <source>Waiting for refresh</source>
+        <translation>Čekání na obnovení</translation>
+    </message>
+    <message>
+        <source>Preview image</source>
+        <translation>Náhled obrázku</translation>
+    </message>
+    <message>
+        <source>Copy file link</source>
+        <translation>Kopírovat odkaz na soubor</translation>
+    </message>
+    <message>
+        <source>Copy selected messages</source>
+        <translation>Kopírovat vybrané zprávy</translation>
+    </message>
+    <message>
+        <source>Retract messages</source>
+        <translation>Odvolat zprávy</translation>
+    </message>
+    <message>
+        <source>Only eligible messages will be retracted. Other selected messages are left unchanged.</source>
+        <translation>Odvolají se pouze zprávy, u kterých je to možné. Ostatní vybrané zprávy zůstanou beze změny.</translation>
+    </message>
+    <message>
+        <source>Clear selection</source>
+        <translation>Zrušit výběr</translation>
+    </message>
+    <message>
+        <source>Show surrounding messages</source>
+        <translation>Zobrazit okolní zprávy</translation>
+    </message>
+    <message>
+        <source>Some messages could not be loaded from local history.</source>
+        <translation>Některé zprávy se nepodařilo načíst z místní historie.</translation>
     </message>
 </context>
 <context>
@@ -9197,11 +9875,11 @@ Size: %2</source>
     <name>Mattermost::OverlayScrollBarManager</name>
     <message>
         <source>Scroll to top</source>
-        <translation type="unfinished"></translation>
+        <translation>Přejít na začátek</translation>
     </message>
     <message>
         <source>Scroll to bottom</source>
-        <translation type="unfinished"></translation>
+        <translation>Přejít na konec</translation>
     </message>
 </context>
 <context>
@@ -9223,15 +9901,15 @@ Size: %2</source>
     <name>MessagePreview</name>
     <message>
         <source>Cancel reply</source>
-        <translation type="unfinished"></translation>
+        <translation>Zrušit odpověď</translation>
     </message>
     <message>
         <source>Show less</source>
-        <translation type="unfinished"></translation>
+        <translation>Zobrazit méně</translation>
     </message>
     <message>
         <source>Show more…</source>
-        <translation type="unfinished"></translation>
+        <translation>Zobrazit více…</translation>
     </message>
 </context>
 <context>
@@ -9435,7 +10113,7 @@ Detaily: %1</translation>
     </message>
     <message>
         <source>not defined</source>
-        <translation type="unfinished"></translation>
+        <translation>nedefinováno</translation>
     </message>
 </context>
 <context>
@@ -9481,7 +10159,7 @@ Detaily: %1</translation>
     </message>
     <message>
         <source>not defined</source>
-        <translation type="unfinished"></translation>
+        <translation>nedefinováno</translation>
     </message>
 </context>
 <context>
@@ -9497,16 +10175,28 @@ Detaily: %1</translation>
         <source>Unexpected HTTP status</source>
         <translation>Neočekávaný stav HTTP</translation>
     </message>
+    <message>
+        <source>Media exceeds the requested size limit</source>
+        <translation>Médium překračuje požadovaný limit velikosti</translation>
+    </message>
+    <message>
+        <source>Cannot store encrypted media</source>
+        <translation>Šifrovaná média nelze uložit</translation>
+    </message>
+    <message>
+        <source>Cannot retain authenticated media</source>
+        <translation>Média s ověřenou pravostí nelze uchovat</translation>
+    </message>
 </context>
 <context>
     <name>NativeChatThemes</name>
     <message>
         <source>Bubble</source>
-        <translation type="unfinished"></translation>
+        <translation>Bubliny</translation>
     </message>
     <message>
         <source>Speech bubbles, your messages on the right</source>
-        <translation type="unfinished"></translation>
+        <translation>Bubliny, vaše zprávy vpravo</translation>
     </message>
     <message>
         <source>Classic</source>
@@ -9514,15 +10204,15 @@ Detaily: %1</translation>
     </message>
     <message>
         <source>Compact text layout</source>
-        <translation type="unfinished"></translation>
+        <translation>Kompaktní rozložení textu</translation>
     </message>
     <message>
         <source>Modern</source>
-        <translation type="unfinished"></translation>
+        <translation>Moderní</translation>
     </message>
     <message>
         <source>Avatars and message headers</source>
-        <translation type="unfinished"></translation>
+        <translation>Avatary a záhlaví zpráv</translation>
     </message>
 </context>
 <context>
@@ -9537,7 +10227,7 @@ Detaily: %1</translation>
     </message>
     <message>
         <source>Choose the native message layout</source>
-        <translation type="unfinished"></translation>
+        <translation>Vybrat nativní rozložení zpráv</translation>
     </message>
 </context>
 <context>
@@ -9628,7 +10318,7 @@ Tagy: %1</translation>
     </message>
     <message>
         <source>Play Noughts And Crosses (Tic-tac-toe)</source>
-        <translation type="unfinished"></translation>
+        <translation>Hrát piškvorky (3 × 3)</translation>
     </message>
 </context>
 <context>
@@ -9659,7 +10349,7 @@ Důvod: %1.</translation>
     <name>OpenPgpPlugin</name>
     <message>
         <source>Embedded Keys Manager can do only basic operations like creating, removing, exporting and importing PGP keys. This should be enough to most of users needs. For more complicated cases use special software.</source>
-        <translation type="unfinished"></translation>
+        <translation>Vestavěný správce klíčů nabízí jen základní operace, jako je vytváření, odstraňování, export a import klíčů PGP. Většině uživatelů by to mělo stačit. Pro složitější úlohy použijte specializovaný software.</translation>
     </message>
     <message>
         <source>OpenPGP encryption</source>
@@ -9667,7 +10357,7 @@ Důvod: %1.</translation>
     </message>
     <message>
         <source>OpenPGP is the most widely used encryption standard. It is extremely simple in usage:&lt;br/&gt;* Generate a key pair (public key + secret key) or choose existing one and set it in program settings.&lt;br/&gt;* Protect your secret key with a strong password and never give it to anyone.&lt;br/&gt;* Share your public key with buddies and get their public keys using any communication channel which you trust (xmpp, email, PGP keys server).&lt;br/&gt;* Enable PGP encryption in chat with you buddy and have fun the protected conversation.</source>
-        <translation type="unfinished"></translation>
+        <translation>OpenPGP je nejrozšířenější standard šifrování. Použití je velmi jednoduché:&lt;br/&gt;* Vygenerujte pár klíčů (veřejný a soukromý) nebo vyberte existující pár a nastavte ho v programu.&lt;br/&gt;* Soukromý klíč chraňte silným heslem a nikdy ho nikomu nedávejte.&lt;br/&gt;* Vyměňte si s přáteli veřejné klíče prostřednictvím důvěryhodného kanálu (XMPP, e-mail, server klíčů PGP).&lt;br/&gt;* Zapněte v chatu s přítelem šifrování PGP a užijte si zabezpečenou konverzaci.</translation>
     </message>
     <message>
         <source>OpenPGP features:&lt;br/&gt;* Offline messages.&lt;br/&gt;* File transfer. (Not supported by plugin yet.)</source>
@@ -9679,7 +10369,7 @@ Důvod: %1.</translation>
     </message>
     <message>
         <source>OpenPGP plugin uses standard command-line tool GnuPG, so attentively check that you properly installed and configured gpg and gpg-agent. For example, in your system:</source>
-        <translation type="unfinished"></translation>
+        <translation>Doplněk OpenPGP používá standardní nástroj příkazového řádku GnuPG. Pečlivě proto zkontrolujte, zda jsou gpg a gpg-agent správně nainstalované a nastavené. Například ve vašem systému:</translation>
     </message>
     <message>
         <source>1) Download and install &quot;%1&quot; from official website:</source>
@@ -9832,7 +10522,7 @@ Důvod: %1.</translation>
     </message>
     <message>
         <source>Ignore &quot;Headline&quot; events (e.g. announcements)</source>
-        <translation type="unfinished"></translation>
+        <translation>Ignorovat události typu „Headline“ (např. oznámení)</translation>
     </message>
 </context>
 <context>
@@ -9999,39 +10689,39 @@ Důvod: %1.</translation>
     </message>
     <message>
         <source>Group chat participants:</source>
-        <translation type="unfinished"></translation>
+        <translation>Účastníci skupinového chatu:</translation>
     </message>
     <message>
         <source>Group chat moderators:</source>
-        <translation type="unfinished"></translation>
+        <translation>Moderátoři skupinového chatu:</translation>
     </message>
     <message>
         <source>Group chat visitors:</source>
-        <translation type="unfinished"></translation>
+        <translation>Návštěvníci skupinového chatu:</translation>
     </message>
     <message>
         <source>Group chat contacts without role:</source>
-        <translation type="unfinished"></translation>
+        <translation>Kontakty bez role ve skupinovém chatu:</translation>
     </message>
     <message>
         <source>Desktop palette:</source>
-        <translation type="unfinished"></translation>
+        <translation>Paleta prostředí:</translation>
     </message>
     <message>
         <source>Muted color for quoted text and the vertical quote line.</source>
-        <translation type="unfinished"></translation>
+        <translation>Tlumená barva citovaného textu a svislé čáry u citace.</translation>
     </message>
     <message>
         <source>Quoted messages:</source>
-        <translation type="unfinished"></translation>
+        <translation>Citované zprávy:</translation>
     </message>
     <message>
         <source>Chat background</source>
-        <translation type="unfinished"></translation>
+        <translation>Pozadí chatu</translation>
     </message>
     <message>
         <source>Chat text</source>
-        <translation type="unfinished"></translation>
+        <translation>Text chatu</translation>
     </message>
 </context>
 <context>
@@ -10081,7 +10771,7 @@ Důvod: %1.</translation>
     </message>
     <message>
         <source>Style:</source>
-        <translation type="unfinished"></translation>
+        <translation>Styl:</translation>
     </message>
 </context>
 <context>
@@ -10156,7 +10846,7 @@ Důvod: %1.</translation>
     </message>
     <message>
         <source>Use &quot;double-click&quot; style</source>
-        <translation type="unfinished"></translation>
+        <translation>Používat dvojité kliknutí</translation>
     </message>
 </context>
 <context>
@@ -10258,7 +10948,7 @@ Důvod: %1.</translation>
     </message>
     <message>
         <source>Message time format (all themes)</source>
-        <translation type="unfinished"></translation>
+        <translation>Formát času zpráv (všechny motivy)</translation>
     </message>
 </context>
 <context>
@@ -10439,19 +11129,47 @@ Důvod: %1.</translation>
     </message>
     <message>
         <source>Download automatically in chats:</source>
-        <translation type="unfinished"></translation>
+        <translation>Automaticky stahovat v chatech:</translation>
     </message>
     <message>
         <source>Download automatically in group chats:</source>
-        <translation type="unfinished"></translation>
+        <translation>Automaticky stahovat ve skupinových chatech:</translation>
     </message>
     <message>
         <source>Display received messages in deprecated XHTML-IM formatting (XEP-0071)</source>
-        <translation type="unfinished"></translation>
+        <translation>Zobrazovat přijaté zprávy se zastaralým formátováním XHTML-IM (XEP-0071)</translation>
     </message>
     <message>
         <source>Send messages in deprecated XHTML-IM formatting (XEP-0071)</source>
-        <translation type="unfinished"></translation>
+        <translation>Odesílat zprávy se zastaralým formátováním XHTML-IM (XEP-0071)</translation>
+    </message>
+    <message>
+        <source>Show media previews in chats</source>
+        <translation>Zobrazovat náhledy médií v chatech</translation>
+    </message>
+    <message>
+        <source>Show media previews in group chats</source>
+        <translation>Zobrazovat náhledy médií ve skupinových chatech</translation>
+    </message>
+    <message>
+        <source>Incomplete shared files</source>
+        <translation>Neúplné sdílené soubory</translation>
+    </message>
+    <message>
+        <source>Delete after inactivity:</source>
+        <translation>Odstranit po nečinnosti:</translation>
+    </message>
+    <message>
+        <source> days</source>
+        <translation> d</translation>
+    </message>
+    <message>
+        <source>Delete now</source>
+        <translation>Odstranit nyní</translation>
+    </message>
+    <message>
+        <source>Delete inactive incomplete files. Files being played or downloaded are kept.</source>
+        <translation>Odstranit neaktivní neúplné soubory. Právě přehrávané nebo stahované soubory zůstanou zachovány.</translation>
     </message>
 </context>
 <context>
@@ -10897,11 +11615,11 @@ Důvod: %1.</translation>
     </message>
     <message>
         <source>Incoming call (repeated):</source>
-        <translation type="unfinished"></translation>
+        <translation>Příchozí hovor (opakovaně):</translation>
     </message>
     <message>
         <source>Calling (repeated):</source>
-        <translation type="unfinished"></translation>
+        <translation>Vytáčení (opakovaně):</translation>
     </message>
 </context>
 <context>
@@ -11733,7 +12451,7 @@ zprávy v chatu víde lidí)</translation>
     </message>
     <message>
         <source>If you use this plugin at first time, make sure that all your accounts is online and then press &quot;Update Birthdays&quot; button. It takes some time.</source>
-        <translation type="unfinished"></translation>
+        <translation>Při prvním použití doplňku se ujistěte, že jsou všechny vaše účty online, a pak klikněte na „Aktualizovat narozeniny“. Může to chvíli trvat.</translation>
     </message>
     <message>
         <source>Keys Manager</source>
@@ -11857,7 +12575,7 @@ zprávy v chatu víde lidí)</translation>
     </message>
     <message>
         <source>Attempt to reload gpg-agent config is failed. You need to restart your system to see changes in gpg-agent settings.</source>
-        <translation type="unfinished"></translation>
+        <translation>Nastavení gpg-agent se nepodařilo znovu načíst. Aby se změny projevily, restartujte systém.</translation>
     </message>
     <message>
         <source>Warning</source>
@@ -11866,7 +12584,8 @@ zprávy v chatu víde lidí)</translation>
     <message>
         <source>Attempt to save gpg-agent config is failed! Check that you have write permission for file:
 %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Nastavení gpg-agent se nepodařilo uložit! Zkontrolujte, zda máte oprávnění zapisovat do souboru:
+%1</translation>
     </message>
     <message>
         <source>Do not sign own presence status</source>
@@ -11874,31 +12593,31 @@ zprávy v chatu víde lidí)</translation>
     </message>
     <message>
         <source>&lt;a href=&quot;https://psi-im.org/wiki/doku.php?id=en:plugins#attention_plugin&quot;&gt;Wiki (Online)&lt;/a&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;a href=&quot;https://psi-im.org/wiki/doku.php?id=en:plugins#attention_plugin&quot;&gt;Wiki (Online)&lt;/a&gt;</translation>
     </message>
     <message>
         <source>&lt;a href=&quot;https://psi-im.org/wiki/doku.php?id=en:plugins#birthday_reminder_plugin&quot;&gt;Wiki (Online)&lt;/a&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;a href=&quot;https://psi-im.org/wiki/doku.php?id=en:plugins#birthday_reminder_plugin&quot;&gt;Wiki (Online)&lt;/a&gt;</translation>
     </message>
     <message>
         <source>&lt;a href=&quot;https://psi-im.org/wiki/doku.php?id=en:plugins#extended_menu_plugin&quot;&gt;Wiki (Online)&lt;/a&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;a href=&quot;https://psi-im.org/wiki/doku.php?id=en:plugins#extended_menu_plugin&quot;&gt;Wiki (Online)&lt;/a&gt;</translation>
     </message>
     <message>
         <source>&lt;a href=&quot;https://psi-im.org/wiki/doku.php?id=en:plugins#jabber_disk_plugin&quot;&gt;Wiki (Online)&lt;/a&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;a href=&quot;https://psi-im.org/wiki/doku.php?id=en:plugins#jabber_disk_plugin&quot;&gt;Wiki (Online)&lt;/a&gt;</translation>
     </message>
     <message>
         <source>&lt;a href=&quot;https://psi-im.org/wiki/doku.php?id=en:plugins#pep_change_notify_plugin&quot;&gt;Wiki (Online)&lt;/a&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;a href=&quot;https://psi-im.org/wiki/doku.php?id=en:plugins#pep_change_notify_plugin&quot;&gt;Wiki (Online)&lt;/a&gt;</translation>
     </message>
     <message>
         <source>&lt;a href=&quot;https://psi-im.org/wiki/doku.php?id=en:plugins#stop_spam_plugin&quot;&gt;Wiki (Online)&lt;/a&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;a href=&quot;https://psi-im.org/wiki/doku.php?id=en:plugins#stop_spam_plugin&quot;&gt;Wiki (Online)&lt;/a&gt;</translation>
     </message>
     <message>
         <source>&lt;a href=&quot;https://psi-im.org/wiki/doku.php?id=en:plugins#watcher_plugin&quot;&gt;Wiki (Online)&lt;/a&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;a href=&quot;https://psi-im.org/wiki/doku.php?id=en:plugins#watcher_plugin&quot;&gt;Wiki (Online)&lt;/a&gt;</translation>
     </message>
 </context>
 <context>
@@ -11991,7 +12710,7 @@ zprávy v chatu víde lidí)</translation>
     </message>
     <message>
         <source>Makes Psi ignore all incoming &quot;headline&quot; events, like announcements, etc.</source>
-        <translation type="unfinished"></translation>
+        <translation>Psi bude ignorovat všechny příchozí události typu „headline“, například oznámení.</translation>
     </message>
 </context>
 <context>
@@ -12069,15 +12788,15 @@ zprávy v chatu víde lidí)</translation>
     </message>
     <message>
         <source>Light desktop</source>
-        <translation type="unfinished"></translation>
+        <translation>Světlé prostředí</translation>
     </message>
     <message>
         <source>Dark desktop</source>
-        <translation type="unfinished"></translation>
+        <translation>Tmavé prostředí</translation>
     </message>
     <message>
         <source>Edit each palette independently. Psi automatically uses the palette matching the desktop theme.</source>
-        <translation type="unfinished"></translation>
+        <translation>Každou paletu můžete upravit zvlášť. Psi automaticky použije paletu odpovídající motivu prostředí.</translation>
     </message>
 </context>
 <context>
@@ -12247,15 +12966,15 @@ zprávy v chatu víde lidí)</translation>
     </message>
     <message>
         <source>Time (HH:mm)</source>
-        <translation type="unfinished"></translation>
+        <translation>Čas (HH:mm)</translation>
     </message>
     <message>
         <source>Relative (5 minutes ago)</source>
-        <translation type="unfinished"></translation>
+        <translation>Relativní (před 5 minutami)</translation>
     </message>
     <message>
         <source>Use one timestamp format in chats, group chats and reply previews, regardless of the message theme.</source>
-        <translation type="unfinished"></translation>
+        <translation>Používat stejný formát času v chatech, skupinových chatech a náhledech odpovědí bez ohledu na motiv zpráv.</translation>
     </message>
 </context>
 <context>
@@ -12482,11 +13201,11 @@ zprávy v chatu víde lidí)</translation>
     </message>
     <message>
         <source>Never, only when asked</source>
-        <translation type="unfinished"></translation>
+        <translation>Nikdy, pouze na vyžádání</translation>
     </message>
     <message>
         <source>Up to %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Do %1</translation>
     </message>
     <message>
         <source>Pictures, voice messages and other media from contacts in your roster, and from your own other devices, are downloaded and shown right away up to this size. Larger files and files from anyone else are downloaded only when you ask.</source>
@@ -12494,7 +13213,7 @@ zprávy v chatu víde lidí)</translation>
     </message>
     <message>
         <source>Media in group chats is downloaded and shown right away up to this size, whoever sent it. Larger files are downloaded only when you ask.</source>
-        <translation type="unfinished"></translation>
+        <translation>Média do této velikosti se ve skupinových chatech ihned stáhnou a zobrazí bez ohledu na odesílatele. Větší soubory se stáhnou jen na vyžádání.</translation>
     </message>
     <message>
         <source>If enabled, Psi will display incoming messages formatted in the style specified by the contact by using the deprecated XHTML-IM (XEP-0071)</source>
@@ -12503,6 +13222,50 @@ zprávy v chatu víde lidí)</translation>
     <message>
         <source>If enabled, Psi will send outcoming formatted messages with additional XHTML-IM (XEP-0071). Note: it&apos;s deprecated badly supported.</source>
         <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Deleting incomplete files…</source>
+        <translation>Odstraňování neúplných souborů…</translation>
+    </message>
+    <message>
+        <source>Freed %1. Files in use were kept.</source>
+        <translation>Uvolněné místo: %1. Používané soubory byly zachovány.</translation>
+    </message>
+    <message>
+        <source>Show images and inline audio and video players. When disabled, media is shown as file cards and downloaded only on request.</source>
+        <translation>Zobrazovat obrázky a vestavěné přehrávače zvuku a videa. Po vypnutí se média zobrazí jako karty souborů a stáhnou se jen na vyžádání.</translation>
+    </message>
+    <message>
+        <source>Pictures, voice messages and other media from contacts in your roster, and from your other devices, are downloaded and shown right away up to this size. Larger files and files from anyone else are downloaded only when you ask.</source>
+        <translation>Obrázky, hlasové zprávy a další média do této velikosti od lidí ze seznamu kontaktů a z vašich ostatních zařízení se ihned stáhnou a zobrazí. Větší soubory a soubory od ostatních odesílatelů se stáhnou jen na vyžádání.</translation>
+    </message>
+    <message>
+        <source>Show the number of characters in your message. This can be useful when using an SMS transport.</source>
+        <translation>Zobrazit počet znaků ve zprávě. Hodí se při používání SMS transportu.</translation>
+    </message>
+    <message>
+        <source>If enabled, Psi will display incoming messages using the contact&apos;s formatting, provided through the deprecated XHTML-IM extension (XEP-0071).</source>
+        <translation>Je-li tato volba zapnutá, Psi zobrazí přijaté zprávy s formátováním od kontaktu pomocí zastaralého rozšíření XHTML-IM (XEP-0071).</translation>
+    </message>
+    <message>
+        <source>If enabled, Psi will include formatting in outgoing messages using XHTML-IM (XEP-0071). This extension is deprecated and poorly supported.</source>
+        <translation>Je-li tato volba zapnutá, Psi přidá do odchozích zpráv formátování pomocí XHTML-IM (XEP-0071). Toto rozšíření je zastaralé a má omezenou podporu.</translation>
+    </message>
+    <message>
+        <source>Close tab</source>
+        <translation>Zavřít panel</translation>
+    </message>
+    <message>
+        <source>Detach tab</source>
+        <translation>Oddělit panel</translation>
+    </message>
+    <message>
+        <source>Do nothing</source>
+        <translation>Nedělat nic</translation>
+    </message>
+    <message>
+        <source>Hide tab</source>
+        <translation>Skrýt panel</translation>
     </message>
 </context>
 <context>
@@ -12621,7 +13384,7 @@ zprávy v chatu víde lidí)</translation>
     </message>
     <message>
         <source>Encryption methods and key management</source>
-        <translation type="unfinished"></translation>
+        <translation>Metody šifrování a správa klíčů</translation>
     </message>
     <message>
         <source>Account:</source>
@@ -12629,7 +13392,7 @@ zprávy v chatu víde lidí)</translation>
     </message>
     <message>
         <source>Review every identity before trusting it. Trusted devices can receive encrypted messages; distrusted devices are excluded.</source>
-        <translation type="unfinished"></translation>
+        <translation>Než identitě udělíte důvěru, vždy ji zkontrolujte. Důvěryhodná zařízení mohou přijímat šifrované zprávy. Nedůvěryhodná zařízení jsou vyloučena.</translation>
     </message>
     <message>
         <source>User</source>
@@ -12641,7 +13404,7 @@ zprávy v chatu víde lidí)</translation>
     </message>
     <message>
         <source>Profile</source>
-        <translation type="unfinished"></translation>
+        <translation>Profil</translation>
     </message>
     <message>
         <source>Trust</source>
@@ -12661,7 +13424,7 @@ zprávy v chatu víde lidí)</translation>
     </message>
     <message>
         <source>Known keys</source>
-        <translation type="unfinished"></translation>
+        <translation>Známé klíče</translation>
     </message>
     <message>
         <source>Current device</source>
@@ -12669,35 +13432,35 @@ zprávy v chatu víde lidí)</translation>
     </message>
     <message>
         <source>Device ID:</source>
-        <translation type="unfinished"></translation>
+        <translation>ID zařízení:</translation>
     </message>
     <message>
         <source>Device name:</source>
-        <translation type="unfinished"></translation>
+        <translation>Název zařízení:</translation>
     </message>
     <message>
         <source>Fingerprint:</source>
-        <translation type="unfinished"></translation>
+        <translation>Otisk klíče:</translation>
     </message>
     <message>
         <source>Other devices registered for this account. Retiring one removes it from the published OMEMO device lists, so it will no longer receive encrypted messages.</source>
-        <translation type="unfinished"></translation>
+        <translation>Další zařízení registrovaná k tomuto účtu. Vyřazením zařízení odstraníte ze zveřejněných seznamů zařízení OMEMO, takže už nebude přijímat šifrované zprávy.</translation>
     </message>
     <message>
         <source>Device</source>
-        <translation type="unfinished"></translation>
+        <translation>Zařízení</translation>
     </message>
     <message>
         <source>Retire device</source>
-        <translation type="unfinished"></translation>
+        <translation>Vyřadit zařízení</translation>
     </message>
     <message>
         <source>Sanitize OMEMO PEP</source>
-        <translation type="unfinished"></translation>
+        <translation>Vyčistit data OMEMO v PEP</translation>
     </message>
     <message>
         <source>Own keys</source>
-        <translation type="unfinished"></translation>
+        <translation>Vlastní klíče</translation>
     </message>
     <message>
         <source>OMEMO encryption policy</source>
@@ -12717,7 +13480,7 @@ zprávy v chatu víde lidí)</translation>
     </message>
     <message>
         <source>This is the global default for new chats. A method selected in an individual chat overrides it for that contact. New OMEMO identities always require an explicit trust decision.</source>
-        <translation type="unfinished"></translation>
+        <translation>Toto je výchozí nastavení pro všechny nové chaty. Metoda vybraná v jednotlivém chatu má pro daný kontakt přednost. U nových identit OMEMO musíte vždy výslovně rozhodnout o důvěryhodnosti.</translation>
     </message>
     <message>
         <source>Configuration</source>
@@ -12733,31 +13496,31 @@ zprávy v chatu víde lidí)</translation>
     </message>
     <message>
         <source>Checking OMEMO PEP data…</source>
-        <translation type="unfinished"></translation>
+        <translation>Kontrola dat OMEMO v PEP…</translation>
     </message>
     <message>
         <source>OMEMO</source>
-        <translation type="unfinished"></translation>
+        <translation>OMEMO</translation>
     </message>
     <message>
         <source>OMEMO PEP data has been sanitized.</source>
-        <translation type="unfinished"></translation>
+        <translation>Data OMEMO v PEP byla vyčištěna.</translation>
     </message>
     <message>
         <source>Retire OMEMO device</source>
-        <translation type="unfinished"></translation>
+        <translation>Vyřadit zařízení OMEMO</translation>
     </message>
     <message>
         <source>The selected device will stop receiving new encrypted messages. Its published bundle will remain on the server.</source>
-        <translation type="unfinished"></translation>
+        <translation>Vybrané zařízení přestane přijímat nové šifrované zprávy. Jeho zveřejněný svazek klíčů zůstane na serveru.</translation>
     </message>
     <message>
         <source>Select an account to manage its encryption settings.</source>
-        <translation type="unfinished"></translation>
+        <translation>Vyberte účet, u kterého chcete spravovat nastavení šifrování.</translation>
     </message>
     <message>
         <source>This encryption method does not provide settings for this page.</source>
-        <translation type="unfinished"></translation>
+        <translation>Tato metoda šifrování nemá na této stránce žádná nastavení.</translation>
     </message>
     <message>
         <source>Ready</source>
@@ -12765,90 +13528,110 @@ zprávy v chatu víde lidí)</translation>
     </message>
     <message>
         <source>Not set up</source>
-        <translation type="unfinished"></translation>
+        <translation>Nenastaveno</translation>
     </message>
     <message>
         <source>Available</source>
-        <translation type="unfinished"></translation>
+        <translation>K dispozici</translation>
     </message>
     <message>
         <source>No encryption methods are available for this account.</source>
-        <translation type="unfinished"></translation>
+        <translation>Pro tento účet nejsou k dispozici žádné metody šifrování.</translation>
     </message>
     <message>
         <source>Manage the selected account&apos;s encryption methods, keys and trust decisions.</source>
-        <translation type="unfinished"></translation>
+        <translation>Spravujte metody šifrování, klíče a rozhodnutí o důvěryhodnosti pro vybraný účet.</translation>
     </message>
     <message>
         <source>OMEMO is unavailable in this build.</source>
-        <translation type="unfinished"></translation>
+        <translation>V tomto sestavení není OMEMO k dispozici.</translation>
     </message>
     <message>
         <source>Set up OMEMO</source>
-        <translation type="unfinished"></translation>
+        <translation>Nastavit OMEMO</translation>
     </message>
     <message>
         <source>Save name and republish</source>
-        <translation type="unfinished"></translation>
+        <translation>Uložit název a znovu zveřejnit</translation>
     </message>
     <message>
         <source>Unnamed device</source>
-        <translation type="unfinished"></translation>
+        <translation>Nepojmenované zařízení</translation>
     </message>
     <message>
         <source>OMEMO support is not compiled in.</source>
-        <translation type="unfinished"></translation>
+        <translation>Program byl sestaven bez podpory OMEMO.</translation>
     </message>
     <message>
         <source>Could not save the trust decision.</source>
-        <translation type="unfinished"></translation>
+        <translation>Rozhodnutí o důvěryhodnosti se nepodařilo uložit.</translation>
     </message>
     <message>
         <source>Calls, whiteboards and files</source>
-        <translation type="unfinished"></translation>
+        <translation>Hovory, tabule a soubory</translation>
     </message>
     <message>
         <source>With contacts whose chat uses OMEMO: only with encryption verified by OMEMO</source>
-        <translation type="unfinished"></translation>
+        <translation>U kontaktů s chatem šifrovaným pomocí OMEMO vyžadovat šifrování ověřené pomocí OMEMO</translation>
     </message>
     <message>
         <source>The encryption keys of a call or whiteboard are confirmed with a trusted OMEMO device of the contact, and files are encrypted end to end (JET-OMEMO). Sessions that cannot be protected are refused instead of running unprotected. Contacts whose chat is not encrypted with OMEMO are not affected. Files to OMEMO contacts are encrypted whenever the contact supports it, also without this option.</source>
-        <translation type="unfinished"></translation>
+        <translation>Šifrovací klíče hovoru nebo tabule se ověřují pomocí důvěryhodného zařízení OMEMO kontaktu. Soubory se šifrují koncově (JET-OMEMO). Relace, které nelze zabezpečit, budou odmítnuty. Kontakty, s nimiž chat není šifrován pomocí OMEMO, tato volba neovlivní. Soubory pro kontakty s OMEMO se šifrují i bez této volby, pokud to kontakt podporuje.</translation>
+    </message>
+    <message>
+        <source>Published profiles:</source>
+        <translation>Zveřejněné profily:</translation>
+    </message>
+    <message>
+        <source>Psi will verify this account&apos;s OMEMO 2 device list and bundles. A broken bundle for this device will be republished. Devices with no published bundle in either profile will be removed from the device lists and will stop receiving new encrypted messages.</source>
+        <translation>Psi ověří seznam zařízení a balíčky klíčů OMEMO 2 tohoto účtu. Poškozený balíček tohoto zařízení se zveřejní znovu. Zařízení, která nemají zveřejněný balíček ani v jednom z obou profilů, budou odebrána ze seznamů zařízení a přestanou přijímat nové šifrované zprávy.</translation>
+    </message>
+    <message>
+        <source>Manage OMEMO devices and publication</source>
+        <translation>Spravovat zařízení a zveřejňování klíčů OMEMO</translation>
+    </message>
+    <message>
+        <source>%1 — %2</source>
+        <translation>%1 — %2</translation>
+    </message>
+    <message>
+        <source>No encryption settings are available for this account.</source>
+        <translation>Pro tento účet nejsou dostupná žádná nastavení šifrování.</translation>
     </message>
 </context>
 <context>
     <name>OptionsTabServerless</name>
     <message>
         <source>Serverless</source>
-        <translation type="unfinished"></translation>
+        <translation>Bez serveru</translation>
     </message>
     <message>
         <source>Chat on the local network without a server</source>
-        <translation type="unfinished"></translation>
+        <translation>Chat v místní síti bez serveru</translation>
     </message>
     <message>
         <source>Discover and chat with people on the selected local network using Bonjour / XEP-0174. Messages currently use unencrypted, unauthenticated connections. Enable this only on a network you trust.</source>
-        <translation type="unfinished"></translation>
+        <translation>Vyhledávejte lidi ve vybrané místní síti a chatujte s nimi pomocí Bonjour / XEP-0174. Zprávy se zatím přenášejí nešifrovaným spojením bez ověření totožnosti. Zapínejte pouze v síti, které důvěřujete.</translation>
     </message>
     <message>
         <source>Enable serverless messaging</source>
-        <translation type="unfinished"></translation>
+        <translation>Povolit zasílání zpráv bez serveru</translation>
     </message>
     <message>
         <source>Serverless messaging is unavailable: this Iris build does not include JDNS support.</source>
-        <translation type="unfinished"></translation>
+        <translation>Zasílání zpráv bez serveru není k dispozici: toto sestavení Iris neobsahuje podporu JDNS.</translation>
     </message>
     <message>
         <source>Local network account</source>
-        <translation type="unfinished"></translation>
+        <translation>Účet pro místní síť</translation>
     </message>
     <message>
         <source>Display name:</source>
-        <translation type="unfinished"></translation>
+        <translation>Zobrazované jméno:</translation>
     </message>
     <message>
         <source>Local address:</source>
-        <translation type="unfinished"></translation>
+        <translation>Místní adresa:</translation>
     </message>
     <message>
         <source>Refresh</source>
@@ -12856,7 +13639,7 @@ zprávy v chatu víde lidí)</translation>
     </message>
     <message>
         <source>Network interface:</source>
-        <translation type="unfinished"></translation>
+        <translation>Síťové rozhraní:</translation>
     </message>
     <message>
         <source>Automatic</source>
@@ -12864,15 +13647,15 @@ zprávy v chatu víde lidí)</translation>
     </message>
     <message>
         <source>Leave Automatic unless a firewall requires a fixed TCP listening port.</source>
-        <translation type="unfinished"></translation>
+        <translation>Ponechte automatické nastavení, pokud firewall nevyžaduje pevný port TCP pro příchozí spojení.</translation>
     </message>
     <message>
         <source>Listening port:</source>
-        <translation type="unfinished"></translation>
+        <translation>Port pro příchozí spojení:</translation>
     </message>
     <message>
         <source>Connect automatically when Psi starts</source>
-        <translation type="unfinished"></translation>
+        <translation>Automaticky se připojit při spuštění Psi</translation>
     </message>
     <message>
         <source>Status:</source>
@@ -12880,19 +13663,19 @@ zprávy v chatu víde lidí)</translation>
     </message>
     <message>
         <source>Automatic (active local network)</source>
-        <translation type="unfinished"></translation>
+        <translation>Automaticky (aktivní místní síť)</translation>
     </message>
     <message>
         <source>%1 (%2)</source>
-        <translation type="unfinished">%1 (%2)</translation>
+        <translation>%1 (%2)</translation>
     </message>
     <message>
         <source>%1 (unavailable)</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 (nedostupné)</translation>
     </message>
     <message>
         <source>Assigned when enabled</source>
-        <translation type="unfinished"></translation>
+        <translation>Přidělí se po zapnutí</translation>
     </message>
     <message>
         <source>Disabled</source>
@@ -12900,11 +13683,11 @@ zprávy v chatu víde lidí)</translation>
     </message>
     <message>
         <source>Online on the local network</source>
-        <translation type="unfinished"></translation>
+        <translation>Online v místní síti</translation>
     </message>
     <message>
         <source>Announcing on the local network…</source>
-        <translation type="unfinished"></translation>
+        <translation>Oznamování přítomnosti v místní síti…</translation>
     </message>
     <message>
         <source>Offline</source>
@@ -12912,7 +13695,7 @@ zprávy v chatu víde lidí)</translation>
     </message>
     <message>
         <source>Local network</source>
-        <translation type="unfinished"></translation>
+        <translation>Místní síť</translation>
     </message>
 </context>
 <context>
@@ -13024,7 +13807,7 @@ zprávy v chatu víde lidí)</translation>
     </message>
     <message>
         <source>Makes Psi automatically set your status to &quot;offline&quot; if your computer is idle for the specified amount of time.  This will disconnect you from the XMPP server.</source>
-        <translation type="unfinished"></translation>
+        <translation>Po zadané době nečinnosti počítače Psi automaticky nastaví váš stav na „offline“. Tím vás odpojí od serveru XMPP.</translation>
     </message>
 </context>
 <context>
@@ -13083,7 +13866,7 @@ zprávy v chatu víde lidí)</translation>
     </message>
     <message>
         <source>XMPP allows you to put extended status messages on all status types.  Normally, Psi does not prompt you for an extended message when you set your status to &quot;online&quot;.  Check this option if you want to have this prompt.</source>
-        <translation type="unfinished"></translation>
+        <translation>V XMPP můžete ke každému stavu přidat vlastní zprávu. Při přechodu do stavu „online“ se na ni Psi běžně neptá. Chcete-li zprávu zadávat i v tomto případě, zaškrtněte tuto volbu.</translation>
     </message>
 </context>
 <context>
@@ -13139,7 +13922,7 @@ zprávy v chatu víde lidí)</translation>
     </message>
     <message>
         <source>Server accounts</source>
-        <translation type="unfinished"></translation>
+        <translation>Účty na serverech</translation>
     </message>
 </context>
 <context>
@@ -13388,7 +14171,7 @@ zprávy v chatu víde lidí)</translation>
     </message>
     <message>
         <source>&lt;b&gt;Attention!&lt;/b&gt; Thoughtless usage of Client Switcher Plugin may cause to inability of using OMEMO and OpenPGP encryption. Use functions of this plugin very carefully...</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;b&gt;Pozor!&lt;/b&gt; Neuvážené použití doplňku Client Switcher může znemožnit šifrování pomocí OMEMO a OpenPGP. Funkce tohoto doplňku používejte velmi opatrně…</translation>
     </message>
     <message>
         <source>OS version</source>
@@ -13396,15 +14179,15 @@ zprávy v chatu víde lidí)</translation>
     </message>
     <message>
         <source>&lt;a href=&quot;https://psi-im.org/wiki/doku.php?id=en:plugins#screenshot_plugin&quot;&gt;Wiki (Online)&lt;/a&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;a href=&quot;https://psi-im.org/wiki/doku.php?id=en:plugins#screenshot_plugin&quot;&gt;Wiki (Online)&lt;/a&gt;</translation>
     </message>
     <message>
         <source>&lt;a href=&quot;https://psi-im.org/wiki/doku.php?id=en:plugins#client_switcher_plugin&quot;&gt;Wiki (Online)&lt;/a&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;a href=&quot;https://psi-im.org/wiki/doku.php?id=en:plugins#client_switcher_plugin&quot;&gt;Wiki (Online)&lt;/a&gt;</translation>
     </message>
     <message>
         <source>&lt;a href=&quot;https://psi-im.org/wiki/doku.php?id=en:plugins#video_status_changer_plugin&quot;&gt;Wiki (Online)&lt;/a&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;a href=&quot;https://psi-im.org/wiki/doku.php?id=en:plugins#video_status_changer_plugin&quot;&gt;Wiki (Online)&lt;/a&gt;</translation>
     </message>
 </context>
 <context>
@@ -13615,6 +14398,10 @@ Prosím vlož svou heslovací frázi:</translation>
         <source>This plugin has no user configurable options</source>
         <translation>Tento zásuvný modul nemá žádné uživatelem nastavitelné volby</translation>
     </message>
+    <message>
+        <source>The plugin message was not sent without encryption.</source>
+        <translation>Zpráva modulu nebyla odeslána, protože ji nebylo možné zašifrovat.</translation>
+    </message>
 </context>
 <context>
     <name>PluginWindow</name>
@@ -13804,11 +14591,11 @@ Prosím vlož svou heslovací frázi:</translation>
     </message>
     <message>
         <source>You Won!</source>
-        <translation type="unfinished"></translation>
+        <translation>Vyhráli jste!</translation>
     </message>
     <message>
         <source>You Lost.</source>
-        <translation type="unfinished"></translation>
+        <translation>Prohráli jste.</translation>
     </message>
 </context>
 <context>
@@ -14072,7 +14859,7 @@ Prosím vlož svou heslovací frázi:</translation>
     <name>ProfileItemDelegate</name>
     <message>
         <source>Delete profile</source>
-        <translation type="unfinished"></translation>
+        <translation>Smazat profil</translation>
     </message>
 </context>
 <context>
@@ -14285,31 +15072,31 @@ Zatrhni pole &lt;i&gt;Zapnout Emotikony&lt;/i&gt; pro zobrazení text např. &lt
     </message>
     <message>
         <source>Profiles</source>
-        <translation type="unfinished"></translation>
+        <translation>Profily</translation>
     </message>
     <message>
         <source>New profile</source>
-        <translation type="unfinished"></translation>
+        <translation>Nový profil</translation>
     </message>
     <message>
         <source>Add profile</source>
-        <translation type="unfinished"></translation>
+        <translation>Přidat profil</translation>
     </message>
     <message>
         <source>Startup and language</source>
-        <translation type="unfinished"></translation>
+        <translation>Spuštění a jazyk</translation>
     </message>
     <message>
         <source>&amp;Automatically open this profile on startup</source>
-        <translation type="unfinished"></translation>
+        <translation>Při spuštění &amp;automaticky otevřít tento profil</translation>
     </message>
     <message>
         <source>The last opened profile will be used.</source>
-        <translation type="unfinished"></translation>
+        <translation>Použije se naposledy otevřený profil.</translation>
     </message>
     <message>
         <source>Application language:</source>
-        <translation type="unfinished"></translation>
+        <translation>Jazyk aplikace:</translation>
     </message>
 </context>
 <context>
@@ -14328,35 +15115,35 @@ Zatrhni pole &lt;i&gt;Zapnout Emotikony&lt;/i&gt; pro zobrazení text např. &lt
     </message>
     <message>
         <source>Double-click or press F2 to rename a profile. Press Delete to remove it.</source>
-        <translation type="unfinished"></translation>
+        <translation>Profil přejmenujete dvojitým kliknutím nebo klávesou F2. Klávesou Delete ho odstraníte.</translation>
     </message>
     <message>
         <source>Choose the application language. This setting applies to all profiles.</source>
-        <translation type="unfinished"></translation>
+        <translation>Vyberte jazyk aplikace. Toto nastavení platí pro všechny profily.</translation>
     </message>
     <message>
         <source>Open the selected profile automatically the next time Psi starts.</source>
-        <translation type="unfinished"></translation>
+        <translation>Při příštím spuštění Psi automaticky otevřít vybraný profil.</translation>
     </message>
     <message>
         <source>Unable to create this profile. Check folder permissions.</source>
-        <translation type="unfinished"></translation>
+        <translation>Profil nelze vytvořit. Zkontrolujte oprávnění ke složce.</translation>
     </message>
     <message>
         <source>Profile created, but its default options could not be saved.</source>
-        <translation type="unfinished"></translation>
+        <translation>Profil byl vytvořen, ale jeho výchozí nastavení se nepodařilo uložit.</translation>
     </message>
     <message>
         <source>Profile names may contain only letters and numbers.</source>
-        <translation type="unfinished"></translation>
+        <translation>Názvy profilů mohou obsahovat pouze písmena a číslice.</translation>
     </message>
     <message>
         <source>A profile with this name already exists.</source>
-        <translation type="unfinished"></translation>
+        <translation>Profil s tímto názvem již existuje.</translation>
     </message>
     <message>
         <source>Unable to rename the profile. Check folder permissions.</source>
-        <translation type="unfinished"></translation>
+        <translation>Profil nelze přejmenovat. Zkontrolujte oprávnění ke složce.</translation>
     </message>
     <message>
         <source>Delete Profile</source>
@@ -14366,11 +15153,13 @@ Zatrhni pole &lt;i&gt;Zapnout Emotikony&lt;/i&gt; pro zobrazení text např. &lt
         <source>Delete profile &quot;%1&quot;?
 
 All of its message history, settings, and cached files will be deleted.</source>
-        <translation type="unfinished"></translation>
+        <translation>Smazat profil „%1“?
+
+Smaže se celá historie zpráv tohoto profilu, jeho nastavení i soubory v mezipaměti.</translation>
     </message>
     <message>
         <source>Unable to delete the profile completely. Check folder permissions.</source>
-        <translation type="unfinished"></translation>
+        <translation>Profil nelze zcela smazat. Zkontrolujte oprávnění ke složce.</translation>
     </message>
 </context>
 <context>
@@ -14425,23 +15214,23 @@ All of its message history, settings, and cached files will be deleted.</source>
     </message>
     <message>
         <source>DNS through the proxy</source>
-        <translation type="unfinished"></translation>
+        <translation>DNS přes proxy</translation>
     </message>
     <message>
         <source>Remote DNS:</source>
-        <translation type="unfinished"></translation>
+        <translation>Vzdálené DNS:</translation>
     </message>
     <message>
         <source>DoH URL:</source>
-        <translation type="unfinished"></translation>
+        <translation>URL pro DoH:</translation>
     </message>
     <message>
         <source>DNS server:</source>
-        <translation type="unfinished"></translation>
+        <translation>Server DNS:</translation>
     </message>
     <message>
         <source>Test DNS...</source>
-        <translation type="unfinished"></translation>
+        <translation>Otestovat DNS…</translation>
     </message>
 </context>
 <context>
@@ -14483,15 +15272,15 @@ All of its message history, settings, and cached files will be deleted.</source>
     </message>
     <message>
         <source>DNS over HTTPS</source>
-        <translation type="unfinished"></translation>
+        <translation>DNS přes HTTPS</translation>
     </message>
     <message>
         <source>DNS over TCP</source>
-        <translation type="unfinished"></translation>
+        <translation>DNS přes TCP</translation>
     </message>
     <message>
         <source>A DNS server reached through this proxy. Accounts that use the proxy can look up their server with it (remote SRV lookup), so that no DNS query leaves this computer.</source>
-        <translation type="unfinished"></translation>
+        <translation>Server DNS dostupný přes tuto proxy. Účty používající tuto proxy mohou jeho prostřednictvím vyhledat svůj server (vzdálené vyhledávání záznamů SRV), takže z počítače neodcházejí přímé dotazy DNS.</translation>
     </message>
 </context>
 <context>
@@ -14502,31 +15291,31 @@ All of its message history, settings, and cached files will be deleted.</source>
     </message>
     <message>
         <source>Test proxy DNS</source>
-        <translation type="unfinished"></translation>
+        <translation>Otestovat DNS přes proxy</translation>
     </message>
     <message>
         <source>Invalid proxy host or port.</source>
-        <translation type="unfinished"></translation>
+        <translation>Neplatný hostitel nebo port proxy serveru.</translation>
     </message>
     <message>
         <source>Invalid DNS server address.</source>
-        <translation type="unfinished"></translation>
+        <translation>Neplatná adresa serveru DNS.</translation>
     </message>
     <message>
         <source>XMPP domain to look up:</source>
-        <translation type="unfinished"></translation>
+        <translation>Hledaná doména XMPP:</translation>
     </message>
     <message>
         <source>No XMPP server was found.</source>
-        <translation type="unfinished"></translation>
+        <translation>Nebyl nalezen žádný server XMPP.</translation>
     </message>
     <message>
         <source>No SRV, the domain:</source>
-        <translation type="unfinished"></translation>
+        <translation>Bez záznamu SRV, doména:</translation>
     </message>
     <message>
         <source>SRV %1:</source>
-        <translation type="unfinished"></translation>
+        <translation>SRV %1:</translation>
     </message>
 </context>
 <context>
@@ -14902,19 +15691,19 @@ Důvod: %1.</translation>
     </message>
     <message>
         <source>Keychain failure</source>
-        <translation type="unfinished"></translation>
+        <translation>Chyba klíčenky</translation>
     </message>
     <message>
         <source>Psi switched to the internal password storage because system password manager is unavailable (%s).</source>
-        <translation type="unfinished"></translation>
+        <translation>Psi přešlo na interní úložiště hesel, protože systémový správce hesel není dostupný (%s).</translation>
     </message>
     <message>
         <source>The selected encryption method &apos;%1&apos; is not available.</source>
-        <translation type="unfinished"></translation>
+        <translation>Vybraná metoda šifrování „%1“ není k dispozici.</translation>
     </message>
     <message>
         <source>The selected encryption session is unavailable.</source>
-        <translation type="unfinished"></translation>
+        <translation>Vybraná šifrovací relace není k dispozici.</translation>
     </message>
     <message>
         <source>The chat could not create an encryption session.</source>
@@ -14922,19 +15711,19 @@ Důvod: %1.</translation>
     </message>
     <message>
         <source>The chat encryption session was closed before the message could be retried.</source>
-        <translation type="unfinished"></translation>
+        <translation>Šifrovací relace chatu skončila dříve, než bylo možné zprávu znovu odeslat.</translation>
     </message>
     <message>
         <source>Encryption failed: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Šifrování se nezdařilo: %1</translation>
     </message>
     <message>
         <source>Bookmark synchronization failed</source>
-        <translation type="unfinished"></translation>
+        <translation>Synchronizace záložek se nezdařila</translation>
     </message>
     <message>
         <source>Serverless delivery failed</source>
-        <translation type="unfinished"></translation>
+        <translation>Doručení bez serveru se nezdařilo</translation>
     </message>
     <message>
         <source>Unsupported</source>
@@ -14942,7 +15731,37 @@ Důvod: %1.</translation>
     </message>
     <message>
         <source>Group chat whiteboards are not supported yet.</source>
-        <translation type="unfinished"></translation>
+        <translation>Tabule ve skupinových chatech zatím nejsou podporovány.</translation>
+    </message>
+    <message>
+        <source>No authenticated real JID for historical MUC sender %1</source>
+        <translation>Pro odesílatele %1 z historie místnosti není ověřena skutečná adresa JID</translation>
+    </message>
+    <message>
+        <source>Could not read cached room message</source>
+        <translation>Zprávu z místnosti se nepodařilo přečíst z mezipaměti</translation>
+    </message>
+    <message>
+        <source>Cannot create a room history decryption session</source>
+        <translation>Nelze vytvořit relaci pro dešifrování historie místnosti</translation>
+    </message>
+    <message>
+        <source>The encrypted file key was not sent without encryption.</source>
+        <translation>Klíč k šifrovanému souboru nebyl odeslán, protože jej nebylo možné zašifrovat.</translation>
+    </message>
+    <message>
+        <source>Message NOT sent: %1</source>
+        <translation>Zpráva NEBYLA odeslána: %1</translation>
+    </message>
+    <message>
+        <source>Avatar</source>
+        <translation>Avatar</translation>
+    </message>
+    <message>
+        <source>Unable to update the avatar for %1.
+%2</source>
+        <translation>Nepodařilo se aktualizovat avatar pro %1.
+%2</translation>
     </message>
 </context>
 <context>
@@ -15477,15 +16296,15 @@ Důvod: %1.</translation>
     </message>
     <message>
         <source>Manage Accounts</source>
-        <translation type="unfinished"></translation>
+        <translation>Spravovat účty</translation>
     </message>
     <message>
         <source>&amp;Manage Accounts</source>
-        <translation type="unfinished"></translation>
+        <translation>&amp;Spravovat účty</translation>
     </message>
     <message>
         <source>&amp;XMPP Console</source>
-        <translation type="unfinished"></translation>
+        <translation>Konzole &amp;XMPP</translation>
     </message>
     <message>
         <source>Paste and Send</source>
@@ -15494,6 +16313,14 @@ Důvod: %1.</translation>
     <message>
         <source>Encryption</source>
         <translation>Šifrování</translation>
+    </message>
+    <message>
+        <source>About PsiMedia</source>
+        <translation>O PsiMedia</translation>
+    </message>
+    <message>
+        <source>About Psi&amp;Media</source>
+        <translation>O Psi&amp;Media</translation>
     </message>
 </context>
 <context>
@@ -15606,11 +16433,11 @@ Důvod: %1.</translation>
     </message>
     <message>
         <source>Encryption: %1 (unavailable for this contact)</source>
-        <translation type="unfinished"></translation>
+        <translation>Šifrování: %1 (pro tento kontakt není k dispozici)</translation>
     </message>
     <message>
         <source>Encryption: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Šifrování: %1</translation>
     </message>
     <message>
         <source>No encryption</source>
@@ -15618,39 +16445,39 @@ Důvod: %1.</translation>
     </message>
     <message>
         <source>This encryption method is not available for the selected resource.</source>
-        <translation type="unfinished"></translation>
+        <translation>Pro vybraný zdroj není tato metoda šifrování k dispozici.</translation>
     </message>
     <message>
         <source>OpenPGP management</source>
-        <translation type="unfinished"></translation>
+        <translation>Správa OpenPGP</translation>
     </message>
     <message>
         <source>OMEMO devices and fingerprints…</source>
-        <translation type="unfinished"></translation>
+        <translation>Zařízení OMEMO a otisky klíčů…</translation>
     </message>
     <message>
         <source>Own device: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Vlastní zařízení: %1</translation>
     </message>
     <message>
         <source>Own fingerprint: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Otisk vlastního klíče: %1</translation>
     </message>
     <message>
         <source>No remote OMEMO devices are known yet.</source>
-        <translation type="unfinished"></translation>
+        <translation>Zatím nejsou známa žádná vzdálená zařízení OMEMO.</translation>
     </message>
     <message>
         <source>Remote devices:</source>
-        <translation type="unfinished"></translation>
+        <translation>Vzdálená zařízení:</translation>
     </message>
     <message>
         <source>distrusted</source>
-        <translation type="unfinished"></translation>
+        <translation>nedůvěryhodné</translation>
     </message>
     <message>
         <source>undecided</source>
-        <translation type="unfinished"></translation>
+        <translation>nerozhodnuto</translation>
     </message>
     <message>
         <source>trusted</source>
@@ -15658,7 +16485,7 @@ Důvod: %1.</translation>
     </message>
     <message>
         <source>OMEMO devices</source>
-        <translation type="unfinished"></translation>
+        <translation>Zařízení OMEMO</translation>
     </message>
     <message>
         <source>Encryption</source>
@@ -15666,15 +16493,15 @@ Důvod: %1.</translation>
     </message>
     <message>
         <source>Account is offline</source>
-        <translation type="unfinished"></translation>
+        <translation>Účet je offline</translation>
     </message>
     <message>
         <source>Archive response omitted the requested index</source>
-        <translation type="unfinished"></translation>
+        <translation>V odpovědi archivu chybí požadovaný index</translation>
     </message>
     <message>
         <source>This archive cannot position messages by index. Older history remains available by scrolling.</source>
-        <translation type="unfinished"></translation>
+        <translation>Tento archiv neumožňuje vyhledat pozici zprávy podle indexu. Ke starším zprávám se dostanete posouváním.</translation>
     </message>
     <message>
         <source>Voice Call</source>
@@ -15682,11 +16509,51 @@ Důvod: %1.</translation>
     </message>
     <message>
         <source>Whiteboard</source>
-        <translation type="unfinished"></translation>
+        <translation>Tabule</translation>
     </message>
     <message>
         <source>Whiteboard only</source>
-        <translation type="unfinished"></translation>
+        <translation>Pouze tabule</translation>
+    </message>
+    <message>
+        <source>Delete locally</source>
+        <translation>Smazat místně</translation>
+    </message>
+    <message>
+        <source>Could not delete this message locally. Refresh history and try again.</source>
+        <translation>Zprávu se nepodařilo místně smazat. Obnovte historii a zkuste to znovu.</translation>
+    </message>
+    <message>
+        <source>Cannot share files: the selected encryption method is unavailable.</source>
+        <translation>Soubory nelze sdílet, protože zvolený způsob šifrování není dostupný.</translation>
+    </message>
+    <message>
+        <source>Encryption changed while uploading the file. Its key was not sent.</source>
+        <translation>Během nahrávání souboru se změnilo šifrování. Klíč k souboru nebyl odeslán.</translation>
+    </message>
+    <message>
+        <source>Select encryption method</source>
+        <translation>Vybrat způsob šifrování</translation>
+    </message>
+    <message>
+        <source>The encrypted file was uploaded, but secure delivery is unavailable. Its key was not sent.</source>
+        <translation>Šifrovaný soubor byl nahrán, ale bezpečné doručení není dostupné. Klíč k souboru nebyl odeslán.</translation>
+    </message>
+    <message>
+        <source>The chat changed while sending the file. Remaining messages were not sent.</source>
+        <translation>Během odesílání souboru se chat změnil. Zbývající zprávy nebyly odeslány.</translation>
+    </message>
+    <message>
+        <source>Devices and fingerprints…</source>
+        <translation>Zařízení a otisky klíčů…</translation>
+    </message>
+    <message>
+        <source>OMEMO</source>
+        <translation>OMEMO</translation>
+    </message>
+    <message>
+        <source>OpenPGP</source>
+        <translation>OpenPGP</translation>
     </message>
 </context>
 <context>
@@ -15799,7 +16666,7 @@ Důvod: %1.</translation>
     </message>
     <message>
         <source>Quit the application</source>
-        <translation type="unfinished"></translation>
+        <translation>Ukončit aplikaci</translation>
     </message>
 </context>
 <context>
@@ -15898,11 +16765,11 @@ Migrace je možná s Psi-0.15</translation>
     </message>
     <message>
         <source>Unable to load &quot;%1&quot; theme! Please make sure Psi is properly installed.</source>
-        <translation type="unfinished"></translation>
+        <translation>Motiv „%1“ nelze načíst! Zkontrolujte, zda je Psi správně nainstalováno.</translation>
     </message>
     <message>
         <source>Forward...</source>
-        <translation type="unfinished"></translation>
+        <translation>Přeposlat…</translation>
     </message>
     <message>
         <source>Forward</source>
@@ -16140,11 +17007,11 @@ Migrace je možná s Psi-0.15</translation>
     </message>
     <message>
         <source>Call &amp;To</source>
-        <translation type="unfinished"></translation>
+        <translation>&amp;Zavolat</translation>
     </message>
     <message>
         <source>&amp;Whiteboard</source>
-        <translation type="unfinished"></translation>
+        <translation>&amp;Tabule</translation>
     </message>
 </context>
 <context>
@@ -16163,30 +17030,30 @@ Migrace je možná s Psi-0.15</translation>
     </message>
     <message>
         <source>Decline</source>
-        <translation type="unfinished"></translation>
+        <translation>Odmítnout</translation>
     </message>
 </context>
 <context>
     <name>PsiEncryptionController</name>
     <message>
         <source>Decryption failed: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Dešifrování se nezdařilo: %1</translation>
     </message>
     <message>
         <source>Could not prepare session recovery: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Obnovení relace se nepodařilo připravit: %1</translation>
     </message>
     <message>
         <source>Session recovery was not offered because the sending device is unavailable or explicitly distrusted.</source>
-        <translation type="unfinished"></translation>
+        <translation>Obnovení relace nebylo nabídnuto, protože odesílající zařízení není dostupné nebo bylo výslovně označeno jako nedůvěryhodné.</translation>
     </message>
     <message>
         <source>Sent a new key exchange to %1 device %2. Future messages from it can be decrypted, but the failed message must be sent again.</source>
-        <translation type="unfinished"></translation>
+        <translation>Byla zahájena nová výměna klíčů s kontaktem %1 na zařízení %2. Další zprávy z tohoto zařízení bude možné dešifrovat, ale nezdařenou zprávu je nutné odeslat znovu.</translation>
     </message>
     <message>
         <source>Session recovery failed: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Obnovení relace se nezdařilo: %1</translation>
     </message>
     <message>
         <source>Review OMEMO devices</source>
@@ -16202,7 +17069,7 @@ Migrace je možná s Psi-0.15</translation>
     </message>
     <message>
         <source>Device</source>
-        <translation type="unfinished"></translation>
+        <translation>Zařízení</translation>
     </message>
     <message>
         <source>Address</source>
@@ -16210,7 +17077,7 @@ Migrace je možná s Psi-0.15</translation>
     </message>
     <message>
         <source>Profile</source>
-        <translation type="unfinished"></translation>
+        <translation>Profil</translation>
     </message>
     <message>
         <source>Fingerprint</source>
@@ -16218,7 +17085,7 @@ Migrace je možná s Psi-0.15</translation>
     </message>
     <message>
         <source>Unnamed device (%1)</source>
-        <translation type="unfinished"></translation>
+        <translation>Nepojmenované zařízení (%1)</translation>
     </message>
     <message>
         <source>%1 (%2)</source>
@@ -16226,15 +17093,15 @@ Migrace je možná s Psi-0.15</translation>
     </message>
     <message>
         <source>Your account (%1)</source>
-        <translation type="unfinished"></translation>
+        <translation>Váš účet (%1)</translation>
     </message>
     <message>
         <source>This device did not publish a verifiable name.</source>
-        <translation type="unfinished"></translation>
+        <translation>Toto zařízení nezveřejnilo ověřitelný název.</translation>
     </message>
     <message>
         <source>The device name was verified against this OMEMO identity key.</source>
-        <translation type="unfinished"></translation>
+        <translation>Název zařízení byl ověřen pomocí tohoto klíče identity OMEMO.</translation>
     </message>
     <message>
         <source>Repair creates a fresh Double Ratchet session and sends an empty OMEMO key exchange. It cannot recover the missed message; the sender must send it again. Distrust prevents session recovery.</source>
@@ -16254,15 +17121,15 @@ Migrace je možná s Psi-0.15</translation>
     </message>
     <message>
         <source>Trust and repair</source>
-        <translation type="unfinished"></translation>
+        <translation>Důvěřovat a opravit</translation>
     </message>
     <message>
         <source>Repair session</source>
-        <translation type="unfinished"></translation>
+        <translation>Opravit relaci</translation>
     </message>
     <message>
         <source>Distrust selected</source>
-        <translation type="unfinished"></translation>
+        <translation>Označit vybrané jako nedůvěryhodné</translation>
     </message>
     <message>
         <source>Distrust device</source>
@@ -16270,15 +17137,15 @@ Migrace je možná s Psi-0.15</translation>
     </message>
     <message>
         <source>Not now</source>
-        <translation type="unfinished"></translation>
+        <translation>Teď ne</translation>
     </message>
     <message>
         <source>Could not save the OMEMO trust decision.</source>
-        <translation type="unfinished"></translation>
+        <translation>Rozhodnutí o důvěryhodnosti v OMEMO se nepodařilo uložit.</translation>
     </message>
     <message>
         <source>OMEMO setup failed: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Nastavení OMEMO se nezdařilo: %1</translation>
     </message>
     <message>
         <source>Could not decrypt a message: the encryption session with this device is broken (%1)</source>
@@ -16293,6 +17160,74 @@ Migrace je možná s Psi-0.15</translation>
 
 This device&apos;s identity key is already trusted. Only its encryption session needs to be repaired.</source>
         <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Review OMEMO devices — %1</source>
+        <translation>Zkontrolovat zařízení OMEMO — %1</translation>
+    </message>
+    <message>
+        <source>Review new identity keys and session repair requests. Newly discovered devices are added to this list while it is open.</source>
+        <translation>Zkontrolujte nové klíče identity a žádosti o opravu relace. Dokud je seznam otevřený, přidávají se do něj nově zjištěná zařízení.</translation>
+    </message>
+    <message>
+        <source>Action</source>
+        <translation>Akce</translation>
+    </message>
+    <message>
+        <source>Trust / approve selected verifies the checked identities and authorizes session repair only for rows marked for repair. Repair cannot recover the missed message. Not now leaves unresolved identities unchanged.</source>
+        <translation>„Důvěřovat / schválit vybrané“ ověří označené identity a povolí opravu relace pouze na řádcích označených k opravě. Opravou nelze obnovit zmeškanou zprávu. „Teď ne“ ponechá nevyřešené identity beze změny.</translation>
+    </message>
+    <message>
+        <source>Trust / approve selected</source>
+        <translation>Důvěřovat / schválit vybrané</translation>
+    </message>
+    <message>
+        <source>Verify identity</source>
+        <translation>Ověřit identitu</translation>
+    </message>
+    <message>
+        <source>Could not decrypt a message: the encryption session with this device may need repair (%1)</source>
+        <translation>Zprávu se nepodařilo dešifrovat. Možná bude nutné opravit šifrovací relaci s tímto zařízením (%1)</translation>
+    </message>
+    <message>
+        <source>The selected encryption method does not support groupchat</source>
+        <translation>Zvolený způsob šifrování nepodporuje skupinový chat</translation>
+    </message>
+    <message>
+        <source>Checking room encryption requirements</source>
+        <translation>Kontrola požadavků na šifrování místnosti</translation>
+    </message>
+    <message>
+        <source>This encryption method requires a members-only room</source>
+        <translation>Tento způsob šifrování vyžaduje místnost pouze pro členy</translation>
+    </message>
+    <message>
+        <source>This encryption method requires a non-anonymous room</source>
+        <translation>Tento způsob šifrování vyžaduje neanonymní místnost</translation>
+    </message>
+    <message>
+        <source>This account&apos;s server cannot publish OMEMO 2 keys for groupchat</source>
+        <translation>Server tohoto účtu nemůže zveřejnit klíče OMEMO 2 pro skupinový chat</translation>
+    </message>
+    <message>
+        <source>The OMEMO 2 profile is not ready for groupchat</source>
+        <translation>Profil OMEMO 2 není připraven na skupinový chat</translation>
+    </message>
+    <message>
+        <source>No encryption</source>
+        <translation>Bez šifrování</translation>
+    </message>
+    <message>
+        <source>%1 (unavailable)</source>
+        <translation>%1 (nedostupné)</translation>
+    </message>
+    <message>
+        <source>The selected encryption method is unavailable.</source>
+        <translation>Zvolený způsob šifrování není dostupný.</translation>
+    </message>
+    <message>
+        <source>Extra</source>
+        <translation>Další možnosti</translation>
     </message>
 </context>
 <context>
@@ -16368,7 +17303,7 @@ Chceš aktivovat tuto relaci?</translation>
     <name>PsiMedia::ScreenCapture</name>
     <message>
         <source>The media backend does not support screen sharing.</source>
-        <translation type="unfinished"></translation>
+        <translation>Multimediální modul nepodporuje sdílení obrazovky.</translation>
     </message>
 </context>
 <context>
@@ -16584,11 +17519,11 @@ Chceš aktivovat tuto relaci?</translation>
     </message>
     <message>
         <source>invites you to a whiteboard</source>
-        <translation type="unfinished"></translation>
+        <translation>vás zve ke sdílení tabule</translation>
     </message>
     <message>
         <source>is calling you</source>
-        <translation type="unfinished"></translation>
+        <translation>vám volá</translation>
     </message>
 </context>
 <context>
@@ -16599,7 +17534,7 @@ Chceš aktivovat tuto relaci?</translation>
     </message>
     <message>
         <source>Decline</source>
-        <translation type="unfinished"></translation>
+        <translation>Odmítnout</translation>
     </message>
 </context>
 <context>
@@ -16613,11 +17548,11 @@ Chceš aktivovat tuto relaci?</translation>
     <name>PsiTextView</name>
     <message>
         <source>unknown size</source>
-        <translation type="unfinished"></translation>
+        <translation>neznámá velikost</translation>
     </message>
     <message>
         <source>Shared media is downloading (%1, %2)</source>
-        <translation type="unfinished"></translation>
+        <translation>Stahují se sdílená média (%1, %2)</translation>
     </message>
 </context>
 <context>
@@ -17884,11 +18819,11 @@ Heslo: %5</translation>
     </message>
     <message>
         <source>Presence-In,</source>
-        <translation type="unfinished"></translation>
+        <translation>Příchozí informace o přítomnosti,</translation>
     </message>
     <message>
         <source>Presence-Out,</source>
-        <translation type="unfinished"></translation>
+        <translation>Odchozí informace o přítomnosti,</translation>
     </message>
     <message>
         <source>Queries,</source>
@@ -18286,35 +19221,35 @@ Děkujeme za trpělivost.</translation>
     </message>
     <message>
         <source>The OTR profile could not be loaded.</source>
-        <translation type="unfinished"></translation>
+        <translation>Profil OTR se nepodařilo načíst.</translation>
     </message>
     <message>
         <source>Cannot initialize OTR for this account: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Pro tento účet nelze inicializovat OTR: %1</translation>
     </message>
     <message>
         <source>Cannot save OTR fingerprint: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Nelze uložit otisk klíče OTR: %1</translation>
     </message>
     <message>
         <source>Remote OTR protocol error.</source>
-        <translation type="unfinished"></translation>
+        <translation>Chyba protokolu OTR na straně protějšku.</translation>
     </message>
     <message>
         <source>Received message contains malformed OTR data.</source>
-        <translation type="unfinished"></translation>
+        <translation>Přijatá zpráva obsahuje chybně formátovaná data OTR.</translation>
     </message>
     <message>
         <source>Cannot update OTR fingerprint trust: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Nelze změnit důvěryhodnost otisku klíče OTR: %1</translation>
     </message>
     <message>
         <source>Cannot delete OTR fingerprint: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Nelze smazat otisk klíče OTR: %1</translation>
     </message>
     <message>
         <source>Cannot delete OTR private key: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Nelze smazat soukromý klíč OTR: %1</translation>
     </message>
     <message>
         <source>Could not start an OTR session.</source>
@@ -18346,39 +19281,39 @@ Děkujeme za trpělivost.</translation>
     </message>
     <message>
         <source>OTR</source>
-        <translation type="unfinished"></translation>
+        <translation>OTR</translation>
     </message>
     <message>
         <source>Distrusted</source>
-        <translation type="unfinished"></translation>
+        <translation>Nedůvěryhodné</translation>
     </message>
     <message>
         <source>Undecided</source>
-        <translation type="unfinished"></translation>
+        <translation>Nerozhodnuto</translation>
     </message>
     <message>
         <source>Trusted</source>
-        <translation type="unfinished"></translation>
+        <translation>Důvěryhodné</translation>
     </message>
     <message>
         <source>Legacy</source>
-        <translation type="unfinished"></translation>
+        <translation>Původní</translation>
     </message>
     <message>
         <source>OMEMO 2</source>
-        <translation type="unfinished"></translation>
+        <translation>OMEMO 2</translation>
     </message>
     <message>
         <source>Legacy OMEMO</source>
-        <translation type="unfinished"></translation>
+        <translation>Původní OMEMO</translation>
     </message>
     <message>
         <source>Unknown</source>
-        <translation type="unfinished"></translation>
+        <translation>Neznámé</translation>
     </message>
     <message>
         <source>Save file</source>
-        <translation type="unfinished"></translation>
+        <translation>Uložit soubor</translation>
     </message>
     <message>
         <source>No download source</source>
@@ -18386,11 +19321,11 @@ Děkujeme za trpělivost.</translation>
     </message>
     <message>
         <source>Transferring, end-to-end encrypted</source>
-        <translation type="unfinished"></translation>
+        <translation>Probíhá přenos s koncovým šifrováním</translation>
     </message>
     <message>
         <source>Finishing</source>
-        <translation type="unfinished"></translation>
+        <translation>Dokončování</translation>
     </message>
     <message>
         <source>Done</source>
@@ -18398,23 +19333,123 @@ Děkujeme za trpělivost.</translation>
     </message>
     <message>
         <source>Failed</source>
-        <translation type="unfinished"></translation>
+        <translation>Nezdařilo se</translation>
     </message>
     <message>
         <source>Native message layout</source>
-        <translation type="unfinished"></translation>
+        <translation>Nativní rozložení zpráv</translation>
     </message>
     <message>
         <source>%1 invites you to a whiteboard</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 vás zve ke sdílení tabule</translation>
     </message>
     <message>
         <source>Downloading: %1%</source>
-        <translation type="unfinished"></translation>
+        <translation>Stahování: %1 %</translation>
     </message>
     <message>
         <source>Downloading…</source>
         <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Local image is missing or too large</source>
+        <translation>Místní obrázek chybí nebo je příliš velký</translation>
+    </message>
+    <message>
+        <source>Cannot decode image</source>
+        <translation>Obrázek nelze dekódovat</translation>
+    </message>
+    <message>
+        <source>Unsupported image dimensions</source>
+        <translation>Nepodporované rozměry obrázku</translation>
+    </message>
+    <message>
+        <source>Image file unavailable</source>
+        <translation>Soubor obrázku není dostupný</translation>
+    </message>
+    <message>
+        <source>Cannot open encrypted media</source>
+        <translation>Šifrované médium nelze otevřít</translation>
+    </message>
+    <message>
+        <source>Media authentication failed</source>
+        <translation>Ověření pravosti média selhalo</translation>
+    </message>
+    <message>
+        <source>Cannot verify media checksum</source>
+        <translation>Kontrolní součet média nelze ověřit</translation>
+    </message>
+    <message>
+        <source>Media checksum mismatch</source>
+        <translation>Kontrolní součet média nesouhlasí</translation>
+    </message>
+    <message>
+        <source>Legacy fingerprint (Curve25519): %1</source>
+        <translation>Původní otisk klíče (Curve25519): %1</translation>
+    </message>
+    <message>
+        <source>Server capabilities unknown</source>
+        <translation>Možnosti serveru nejsou známy</translation>
+    </message>
+    <message>
+        <source>Unavailable locally</source>
+        <translation>Místně nedostupné</translation>
+    </message>
+    <message>
+        <source>Unavailable on this server</source>
+        <translation>Na tomto serveru nedostupné</translation>
+    </message>
+    <message>
+        <source>Awaiting publication</source>
+        <translation>Čeká se na zveřejnění</translation>
+    </message>
+    <message>
+        <source>Publishing keys…</source>
+        <translation>Zveřejňování klíčů…</translation>
+    </message>
+    <message>
+        <source>Ready</source>
+        <translation>Připraven</translation>
+    </message>
+    <message>
+        <source>Publication failed</source>
+        <translation>Zveřejnění selhalo</translation>
+    </message>
+    <message>
+        <source>Could not publish the exported skin directory.</source>
+        <translation>Složku s exportovaným skinem se nepodařilo zveřejnit.</translation>
+    </message>
+    <message>
+        <source>Could not read skin image: %1</source>
+        <translation>Nepodařilo se přečíst obrázek skinu: %1</translation>
+    </message>
+    <message>
+        <source>Could not resolve skin image: %1</source>
+        <translation>Nepodařilo se určit cestu k obrázku skinu: %1</translation>
+    </message>
+    <message>
+        <source>Could not write %1.</source>
+        <translation>Nepodařilo se zapsat %1.</translation>
+    </message>
+    <message>
+        <source>Missing or unsupported skin image: %1</source>
+        <translation>Chybějící nebo nepodporovaný obrázek skinu: %1</translation>
+    </message>
+    <message>
+        <source>The export directory already exists: %1</source>
+        <translation>Složka pro export již existuje: %1</translation>
+    </message>
+    <message>
+        <source>The selected skin is not valid.</source>
+        <translation>Vybraný skin je neplatný.</translation>
+    </message>
+    <message>
+        <source>The skin contains an unsupported path reference: %1</source>
+        <translation>Skin obsahuje odkaz na nepodporovanou cestu: %1</translation>
+    </message>
+    <message>
+        <source>The skin package exceeds its size or file count limit.</source>
+        <translation>Balíček skinu překračuje limit velikosti nebo počtu souborů.</translation>
     </message>
 </context>
 <context>
@@ -18437,7 +19472,7 @@ Děkujeme za trpělivost.</translation>
     </message>
     <message>
         <source>&lt;a href=&quot;https://psi-im.org/wiki/doku.php?id=en:plugins#qip_x-statuses_plugin&quot;&gt;Wiki (Online)&lt;/a&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;a href=&quot;https://psi-im.org/wiki/doku.php?id=en:plugins#qip_x-statuses_plugin&quot;&gt;Wiki (Online)&lt;/a&gt;</translation>
     </message>
 </context>
 <context>
@@ -19512,6 +20547,14 @@ Zdůvodnění: %1</translation>
         <source>Set chat topic</source>
         <translation>Nastavit téma chatu</translation>
     </message>
+    <message>
+        <source>Cancel message correction</source>
+        <translation>Zrušit opravu zprávy</translation>
+    </message>
+    <message>
+        <source>Edit last sent message</source>
+        <translation>Upravit poslední odeslanou zprávu</translation>
+    </message>
 </context>
 <context>
     <name>ShowChangeLogForm</name>
@@ -19702,7 +20745,91 @@ This allows all settings (icons, toolbar layout) to be picked up correctly. </so
     </message>
     <message>
         <source>&lt;a href=&quot;https://psi-im.org/wiki/doku.php?id=en:plugins#skins_plugin&quot;&gt;Wiki (Online)&lt;/a&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;a href=&quot;https://psi-im.org/wiki/doku.php?id=en:plugins#skins_plugin&quot;&gt;Wiki (Online)&lt;/a&gt;</translation>
+    </message>
+    <message>
+        <source>Name</source>
+        <translation>Jméno</translation>
+    </message>
+    <message>
+        <source>Author</source>
+        <translation>Autor</translation>
+    </message>
+    <message>
+        <source>Version</source>
+        <translation>Verze</translation>
+    </message>
+    <message>
+        <source>Actions</source>
+        <translation>Činnosti</translation>
+    </message>
+    <message>
+        <source>Overwrite selected skin with the current settings</source>
+        <translation>Přepsat vybraný skin aktuálním nastavením</translation>
+    </message>
+    <message>
+        <source>Reset CSS-related settings to default skin values</source>
+        <translation>Obnovit nastavení CSS podle výchozího skinu</translation>
+    </message>
+    <message>
+        <source>Reset CSS Style</source>
+        <translation>Obnovit styl CSS</translation>
+    </message>
+    <message>
+        <source>Show skin information</source>
+        <translation>Zobrazit informace o skinu</translation>
+    </message>
+    <message>
+        <source>Apply skin</source>
+        <translation>Použít skin</translation>
+    </message>
+    <message>
+        <source>Remove skin</source>
+        <translation>Odstranit skin</translation>
+    </message>
+    <message>
+        <source>Are you sure you want to delete the skin &quot;%1&quot;? This will permanently remove the skin file.</source>
+        <translation>Opravdu chcete odstranit skin „%1“? Soubor skinu bude trvale odstraněn.</translation>
+    </message>
+    <message>
+        <source>Are you sure you want to reset all CSS-related options to their default values?</source>
+        <translation>Opravdu chcete obnovit výchozí hodnoty všech nastavení CSS?</translation>
+    </message>
+    <message>
+        <source>Default skin is invalid!</source>
+        <translation>Výchozí skin je neplatný!</translation>
+    </message>
+    <message>
+        <source>Reset %1 CSS-related option(s) to default values.</source>
+        <translation>Počet nastavení CSS obnovených na výchozí hodnoty: %1.</translation>
+    </message>
+    <message>
+        <source>Do you want to apply %1 skin?</source>
+        <translation>Chcete použít skin „%1“?</translation>
+    </message>
+    <message>
+        <source>Could not encode the skin preview.</source>
+        <translation>Náhled skinu se nepodařilo zakódovat.</translation>
+    </message>
+    <message>
+        <source>Export</source>
+        <translation>Export</translation>
+    </message>
+    <message>
+        <source>Export Skin</source>
+        <translation>Exportovat skin</translation>
+    </message>
+    <message>
+        <source>Export Skin to Folder</source>
+        <translation>Exportovat skin do složky</translation>
+    </message>
+    <message>
+        <source>Export the selected skin and its images for distribution</source>
+        <translation>Exportovat vybraný skin a jeho obrázky pro další šíření</translation>
+    </message>
+    <message>
+        <source>Skin exported to %1. Publish that directory to distribute it.</source>
+        <translation>Skin byl exportován do %1. Pro jeho šíření zveřejněte tuto složku.</translation>
     </message>
 </context>
 <context>
@@ -19911,7 +21038,7 @@ The plugin is designed to keep notes on the XMPP server with the ability to acce
     </message>
     <message>
         <source>&lt;a href=&quot;https://psi-im.org/wiki/doku.php?id=en:plugins#storage_notes_plugin&quot;&gt;Wiki (Online)&lt;/a&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;a href=&quot;https://psi-im.org/wiki/doku.php?id=en:plugins#storage_notes_plugin&quot;&gt;Wiki (Online)&lt;/a&gt;</translation>
     </message>
 </context>
 <context>
@@ -21159,7 +22286,7 @@ Opravdu zavřít okno?</translation>
     </message>
     <message>
         <source>Edit mode</source>
-        <translation type="unfinished">Režim editace</translation>
+        <translation>Režim editace</translation>
     </message>
     <message>
         <source>Import SVG</source>
@@ -21215,7 +22342,7 @@ Opravdu zavřít okno?</translation>
     </message>
     <message>
         <source>Add images</source>
-        <translation type="unfinished">Přidat obrázky</translation>
+        <translation>Přidat obrázky</translation>
     </message>
     <message>
         <source>Erase</source>
@@ -21439,7 +22566,7 @@ Opravdu zavřít okno?</translation>
     </message>
     <message>
         <source>Images</source>
-        <translation type="unfinished"></translation>
+        <translation>Obrázky</translation>
     </message>
     <message>
         <source>Insert</source>
@@ -22605,6 +23732,10 @@ Měl bys také ověřit %1 tak, že se zeptáš svoji vlastní otázku.</transla
         <source>OTR encryption policy</source>
         <translation>Politika šifrování OTR</translation>
     </message>
+    <message>
+        <source>OTR policy for all accounts</source>
+        <translation>Pravidla OTR pro všechny účty</translation>
+    </message>
 </context>
 <context>
     <name>psiotr::FingerprintWidget</name>
@@ -22734,6 +23865,22 @@ Měl bys také ověřit %1 tak, že se zeptáš svoji vlastní otázku.</transla
     <message>
         <source>Confirm action</source>
         <translation>Potvrdit akci</translation>
+    </message>
+    <message>
+        <source>Delete the OTR key for %1?
+
+Fingerprint: %2</source>
+        <translation>Odstranit klíč OTR pro %1?
+
+Otisk klíče: %2</translation>
+    </message>
+    <message>
+        <source>Replace the OTR key for %1?
+
+Fingerprint: %2</source>
+        <translation>Nahradit klíč OTR pro %1?
+
+Otisk klíče: %2</translation>
     </message>
 </context>
 <context>
@@ -23058,7 +24205,7 @@ zprávu v juick@conference.jabber.ru</translation>
     </message>
     <message>
         <source>&lt;a href=&quot;https://psi-im.org/wiki/doku.php?id=en:plugins#juick_plugin&quot;&gt;Wiki (Online)&lt;/a&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;a href=&quot;https://psi-im.org/wiki/doku.php?id=en:plugins#juick_plugin&quot;&gt;Wiki (Online)&lt;/a&gt;</translation>
     </message>
 </context>
 <context>
@@ -23384,6 +24531,1639 @@ p, li { white-space: pre-wrap; }
     <message>
         <source>&lt;a href=&quot;https://psi-im.org/wiki/doku.php?id=en:plugins#yandex_narod_plugin&quot;&gt;wiki (online)&lt;/a&gt;</source>
         <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>CertItemPrivateLoaderPrivate</name>
+    <message>
+        <source>Error</source>
+        <translation>Chyba</translation>
+    </message>
+    <message>
+        <source>Error accessing private key.
+Reason: %1</source>
+        <translation>Chyba při přístupu k soukromému klíči.
+Důvod: %1</translation>
+    </message>
+</context>
+<context>
+    <name>CertItemStore</name>
+    <message>
+        <source>(not usable)</source>
+        <translation>(nepoužitelné)</translation>
+    </message>
+</context>
+<context>
+    <name>CertItemStorePrivate</name>
+    <message>
+        <source>Incorrect passphrase.</source>
+        <translation>Nesprávná přístupová fráze.</translation>
+    </message>
+    <message>
+        <source>Unable to open or read file.</source>
+        <translation>Soubor nelze otevřít nebo přečíst.</translation>
+    </message>
+    <message>
+        <source>Unable to decode format.</source>
+        <translation>Formát nelze dekódovat.</translation>
+    </message>
+    <message>
+        <source>Error</source>
+        <translation>Chyba</translation>
+    </message>
+    <message>
+        <source>Error importing certificate and private key.
+Reason: %1</source>
+        <translation>Chyba při importu certifikátu a soukromého klíče.
+Důvod: %1</translation>
+    </message>
+</context>
+<context>
+    <name>CertView</name>
+    <message>
+        <source>View Certificate</source>
+        <translation>Zobrazit certifikát</translation>
+    </message>
+</context>
+<context>
+    <name>CertViewDlg</name>
+    <message>
+        <source>Common Name (CN)</source>
+        <translation>Obecný název (CN)</translation>
+    </message>
+    <message>
+        <source>Email Address</source>
+        <translation>E-mailová adresa</translation>
+    </message>
+    <message>
+        <source>PKCS#9 Email Address</source>
+        <translation>E-mailová adresa podle PKCS#9</translation>
+    </message>
+    <message>
+        <source>Organization (O)</source>
+        <translation>Organizace (O)</translation>
+    </message>
+    <message>
+        <source>Organizational Unit (OU)</source>
+        <translation>Organizační jednotka (OU)</translation>
+    </message>
+    <message>
+        <source>Locality (L)</source>
+        <translation>Obec (L)</translation>
+    </message>
+    <message>
+        <source>State (ST)</source>
+        <translation>Stát nebo kraj (ST)</translation>
+    </message>
+    <message>
+        <source>Country Code (C)</source>
+        <translation>Kód země (C)</translation>
+    </message>
+    <message>
+        <source>Incorporation Locality</source>
+        <translation>Místo registrace</translation>
+    </message>
+    <message>
+        <source>Incorporation State</source>
+        <translation>Stát nebo kraj registrace</translation>
+    </message>
+    <message>
+        <source>Incorporation Country</source>
+        <translation>Země registrace</translation>
+    </message>
+    <message>
+        <source>URI</source>
+        <translation>URI</translation>
+    </message>
+    <message>
+        <source>Domain Name</source>
+        <translation>Název domény</translation>
+    </message>
+    <message>
+        <source>IP Adddress</source>
+        <translation>IP adresa</translation>
+    </message>
+    <message>
+        <source>XMPP Address (JID)</source>
+        <translation>Adresa XMPP (JID)</translation>
+    </message>
+    <message>
+        <source>%1: %2</source>
+        <translation>%1: %2</translation>
+    </message>
+    <message>
+        <source>Serial Number: %1</source>
+        <translation>Sériové číslo: %1</translation>
+    </message>
+    <message>
+        <source>Subject</source>
+        <translation>Držitel</translation>
+    </message>
+    <message>
+        <source>Issuer</source>
+        <translation>Vydavatel</translation>
+    </message>
+    <message>
+        <source>Validity</source>
+        <translation>Platnost</translation>
+    </message>
+    <message>
+        <source>Not before: %1</source>
+        <translation>Platný od: %1</translation>
+    </message>
+    <message>
+        <source>Not after:  %1</source>
+        <translation>Platný do: %1</translation>
+    </message>
+</context>
+<context>
+    <name>ChatMediaViewerSource</name>
+    <message>
+        <source>Account closed</source>
+        <translation>Účet byl uzavřen</translation>
+    </message>
+    <message>
+        <source>Chat media history unavailable</source>
+        <translation>Historie médií v chatu není dostupná</translation>
+    </message>
+    <message>
+        <source>Cannot read chat media</source>
+        <translation>Média z chatu nelze přečíst</translation>
+    </message>
+    <message>
+        <source>This media is not in locally indexed chat history</source>
+        <translation>Tento soubor není v místním indexu historie chatu</translation>
+    </message>
+    <message>
+        <source>This file is no longer in the loaded chat messages</source>
+        <translation>Tento soubor již není mezi načtenými zprávami chatu</translation>
+    </message>
+    <message>
+        <source>Media source unavailable</source>
+        <translation>Zdroj média není dostupný</translation>
+    </message>
+    <message>
+        <source>Image exceeds the requested size limit</source>
+        <translation>Obrázek překračuje požadovaný limit velikosti</translation>
+    </message>
+</context>
+<context>
+    <name>FileSharingDeviceOpener</name>
+    <message>
+        <source>Copy link</source>
+        <translation>Kopírovat odkaz</translation>
+    </message>
+    <message>
+        <source>Copy video link</source>
+        <translation>Kopírovat odkaz na video</translation>
+    </message>
+    <message>
+        <source>Download the complete file before playing it.</source>
+        <translation>Před přehráním stáhněte celý soubor.</translation>
+    </message>
+</context>
+<context>
+    <name>ImageViewer</name>
+    <message>
+        <source>All files (*)</source>
+        <translation>Všechny soubory (*)</translation>
+    </message>
+    <message>
+        <source>Error</source>
+        <translation>Chyba</translation>
+    </message>
+</context>
+<context>
+    <name>KeySelect</name>
+    <message>
+        <source>Storage Device Browser</source>
+        <translation>Prohlížeč úložných zařízení</translation>
+    </message>
+    <message>
+        <source>Select an identity from a storage device below:</source>
+        <translation>Vyberte identitu z některého z uvedených úložných zařízení:</translation>
+    </message>
+</context>
+<context>
+    <name>KeySelectDlg::Private</name>
+    <message>
+        <source>&amp;View</source>
+        <translation>&amp;Zobrazit</translation>
+    </message>
+    <message>
+        <source>Looking for devices...</source>
+        <translation>Hledání zařízení...</translation>
+    </message>
+</context>
+<context>
+    <name>KeyStoreModel</name>
+    <message>
+        <source>(not available)</source>
+        <translation>(nedostupné)</translation>
+    </message>
+</context>
+<context>
+    <name>MUCItemsTask</name>
+    <message>
+        <source>Invalid MUC affiliation response</source>
+        <translation>Neplatná odpověď na dotaz na členství v místnosti MUC</translation>
+    </message>
+    <message>
+        <source>Unexpected affiliation in MUC response</source>
+        <translation>Neočekávaný typ členství v odpovědi MUC</translation>
+    </message>
+</context>
+<context>
+    <name>MediaViewer</name>
+    <message>
+        <source>Image</source>
+        <translation>Obrázek</translation>
+    </message>
+    <message>
+        <source>Images</source>
+        <translation>Obrázky</translation>
+    </message>
+    <message>
+        <source>Audio and video</source>
+        <translation>Zvuk a video</translation>
+    </message>
+    <message>
+        <source>Other files</source>
+        <translation>Ostatní soubory</translation>
+    </message>
+    <message>
+        <source>Downloaded</source>
+        <translation>Stažené</translation>
+    </message>
+    <message>
+        <source>Partially downloaded</source>
+        <translation>Částečně stažené</translation>
+    </message>
+    <message>
+        <source>Remote</source>
+        <translation>Vzdálené</translation>
+    </message>
+    <message>
+        <source>Previous</source>
+        <translation>Předchozí</translation>
+    </message>
+    <message>
+        <source>Next</source>
+        <translation>Další</translation>
+    </message>
+    <message>
+        <source>Retry loading this item (including download if needed)</source>
+        <translation>Zkusit znovu načíst tuto položku (v případě potřeby i stáhnout)</translation>
+    </message>
+    <message>
+        <source>Rotate clockwise</source>
+        <translation>Otočit po směru hodinových ručiček</translation>
+    </message>
+    <message>
+        <source>Copy image</source>
+        <translation>Kopírovat obrázek</translation>
+    </message>
+    <message>
+        <source>Save as…</source>
+        <translation>Uložit jako…</translation>
+    </message>
+    <message>
+        <source>Full screen</source>
+        <translation>Celá obrazovka</translation>
+    </message>
+    <message>
+        <source>Exit full screen</source>
+        <translation>Ukončit režim celé obrazovky</translation>
+    </message>
+    <message>
+        <source>Media</source>
+        <translation>Média</translation>
+    </message>
+    <message>
+        <source>Loading… %1%</source>
+        <translation>Načítání… %1 %</translation>
+    </message>
+    <message>
+        <source>Loading…</source>
+        <translation>Načítání…</translation>
+    </message>
+    <message>
+        <source>All files (*)</source>
+        <translation>Všechny soubory (*)</translation>
+    </message>
+    <message>
+        <source>Images (%1);;All files (*)</source>
+        <translation>Obrázky (%1);;Všechny soubory (*)</translation>
+    </message>
+    <message>
+        <source>Save image</source>
+        <translation>Uložit obrázek</translation>
+    </message>
+    <message>
+        <source>Error</source>
+        <translation>Chyba</translation>
+    </message>
+    <message>
+        <source>Could not save the image.</source>
+        <translation>Obrázek se nepodařilo uložit.</translation>
+    </message>
+    <message>
+        <source>Show in folder</source>
+        <translation>Zobrazit ve složce</translation>
+    </message>
+    <message>
+        <source>Save as...</source>
+        <translation>Uložit jako...</translation>
+    </message>
+</context>
+<context>
+    <name>ModuleListModel</name>
+    <message>
+        <source>Module name cannot be blank.</source>
+        <translation>Název modulu nesmí být prázdný.</translation>
+    </message>
+    <message>
+        <source>There is already a module with this name.</source>
+        <translation>Modul s tímto názvem již existuje.</translation>
+    </message>
+</context>
+<context>
+    <name>OpenPgpEncryptionProvider</name>
+    <message>
+        <source>OpenPGP (OX)</source>
+        <translation>OpenPGP (OX)</translation>
+    </message>
+    <message>
+        <source>OpenPGP</source>
+        <translation>OpenPGP</translation>
+    </message>
+</context>
+<context>
+    <name>OpenPgpSession</name>
+    <message>
+        <source>Legacy OpenPGP protects only the body</source>
+        <translation>Starší varianta OpenPGP chrání pouze tělo zprávy</translation>
+    </message>
+    <message>
+        <source>OpenPGP requires a single direct message body</source>
+        <translation>OpenPGP vyžaduje přímou zprávu s jediným tělem</translation>
+    </message>
+    <message>
+        <source>Assign an OpenPGP key to this contact first</source>
+        <translation>Nejprve tomuto kontaktu přiřaďte klíč OpenPGP</translation>
+    </message>
+    <message>
+        <source>OpenPGP encryption failed</source>
+        <translation>Šifrování pomocí OpenPGP selhalo</translation>
+    </message>
+    <message>
+        <source>This message is encrypted with OpenPGP.</source>
+        <translation>Tato zpráva je zašifrována pomocí OpenPGP.</translation>
+    </message>
+    <message>
+        <source>Invalid OpenPGP message</source>
+        <translation>Neplatná zpráva OpenPGP</translation>
+    </message>
+    <message>
+        <source>OpenPGP decryption failed</source>
+        <translation>Dešifrování pomocí OpenPGP selhalo</translation>
+    </message>
+    <message>
+        <source>The peer does not support full-content OpenPGP</source>
+        <translation>Druhá strana nepodporuje ochranu celého obsahu pomocí OpenPGP</translation>
+    </message>
+    <message>
+        <source>Assign OpenPGP keys before sharing encrypted content</source>
+        <translation>Před sdílením šifrovaného obsahu přiřaďte klíče OpenPGP</translation>
+    </message>
+    <message>
+        <source>OpenPGP signing and encryption failed</source>
+        <translation>Podepsání a zašifrování pomocí OpenPGP selhalo</translation>
+    </message>
+    <message>
+        <source>Invalid signed OpenPGP message</source>
+        <translation>Neplatná podepsaná zpráva OpenPGP</translation>
+    </message>
+    <message>
+        <source>OpenPGP signature verification failed</source>
+        <translation>Ověření podpisu OpenPGP selhalo</translation>
+    </message>
+    <message>
+        <source>Invalid OpenPGP signcrypt payload or recipient</source>
+        <translation>Neplatná podepsaná a šifrovaná data OpenPGP nebo neplatný příjemce</translation>
+    </message>
+    <message>
+        <source>The signing key does not match the assigned OpenPGP key and XMPP user ID</source>
+        <translation>Podpisový klíč neodpovídá přiřazenému klíči OpenPGP a identifikátoru uživatele XMPP</translation>
+    </message>
+</context>
+<context>
+    <name>Operation</name>
+    <message>
+        <source>Validated</source>
+        <translation>Ověřeno</translation>
+    </message>
+    <message>
+        <source>Root CA is marked to reject the specified purpose</source>
+        <translation>Kořenová certifikační autorita má nastaveno odmítnutí uvedeného účelu</translation>
+    </message>
+    <message>
+        <source>Certificate not trusted for the required purpose</source>
+        <translation>Certifikát není důvěryhodný pro požadovaný účel</translation>
+    </message>
+    <message>
+        <source>Invalid signature</source>
+        <translation>Neplatný podpis</translation>
+    </message>
+    <message>
+        <source>Invalid CA certificate</source>
+        <translation>Neplatný certifikát certifikační autority</translation>
+    </message>
+    <message>
+        <source>Invalid certificate purpose</source>
+        <translation>Neplatný účel certifikátu</translation>
+    </message>
+    <message>
+        <source>Certificate is self-signed</source>
+        <translation>Certifikát je podepsaný vlastním klíčem</translation>
+    </message>
+    <message>
+        <source>Certificate has been revoked</source>
+        <translation>Certifikát byl zneplatněn</translation>
+    </message>
+    <message>
+        <source>Maximum certificate chain length exceeded</source>
+        <translation>Překročena maximální délka řetězce certifikátů</translation>
+    </message>
+    <message>
+        <source>Certificate has expired</source>
+        <translation>Platnost certifikátu vypršela</translation>
+    </message>
+    <message>
+        <source>CA has expired</source>
+        <translation>Platnost certifikátu certifikační autority vypršela</translation>
+    </message>
+    <message>
+        <source>General certificate validation error</source>
+        <translation>Obecná chyba při ověřování certifikátu</translation>
+    </message>
+    <message>
+        <source>Invalid passphrase.</source>
+        <translation>Neplatná přístupová fráze.</translation>
+    </message>
+    <message>
+        <source>Bad input format.</source>
+        <translation>Nesprávný vstupní formát.</translation>
+    </message>
+    <message>
+        <source>Signer key is expired.</source>
+        <translation>Platnost klíče podepisujícího vypršela.</translation>
+    </message>
+    <message>
+        <source>Signer key is invalid.</source>
+        <translation>Klíč podepisujícího je neplatný.</translation>
+    </message>
+    <message>
+        <source>Encrypting key is expired.</source>
+        <translation>Platnost šifrovacího klíče vypršela.</translation>
+    </message>
+    <message>
+        <source>Encrypting key is untrusted.</source>
+        <translation>Šifrovací klíč není důvěryhodný.</translation>
+    </message>
+    <message>
+        <source>Encrypting key is invalid.</source>
+        <translation>Šifrovací klíč je neplatný.</translation>
+    </message>
+    <message>
+        <source>Card was needed but not found.</source>
+        <translation>Požadovaná karta nebyla nalezena.</translation>
+    </message>
+    <message>
+        <source>Certificate and private key don&apos;t match.</source>
+        <translation>Certifikát a soukromý klíč se neshodují.</translation>
+    </message>
+    <message>
+        <source>General error.</source>
+        <translation>Obecná chyba.</translation>
+    </message>
+    <message>
+        <source>Invalid key: %1</source>
+        <translation>Neplatný klíč: %1</translation>
+    </message>
+    <message>
+        <source>Key not found</source>
+        <translation>Klíč nebyl nalezen</translation>
+    </message>
+    <message>
+        <source>Unknown</source>
+        <translation>Neznámé</translation>
+    </message>
+</context>
+<context>
+    <name>Pkcs11Config</name>
+    <message>
+        <source>PKCS#11 Module Configuration</source>
+        <translation>Nastavení modulu PKCS#11</translation>
+    </message>
+    <message>
+        <source>General</source>
+        <translation>Obecné</translation>
+    </message>
+    <message>
+        <source>Allow Loading of Root CAs</source>
+        <translation>Povolit načítání kořenových certifikačních autorit</translation>
+    </message>
+    <message>
+        <source>Allow Protected Authentication</source>
+        <translation>Povolit chráněné ověřování</translation>
+    </message>
+    <message>
+        <source>Log Level:</source>
+        <translation>Úroveň protokolování:</translation>
+    </message>
+    <message>
+        <source>Remember PIN</source>
+        <translation>Zapamatovat si PIN</translation>
+    </message>
+    <message>
+        <source>Until Session Ends</source>
+        <translation>Do konce relace</translation>
+    </message>
+    <message>
+        <source>For a Time (in Seconds):</source>
+        <translation>Na určitou dobu (v sekundách):</translation>
+    </message>
+    <message>
+        <source>PKCS#11 Modules</source>
+        <translation>Moduly PKCS#11</translation>
+    </message>
+    <message>
+        <source>&amp;New</source>
+        <translation>&amp;Nový</translation>
+    </message>
+    <message>
+        <source>Rem&amp;ove</source>
+        <translation>&amp;Odstranit</translation>
+    </message>
+    <message>
+        <source>File</source>
+        <translation>Soubor</translation>
+    </message>
+    <message>
+        <source>Module File:</source>
+        <translation>Soubor modulu:</translation>
+    </message>
+    <message>
+        <source>Browse For Module File...</source>
+        <translation>Vyhledat soubor modulu...</translation>
+    </message>
+    <message>
+        <source>Slot Events</source>
+        <translation>Události slotu</translation>
+    </message>
+    <message>
+        <source>Method:</source>
+        <translation>Způsob:</translation>
+    </message>
+    <message>
+        <source>Determine Automatically</source>
+        <translation>Určit automaticky</translation>
+    </message>
+    <message>
+        <source>Trigger</source>
+        <translation>Při události</translation>
+    </message>
+    <message>
+        <source>Polling</source>
+        <translation>Pravidelná kontrola</translation>
+    </message>
+    <message>
+        <source>Polling Interval</source>
+        <translation>Interval kontroly</translation>
+    </message>
+    <message>
+        <source>No Preference, Use Internal Default</source>
+        <translation>Bez preference, použít výchozí hodnotu modulu</translation>
+    </message>
+    <message>
+        <source>Custom (in Seconds):</source>
+        <translation>Vlastní (v sekundách):</translation>
+    </message>
+    <message>
+        <source>Advanced</source>
+        <translation>Pokročilé</translation>
+    </message>
+    <message>
+        <source>Certificates Stored As Private Objects</source>
+        <translation>Certifikáty uložené jako soukromé objekty</translation>
+    </message>
+    <message>
+        <source>Private Key Modes</source>
+        <translation>Režimy soukromého klíče</translation>
+    </message>
+    <message>
+        <source>Sign</source>
+        <translation>Podepsat</translation>
+    </message>
+    <message>
+        <source>Unwrap</source>
+        <translation>Rozbalit klíč</translation>
+    </message>
+    <message>
+        <source>Decrypt</source>
+        <translation>Dešifrovat</translation>
+    </message>
+    <message>
+        <source>Sign Recover</source>
+        <translation>Podepsat s obnovou zprávy</translation>
+    </message>
+</context>
+<context>
+    <name>Pkcs11ConfigDlg::Private</name>
+    <message>
+        <source>Module Configuration</source>
+        <translation>Nastavení modulu</translation>
+    </message>
+    <message>
+        <source>New Module</source>
+        <translation>Nový modul</translation>
+    </message>
+    <message>
+        <source>New Module (%1)</source>
+        <translation>Nový modul (%1)</translation>
+    </message>
+    <message>
+        <source>Select PKCS#11 Module</source>
+        <translation>Vybrat modul PKCS#11</translation>
+    </message>
+    <message>
+        <source>PKCS#11 Modules (*.*)</source>
+        <translation>Moduly PKCS#11 (*.*)</translation>
+    </message>
+</context>
+<context>
+    <name>Prompter</name>
+    <message>
+        <source>password</source>
+        <translation>heslo</translation>
+    </message>
+    <message>
+        <source>passphrase</source>
+        <translation>přístupová fráze</translation>
+    </message>
+    <message>
+        <source>PIN</source>
+        <translation>PIN</translation>
+    </message>
+    <message>
+        <source>the &apos;%1&apos; token</source>
+        <translation>token „%1“</translation>
+    </message>
+    <message>
+        <source>Enter %1 for %2</source>
+        <translation>Zadejte údaj „%1“ pro %2</translation>
+    </message>
+    <message>
+        <source>Enter %1 for %2:</source>
+        <translation>Zadejte údaj „%1“ pro %2:</translation>
+    </message>
+    <message>
+        <source>Enter %1:</source>
+        <translation>Zadejte údaj „%1“:</translation>
+    </message>
+    <message>
+        <source>Please make %1 (of %2) available</source>
+        <translation>Zpřístupněte %1 (z %2)</translation>
+    </message>
+    <message>
+        <source>Please insert the &apos;%1&apos; token</source>
+        <translation>Vložte token „%1“</translation>
+    </message>
+    <message>
+        <source>%1 and click OK.</source>
+        <translation>%1 a klikněte na OK.</translation>
+    </message>
+</context>
+<context>
+    <name>Prompter::Private</name>
+    <message>
+        <source>Prompt</source>
+        <translation>Výzva</translation>
+    </message>
+</context>
+<context>
+    <name>PsiRtt::Controller</name>
+    <message>
+        <source>Share text while typing (RTT)</source>
+        <translation>Sdílet text během psaní (RTT)</translation>
+    </message>
+    <message>
+        <source>Live text sharing is off. You can enable it at any time.</source>
+        <translation>Sdílení textu v reálném čase je vypnuté. Můžete ho kdykoli zapnout.</translation>
+    </message>
+    <message>
+        <source>Sharing live text. The contact chooses separately whether to share back.</source>
+        <translation>Sdílíte text v reálném čase. Kontakt se sám rozhodne, zda bude také sdílet svůj text.</translation>
+    </message>
+    <message>
+        <source>Sharing enabled; waiting for the account to connect.</source>
+        <translation>Sdílení je zapnuté. Čeká se na připojení účtu.</translation>
+    </message>
+    <message>
+        <source>Sharing enabled; the selected encryption method must protect extension content.</source>
+        <translation>Sdílení je zapnuté. Zvolený způsob šifrování musí chránit obsah rozšíření.</translation>
+    </message>
+    <message>
+        <source>Live text delivery paused. Check encryption and trust, then switch sharing off and on to retry.</source>
+        <translation>Odesílání textu v reálném čase je pozastaveno. Zkontrolujte šifrování a důvěryhodnost zařízení, potom sdílení vypněte a znovu zapněte.</translation>
+    </message>
+    <message>
+        <source>Sharing enabled; sending paused in this conversation mode.</source>
+        <translation>Sdílení je zapnuté. V tomto režimu chatu je odesílání pozastaveno.</translation>
+    </message>
+    <message>
+        <source>Sharing enabled; waiting for the contact&apos;s active device.</source>
+        <translation>Sdílení je zapnuté. Čeká se na aktivní zařízení kontaktu.</translation>
+    </message>
+    <message>
+        <source>Sharing enabled; waiting for the contact&apos;s live text support.</source>
+        <translation>Sdílení je zapnuté. Čeká se na podporu textu v reálném čase u kontaktu.</translation>
+    </message>
+    <message>
+        <source>When enabled, the other participant can read unfinished text.</source>
+        <translation>Pokud tuto možnost zapnete, druhý účastník si bude moci přečíst i rozepsaný text.</translation>
+    </message>
+    <message>
+        <source> (waiting for refresh)</source>
+        <translation> (čeká se na obnovení)</translation>
+    </message>
+</context>
+<context>
+    <name>SignOperation</name>
+    <message>
+        <source>Error during sign operation.
+Reason: %1</source>
+        <translation>Chyba při podepisování.
+Důvod: %1</translation>
+    </message>
+</context>
+<context>
+    <name>VerifyOperation</name>
+    <message>
+        <source>Error during verify operation.
+Reason: %1</source>
+        <translation>Chyba při ověřování.
+Důvod: %1</translation>
+    </message>
+    <message>
+        <source>Verification failed!
+Reason: %1</source>
+        <translation>Ověření selhalo!
+Důvod: %1</translation>
+    </message>
+</context>
+<context>
+    <name>XMPP::EncryptionManager</name>
+    <message>
+        <source>The selected encryption method is unavailable.</source>
+        <translation>Zvolený způsob šifrování není dostupný.</translation>
+    </message>
+</context>
+<context>
+    <name>XMPP::OmemoEncryption</name>
+    <message>
+        <source>No OMEMO profile is ready. Check the account&apos;s OMEMO setup.</source>
+        <translation>Žádný profil OMEMO není připraven. Zkontrolujte nastavení OMEMO pro tento účet.</translation>
+    </message>
+    <message>
+        <source>No ready OMEMO profile is shared with the recipient.</source>
+        <translation>S příjemcem nemáte společný připravený profil OMEMO.</translation>
+    </message>
+</context>
+<context>
+    <name>psiotr::OtrEncryptionProvider</name>
+    <message>
+        <source>The OTR session ended</source>
+        <translation>Relace OTR skončila</translation>
+    </message>
+    <message>
+        <source>OTR negotiation was cancelled</source>
+        <translation>Vyjednávání OTR bylo zrušeno</translation>
+    </message>
+    <message>
+        <source>OTR is disabled</source>
+        <translation>OTR je vypnuto</translation>
+    </message>
+    <message>
+        <source>The OTR account is unavailable</source>
+        <translation>Účet OTR není dostupný</translation>
+    </message>
+    <message>
+        <source>The peer did not establish an OTR session</source>
+        <translation>Druhá strana nenavázala relaci OTR</translation>
+    </message>
+    <message>
+        <source>Could not start the OTR session</source>
+        <translation>Nepodařilo se zahájit relaci OTR</translation>
+    </message>
+    <message>
+        <source>Authenticate contact</source>
+        <translation>Ověřit totožnost kontaktu</translation>
+    </message>
+    <message>
+        <source>Could not encrypt the RTT packet with OTR</source>
+        <translation>Paket RTT se nepodařilo zašifrovat pomocí OTR</translation>
+    </message>
+    <message>
+        <source>Missing encrypted body fallback</source>
+        <translation>Chybí náhradní text pro šifrované tělo zprávy</translation>
+    </message>
+    <message>
+        <source>OTR can encrypt only a single direct message text body</source>
+        <translation>OTR může zašifrovat pouze jedno textové tělo přímé zprávy</translation>
+    </message>
+    <message>
+        <source>OTR full-content delivery requires a compatible secure RTT peer</source>
+        <translation>Pro odeslání celého obsahu přes OTR musí druhá strana podporovat kompatibilní zabezpečené RTT</translation>
+    </message>
+    <message>
+        <source>OTR requires a direct message for the selected endpoint</source>
+        <translation>OTR vyžaduje přímou zprávu pro zvolený koncový bod</translation>
+    </message>
+    <message>
+        <source>OTR requires the session&apos;s selected recipient</source>
+        <translation>OTR vyžaduje příjemce zvoleného pro tuto relaci</translation>
+    </message>
+    <message>
+        <source>Show own fingerprint</source>
+        <translation>Zobrazit vlastní otisk klíče</translation>
+    </message>
+    <message>
+        <source>Show secure session ID</source>
+        <translation>Zobrazit ID zabezpečené relace</translation>
+    </message>
+    <message>
+        <source>The message sender does not match the OTR session</source>
+        <translation>Odesílatel zprávy neodpovídá účastníkovi relace OTR</translation>
+    </message>
+</context>
+<context>
+    <name>psiotr::OtrEncryptionProvider::Session</name>
+    <message>
+        <source>OTR requires the session&apos;s selected recipient</source>
+        <translation>OTR vyžaduje příjemce zvoleného pro tuto relaci</translation>
+    </message>
+    <message>
+        <source>OTR requires a direct message for the selected endpoint</source>
+        <translation>OTR vyžaduje přímou zprávu pro zvolený koncový bod</translation>
+    </message>
+    <message>
+        <source>OTR full-content delivery requires a compatible secure RTT peer</source>
+        <translation>Pro odeslání celého obsahu přes OTR musí druhá strana podporovat kompatibilní zabezpečené RTT</translation>
+    </message>
+    <message>
+        <source>Could not encrypt the RTT packet with OTR</source>
+        <translation>Paket RTT se nepodařilo zašifrovat pomocí OTR</translation>
+    </message>
+    <message>
+        <source>Missing encrypted body fallback</source>
+        <translation>Chybí náhradní text pro šifrované tělo zprávy</translation>
+    </message>
+    <message>
+        <source>OTR can encrypt only a single direct message text body</source>
+        <translation>OTR může zašifrovat pouze jedno textové tělo přímé zprávy</translation>
+    </message>
+    <message>
+        <source>OTR is disabled</source>
+        <translation>OTR je vypnuto</translation>
+    </message>
+    <message>
+        <source>The message sender does not match the OTR session</source>
+        <translation>Odesílatel zprávy neodpovídá účastníkovi relace OTR</translation>
+    </message>
+</context>
+<context>
+    <name>CapabilitiesDialog</name>
+    <message>
+        <source>%1 (%2)</source>
+        <translation>%1 (%2)</translation>
+    </message>
+    <message>
+        <source>%1 (notifications)</source>
+        <translation>%1 (oznámení)</translation>
+    </message>
+    <message numerus="yes">
+        <source>%n advertised feature(s)</source>
+        <translation>
+            <numerusform>%n oznámená funkce</numerusform>
+            <numerusform>%n oznámené funkce</numerusform>
+            <numerusform>%n oznámených funkcí</numerusform>
+        </translation>
+    </message>
+    <message>
+        <source>Abuse reporting</source>
+        <translation>Hlášení zneužití</translation>
+    </message>
+    <message>
+        <source>Account: %1</source>
+        <translation>Účet: %1</translation>
+    </message>
+    <message>
+        <source>Ad-hoc commands</source>
+        <translation>Příkazy ad hoc</translation>
+    </message>
+    <message>
+        <source>Attention requests</source>
+        <translation>Žádosti o pozornost</translation>
+    </message>
+    <message>
+        <source>Avatar conversion</source>
+        <translation>Převod avatarů</translation>
+    </message>
+    <message>
+        <source>Avatar data</source>
+        <translation>Data avataru</translation>
+    </message>
+    <message>
+        <source>Avatar metadata</source>
+        <translation>Metadata avataru</translation>
+    </message>
+    <message>
+        <source>Bits of binary</source>
+        <translation>Binární data (BoB)</translation>
+    </message>
+    <message>
+        <source>Bookmarks</source>
+        <translation>Záložky</translation>
+    </message>
+    <message>
+        <source>Client capabilities</source>
+        <translation>Možnosti klienta</translation>
+    </message>
+    <message>
+        <source>Client resource</source>
+        <translation>Zdroj klienta</translation>
+    </message>
+    <message>
+        <source>Contact blocking</source>
+        <translation>Blokování kontaktů</translation>
+    </message>
+    <message>
+        <source>Copy namespaces</source>
+        <translation>Kopírovat jmenné prostory</translation>
+    </message>
+    <message>
+        <source>Cryptographic hashes</source>
+        <translation>Kryptografické otisky</translation>
+    </message>
+    <message>
+        <source>Data forms</source>
+        <translation>Datové formuláře</translation>
+    </message>
+    <message>
+        <source>Delayed delivery</source>
+        <translation>Zpožděné doručení</translation>
+    </message>
+    <message>
+        <source>Delivery receipts</source>
+        <translation>Potvrzení o doručení</translation>
+    </message>
+    <message>
+        <source>Direct room invitations</source>
+        <translation>Přímé pozvánky do místností</translation>
+    </message>
+    <message>
+        <source>Displayed markers</source>
+        <translation>Značky přečtení</translation>
+    </message>
+    <message>
+        <source>Displayed-state synchronization</source>
+        <translation>Synchronizace stavu přečtení</translation>
+    </message>
+    <message>
+        <source>Encrypted Jingle transport</source>
+        <translation>Šifrovaný přenos Jingle</translation>
+    </message>
+    <message>
+        <source>Entity capabilities</source>
+        <translation>Možnosti entity</translation>
+    </message>
+    <message>
+        <source>Entity capabilities 2</source>
+        <translation>Možnosti entity 2</translation>
+    </message>
+    <message>
+        <source>Entity time</source>
+        <translation>Čas entity</translation>
+    </message>
+    <message>
+        <source>Explicit encryption indication</source>
+        <translation>Výslovné označení šifrování</translation>
+    </message>
+    <message>
+        <source>External service discovery</source>
+        <translation>Vyhledávání externích služeb</translation>
+    </message>
+    <message>
+        <source>Feature</source>
+        <translation>Funkce</translation>
+    </message>
+    <message>
+        <source>Filter by name, XEP or namespace</source>
+        <translation>Filtrovat podle názvu, XEP nebo jmenného prostoru</translation>
+    </message>
+    <message>
+        <source>Formatted XHTML messages</source>
+        <translation>Zprávy formátované pomocí XHTML</translation>
+    </message>
+    <message>
+        <source>Geolocation</source>
+        <translation>Geolokace</translation>
+    </message>
+    <message>
+        <source>HTTP file upload</source>
+        <translation>Nahrávání souborů přes HTTP</translation>
+    </message>
+    <message>
+        <source>Idle indication</source>
+        <translation>Označení nečinnosti</translation>
+    </message>
+    <message>
+        <source>In-band bytestreams</source>
+        <translation>Proudy bajtů v rámci spojení</translation>
+    </message>
+    <message>
+        <source>In-band registration</source>
+        <translation>Registrace v rámci spojení</translation>
+    </message>
+    <message>
+        <source>Jingle DTLS security</source>
+        <translation>Zabezpečení Jingle pomocí DTLS</translation>
+    </message>
+    <message>
+        <source>Jingle ICE-UDP transport</source>
+        <translation>Přenos ICE-UDP pro Jingle</translation>
+    </message>
+    <message>
+        <source>Jingle RTP media</source>
+        <translation>Média RTP pro Jingle</translation>
+    </message>
+    <message>
+        <source>Jingle SOCKS5 transport</source>
+        <translation>Přenos SOCKS5 pro Jingle</translation>
+    </message>
+    <message>
+        <source>Jingle audio calls</source>
+        <translation>Hlasové hovory přes Jingle</translation>
+    </message>
+    <message>
+        <source>Jingle call setup</source>
+        <translation>Navázání hovoru přes Jingle</translation>
+    </message>
+    <message>
+        <source>Jingle file transfer</source>
+        <translation>Přenos souborů přes Jingle</translation>
+    </message>
+    <message>
+        <source>Jingle in-band transport</source>
+        <translation>Přenos Jingle v rámci spojení</translation>
+    </message>
+    <message>
+        <source>Jingle sessions</source>
+        <translation>Relace Jingle</translation>
+    </message>
+    <message>
+        <source>Jingle video calls</source>
+        <translation>Videohovory přes Jingle</translation>
+    </message>
+    <message>
+        <source>Last activity</source>
+        <translation>Poslední aktivita</translation>
+    </message>
+    <message>
+        <source>Legacy OMEMO</source>
+        <translation>Původní OMEMO</translation>
+    </message>
+    <message>
+        <source>Legacy OMEMO device list</source>
+        <translation>Seznam zařízení starší verze OMEMO</translation>
+    </message>
+    <message>
+        <source>Legacy OpenPGP encryption</source>
+        <translation>Šifrování starší verzí OpenPGP</translation>
+    </message>
+    <message>
+        <source>Legacy bookmarks</source>
+        <translation>Záložky ve starším formátu</translation>
+    </message>
+    <message>
+        <source>Message archive</source>
+        <translation>Archiv zpráv</translation>
+    </message>
+    <message>
+        <source>Message carbons</source>
+        <translation>Kopie zpráv mezi zařízeními</translation>
+    </message>
+    <message>
+        <source>Message corrections</source>
+        <translation>Opravy zpráv</translation>
+    </message>
+    <message>
+        <source>Message fallback indication</source>
+        <translation>Označení náhradního obsahu zprávy</translation>
+    </message>
+    <message>
+        <source>Message reactions</source>
+        <translation>Reakce na zprávy</translation>
+    </message>
+    <message>
+        <source>Message references</source>
+        <translation>Odkazy ve zprávách</translation>
+    </message>
+    <message>
+        <source>Message replies</source>
+        <translation>Odpovědi na zprávy</translation>
+    </message>
+    <message>
+        <source>Message retraction</source>
+        <translation>Odvolání zpráv</translation>
+    </message>
+    <message>
+        <source>Message retraction (earlier version)</source>
+        <translation>Odvolání zpráv (starší verze)</translation>
+    </message>
+    <message>
+        <source>Message styling</source>
+        <translation>Formátování zpráv</translation>
+    </message>
+    <message>
+        <source>Microblogging</source>
+        <translation>Mikroblogování</translation>
+    </message>
+    <message>
+        <source>Multi-user Jingle</source>
+        <translation>Jingle pro více uživatelů</translation>
+    </message>
+    <message>
+        <source>Multi-user chat</source>
+        <translation>Skupinový chat</translation>
+    </message>
+    <message>
+        <source>Namespace</source>
+        <translation>Jmenný prostor</translation>
+    </message>
+    <message>
+        <source>No features advertised.</source>
+        <translation>Nebyly oznámeny žádné funkce.</translation>
+    </message>
+    <message>
+        <source>No verified capabilities available in the cache.</source>
+        <translation>V mezipaměti nejsou žádné ověřené údaje o možnostech.</translation>
+    </message>
+    <message>
+        <source>No verified response yet. Use Refresh to try again.</source>
+        <translation>Zatím nepřišla ověřená odpověď. Kliknutím na „Obnovit“ to zkuste znovu.</translation>
+    </message>
+    <message>
+        <source>OMEMO 2</source>
+        <translation>OMEMO 2</translation>
+    </message>
+    <message>
+        <source>OMEMO device list</source>
+        <translation>Seznam zařízení OMEMO</translation>
+    </message>
+    <message>
+        <source>OMEMO-encrypted Jingle transport</source>
+        <translation>Přenos Jingle šifrovaný pomocí OMEMO</translation>
+    </message>
+    <message>
+        <source>Off-the-record encryption</source>
+        <translation>Šifrování Off-the-Record (OTR)</translation>
+    </message>
+    <message>
+        <source>Open XEP</source>
+        <translation>Otevřít XEP</translation>
+    </message>
+    <message>
+        <source>OpenPGP for XMPP</source>
+        <translation>OpenPGP pro XMPP</translation>
+    </message>
+    <message>
+        <source>OpenPGP instant messaging</source>
+        <translation>Okamžité zprávy s OpenPGP</translation>
+    </message>
+    <message>
+        <source>Out-of-band links</source>
+        <translation>Odkazy mimo spojení</translation>
+    </message>
+    <message>
+        <source>Out-of-band transfer</source>
+        <translation>Přenos mimo spojení</translation>
+    </message>
+    <message>
+        <source>Ping</source>
+        <translation>Ping</translation>
+    </message>
+    <message>
+        <source>Publish options</source>
+        <translation>Možnosti zveřejnění</translation>
+    </message>
+    <message>
+        <source>Publish-subscribe</source>
+        <translation>Zveřejňování a odběr</translation>
+    </message>
+    <message>
+        <source>Real-time text</source>
+        <translation>Text v reálném čase</translation>
+    </message>
+    <message>
+        <source>Refresh</source>
+        <translation>Obnovit</translation>
+    </message>
+    <message>
+        <source>Requesting capabilities...</source>
+        <translation>Zjišťování možností...</translation>
+    </message>
+    <message>
+        <source>Result set management</source>
+        <translation>Správa množin výsledků</translation>
+    </message>
+    <message>
+        <source>Roster exchange</source>
+        <translation>Výměna seznamů kontaktů</translation>
+    </message>
+    <message>
+        <source>SOCKS5 bytestreams</source>
+        <translation>Proudy bajtů přes SOCKS5</translation>
+    </message>
+    <message>
+        <source>Security labels</source>
+        <translation>Bezpečnostní štítky</translation>
+    </message>
+    <message>
+        <source>Service information</source>
+        <translation>Informace o službě</translation>
+    </message>
+    <message>
+        <source>Service items</source>
+        <translation>Položky služby</translation>
+    </message>
+    <message>
+        <source>Software version</source>
+        <translation>Verze softwaru</translation>
+    </message>
+    <message>
+        <source>Specification</source>
+        <translation>Specifikace</translation>
+    </message>
+    <message>
+        <source>Stable stanza IDs</source>
+        <translation>Stálé identifikátory stanz XMPP</translation>
+    </message>
+    <message>
+        <source>Stanza forwarding</source>
+        <translation>Přeposílání stanz XMPP</translation>
+    </message>
+    <message>
+        <source>Stanza headers</source>
+        <translation>Hlavičky stanz XMPP</translation>
+    </message>
+    <message>
+        <source>Stateless file sharing</source>
+        <translation>Bezstavové sdílení souborů</translation>
+    </message>
+    <message>
+        <source>Stateless media sharing</source>
+        <translation>Bezstavové sdílení médií</translation>
+    </message>
+    <message>
+        <source>Stream management</source>
+        <translation>Správa proudu</translation>
+    </message>
+    <message>
+        <source>Subscription ID header</source>
+        <translation>Hlavička s ID odběru</translation>
+    </message>
+    <message>
+        <source>The account is no longer available.</source>
+        <translation>Účet již není dostupný.</translation>
+    </message>
+    <message>
+        <source>The capabilities announcement changed. Use Refresh to try again.</source>
+        <translation>Oznámené možnosti se změnily. Kliknutím na „Obnovit“ to zkuste znovu.</translation>
+    </message>
+    <message>
+        <source>Typing and chat states</source>
+        <translation>Indikace psaní a stavy chatu</translation>
+    </message>
+    <message>
+        <source>Unknown feature</source>
+        <translation>Neznámá funkce</translation>
+    </message>
+    <message>
+        <source>User activity</source>
+        <translation>Aktivita uživatele</translation>
+    </message>
+    <message>
+        <source>User mood</source>
+        <translation>Nálada uživatele</translation>
+    </message>
+    <message>
+        <source>User nickname</source>
+        <translation>Přezdívka uživatele</translation>
+    </message>
+    <message>
+        <source>User search</source>
+        <translation>Vyhledávání uživatelů</translation>
+    </message>
+    <message>
+        <source>User tune</source>
+        <translation>Hudba, kterou uživatel poslouchá</translation>
+    </message>
+    <message>
+        <source>Verified capabilities. Advertised features do not prove protocol compliance.</source>
+        <translation>Údaje o možnostech jsou ověřené. Oznámené funkce nedokazují shodu s protokolem.</translation>
+    </message>
+    <message>
+        <source>vCard 4 profile</source>
+        <translation>Profil vCard 4</translation>
+    </message>
+    <message>
+        <source>vCard profile</source>
+        <translation>Profil vCard</translation>
+    </message>
+</context>
+<context>
+    <name>ClientCapabilitiesPlugin</name>
+    <message>
+        <source>Client capabilities...</source>
+        <translation>Možnosti klienta...</translation>
+    </message>
+</context>
+<context>
+    <name>PsiUpdater::SidebarUpdateBanner</name>
+    <message>
+        <source>
+Downloading %1%</source>
+        <translation>
+Stahování: %1 %</translation>
+    </message>
+    <message>
+        <source>
+Downloading...</source>
+        <translation>
+Stahování...</translation>
+    </message>
+    <message>
+        <source>
+Preparing update...</source>
+        <translation>
+Příprava aktualizace...</translation>
+    </message>
+    <message>
+        <source>Install Psi update</source>
+        <translation>Nainstalovat aktualizaci Psi</translation>
+    </message>
+    <message>
+        <source>Psi update %1</source>
+        <translation>Aktualizace Psi %1</translation>
+    </message>
+    <message>
+        <source>Psi update %1
+%2</source>
+        <translation>Aktualizace Psi %1
+%2</translation>
+    </message>
+    <message>
+        <source>Restart after download</source>
+        <translation>Restartovat po stažení</translation>
+    </message>
+    <message>
+        <source>Restart when ready</source>
+        <translation>Restartovat po dokončení přípravy</translation>
+    </message>
+    <message>
+        <source>Update Psi
+Restart to install</source>
+        <translation>Aktualizovat Psi
+Restartovat a nainstalovat</translation>
+    </message>
+    <message>
+        <source>Update available</source>
+        <translation>Dostupná aktualizace</translation>
+    </message>
+    <message>
+        <source>Update available
+Retry download</source>
+        <translation>Dostupná aktualizace
+Opakovat stahování</translation>
+    </message>
+</context>
+<context>
+    <name>PsiUpdater::WindowsUpdateController</name>
+    <message>
+        <source>An update check or download is already in progress.</source>
+        <translation>Již probíhá kontrola nebo stahování aktualizace.</translation>
+    </message>
+    <message>
+        <source>An update is currently being installed.</source>
+        <translation>Právě se instaluje aktualizace.</translation>
+    </message>
+    <message>
+        <source>Cannot create update staging directory</source>
+        <translation>Nelze vytvořit složku pro přípravu aktualizace</translation>
+    </message>
+    <message>
+        <source>Cannot finalize verified update ZIP: %1</source>
+        <translation>Nelze dokončit zpracování ověřeného archivu ZIP s aktualizací: %1</translation>
+    </message>
+    <message>
+        <source>Cannot preserve prepared update state</source>
+        <translation>Nelze uložit stav připravené aktualizace</translation>
+    </message>
+    <message>
+        <source>Cannot remove interrupted package download</source>
+        <translation>Nelze odstranit neúplně stažený balíček</translation>
+    </message>
+    <message>
+        <source>Cannot replace previously downloaded ZIP: %1</source>
+        <translation>Nelze nahradit dříve stažený archiv ZIP: %1</translation>
+    </message>
+    <message>
+        <source>Cannot write downloaded update ZIP: %1</source>
+        <translation>Nelze zapsat stažený archiv ZIP s aktualizací: %1</translation>
+    </message>
+    <message>
+        <source>Cannot write downloaded update package</source>
+        <translation>Nelze zapsat stažený aktualizační balíček</translation>
+    </message>
+    <message>
+        <source>Could not fetch update metadata from %1 (HTTP %2): %3</source>
+        <translation>Nepodařilo se získat metadata aktualizace z %1 (HTTP %2): %3</translation>
+    </message>
+    <message>
+        <source>Could not launch version switcher</source>
+        <translation>Nepodařilo se spustit přepínač verzí</translation>
+    </message>
+    <message>
+        <source>Downloaded ZIP SHA-256 mismatch: expected %1, received %2.</source>
+        <translation>Otisk SHA-256 staženého archivu ZIP nesouhlasí. Očekáváno: %1, přijato: %2.</translation>
+    </message>
+    <message>
+        <source>Empty update manifest</source>
+        <translation>Prázdný manifest aktualizace</translation>
+    </message>
+    <message>
+        <source>Incomplete update download: received %1 of %2 bytes.</source>
+        <translation>Aktualizace se nestáhla celá. Přijato %1 z %2 bajtů.</translation>
+    </message>
+    <message>
+        <source>Invalid update manifest JSON</source>
+        <translation>Neplatný formát JSON v manifestu aktualizace</translation>
+    </message>
+    <message>
+        <source>Missing installed version pointer</source>
+        <translation>Chybí odkaz na nainstalovanou verzi</translation>
+    </message>
+    <message>
+        <source>No safe update URL is configured</source>
+        <translation>Není nastavena bezpečná adresa URL pro aktualizaci</translation>
+    </message>
+    <message>
+        <source>No updates available.
+Installed version: %1
+Latest published version: %2</source>
+        <translation>Nejsou dostupné žádné aktualizace.
+Nainstalovaná verze: %1
+Nejnovější vydaná verze: %2</translation>
+    </message>
+    <message>
+        <source>Prepared update helper has disappeared</source>
+        <translation>Připravený pomocný program pro aktualizaci již nebyl nalezen</translation>
+    </message>
+    <message>
+        <source>Public updates must use the trusted GitHub release namespace</source>
+        <translation>Veřejné aktualizace musí používat důvěryhodný jmenný prostor vydání na GitHubu</translation>
+    </message>
+    <message>
+        <source>Unsupported or unsafe update manifest</source>
+        <translation>Nepodporovaný nebo nebezpečný manifest aktualizace</translation>
+    </message>
+    <message>
+        <source>Update download failed (HTTP %1): %2</source>
+        <translation>Stahování aktualizace selhalo (HTTP %1): %2</translation>
+    </message>
+    <message>
+        <source>Update manifest signature verification failed</source>
+        <translation>Ověření podpisu manifestu aktualizace selhalo</translation>
+    </message>
+    <message>
+        <source>Update metadata exceeds the size limit.</source>
+        <translation>Metadata aktualizace překračují limit velikosti.</translation>
+    </message>
+    <message>
+        <source>Update server %1 did not respond within %2 seconds. Check your connection, proxy or firewall.</source>
+        <translation>Aktualizační server %1 neodpověděl do %2 sekund. Zkontrolujte připojení, proxy server nebo firewall.</translation>
+    </message>
+    <message>
+        <source>Updates are unavailable for this installation. Launch Psi via PsiLauncher.exe from a versioned installation. Windows Store builds and legacy installations cannot self-update.</source>
+        <translation>Pro tuto instalaci nejsou aktualizace dostupné. Spusťte Psi přes PsiLauncher.exe z instalace se samostatnými složkami pro jednotlivé verze. Verze z Windows Store a starší instalace se nedokážou samy aktualizovat.</translation>
+    </message>
+</context>
+<context>
+    <name>SkinDownload</name>
+    <message>
+        <source>A skin package file exceeds its declared size.</source>
+        <translation>Soubor v balíčku skinu překračuje uvedenou velikost.</translation>
+    </message>
+    <message>
+        <source>Could not install the skin in %1.</source>
+        <translation>Skin se nepodařilo nainstalovat do %1.</translation>
+    </message>
+    <message>
+        <source>Could not prepare the skin installation.</source>
+        <translation>Nepodařilo se připravit instalaci skinu.</translation>
+    </message>
+    <message>
+        <source>Could not write skin package file: %1</source>
+        <translation>Nepodařilo se zapsat soubor z balíčku skinu: %1</translation>
+    </message>
+    <message>
+        <source>Skin package file failed its integrity check: %1</source>
+        <translation>Kontrola integrity souboru v balíčku skinu selhala: %1</translation>
+    </message>
+    <message>
+        <source>The destination skin directory already exists: %1</source>
+        <translation>Cílová složka skinu již existuje: %1</translation>
+    </message>
+    <message>
+        <source>The downloaded skin is not valid.</source>
+        <translation>Stažený skin je neplatný.</translation>
+    </message>
+    <message>
+        <source>The skin package manifest is invalid.</source>
+        <translation>Manifest balíčku skinu je neplatný.</translation>
+    </message>
+</context>
+<context>
+    <name>XMPP::JT_Roster</name>
+    <message>
+        <source>Invalid roster delimiter result</source>
+        <translation>Neplatný výsledek zjišťování oddělovače seznamu kontaktů</translation>
+    </message>
+</context>
+<context>
+    <name>AvatarFactory</name>
+    <message>
+        <source>Could not encode the image.</source>
+        <translation>Obrázek se nepodařilo zakódovat.</translation>
+    </message>
+    <message>
+        <source>Could not load the image.</source>
+        <translation>Obrázek se nepodařilo načíst.</translation>
+    </message>
+</context>
+<context>
+    <name>SeasonalSnowPlugin</name>
+    <message>
+        <source>Frame rate</source>
+        <translation>Snímky za sekundu</translation>
+    </message>
+    <message>
+        <source>Heavy snow</source>
+        <translation>Silné sněžení</translation>
+    </message>
+    <message>
+        <source>Light snow</source>
+        <translation>Slabé sněžení</translation>
+    </message>
+    <message>
+        <source>Off</source>
+        <translation>Vypnuto</translation>
+    </message>
+    <message>
+        <source>Snow intensity</source>
+        <translation>Intenzita sněžení</translation>
+    </message>
+    <message>
+        <source>Snowflake size</source>
+        <translation>Velikost vloček</translation>
+    </message>
+    <message>
+        <source>Turn off snow (right-click for presets)</source>
+        <translation>Vypnout sněžení (pravým tlačítkem zobrazíte předvolby)</translation>
+    </message>
+    <message>
+        <source>Turn on snow (right-click for presets)</source>
+        <translation>Zapnout sněžení (pravým tlačítkem zobrazíte předvolby)</translation>
+    </message>
+</context>
+<context>
+    <name>VCardRequest</name>
+    <message>
+        <source>Disconnected before the vCard could be retrieved.</source>
+        <translation>Spojení bylo přerušeno před získáním vizitky.</translation>
     </message>
 </context>
 </TS>
