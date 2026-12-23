@@ -34,3 +34,12 @@ jobs:
 
           current = request()
           print("Shared translation project:", repr(current))
+          target = "Psi and Psi+"
+          if current not in ("Psi+", target):
+              raise RuntimeError("Project name changed since review")
+          if current != target:
+              data = {"type": "projects", "id": project, "attributes": {"name": target}}
+              request("PATCH", json.dumps({"data": data}).encode())
+          if request() != target:
+              raise RuntimeError("Project name verification failed")
+          print("Verified display name and unchanged project ID:", target, project)
