@@ -226,7 +226,7 @@ https://github.com/psi-plus/psi-plus-l10n&lt;/a&gt; für mehr Informationen!</tr
     </message>
     <message>
         <source>Past Lead Widget Developer</source>
-        <translation type="unfinished"></translation>
+        <translation>Ehemaliger leitender Widget-Entwickler</translation>
     </message>
     <message>
         <source>About Psi</source>
@@ -234,7 +234,7 @@ https://github.com/psi-plus/psi-plus-l10n&lt;/a&gt; für mehr Informationen!</tr
     </message>
     <message>
         <source>Cross-platform XMPP client designed for experienced users.</source>
-        <translation type="unfinished"></translation>
+        <translation>Plattformübergreifender XMPP-Client für erfahrene Nutzer.</translation>
     </message>
     <message>
         <source>psi-im.org</source>
@@ -383,11 +383,11 @@ Aktivieren Sie &lt;b&gt;Neues Konto registrieren&lt;/b&gt;, wenn Psi versuchen s
     </message>
     <message>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;No accounts created. To create account please click the Add button.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Es sind noch keine Konten eingerichtet. Klicken Sie auf „Hinzufügen“, um ein Konto zu erstellen.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <source>psi/options</source>
-        <translation type="unfinished"></translation>
+        <translation>psi/options</translation>
     </message>
 </context>
 <context>
@@ -629,15 +629,15 @@ Wenn Sie diese Option aktivieren, können Sie Ihr Passwort nicht in den Konfigur
     </message>
     <message>
         <source>This option disables peer-to-peer connections and also connections to TURN servers provided by the other peer.&lt;br&gt;&lt;br&gt;&lt;b&gt;Warning: &lt;/b&gt;While this hides your IP address, it makes the connection impossible if TURN server options above are invalid or empty.</source>
-        <translation type="unfinished"></translation>
+        <translation>Diese Option deaktiviert direkte Peer-to-Peer-Verbindungen sowie Verbindungen zu TURN-Servern, die von der Gegenstelle angegeben werden.&lt;br&gt;&lt;br&gt;&lt;b&gt;Warnung: &lt;/b&gt;Damit bleibt Ihre IP-Adresse verborgen. Sind die obigen TURN-Server-Einstellungen jedoch ungültig oder leer, kann keine Verbindung hergestellt werden.</translation>
     </message>
     <message>
         <source>Disable connections potentially exposing my IP address</source>
-        <translation type="unfinished"></translation>
+        <translation>Verbindungen deaktivieren, die meine IP-Adresse offenlegen könnten</translation>
     </message>
     <message>
         <source>Use this proxy server for HTTP file upload</source>
-        <translation type="unfinished"></translation>
+        <translation>Diesen Proxy für Datei-Uploads über HTTP verwenden</translation>
     </message>
     <message>
         <source>yourname@server.test</source>
@@ -1236,7 +1236,7 @@ Chronik für diesen Kontakt speichern.</translation>
     </message>
     <message>
         <source>Email address: </source>
-        <translation type="unfinished"></translation>
+        <translation>E-Mail-Adresse: </translation>
     </message>
 </context>
 <context>
@@ -1393,14 +1393,15 @@ Beispiele:&lt;br&gt;&lt;br&gt;&amp;nbsp;&amp;nbsp;xmppnutzer@somehost.com&lt;br&
     <message>
         <source>&lt;qt&gt;
 There was an error getting the Service ID translation information from &quot;%1&quot;.&lt;br&gt;Reason: %2&lt;br&gt;&lt;br&gt;The service may not support this feature.  In this case you will need to enter the XMPP address manually for the contact you wish to add.  Examples:&lt;br&gt;&lt;br&gt;&amp;nbsp;&amp;nbsp;xmppUser@somehost.com&lt;br&gt;&amp;nbsp;&amp;nbsp;1234567@[XMPP address of Transport]&lt;br&gt;&amp;nbsp;&amp;nbsp;joe%gmail.com@[XMPP address of Transport]&lt;br&gt;&lt;/qt&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;qt&gt;
+Die Informationen zur Umwandlung der Dienstkennung konnten nicht von „%1“ abgerufen werden.&lt;br&gt;Grund: %2&lt;br&gt;&lt;br&gt;Möglicherweise unterstützt der Dienst diese Funktion nicht. Geben Sie in diesem Fall die XMPP-Adresse des hinzuzufügenden Kontakts manuell ein. Beispiele:&lt;br&gt;&lt;br&gt;&amp;nbsp;&amp;nbsp;xmppUser@somehost.com&lt;br&gt;&amp;nbsp;&amp;nbsp;1234567@[XMPP-Adresse des Transports]&lt;br&gt;&amp;nbsp;&amp;nbsp;joe%gmail.com@[XMPP-Adresse des Transports]&lt;br&gt;&lt;/qt&gt;</translation>
     </message>
 </context>
 <context>
     <name>AddressTypeDlg</name>
     <message>
         <source>Preferred</source>
-        <translation type="unfinished"></translation>
+        <translation>Bevorzugt</translation>
     </message>
     <message>
         <source>Home</source>
@@ -1412,47 +1413,47 @@ There was an error getting the Service ID translation information from &quot;%1&
     </message>
     <message>
         <source>Postal</source>
-        <translation type="unfinished"></translation>
+        <translation>Postanschrift</translation>
     </message>
     <message>
         <source>Parcel</source>
-        <translation type="unfinished"></translation>
+        <translation>Paketanschrift</translation>
     </message>
     <message>
         <source>Domestic</source>
-        <translation type="unfinished"></translation>
+        <translation>Inland</translation>
     </message>
     <message>
         <source>International</source>
-        <translation type="unfinished"></translation>
+        <translation>International</translation>
     </message>
     <message>
         <source>Voice</source>
-        <translation type="unfinished"></translation>
+        <translation>Telefon</translation>
     </message>
     <message>
         <source>Fax</source>
-        <translation type="unfinished"></translation>
+        <translation>Fax</translation>
     </message>
     <message>
         <source>Pager</source>
-        <translation type="unfinished"></translation>
+        <translation>Pager</translation>
     </message>
     <message>
         <source>Voice Message</source>
-        <translation type="unfinished"></translation>
+        <translation>Sprachnachricht</translation>
     </message>
     <message>
         <source>Cell</source>
-        <translation type="unfinished"></translation>
+        <translation>Mobiltelefon</translation>
     </message>
     <message>
         <source>Video</source>
-        <translation type="unfinished"></translation>
+        <translation>Video</translation>
     </message>
     <message>
         <source>Modem</source>
-        <translation type="unfinished"></translation>
+        <translation>Modem</translation>
     </message>
 </context>
 <context>
@@ -1839,11 +1840,11 @@ Die Liste der Ausnahmen für JIDs verfügt über zwei Betriebsarten:
     <name>BOBFileShareDownloader</name>
     <message>
         <source>&quot;Bits Of Binary&quot; data source is offline</source>
-        <translation type="unfinished"></translation>
+        <translation>Die Datenquelle für „Bits of Binary“ ist offline</translation>
     </message>
     <message>
         <source>Download using &quot;Bits Of Binary&quot; failed</source>
-        <translation type="unfinished"></translation>
+        <translation>Download über „Bits of Binary“ fehlgeschlagen</translation>
     </message>
 </context>
 <context>
@@ -2475,7 +2476,8 @@ Schalten Sie Ihre Kamera ein oder geben Sie Ihren Bildschirm frei</translation>
     <message>
         <source>The certificate is NOT valid!
 </source>
-        <translation type="unfinished"></translation>
+        <translation>Das Zertifikat ist NICHT gültig!
+</translation>
     </message>
 </context>
 <context>
@@ -2620,15 +2622,15 @@ Möchten Sie das Fenster trotzdem schließen?</translation>
     </message>
     <message>
         <source>Encryption is enabled</source>
-        <translation type="unfinished"></translation>
+        <translation>Verschlüsselung ist aktiviert</translation>
     </message>
     <message>
         <source>Encryption is disabled</source>
-        <translation type="unfinished"></translation>
+        <translation>Verschlüsselung ist deaktiviert</translation>
     </message>
     <message>
         <source>%1 encryption is enabled</source>
-        <translation type="unfinished"></translation>
+        <translation>%1-Verschlüsselung ist aktiviert</translation>
     </message>
     <message>
         <source>Message NOT sent: %1</source>
@@ -2647,11 +2649,11 @@ Möchten Sie das Fenster trotzdem schließen?</translation>
     </message>
     <message>
         <source>Recording (%1 sec left)</source>
-        <translation type="unfinished"></translation>
+        <translation>Aufnahme (noch %1 Sek.)</translation>
     </message>
     <message>
         <source>Record and share audio note while pressed</source>
-        <translation type="unfinished"></translation>
+        <translation>Gedrückt halten, um eine Sprachnachricht aufzunehmen und zu teilen</translation>
     </message>
     <message>
         <source>Audio recording failed</source>
@@ -4537,11 +4539,11 @@ Wenn Sie die Anforderung zulassen möchten, drücken Sie bitte &lt;bestätigen&g
     <name>EventNotifier</name>
     <message>
         <source>Clear all events</source>
-        <translation type="unfinished"></translation>
+        <translation>Alle Ereignisse löschen</translation>
     </message>
     <message>
         <source>Read next event</source>
-        <translation type="unfinished"></translation>
+        <translation>Nächstes Ereignis lesen</translation>
     </message>
 </context>
 <context>
@@ -5096,11 +5098,11 @@ Wichtig: Ein großer Teil der Einstellungen sind wichtige Systemeinstellungen. D
     </message>
     <message>
         <source>Place current tab at the bottom row in multirow mode</source>
-        <translation type="unfinished"></translation>
+        <translation>Aktuellen Tab im mehrzeiligen Modus in der untersten Zeile anzeigen</translation>
     </message>
     <message>
         <source>Hide groupchat when closing window</source>
-        <translation type="unfinished"></translation>
+        <translation>Gruppenchat beim Schließen des Fensters ausblenden</translation>
     </message>
     <message>
         <source>Other Colors:</source>
@@ -5302,15 +5304,15 @@ ausgehende TCP-Verbindungen erlaubt sind.</translation>
     </message>
     <message>
         <source>Share Files</source>
-        <translation type="unfinished"></translation>
+        <translation>Dateien teilen</translation>
     </message>
     <message>
         <source>Share</source>
-        <translation type="unfinished"></translation>
+        <translation>Teilen</translation>
     </message>
     <message>
         <source>requires compliant client</source>
-        <translation type="unfinished"></translation>
+        <translation>erfordert einen kompatiblen Client</translation>
     </message>
     <message>
         <source>Require encrypted file transfer</source>
@@ -5340,7 +5342,7 @@ ausgehende TCP-Verbindungen erlaubt sind.</translation>
     <name>FileShareDownloader::Private</name>
     <message>
         <source>Download sources are not given</source>
-        <translation type="unfinished"></translation>
+        <translation>Keine Downloadquellen angegeben</translation>
     </message>
 </context>
 <context>
@@ -5398,7 +5400,7 @@ ausgehende TCP-Verbindungen erlaubt sind.</translation>
     </message>
     <message>
         <source>Published on HttpUpload service</source>
-        <translation type="unfinished"></translation>
+        <translation>Über den HTTP-Upload-Dienst veröffentlicht</translation>
     </message>
     <message>
         <source>Failed to publish on HttpUpload service: %1</source>
@@ -6063,15 +6065,15 @@ Grund: %1</translation>
     </message>
     <message>
         <source>Encryption is enabled</source>
-        <translation type="unfinished"></translation>
+        <translation>Verschlüsselung ist aktiviert</translation>
     </message>
     <message>
         <source>Encryption is disabled</source>
-        <translation type="unfinished"></translation>
+        <translation>Verschlüsselung ist deaktiviert</translation>
     </message>
     <message>
         <source>%1 encryption is enabled</source>
-        <translation type="unfinished"></translation>
+        <translation>%1-Verschlüsselung ist aktiviert</translation>
     </message>
     <message>
         <source>%1 is not in the room</source>
@@ -6518,7 +6520,7 @@ You lost the game.</source>
     </message>
     <message>
         <source>Select nick coloring type for conference log</source>
-        <translation type="unfinished"></translation>
+        <translation>Farbgebung der Spitznamen im Gruppenchatverlauf auswählen</translation>
     </message>
     <message>
         <source>None</source>
@@ -6526,15 +6528,15 @@ You lost the game.</source>
     </message>
     <message>
         <source>Automatic</source>
-        <translation type="unfinished"></translation>
+        <translation>Automatisch</translation>
     </message>
     <message>
         <source>Manual palette</source>
-        <translation type="unfinished"></translation>
+        <translation>Manuelle Farbpalette</translation>
     </message>
     <message>
         <source>Nick Coloring Type</source>
-        <translation type="unfinished"></translation>
+        <translation>Farbgebung der Spitznamen</translation>
     </message>
     <message>
         <source>Show joins</source>
@@ -6558,7 +6560,7 @@ You lost the game.</source>
     </message>
     <message>
         <source>Show technical kicks</source>
-        <translation type="unfinished"></translation>
+        <translation>Raumverweise aus technischen Gründen anzeigen</translation>
     </message>
 </context>
 <context>
@@ -7711,7 +7713,7 @@ Sie können für Kontakte das Löschen des Verlaufs im jeweiligen Kontakt-Kontex
     </message>
     <message>
         <source>Something has gone wrong, please try again or disable OMEMO encryption</source>
-        <translation type="unfinished"></translation>
+        <translation>Ein Fehler ist aufgetreten. Versuchen Sie es erneut oder deaktivieren Sie die OMEMO-Verschlüsselung.</translation>
     </message>
 </context>
 <context>
@@ -8034,11 +8036,11 @@ Anmerkung: Um korrekt zu funktionieren, muss die Option options.ui.chat.central-
     </message>
     <message>
         <source>An image from the clipboard is sent</source>
-        <translation type="unfinished"></translation>
+        <translation>Ein Bild aus der Zwischenablage wurde gesendet</translation>
     </message>
     <message>
         <source>Image %1 is sent</source>
-        <translation type="unfinished"></translation>
+        <translation>Bild %1 wurde gesendet</translation>
     </message>
     <message>
         <source>&lt;a href=&quot;https://psi-im.org/wiki/doku.php?id=en:plugins#image_plugin&quot;&gt;Wiki (Online)&lt;/a&gt;</source>
@@ -8065,7 +8067,7 @@ Anmerkung: Um korrekt zu funktionieren, muss die Option options.ui.chat.central-
     </message>
     <message>
         <source>Exceptions</source>
-        <translation type="unfinished"></translation>
+        <translation>Ausnahmen</translation>
     </message>
     <message>
         <source>512 Kb</source>
@@ -8129,7 +8131,8 @@ Anmerkung: Um korrekt zu funktionieren, muss die Option options.ui.chat.central-
     <message>
         <source>This plugin shows images URLs&apos; previews in chats for non-webkit Psi version.
 </source>
-        <translation type="unfinished"></translation>
+        <translation>Dieses Plugin zeigt in Psi-Versionen ohne WebKit eine Vorschau verlinkter Bilder im Chat an.
+</translation>
     </message>
 </context>
 <context>
@@ -8394,7 +8397,7 @@ Grund: %1</translation>
     </message>
     <message>
         <source>Abuse</source>
-        <translation type="unfinished"></translation>
+        <translation>Missbrauch</translation>
     </message>
     <message>
         <source>Administrators</source>
@@ -8402,19 +8405,19 @@ Grund: %1</translation>
     </message>
     <message>
         <source>Feedback</source>
-        <translation type="unfinished"></translation>
+        <translation>Rückmeldungen</translation>
     </message>
     <message>
         <source>Sales</source>
-        <translation type="unfinished"></translation>
+        <translation>Vertrieb</translation>
     </message>
     <message>
         <source>Security</source>
-        <translation type="unfinished"></translation>
+        <translation>Sicherheit</translation>
     </message>
     <message>
         <source>Support</source>
-        <translation type="unfinished"></translation>
+        <translation>Support</translation>
     </message>
     <message>
         <source>Edit</source>
@@ -8437,8 +8440,16 @@ Grund: %1</translation>
         <translation>Profil</translation>
     </message>
     <message>
+        <source>Trust</source>
+        <translation>Vertrauen</translation>
+    </message>
+    <message>
         <source>Fingerprint</source>
         <translation>Fingerabdruck</translation>
+    </message>
+    <message>
+        <source>Do not trust</source>
+        <translation>Nicht vertrauen</translation>
     </message>
     <message>
         <source>Copy fingerprint</source>
@@ -8701,22 +8712,22 @@ Schiffe versenken ein. Er möchte %2 spielen.</translation>
     </message>
     <message>
         <source>Treat some jids as services implementing Jabber Disk protocol and handle your files with them.</source>
-        <translation type="unfinished"></translation>
+        <translation>Bestimmte JIDs als Dienste mit Unterstützung für das Jabber-Disk-Protokoll behandeln und darüber Dateien verwalten.</translation>
     </message>
 </context>
 <context>
     <name>JingleFileShareDownloader</name>
     <message>
         <source>Jingle data source is offline</source>
-        <translation type="unfinished"></translation>
+        <translation>Jingle-Datenquelle ist offline</translation>
     </message>
     <message>
         <source>Invalid Jingle-FT URI</source>
-        <translation type="unfinished"></translation>
+        <translation>Ungültiger Jingle-FT-URI</translation>
     </message>
     <message>
         <source>Unexpected incoming content</source>
-        <translation type="unfinished"></translation>
+        <translation>Unerwarteter eingehender Inhalt</translation>
     </message>
     <message>
         <source>Jingle download failed: %s</source>
@@ -8960,15 +8971,15 @@ Hinweis: Damit das Plugin korrekt funktioniert, muss die Option options.html.cha
     </message>
     <message>
         <source>&amp;General</source>
-        <translation type="unfinished"></translation>
+        <translation>&amp;Allgemein</translation>
     </message>
     <message>
         <source>&amp;Affiliations</source>
-        <translation type="unfinished"></translation>
+        <translation>&amp;Zugehörigkeiten</translation>
     </message>
     <message>
         <source>&amp;Profile</source>
-        <translation type="unfinished"></translation>
+        <translation>&amp;Profil</translation>
     </message>
 </context>
 <context>
@@ -9107,11 +9118,11 @@ Grund: %1</translation>
     </message>
     <message>
         <source>No response from server for %1 seconds</source>
-        <translation type="unfinished"></translation>
+        <translation>Seit %1 Sekunden keine Antwort vom Server</translation>
     </message>
     <message>
         <source>Remove from bookmarks</source>
-        <translation type="unfinished"></translation>
+        <translation>Aus Lesezeichen entfernen</translation>
     </message>
     <message>
         <source>Add to bookmarks</source>
@@ -9352,11 +9363,11 @@ Eingehende(s) Event(s) von:</translation>
     </message>
     <message>
         <source>Question</source>
-        <translation type="unfinished"></translation>
+        <translation>Frage</translation>
     </message>
     <message>
         <source>Are you sure you want to clear all events?</source>
-        <translation type="unfinished"></translation>
+        <translation>Möchten Sie wirklich alle Ereignisse löschen?</translation>
     </message>
     <message>
         <source>Disable Sounds</source>
@@ -9829,7 +9840,7 @@ Größe: %2</translation>
     </message>
     <message>
         <source>Can drop incoming stanzas according to various filters like source/destination address or specific message contents</source>
-        <translation type="unfinished"></translation>
+        <translation>Kann eingehende Stanzas anhand verschiedener Filter wie Absenderadresse, Empfängeradresse oder bestimmter Nachrichteninhalte verwerfen</translation>
     </message>
 </context>
 <context>
@@ -9928,7 +9939,7 @@ Details: %1</translation>
     </message>
     <message>
         <source>Email</source>
-        <translation type="unfinished"></translation>
+        <translation>E-Mail</translation>
     </message>
 </context>
 <context>
@@ -9973,7 +9984,7 @@ Details: %1</translation>
     </message>
     <message>
         <source>ID:</source>
-        <translation type="unfinished"></translation>
+        <translation>ID:</translation>
     </message>
     <message>
         <source>Name:</source>
@@ -9985,18 +9996,18 @@ Details: %1</translation>
     </message>
     <message>
         <source>&amp;General</source>
-        <translation type="unfinished"></translation>
+        <translation>&amp;Allgemein</translation>
     </message>
     <message>
         <source>&amp;Profile</source>
-        <translation type="unfinished"></translation>
+        <translation>&amp;Profil</translation>
     </message>
 </context>
 <context>
     <name>MultiFileTransferDelegate</name>
     <message>
         <source>[Pending]</source>
-        <translation type="unfinished"></translation>
+        <translation>[Ausstehend]</translation>
     </message>
     <message>
         <source>[Stalled]</source>
@@ -10008,7 +10019,7 @@ Details: %1</translation>
     </message>
     <message>
         <source>[Failed]</source>
-        <translation type="unfinished"></translation>
+        <translation>[Fehlgeschlagen]</translation>
     </message>
     <message>
         <source>[Done]</source>
@@ -10020,31 +10031,31 @@ Details: %1</translation>
     </message>
     <message>
         <source>Description for</source>
-        <translation type="unfinished"></translation>
+        <translation>Beschreibung für</translation>
     </message>
     <message>
         <source>%1d</source>
-        <translation type="unfinished">%1. {1d?}</translation>
+        <translation>%1 T.</translation>
     </message>
     <message>
         <source>%1h</source>
-        <translation type="unfinished">%1. {1h?}</translation>
+        <translation>%1 Std.</translation>
     </message>
     <message>
         <source>%1m</source>
-        <translation type="unfinished">%1. {1m?}</translation>
+        <translation>%1 Min.</translation>
     </message>
     <message>
         <source>%1s</source>
-        <translation type="unfinished">%1. {1s?}</translation>
+        <translation>%1 Sek.</translation>
     </message>
     <message>
         <source>%1 remaining</source>
-        <translation type="unfinished"></translation>
+        <translation>Noch %1</translation>
     </message>
     <message>
         <source>Open Destination Folder</source>
-        <translation type="unfinished"></translation>
+        <translation>Zielordner öffnen</translation>
     </message>
     <message>
         <source>not defined</source>
@@ -10055,7 +10066,7 @@ Details: %1</translation>
     <name>MultiFileTransferDlg</name>
     <message>
         <source>Not selected</source>
-        <translation type="unfinished"></translation>
+        <translation>Nicht ausgewählt</translation>
     </message>
     <message>
         <source>Send</source>
@@ -10063,19 +10074,19 @@ Details: %1</translation>
     </message>
     <message>
         <source>%1 File(s)</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 Datei(en)</translation>
     </message>
     <message>
         <source>Receive</source>
-        <translation type="unfinished"></translation>
+        <translation>Empfangen</translation>
     </message>
     <message>
         <source>Open Files</source>
-        <translation type="unfinished"></translation>
+        <translation>Dateien öffnen</translation>
     </message>
     <message>
         <source>Directory to save files</source>
-        <translation type="unfinished"></translation>
+        <translation>Ordner zum Speichern der Dateien</translation>
     </message>
     <message>
         <source>Save As</source>
@@ -10090,7 +10101,7 @@ Details: %1</translation>
     <name>MultiFileTransferItem</name>
     <message>
         <source>Transferred: %1/%2 bytes</source>
-        <translation type="unfinished"></translation>
+        <translation>Übertragen: %1/%2 Byte</translation>
     </message>
     <message>
         <source>not defined</source>
@@ -10108,7 +10119,7 @@ Details: %1</translation>
     <name>NAMFileShareDownloader</name>
     <message>
         <source>Unexpected HTTP status</source>
-        <translation type="unfinished"></translation>
+        <translation>Unerwarteter HTTP-Status</translation>
     </message>
     <message>
         <source>Media exceeds the requested size limit</source>
@@ -10245,7 +10256,7 @@ Tags: %1</translation>
     <name>NoughtsAndCrossesPlugin</name>
     <message>
         <source>Send command: noughtsandcrosses start</source>
-        <translation type="unfinished"></translation>
+        <translation>Befehl senden: noughtsandcrosses start</translation>
     </message>
     <message>
         <source>Play Noughts And Crosses (Tic-tac-toe)</source>
@@ -10267,7 +10278,7 @@ Tags: %1</translation>
     <name>OpenPgpMessaging</name>
     <message>
         <source>Public key &quot;%1&quot; sent</source>
-        <translation type="unfinished"></translation>
+        <translation>Öffentlicher Schlüssel „%1“ gesendet</translation>
     </message>
     <message>
         <source>There was an error trying to sign your status.
@@ -10284,7 +10295,7 @@ Grund: %1.</translation>
     </message>
     <message>
         <source>OpenPGP encryption</source>
-        <translation type="unfinished"></translation>
+        <translation>OpenPGP-Verschlüsselung</translation>
     </message>
     <message>
         <source>OpenPGP is the most widely used encryption standard. It is extremely simple in usage:&lt;br/&gt;* Generate a key pair (public key + secret key) or choose existing one and set it in program settings.&lt;br/&gt;* Protect your secret key with a strong password and never give it to anyone.&lt;br/&gt;* Share your public key with buddies and get their public keys using any communication channel which you trust (xmpp, email, PGP keys server).&lt;br/&gt;* Enable PGP encryption in chat with you buddy and have fun the protected conversation.</source>
@@ -10292,11 +10303,11 @@ Grund: %1.</translation>
     </message>
     <message>
         <source>OpenPGP features:&lt;br/&gt;* Offline messages.&lt;br/&gt;* File transfer. (Not supported by plugin yet.)</source>
-        <translation type="unfinished"></translation>
+        <translation>Funktionen von OpenPGP:&lt;br/&gt;* Offline-Nachrichten.&lt;br/&gt;* Dateiübertragung (vom Plugin noch nicht unterstützt).</translation>
     </message>
     <message>
         <source>OpenPGP limitations:&lt;br/&gt;* No support of message copies to multiple devices.&lt;br/&gt;* No support of multi-user chats.</source>
-        <translation type="unfinished"></translation>
+        <translation>Einschränkungen von OpenPGP:&lt;br/&gt;* Keine Nachrichtenkopien für mehrere Geräte.&lt;br/&gt;* Keine Unterstützung für Gruppenchats.</translation>
     </message>
     <message>
         <source>OpenPGP plugin uses standard command-line tool GnuPG, so attentively check that you properly installed and configured gpg and gpg-agent. For example, in your system:</source>
@@ -10304,23 +10315,23 @@ Grund: %1.</translation>
     </message>
     <message>
         <source>1) Download and install &quot;%1&quot; from official website:</source>
-        <translation type="unfinished"></translation>
+        <translation>1) Laden Sie „%1“ von der offiziellen Website herunter und installieren Sie es:</translation>
     </message>
     <message>
         <source>1) Install gpg and gpg-agent using Homebrew:</source>
-        <translation type="unfinished"></translation>
+        <translation>1) Installieren Sie gpg und gpg-agent mit Homebrew:</translation>
     </message>
     <message>
         <source>1) Install gpg and gpg-agent using system packaging tool.</source>
-        <translation type="unfinished"></translation>
+        <translation>1) Installieren Sie gpg und gpg-agent mit der Paketverwaltung Ihres Systems.</translation>
     </message>
     <message>
         <source>2) Edit configuration file %1 if necessary.</source>
-        <translation type="unfinished"></translation>
+        <translation>2) Bearbeiten Sie bei Bedarf die Konfigurationsdatei %1.</translation>
     </message>
     <message>
         <source>In comparison with OTR and OMEMO, OpenPGP allows one to keep encrypted messages history on server side but lucks support of forward secrecy (they are mutually exclusive).</source>
-        <translation type="unfinished"></translation>
+        <translation>Im Vergleich zu OTR und OMEMO ermöglicht OpenPGP die Speicherung des verschlüsselten Nachrichtenverlaufs auf dem Server, bietet jedoch keine Forward Secrecy (beides schließt sich gegenseitig aus).</translation>
     </message>
 </context>
 <context>
@@ -10604,19 +10615,19 @@ Grund: %1.</translation>
     </message>
     <message>
         <source>Tooltip:</source>
-        <translation type="unfinished"></translation>
+        <translation>Kurzinfo:</translation>
     </message>
     <message>
         <source>Visited Link:</source>
-        <translation type="unfinished"></translation>
+        <translation>Besuchter Link:</translation>
     </message>
     <message>
         <source>Link:</source>
-        <translation type="unfinished"></translation>
+        <translation>Link:</translation>
     </message>
     <message>
         <source>Tooltip background:</source>
-        <translation type="unfinished"></translation>
+        <translation>Hintergrund der Kurzinfo:</translation>
     </message>
     <message>
         <source>Group chat participants:</source>
@@ -10863,11 +10874,11 @@ Grund: %1.</translation>
     </message>
     <message>
         <source>Size of preloaded history</source>
-        <translation type="unfinished"></translation>
+        <translation>Umfang des vorgeladenen Verlaufs</translation>
     </message>
     <message>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;The number of messages that will be displayed in the chat log from the chat history with a contact&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Anzahl der Nachrichten aus dem bisherigen Verlauf mit einem Kontakt, die im Chat angezeigt werden&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <source>Show status changes</source>
@@ -11052,11 +11063,11 @@ Grund: %1.</translation>
     </message>
     <message>
         <source>Record and share audio message</source>
-        <translation type="unfinished"></translation>
+        <translation>Sprachnachricht aufnehmen und teilen</translation>
     </message>
     <message>
         <source>Enable audio messages</source>
-        <translation type="unfinished"></translation>
+        <translation>Sprachnachrichten aktivieren</translation>
     </message>
     <message>
         <source>Download automatically in chats:</source>
@@ -11759,7 +11770,7 @@ p, li { white-space: pre-wrap; }
     </message>
     <message>
         <source>Publish Tunes</source>
-        <translation type="unfinished"></translation>
+        <translation>Aktuell gespielte Musik veröffentlichen</translation>
     </message>
 </context>
 <context>
@@ -12361,11 +12372,11 @@ Aktiviere die &quot;Nachrichtenarchivierung&quot;-Option zur Verwendung!</transl
     </message>
     <message>
         <source>Keys Manager</source>
-        <translation type="unfinished"></translation>
+        <translation>Schlüsselverwaltung</translation>
     </message>
     <message>
         <source>Own Keys</source>
-        <translation type="unfinished"></translation>
+        <translation>Eigene Schlüssel</translation>
     </message>
     <message>
         <source>Select &amp;Key...</source>
@@ -12377,35 +12388,35 @@ Aktiviere die &quot;Nachrichtenarchivierung&quot;-Option zur Verwendung!</transl
     </message>
     <message>
         <source>OpenPGP encryption policy</source>
-        <translation type="unfinished"></translation>
+        <translation>Richtlinie für die OpenPGP-Verschlüsselung</translation>
     </message>
     <message>
         <source>Always enabled</source>
-        <translation type="unfinished"></translation>
+        <translation>Immer aktiviert</translation>
     </message>
     <message>
         <source>Enabled by default</source>
-        <translation type="unfinished"></translation>
+        <translation>Standardmäßig aktiviert</translation>
     </message>
     <message>
         <source>Disabled by default</source>
-        <translation type="unfinished"></translation>
+        <translation>Standardmäßig deaktiviert</translation>
     </message>
     <message>
         <source>Automatically assign known keys to contacts with signed presences and no assigned keys</source>
-        <translation type="unfinished"></translation>
+        <translation>Bekannte Schlüssel automatisch Kontakten mit signierter Präsenz und ohne zugewiesenen Schlüssel zuordnen</translation>
     </message>
     <message>
         <source>Show PGP info in tooltips for contacts in roster</source>
-        <translation type="unfinished"></translation>
+        <translation>PGP-Informationen in den Kurzinfos der Kontaktliste anzeigen</translation>
     </message>
     <message>
         <source>Automatically import PGP key from the message body</source>
-        <translation type="unfinished"></translation>
+        <translation>PGP-Schlüssel automatisch aus dem Nachrichtentext importieren</translation>
     </message>
     <message>
         <source>Do not show messages with PGP keys</source>
-        <translation type="unfinished"></translation>
+        <translation>Nachrichten mit PGP-Schlüsseln ausblenden</translation>
     </message>
     <message>
         <source>Copy fingerprint</source>
@@ -12417,7 +12428,7 @@ Aktiviere die &quot;Nachrichtenarchivierung&quot;-Option zur Verwendung!</transl
     </message>
     <message>
         <source>Known Keys</source>
-        <translation type="unfinished"></translation>
+        <translation>Bekannte Schlüssel</translation>
     </message>
     <message>
         <source>Account</source>
@@ -12453,11 +12464,11 @@ Aktiviere die &quot;Nachrichtenarchivierung&quot;-Option zur Verwendung!</transl
     </message>
     <message>
         <source>Confirm action</source>
-        <translation type="unfinished"></translation>
+        <translation>Aktion bestätigen</translation>
     </message>
     <message>
         <source>Choose Secret Key</source>
-        <translation type="unfinished"></translation>
+        <translation>Geheimen Schlüssel auswählen</translation>
     </message>
     <message>
         <source>User ID</source>
@@ -12465,19 +12476,19 @@ Aktiviere die &quot;Nachrichtenarchivierung&quot;-Option zur Verwendung!</transl
     </message>
     <message>
         <source>gpg-agent configuration</source>
-        <translation type="unfinished"></translation>
+        <translation>Konfiguration von gpg-agent</translation>
     </message>
     <message>
         <source>&lt;b&gt;Attention!&lt;/b&gt; This option affects all programs which use gpg-agent in your system!</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;b&gt;Achtung!&lt;/b&gt; Diese Option betrifft alle Programme auf Ihrem System, die gpg-agent verwenden!</translation>
     </message>
     <message>
         <source>Ask password confirmation each</source>
-        <translation type="unfinished"></translation>
+        <translation>Passwort erneut abfragen alle</translation>
     </message>
     <message>
         <source>Open configuration file</source>
-        <translation type="unfinished"></translation>
+        <translation>Konfigurationsdatei öffnen</translation>
     </message>
     <message>
         <source>Attempt to reload gpg-agent config is failed. You need to restart your system to see changes in gpg-agent settings.</source>
@@ -12495,7 +12506,7 @@ Aktiviere die &quot;Nachrichtenarchivierung&quot;-Option zur Verwendung!</transl
     </message>
     <message>
         <source>Do not sign own presence status</source>
-        <translation type="unfinished"></translation>
+        <translation>Eigenen Präsenzstatus nicht signieren</translation>
     </message>
     <message>
         <source>&lt;a href=&quot;https://psi-im.org/wiki/doku.php?id=en:plugins#attention_plugin&quot;&gt;Wiki (Online)&lt;/a&gt;</source>
@@ -12537,11 +12548,11 @@ Aktiviere die &quot;Nachrichtenarchivierung&quot;-Option zur Verwendung!</transl
     <name>OptionsTabAccounts</name>
     <message>
         <source>Accounts</source>
-        <translation type="unfinished"></translation>
+        <translation>Konten</translation>
     </message>
     <message>
         <source>Manage accounts</source>
-        <translation type="unfinished"></translation>
+        <translation>Konten verwalten</translation>
     </message>
 </context>
 <context>
@@ -13220,7 +13231,7 @@ um Gefühle oder Ideen auszudrücken.&lt;/p&gt;
     </message>
     <message>
         <source>About plugin</source>
-        <translation type="unfinished"></translation>
+        <translation>Über das Plugin</translation>
     </message>
     <message>
         <source>Authors</source>
@@ -13228,7 +13239,7 @@ um Gefühle oder Ideen auszudrücken.&lt;/p&gt;
     </message>
     <message>
         <source>Plugin Path</source>
-        <translation type="unfinished"></translation>
+        <translation>Plugin-Pfad</translation>
     </message>
 </context>
 <context>
@@ -13295,7 +13306,7 @@ um Gefühle oder Ideen auszudrücken.&lt;/p&gt;
     <name>OptionsTabSecurity</name>
     <message>
         <source>Security</source>
-        <translation type="unfinished"></translation>
+        <translation>Sicherheit</translation>
     </message>
     <message>
         <source>Encryption methods and key management</source>
@@ -13315,7 +13326,7 @@ um Gefühle oder Ideen auszudrücken.&lt;/p&gt;
     </message>
     <message>
         <source>Device ID</source>
-        <translation type="unfinished"></translation>
+        <translation>Geräte-ID</translation>
     </message>
     <message>
         <source>Profile</source>
@@ -13323,7 +13334,7 @@ um Gefühle oder Ideen auszudrücken.&lt;/p&gt;
     </message>
     <message>
         <source>Trust</source>
-        <translation type="unfinished"></translation>
+        <translation>Vertrauen</translation>
     </message>
     <message>
         <source>Fingerprint</source>
@@ -13331,7 +13342,7 @@ um Gefühle oder Ideen auszudrücken.&lt;/p&gt;
     </message>
     <message>
         <source>Do not trust</source>
-        <translation type="unfinished"></translation>
+        <translation>Nicht vertrauen</translation>
     </message>
     <message>
         <source>Copy fingerprint</source>
@@ -13343,7 +13354,7 @@ um Gefühle oder Ideen auszudrücken.&lt;/p&gt;
     </message>
     <message>
         <source>Current device</source>
-        <translation type="unfinished"></translation>
+        <translation>Aktuelles Gerät</translation>
     </message>
     <message>
         <source>Device ID:</source>
@@ -13379,19 +13390,19 @@ um Gefühle oder Ideen auszudrücken.&lt;/p&gt;
     </message>
     <message>
         <source>OMEMO encryption policy</source>
-        <translation type="unfinished"></translation>
+        <translation>Richtlinie für die OMEMO-Verschlüsselung</translation>
     </message>
     <message>
         <source>Always enabled</source>
-        <translation type="unfinished"></translation>
+        <translation>Immer aktiviert</translation>
     </message>
     <message>
         <source>Enabled by default</source>
-        <translation type="unfinished"></translation>
+        <translation>Standardmäßig aktiviert</translation>
     </message>
     <message>
         <source>Disabled by default</source>
-        <translation type="unfinished"></translation>
+        <translation>Standardmäßig deaktiviert</translation>
     </message>
     <message>
         <source>This is the global default for new chats. A method selected in an individual chat overrides it for that contact. New OMEMO identities always require an explicit trust decision.</source>
@@ -13558,7 +13569,7 @@ um Gefühle oder Ideen auszudrücken.&lt;/p&gt;
     </message>
     <message>
         <source>Automatic</source>
-        <translation type="unfinished"></translation>
+        <translation>Automatisch</translation>
     </message>
     <message>
         <source>Leave Automatic unless a firewall requires a fixed TCP listening port.</source>
@@ -14090,7 +14101,7 @@ um Gefühle oder Ideen auszudrücken.&lt;/p&gt;
     </message>
     <message>
         <source>OS version</source>
-        <translation type="unfinished"></translation>
+        <translation>Betriebssystemversion</translation>
     </message>
     <message>
         <source>&lt;a href=&quot;https://psi-im.org/wiki/doku.php?id=en:plugins#screenshot_plugin&quot;&gt;Wiki (Online)&lt;/a&gt;</source>
@@ -16175,15 +16186,15 @@ Grund: %1.</translation>
     </message>
     <message>
         <source>Share Files</source>
-        <translation type="unfinished"></translation>
+        <translation>Dateien teilen</translation>
     </message>
     <message>
         <source>Pin/UnPin Tab</source>
-        <translation type="unfinished"></translation>
+        <translation>Tab anheften / lösen</translation>
     </message>
     <message>
         <source>Join Psi Discussion Room (Online)</source>
-        <translation type="unfinished"></translation>
+        <translation>Psi-Diskussionsraum beitreten (online)</translation>
     </message>
     <message>
         <source>Psi Forum (Online)</source>
@@ -16191,11 +16202,11 @@ Grund: %1.</translation>
     </message>
     <message>
         <source>Psi &amp;Forum (Online)</source>
-        <translation type="unfinished"></translation>
+        <translation>Psi-&amp;Forum (online)</translation>
     </message>
     <message>
         <source>&amp;Join Psi Discussion Room (Online)</source>
-        <translation type="unfinished"></translation>
+        <translation>Psi-Diskussionsraum &amp;beitreten (online)</translation>
     </message>
     <message>
         <source>Information</source>
@@ -16203,7 +16214,7 @@ Grund: %1.</translation>
     </message>
     <message>
         <source>Set Topic</source>
-        <translation type="unfinished"></translation>
+        <translation>Thema festlegen</translation>
     </message>
     <message>
         <source>Manage Accounts</source>
@@ -16304,19 +16315,19 @@ Grund: %1.</translation>
     </message>
     <message>
         <source>Public key &quot;%1&quot; sent</source>
-        <translation type="unfinished"></translation>
+        <translation>Öffentlicher Schlüssel „%1“ gesendet</translation>
     </message>
     <message>
         <source>Choose Public Key</source>
-        <translation type="unfinished"></translation>
+        <translation>Öffentlichen Schlüssel auswählen</translation>
     </message>
     <message>
         <source>Send own public key</source>
-        <translation type="unfinished"></translation>
+        <translation>Eigenen öffentlichen Schlüssel senden</translation>
     </message>
     <message>
         <source>Send public key...</source>
-        <translation type="unfinished"></translation>
+        <translation>Öffentlichen Schlüssel senden…</translation>
     </message>
     <message>
         <source>Command</source>
@@ -16324,7 +16335,7 @@ Grund: %1.</translation>
     </message>
     <message>
         <source>Encryption is disabled</source>
-        <translation type="unfinished"></translation>
+        <translation>Verschlüsselung ist deaktiviert</translation>
     </message>
     <message>
         <source>Encryption: %1 (unavailable for this contact)</source>
@@ -16376,7 +16387,7 @@ Grund: %1.</translation>
     </message>
     <message>
         <source>trusted</source>
-        <translation type="unfinished"></translation>
+        <translation>vertrauenswürdig</translation>
     </message>
     <message>
         <source>OMEMO devices</source>
@@ -16549,11 +16560,11 @@ Grund: %1.</translation>
     </message>
     <message>
         <source>Psi is a cross-platform XMPP client designed for experienced users.</source>
-        <translation type="unfinished"></translation>
+        <translation>Psi ist ein plattformübergreifender XMPP-Client für erfahrene Nutzer.</translation>
     </message>
     <message>
         <source>Receive next pending event.</source>
-        <translation type="unfinished"></translation>
+        <translation>Nächstes ausstehendes Ereignis empfangen.</translation>
     </message>
     <message>
         <source>Quit the application</source>
@@ -17205,7 +17216,7 @@ Möchten Sie die Sitzung jetzt aktivieren?</translation>
     </message>
     <message>
         <source>Media plugin provides functionality required for Audio/Video calls and can also replace some parts of QtMultimedia.</source>
-        <translation type="unfinished"></translation>
+        <translation>Das Medien-Plugin stellt die für Audio- und Videoanrufe benötigten Funktionen bereit und kann auch Teile von QtMultimedia ersetzen.</translation>
     </message>
 </context>
 <context>
@@ -17379,7 +17390,7 @@ Möchten Sie die Sitzung jetzt aktivieren?</translation>
     </message>
     <message>
         <source>Options filter</source>
-        <translation type="unfinished"></translation>
+        <translation>Einstellungsfilter</translation>
     </message>
     <message>
         <source>Filter</source>
@@ -17387,11 +17398,11 @@ Möchten Sie die Sitzung jetzt aktivieren?</translation>
     </message>
     <message>
         <source>Display options as a flat list</source>
-        <translation type="unfinished"></translation>
+        <translation>Einstellungen als flache Liste anzeigen</translation>
     </message>
     <message>
         <source>Display options as a flat list.</source>
-        <translation type="unfinished"></translation>
+        <translation>Einstellungen als flache Liste anzeigen.</translation>
     </message>
     <message>
         <source>Option Editor</source>
@@ -19016,19 +19027,19 @@ Vielen Dank für Ihre Geduld.</translation>
     </message>
     <message>
         <source>Not started</source>
-        <translation type="unfinished"></translation>
+        <translation>Nicht gestartet</translation>
     </message>
     <message>
         <source>Prepare local offer</source>
-        <translation type="unfinished"></translation>
+        <translation>Lokales Angebot vorbereiten</translation>
     </message>
     <message>
         <source>IQ unacknowledged</source>
-        <translation type="unfinished"></translation>
+        <translation>IQ nicht bestätigt</translation>
     </message>
     <message>
         <source>Waiting accept</source>
-        <translation type="unfinished"></translation>
+        <translation>Warten auf Annahme</translation>
     </message>
     <message>
         <source>Accepted</source>
@@ -19040,43 +19051,43 @@ Vielen Dank für Ihre Geduld.</translation>
     </message>
     <message>
         <source>Transferring</source>
-        <translation type="unfinished"></translation>
+        <translation>Übertragung läuft</translation>
     </message>
     <message>
         <source>Open Files For Sharing</source>
-        <translation type="unfinished"></translation>
+        <translation>Dateien zum Teilen öffnen</translation>
     </message>
     <message>
         <source>New OMEMO device has been discovered for &quot;%1&quot;.</source>
-        <translation type="unfinished"></translation>
+        <translation>Für „%1“ wurde ein neues OMEMO-Gerät erkannt.</translation>
     </message>
     <message>
         <source>Do you want to trust this device and allow it to decrypt copies of your messages?</source>
-        <translation type="unfinished"></translation>
+        <translation>Möchten Sie diesem Gerät vertrauen und ihm erlauben, Kopien Ihrer Nachrichten zu entschlüsseln?</translation>
     </message>
     <message>
         <source>Do you want to trust this device and allow it to receive the encrypted messages from you?</source>
-        <translation type="unfinished"></translation>
+        <translation>Möchten Sie diesem Gerät vertrauen und ihm erlauben, verschlüsselte Nachrichten von Ihnen zu empfangen?</translation>
     </message>
     <message>
         <source>Device public key:</source>
-        <translation type="unfinished"></translation>
+        <translation>Öffentlicher Schlüssel des Geräts:</translation>
     </message>
     <message>
         <source>Managing of OMEMO keys</source>
-        <translation type="unfinished"></translation>
+        <translation>Verwaltung der OMEMO-Schlüssel</translation>
     </message>
     <message>
         <source>Trust</source>
-        <translation type="unfinished"></translation>
+        <translation>Vertrauen</translation>
     </message>
     <message>
         <source>Delete selected device from list of known devices of user &quot;%1&quot;?</source>
-        <translation type="unfinished"></translation>
+        <translation>Ausgewähltes Gerät aus der Liste der bekannten Geräte von „%1“ entfernen?</translation>
     </message>
     <message>
         <source>Confirm action</source>
-        <translation type="unfinished"></translation>
+        <translation>Aktion bestätigen</translation>
     </message>
     <message>
         <source>Delete</source>
@@ -19088,15 +19099,15 @@ Vielen Dank für Ihre Geduld.</translation>
     </message>
     <message>
         <source>verified</source>
-        <translation type="unfinished"></translation>
+        <translation>verifiziert</translation>
     </message>
     <message>
         <source>Do not trust</source>
-        <translation type="unfinished"></translation>
+        <translation>Nicht vertrauen</translation>
     </message>
     <message>
         <source>Multimedia</source>
-        <translation type="unfinished"></translation>
+        <translation>Multimedia</translation>
     </message>
     <message>
         <source>Audio and video device configuration</source>
@@ -19232,7 +19243,7 @@ Vielen Dank für Ihre Geduld.</translation>
     </message>
     <message>
         <source>Downloading…</source>
-        <translation type="unfinished"></translation>
+        <translation>Wird heruntergeladen…</translation>
     </message>
     <message>
         <source>Local image is missing or too large</source>
@@ -19558,23 +19569,23 @@ Wenn Sie das Plugin zum ersten Mal starten, müssen Sie sich mit allen Konten an
     <name>ScreenShareCapture</name>
     <message>
         <source>Choose what to share</source>
-        <translation type="unfinished"></translation>
+        <translation>Inhalt für die Freigabe auswählen</translation>
     </message>
     <message>
         <source>Share a display or a single window</source>
-        <translation type="unfinished"></translation>
+        <translation>Einen Bildschirm oder ein einzelnes Fenster freigeben</translation>
     </message>
     <message>
         <source>Displays</source>
-        <translation type="unfinished"></translation>
+        <translation>Bildschirme</translation>
     </message>
     <message>
         <source>Windows</source>
-        <translation type="unfinished"></translation>
+        <translation>Fenster</translation>
     </message>
     <message>
         <source>Share</source>
-        <translation type="unfinished"></translation>
+        <translation>Teilen</translation>
     </message>
 </context>
 <context>
@@ -20045,11 +20056,11 @@ Grund: %1</translation>
     </message>
     <message>
         <source>Failed to parse json.</source>
-        <translation type="unfinished"></translation>
+        <translation>JSON konnte nicht verarbeitet werden.</translation>
     </message>
     <message>
         <source>Failed to parse any valid server JIDs from %1.</source>
-        <translation type="unfinished"></translation>
+        <translation>Aus %1 konnten keine gültigen Server-JIDs ermittelt werden.</translation>
     </message>
 </context>
 <context>
@@ -20432,7 +20443,7 @@ Grund: %1</translation>
     </message>
     <message>
         <source>Set chat topic</source>
-        <translation type="unfinished"></translation>
+        <translation>Chat-Thema festlegen</translation>
     </message>
     <message>
         <source>Cancel message correction</source>
@@ -20956,7 +20967,9 @@ Das Plugin ist dafür konzipiert, Notizen auf dem Jabber Server zu speichern mit
         <source>This plugin is an implementation of XEP-0049: Private XML Storage.
 The plugin is fully compatible with notes saved using Miranda IM.
 The plugin is designed to keep notes on the XMPP server with the ability to access them from anywhere using Psi or Miranda IM.</source>
-        <translation type="unfinished"></translation>
+        <translation>Dieses Plugin implementiert XEP-0049: Privater XML-Speicher.
+Es ist vollständig mit Notizen kompatibel, die in Miranda IM gespeichert wurden.
+Sie können Notizen auf dem XMPP-Server speichern und mit Psi oder Miranda IM von überall darauf zugreifen.</translation>
     </message>
     <message>
         <source>&lt;a href=&quot;https://psi-im.org/wiki/doku.php?id=en:plugins#storage_notes_plugin&quot;&gt;Wiki (Online)&lt;/a&gt;</source>
@@ -21034,7 +21047,7 @@ The plugin is designed to keep notes on the XMPP server with the ability to acce
     <name>TaskBarNotifier::Private</name>
     <message>
         <source>Quit %1 application</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 beenden</translation>
     </message>
 </context>
 <context>
@@ -21269,11 +21282,11 @@ Korrigieren Sie und versuchen Sie es erneut.</translation>
     <name>TicTacToe</name>
     <message>
         <source>Opponent starts</source>
-        <translation type="unfinished"></translation>
+        <translation>Der Gegner beginnt</translation>
     </message>
     <message>
         <source>You start</source>
-        <translation type="unfinished"></translation>
+        <translation>Sie beginnen</translation>
     </message>
     <message>
         <source>Play!</source>
@@ -21285,27 +21298,27 @@ Korrigieren Sie und versuchen Sie es erneut.</translation>
     </message>
     <message>
         <source>Click Play to start</source>
-        <translation type="unfinished"></translation>
+        <translation>Zum Starten auf „Spielen“ klicken</translation>
     </message>
     <message>
         <source>Make your move</source>
-        <translation type="unfinished"></translation>
+        <translation>Sie sind am Zug</translation>
     </message>
     <message>
         <source>Waiting for other player</source>
-        <translation type="unfinished"></translation>
+        <translation>Warten auf den Mitspieler</translation>
     </message>
     <message>
         <source>You won!</source>
-        <translation type="unfinished"></translation>
+        <translation>Sie haben gewonnen!</translation>
     </message>
     <message>
         <source>Opponent won!</source>
-        <translation type="unfinished"></translation>
+        <translation>Der Gegner hat gewonnen!</translation>
     </message>
     <message>
         <source>It&apos;s a draw</source>
-        <translation type="unfinished"></translation>
+        <translation>Unentschieden</translation>
     </message>
 </context>
 <context>
@@ -21466,16 +21479,21 @@ We hope that you will enjoy using it as we have enjoyed making it!
 &lt;br&gt;&lt;br&gt;If you want to download another language translation, iconset or a new version of Psi, then you need to visit the &lt;a href=&quot;https://psi-im.org&quot;&gt;Psi HomePage&lt;/a&gt;.
 &lt;br&gt;&lt;br&gt;If you think, that you have found a bug or you just want to chat with other Psi users, then visit the &lt;a href=&quot;https://groups.google.com/g/psi-users?pli=1&quot;&gt;Psi Forums&lt;/a&gt;.
 &lt;br&gt;&lt;br&gt;&lt;div align=&quot;right&quot;&gt;&lt;i&gt;the Psi Team&lt;/i&gt;&lt;/div&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>Hallo! Vielen Dank, dass Sie Psi heruntergeladen haben!
+Wir hoffen, dass Ihnen die Nutzung von Psi genauso viel Freude macht wie uns die Entwicklung!
+&lt;br&gt;&lt;br&gt;Weitere Übersetzungen, Symbolsätze und neue Versionen von Psi finden Sie auf der &lt;a href=&quot;https://psi-im.org&quot;&gt;Psi-Website&lt;/a&gt;.
+&lt;br&gt;&lt;br&gt;Wenn Sie einen Fehler gefunden haben oder sich mit anderen Psi-Nutzern austauschen möchten, besuchen Sie das &lt;a href=&quot;https://groups.google.com/g/psi-users?pli=1&quot;&gt;Psi-Forum&lt;/a&gt;.
+&lt;br&gt;&lt;br&gt;&lt;div align=&quot;right&quot;&gt;&lt;i&gt;Das Psi-Team&lt;/i&gt;&lt;/div&gt;</translation>
     </message>
     <message>
         <source>This is the last tip.
 &lt;br&gt;&lt;br&gt;If you want to contribute your own &quot;tip of the day&quot;, please publish it on the &lt;a href=&quot;https://groups.google.com/g/psi-users?pli=1&quot;&gt;Psi Forums&lt;/a&gt; (or mail it to the one of the developers), and we&apos;ll be happy to integrate it for the next release.</source>
-        <translation type="unfinished"></translation>
+        <translation>Das war der letzte Tipp.
+&lt;br&gt;&lt;br&gt;Wenn Sie einen eigenen „Tipp des Tages“ beisteuern möchten, veröffentlichen Sie ihn im &lt;a href=&quot;https://groups.google.com/g/psi-users?pli=1&quot;&gt;Psi-Forum&lt;/a&gt; oder schicken Sie ihn einem Entwickler per E-Mail. Wir nehmen ihn gerne in die nächste Version auf.</translation>
     </message>
     <message>
         <source>Do you chat on third-party IM networks such as Telegram and WhatsApp?  Try enabling the &quot;transport-specific icons&quot; option.  This will allow you to quickly see at a glance which network your buddy is using.  Then you can convince him to switch to XMPP. &lt;icon name=&quot;psi/smile&quot;&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>Chatten Sie auch in anderen Netzwerken wie Telegram oder WhatsApp? Aktivieren Sie die Option „Transportspezifische Symbole“. So sehen Sie auf einen Blick, welches Netzwerk Ihr Kontakt nutzt. Dann können Sie ihn vom Umstieg auf XMPP überzeugen. &lt;icon name=&quot;psi/smile&quot;&gt;</translation>
     </message>
 </context>
 <context>
@@ -21715,7 +21733,21 @@ To work with Kaffeine player you must have player version (&gt;= 1.0), additiona
 To work with GNOME MPlayer additional configuration is not needed;
 
 To work with Parole player you need to enable MPRIS2 module/plugin.</source>
-        <translation type="unfinished"></translation>
+        <translation>Dieses Plugin setzt einen benutzerdefinierten Status, während Sie Videos in ausgewählten Playern ansehen. 
+Hinweis: Das Plugin ist für Linux und Windows vorgesehen. 
+
+Unter Linux kommuniziert es über D-Bus mit den Playern und erkennt Vollbildanwendungen über X11-Funktionen (funktioniert nicht unter Wayland). 
+Unter Windows erkennt es Vollbildanwendungen über WinAPI-Funktionen. 
+
+Aktivieren Sie in Totem das entsprechende Plugin (Bearbeiten → Plugins → D-Bus).
+
+Aktivieren Sie in den erweiterten Einstellungen von VLC unter „Interface → Kontrollinterfaces“ die Option „D-Bus-Steuerungsinterface“. 
+
+Kaffeine wird ab Version 1.0 unterstützt und benötigt keine weitere Konfiguration. 
+
+Für GNOME MPlayer ist keine weitere Konfiguration nötig.
+
+Aktivieren Sie in Parole das MPRIS2-Plugin.</translation>
     </message>
 </context>
 <context>
@@ -22188,23 +22220,23 @@ Möchten Sie dennoch das Fenster schließen?</translation>
     </message>
     <message>
         <source>Answered on another device.</source>
-        <translation type="unfinished"></translation>
+        <translation>Auf einem anderen Gerät angenommen.</translation>
     </message>
     <message>
         <source>Declined on another device.</source>
-        <translation type="unfinished"></translation>
+        <translation>Auf einem anderen Gerät abgelehnt.</translation>
     </message>
     <message>
         <source>The whiteboard invitation was declined.</source>
-        <translation type="unfinished"></translation>
+        <translation>Die Einladung zum Whiteboard wurde abgelehnt.</translation>
     </message>
     <message>
         <source>The whiteboard invitation was withdrawn.</source>
-        <translation type="unfinished"></translation>
+        <translation>Die Einladung zum Whiteboard wurde zurückgezogen.</translation>
     </message>
     <message>
         <source>The whiteboard session has ended.</source>
-        <translation type="unfinished"></translation>
+        <translation>Die Whiteboard-Sitzung ist beendet.</translation>
     </message>
 </context>
 <context>
@@ -22223,7 +22255,7 @@ Möchten Sie dennoch das Fenster schließen?</translation>
     </message>
     <message>
         <source>Clear the whiteboard for everyone</source>
-        <translation type="unfinished"></translation>
+        <translation>Whiteboard für alle leeren</translation>
     </message>
     <message>
         <source>Clear the whiteboard</source>
@@ -22247,11 +22279,11 @@ Möchten Sie dennoch das Fenster schließen?</translation>
     </message>
     <message>
         <source>Import SVG</source>
-        <translation type="unfinished"></translation>
+        <translation>SVG importieren</translation>
     </message>
     <message>
         <source>Add the drawing of an SVG file</source>
-        <translation type="unfinished"></translation>
+        <translation>Zeichnung aus einer SVG-Datei hinzufügen</translation>
     </message>
     <message>
         <source>Thin stroke</source>
@@ -22279,23 +22311,23 @@ Möchten Sie dennoch das Fenster schließen?</translation>
     </message>
     <message>
         <source>Draw lines</source>
-        <translation type="unfinished"></translation>
+        <translation>Linien zeichnen</translation>
     </message>
     <message>
         <source>Draw rectangles</source>
-        <translation type="unfinished"></translation>
+        <translation>Rechtecke zeichnen</translation>
     </message>
     <message>
         <source>Draw ellipses</source>
-        <translation type="unfinished"></translation>
+        <translation>Ellipsen zeichnen</translation>
     </message>
     <message>
         <source>Draw rhombuses</source>
-        <translation type="unfinished"></translation>
+        <translation>Rauten zeichnen</translation>
     </message>
     <message>
         <source>Add text</source>
-        <translation type="unfinished"></translation>
+        <translation>Text hinzufügen</translation>
     </message>
     <message>
         <source>Add images</source>
@@ -22307,11 +22339,11 @@ Möchten Sie dennoch das Fenster schließen?</translation>
     </message>
     <message>
         <source>Controls</source>
-        <translation type="unfinished"></translation>
+        <translation>Bedienung</translation>
     </message>
     <message>
         <source>Mouse and keyboard controls</source>
-        <translation type="unfinished"></translation>
+        <translation>Bedienung mit Maus und Tastatur</translation>
     </message>
     <message>
         <source>Whiteboard toolbar</source>
@@ -22319,67 +22351,67 @@ Möchten Sie dennoch das Fenster schließen?</translation>
     </message>
     <message>
         <source>Right-click or Control-click</source>
-        <translation type="unfinished"></translation>
+        <translation>Rechtsklick oder Control-Klick</translation>
     </message>
     <message>
         <source>Right-drag (two-finger click and drag on a trackpad)</source>
-        <translation type="unfinished"></translation>
+        <translation>Ziehen mit der rechten Maustaste (auf dem Trackpad mit zwei Fingern klicken und ziehen)</translation>
     </message>
     <message>
         <source>Space + drag, or two-finger scroll</source>
-        <translation type="unfinished"></translation>
+        <translation>Leertaste + Ziehen oder Scrollen mit zwei Fingern</translation>
     </message>
     <message>
         <source>%1 + scroll, or pinch</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 + Scrollen oder zwei Finger zusammen- bzw. auseinanderziehen</translation>
     </message>
     <message>
         <source>Ctrl</source>
-        <translation type="unfinished"></translation>
+        <translation>Strg</translation>
     </message>
     <message>
         <source>Alt</source>
-        <translation type="unfinished"></translation>
+        <translation>Alt</translation>
     </message>
     <message>
         <source>Shift</source>
-        <translation type="unfinished"></translation>
+        <translation>Umschalt</translation>
     </message>
     <message>
         <source>Right-click</source>
-        <translation type="unfinished"></translation>
+        <translation>Rechtsklick</translation>
     </message>
     <message>
         <source>Right-drag</source>
-        <translation type="unfinished"></translation>
+        <translation>Ziehen mit der rechten Maustaste</translation>
     </message>
     <message>
         <source>Middle-drag or Space + drag; the wheel scrolls</source>
-        <translation type="unfinished"></translation>
+        <translation>Mit der mittleren Maustaste ziehen oder Leertaste + Ziehen, mit dem Mausrad scrollen</translation>
     </message>
     <message>
         <source>%1 + wheel, or pinch on a touchpad</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 + Mausrad oder zwei Finger auf dem Touchpad zusammen- bzw. auseinanderziehen</translation>
     </message>
     <message>
         <source>Drawing</source>
-        <translation type="unfinished"></translation>
+        <translation>Zeichnen</translation>
     </message>
     <message>
         <source>Draw with the current tool</source>
-        <translation type="unfinished"></translation>
+        <translation>Mit dem aktuellen Werkzeug zeichnen</translation>
     </message>
     <message>
         <source>Left button</source>
-        <translation type="unfinished"></translation>
+        <translation>Linke Maustaste</translation>
     </message>
     <message>
         <source>Straight line</source>
-        <translation type="unfinished"></translation>
+        <translation>Gerade Linie</translation>
     </message>
     <message>
         <source>%1 + drag with the pen</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 + Ziehen mit dem Stift</translation>
     </message>
     <message>
         <source>Tools</source>
@@ -22387,63 +22419,63 @@ Möchten Sie dennoch das Fenster schließen?</translation>
     </message>
     <message>
         <source>V select, P pen, L line, R rectangle, O ellipse, D rhombus, T text, I image, E eraser</source>
-        <translation type="unfinished"></translation>
+        <translation>V Auswahl, P Stift, L Linie, R Rechteck, O Ellipse, D Raute, T Text, I Bild, E Radierer</translation>
     </message>
     <message>
         <source>Square, circle</source>
-        <translation type="unfinished"></translation>
+        <translation>Quadrat, Kreis</translation>
     </message>
     <message>
         <source>%1 + drag with the rectangle or ellipse tool</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 + Ziehen mit dem Rechteck- oder Ellipsenwerkzeug</translation>
     </message>
     <message>
         <source>Stroke width and text size</source>
-        <translation type="unfinished"></translation>
+        <translation>Strichstärke und Textgröße</translation>
     </message>
     <message>
         <source>Selection</source>
-        <translation type="unfinished"></translation>
+        <translation>Auswahl</translation>
     </message>
     <message>
         <source>Select and move</source>
-        <translation type="unfinished"></translation>
+        <translation>Auswählen und verschieben</translation>
     </message>
     <message>
         <source>%1 + drag an item (or the Select tool)</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 + Ziehen eines Objekts (oder Auswahlwerkzeug)</translation>
     </message>
     <message>
         <source>Select an area</source>
-        <translation type="unfinished"></translation>
+        <translation>Bereich auswählen</translation>
     </message>
     <message>
         <source>%1 + drag on the empty canvas</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 + Ziehen auf einer leeren Stelle der Zeichenfläche</translation>
     </message>
     <message>
         <source>Add to or remove from the selection</source>
-        <translation type="unfinished"></translation>
+        <translation>Zur Auswahl hinzufügen oder daraus entfernen</translation>
     </message>
     <message>
         <source>%1 + %2 + click</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 + %2 + Klick</translation>
     </message>
     <message>
         <source>Select all / deselect</source>
-        <translation type="unfinished"></translation>
+        <translation>Alles auswählen / Auswahl aufheben</translation>
     </message>
     <message>
         <source>%1 / Esc</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 / Esc</translation>
     </message>
     <message>
         <source>Move by 1 or 10 units</source>
-        <translation type="unfinished"></translation>
+        <translation>Um 1 oder 10 Einheiten verschieben</translation>
     </message>
     <message>
         <source>Arrow keys / %1 + arrow keys</source>
-        <translation type="unfinished"></translation>
+        <translation>Pfeiltasten / %1 + Pfeiltasten</translation>
     </message>
     <message>
         <source>Scale</source>
@@ -22451,7 +22483,7 @@ Möchten Sie dennoch das Fenster schließen?</translation>
     </message>
     <message>
         <source>%1 + %2 + drag the selection, or + and −</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 + %2 + Ziehen der Auswahl oder + und −</translation>
     </message>
     <message>
         <source>Rotate</source>
@@ -22459,11 +22491,11 @@ Möchten Sie dennoch das Fenster schließen?</translation>
     </message>
     <message>
         <source>%1, %2 + wheel, or , and . (15°), &lt; and &gt; (1°)</source>
-        <translation type="unfinished"></translation>
+        <translation>%1, %2 + Mausrad oder , und . (15°), &lt; und &gt; (1°)</translation>
     </message>
     <message>
         <source>Duplicate</source>
-        <translation type="unfinished"></translation>
+        <translation>Duplizieren</translation>
     </message>
     <message>
         <source>Delete</source>
@@ -22471,35 +22503,35 @@ Möchten Sie dennoch das Fenster schließen?</translation>
     </message>
     <message>
         <source>Delete or Backspace</source>
-        <translation type="unfinished"></translation>
+        <translation>Entf oder Rücktaste</translation>
     </message>
     <message>
         <source>Group / ungroup</source>
-        <translation type="unfinished"></translation>
+        <translation>Gruppieren / Gruppierung aufheben</translation>
     </message>
     <message>
         <source>%1 / %2</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 / %2</translation>
     </message>
     <message>
         <source>Bring forward / send backward</source>
-        <translation type="unfinished"></translation>
+        <translation>Eine Ebene nach vorne / hinten</translation>
     </message>
     <message>
         <source>Page Up / Page Down</source>
-        <translation type="unfinished"></translation>
+        <translation>Bild auf / Bild ab</translation>
     </message>
     <message>
         <source>Bring to front / send to back</source>
-        <translation type="unfinished"></translation>
+        <translation>Ganz nach vorne / hinten</translation>
     </message>
     <message>
         <source>Home / End</source>
-        <translation type="unfinished"></translation>
+        <translation>Pos1 / Ende</translation>
     </message>
     <message>
         <source>Item menu</source>
-        <translation type="unfinished"></translation>
+        <translation>Objektmenü</translation>
     </message>
     <message>
         <source>View</source>
@@ -22507,19 +22539,19 @@ Möchten Sie dennoch das Fenster schließen?</translation>
     </message>
     <message>
         <source>Zoom</source>
-        <translation type="unfinished"></translation>
+        <translation>Zoom</translation>
     </message>
     <message>
         <source>%1, %2 / %3</source>
-        <translation type="unfinished"></translation>
+        <translation>%1, %2 / %3</translation>
     </message>
     <message>
         <source>Fit the canvas</source>
-        <translation type="unfinished"></translation>
+        <translation>Zeichenfläche einpassen</translation>
     </message>
     <message>
         <source>Pan a zoomed canvas</source>
-        <translation type="unfinished"></translation>
+        <translation>Vergrößerte Zeichenfläche verschieben</translation>
     </message>
     <message>
         <source>Images</source>
@@ -22527,15 +22559,15 @@ Möchten Sie dennoch das Fenster schließen?</translation>
     </message>
     <message>
         <source>Insert</source>
-        <translation type="unfinished"></translation>
+        <translation>Einfügen</translation>
     </message>
     <message>
         <source>Drop image files on the canvas, paste with %1, or click with the image tool</source>
-        <translation type="unfinished"></translation>
+        <translation>Bilddateien auf die Zeichenfläche ziehen, mit %1 einfügen oder mit dem Bildwerkzeug klicken</translation>
     </message>
     <message>
         <source>Whiteboard Controls</source>
-        <translation type="unfinished"></translation>
+        <translation>Whiteboard-Bedienung</translation>
     </message>
     <message>
         <source>Set new width:</source>
@@ -22555,7 +22587,7 @@ Möchten Sie dennoch das Fenster schließen?</translation>
     </message>
     <message>
         <source>Save Whiteboard</source>
-        <translation type="unfinished"></translation>
+        <translation>Whiteboard speichern</translation>
     </message>
     <message>
         <source>Scalable Vector Graphics (*.svg)</source>
@@ -22563,7 +22595,7 @@ Möchten Sie dennoch das Fenster schließen?</translation>
     </message>
     <message>
         <source>The file is not an SVG document.</source>
-        <translation type="unfinished"></translation>
+        <translation>Die Datei ist kein SVG-Dokument.</translation>
     </message>
 </context>
 <context>
@@ -22574,11 +22606,11 @@ Möchten Sie dennoch das Fenster schließen?</translation>
     </message>
     <message>
         <source>Images (*.png *.jpg *.jpeg *.gif *.bmp *.webp)</source>
-        <translation type="unfinished"></translation>
+        <translation>Bilder (*.png *.jpg *.jpeg *.gif *.bmp *.webp)</translation>
     </message>
     <message>
         <source>Add text</source>
-        <translation type="unfinished"></translation>
+        <translation>Text hinzufügen</translation>
     </message>
     <message>
         <source>Text:</source>
@@ -22637,23 +22669,23 @@ Möchten Sie dennoch das Fenster schließen?</translation>
     </message>
     <message>
         <source>XMPP Console</source>
-        <translation type="unfinished"></translation>
+        <translation>XMPP-Konsole</translation>
     </message>
     <message>
         <source>&lt;message&gt; stanza used to send information to other XMPP entities without requiring a response.</source>
-        <translation type="unfinished"></translation>
+        <translation>Die Stanza &lt;message&gt; übermittelt Informationen an andere XMPP-Entitäten, ohne eine Antwort anzufordern.</translation>
     </message>
     <message>
         <source>&lt;presence&gt; stanza used for status of other clients and components. It&apos;s a multi-cast so extensions use it to broadcast own things to contacts, such as capabilities, music choice, or location.</source>
-        <translation type="unfinished"></translation>
+        <translation>Die Stanza &lt;presence&gt; informiert über den Status von Clients und Komponenten. Da sie mehrere Empfänger erreicht, nutzen Erweiterungen sie, um Kontakten etwa unterstützte Funktionen, Musikauswahl oder Standort mitzuteilen.</translation>
     </message>
     <message>
         <source>&lt;iq&gt; (info/query) stanza used for requesting and modifying information.</source>
-        <translation type="unfinished"></translation>
+        <translation>Die Stanza &lt;iq&gt; (info/query) dient zum Abfragen und Ändern von Informationen.</translation>
     </message>
     <message>
         <source>&lt;a&gt; (ack) and &lt;r&gt; (request ack) stanzas used to acknowledge successful receipt of a stanza.</source>
-        <translation type="unfinished"></translation>
+        <translation>Die Stanzas &lt;a&gt; (Bestätigung) und &lt;r&gt; (Anforderung einer Bestätigung) dienen zur Bestätigung des erfolgreichen Empfangs einer Stanza.</translation>
     </message>
 </context>
 <context>
@@ -22722,7 +22754,7 @@ Möchten Sie dennoch das Fenster schließen?</translation>
     <name>XMPP::JT_Message</name>
     <message>
         <source>Unable to serialize message stanza</source>
-        <translation type="unfinished"></translation>
+        <translation>Nachrichten-Stanza konnte nicht serialisiert werden</translation>
     </message>
 </context>
 <context>
@@ -22733,85 +22765,85 @@ Möchten Sie dennoch das Fenster schließen?</translation>
     </message>
     <message>
         <source>No vCard available</source>
-        <translation type="unfinished"></translation>
+        <translation>Keine vCard verfügbar</translation>
     </message>
 </context>
 <context>
     <name>XMPP::LinkLocalService</name>
     <message>
         <source>The serverless name is too long for DNS-SD.</source>
-        <translation type="unfinished"></translation>
+        <translation>Der Name für die serverlose Kommunikation ist für DNS-SD zu lang.</translation>
     </message>
     <message>
         <source>Cannot publish the serverless address on this network.</source>
-        <translation type="unfinished"></translation>
+        <translation>Die Adresse für die serverlose Kommunikation kann in diesem Netzwerk nicht veröffentlicht werden.</translation>
     </message>
     <message>
         <source>Cannot announce serverless presence.</source>
-        <translation type="unfinished"></translation>
+        <translation>Die Anwesenheit kann ohne Server nicht bekannt gegeben werden.</translation>
     </message>
     <message>
         <source>Cannot find the peer&apos;s TCP service.</source>
-        <translation type="unfinished"></translation>
+        <translation>Der TCP-Dienst der Gegenstelle wurde nicht gefunden.</translation>
     </message>
     <message>
         <source>Cannot bind to the selected network interface.</source>
-        <translation type="unfinished"></translation>
+        <translation>Die Bindung an die gewählte Netzwerkschnittstelle ist fehlgeschlagen.</translation>
     </message>
     <message>
         <source>Too many serverless connections.</source>
-        <translation type="unfinished"></translation>
+        <translation>Zu viele serverlose Verbindungen.</translation>
     </message>
     <message>
         <source>The peer&apos;s TCP connection failed.</source>
-        <translation type="unfinished"></translation>
+        <translation>TCP-Verbindung zur Gegenstelle fehlgeschlagen.</translation>
     </message>
     <message>
         <source>Serverless peer lookup timed out.</source>
-        <translation type="unfinished"></translation>
+        <translation>Zeitüberschreitung bei der serverlosen Suche nach der Gegenstelle.</translation>
     </message>
     <message>
         <source>Invalid serverless user@machine identity.</source>
-        <translation type="unfinished"></translation>
+        <translation>Ungültige Identität im Format Benutzer@Rechner für die serverlose Kommunikation.</translation>
     </message>
     <message>
         <source>Cannot start serverless messaging on the selected network interface or port.</source>
-        <translation type="unfinished"></translation>
+        <translation>Der serverlose Nachrichtenaustausch kann auf der gewählten Netzwerkschnittstelle oder dem gewählten Port nicht gestartet werden.</translation>
     </message>
     <message>
         <source>Serverless discovery failed.</source>
-        <translation type="unfinished"></translation>
+        <translation>Serverlose Suche fehlgeschlagen.</translation>
     </message>
     <message>
         <source>This Iris build does not include JDNS serverless discovery.</source>
-        <translation type="unfinished"></translation>
+        <translation>Diese Iris-Version unterstützt keine serverlose Suche über JDNS.</translation>
     </message>
     <message>
         <source>This user is no longer visible on the local network.</source>
-        <translation type="unfinished"></translation>
+        <translation>Dieser Benutzer ist im lokalen Netzwerk nicht mehr sichtbar.</translation>
     </message>
     <message>
         <source>Too many pending serverless messages or connections.</source>
-        <translation type="unfinished"></translation>
+        <translation>Zu viele ausstehende serverlose Nachrichten oder Verbindungen.</translation>
     </message>
 </context>
 <context>
     <name>XMPP::RemoteNameProvider</name>
     <message>
         <source>The connection to the DNS server was refused</source>
-        <translation type="unfinished"></translation>
+        <translation>Verbindung zum DNS-Server abgelehnt</translation>
     </message>
     <message>
         <source>The DNS server host was not found</source>
-        <translation type="unfinished"></translation>
+        <translation>Host des DNS-Servers nicht gefunden</translation>
     </message>
     <message>
         <source>Could not connect to the proxy</source>
-        <translation type="unfinished"></translation>
+        <translation>Verbindung zum Proxy fehlgeschlagen</translation>
     </message>
     <message>
         <source>The proxy refused the connection to the DNS server</source>
-        <translation type="unfinished"></translation>
+        <translation>Der Proxy hat die Verbindung zum DNS-Server abgelehnt</translation>
     </message>
     <message>
         <source>Proxy authentication failed</source>
@@ -22819,55 +22851,55 @@ Möchten Sie dennoch das Fenster schließen?</translation>
     </message>
     <message>
         <source>The connection to the DNS server failed</source>
-        <translation type="unfinished"></translation>
+        <translation>Verbindung zum DNS-Server fehlgeschlagen</translation>
     </message>
     <message>
         <source>Invalid DNS server address</source>
-        <translation type="unfinished"></translation>
+        <translation>Ungültige DNS-Serveradresse</translation>
     </message>
     <message>
         <source>The DNS resolver failed to start</source>
-        <translation type="unfinished"></translation>
+        <translation>DNS-Resolver konnte nicht gestartet werden</translation>
     </message>
     <message>
         <source>Could not start the DNS lookup</source>
-        <translation type="unfinished"></translation>
+        <translation>DNS-Abfrage konnte nicht gestartet werden</translation>
     </message>
     <message>
         <source>DNS server %1 did not answer in time</source>
-        <translation type="unfinished"></translation>
+        <translation>DNS-Server %1 hat nicht rechtzeitig geantwortet</translation>
     </message>
     <message>
         <source>Unsupported proxy type for DNS</source>
-        <translation type="unfinished"></translation>
+        <translation>Nicht unterstützter Proxy-Typ für DNS</translation>
     </message>
     <message>
         <source>The connection to DNS server %1 was lost</source>
-        <translation type="unfinished"></translation>
+        <translation>Verbindung zum DNS-Server %1 unterbrochen</translation>
     </message>
     <message>
         <source>TLS is not available for DNS over HTTPS</source>
-        <translation type="unfinished"></translation>
+        <translation>Für DNS über HTTPS ist TLS nicht verfügbar</translation>
     </message>
     <message>
         <source>The certificate of DNS server %1 is not valid</source>
-        <translation type="unfinished"></translation>
+        <translation>Das Zertifikat des DNS-Servers %1 ist ungültig</translation>
     </message>
     <message>
         <source>TLS with DNS server %1 failed</source>
-        <translation type="unfinished"></translation>
+        <translation>TLS-Verbindung zum DNS-Server %1 fehlgeschlagen</translation>
     </message>
     <message>
         <source>Invalid HTTP reply from DNS server %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Ungültige HTTP-Antwort vom DNS-Server %1</translation>
     </message>
     <message>
         <source>DNS server %1 answered with HTTP status %2</source>
-        <translation type="unfinished"></translation>
+        <translation>DNS-Server %1 antwortete mit HTTP-Status %2</translation>
     </message>
     <message>
         <source>Remote DNS is not available: Iris was built without JDNS</source>
-        <translation type="unfinished"></translation>
+        <translation>Entferntes DNS ist nicht verfügbar: Iris wurde ohne JDNS kompiliert</translation>
     </message>
 </context>
 <context>
@@ -23046,7 +23078,7 @@ Möchten Sie dennoch das Fenster schließen?</translation>
     </message>
     <message>
         <source>The sender has violated some service policy.</source>
-        <translation type="unfinished"></translation>
+        <translation>Der Absender hat gegen eine Richtlinie des Dienstes verstoßen.</translation>
     </message>
 </context>
 <context>
@@ -23068,7 +23100,7 @@ Möchten Sie dennoch das Fenster schließen?</translation>
     </message>
     <message>
         <source>XMPP Console</source>
-        <translation type="unfinished"></translation>
+        <translation>XMPP-Konsole</translation>
     </message>
 </context>
 <context>
@@ -23103,7 +23135,7 @@ Möchten Sie dennoch das Fenster schließen?</translation>
     </message>
     <message>
         <source>You have entered malformed XML input.</source>
-        <translation type="unfinished"></translation>
+        <translation>Sie haben fehlerhaftes XML eingegeben.</translation>
     </message>
 </context>
 <context>
@@ -23218,11 +23250,11 @@ Möchten Sie dennoch das Fenster schließen?</translation>
     </message>
     <message>
         <source>&lt;a href=&quot;https://psi-im.org/wiki/doku.php?id=en:plugins#battleship_game_plugin&quot;&gt;Wiki (online)&lt;/a&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;a href=&quot;https://psi-im.org/wiki/doku.php?id=en:plugins#battleship_game_plugin&quot;&gt;Wiki (online)&lt;/a&gt;</translation>
     </message>
     <message>
         <source>&lt;a href=&quot;https://psi-im.org/wiki/doku.php?id=en:plugins#gomoku_game_plugin&quot;&gt;Wiki (online)&lt;/a&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;a href=&quot;https://psi-im.org/wiki/doku.php?id=en:plugins#gomoku_game_plugin&quot;&gt;Wiki (online)&lt;/a&gt;</translation>
     </message>
 </context>
 <context>
@@ -23233,11 +23265,11 @@ Möchten Sie dennoch das Fenster schließen?</translation>
     </message>
     <message>
         <source>Known Keys</source>
-        <translation type="unfinished"></translation>
+        <translation>Bekannte Schlüssel</translation>
     </message>
     <message>
         <source>Own Keys</source>
-        <translation type="unfinished"></translation>
+        <translation>Eigene Schlüssel</translation>
     </message>
 </context>
 <context>
@@ -23248,7 +23280,7 @@ Möchten Sie dennoch das Fenster schließen?</translation>
     </message>
     <message>
         <source>Trust</source>
-        <translation type="unfinished"></translation>
+        <translation>Vertrauen</translation>
     </message>
     <message>
         <source>Fingerprint</source>
@@ -23256,19 +23288,19 @@ Möchten Sie dennoch das Fenster schließen?</translation>
     </message>
     <message>
         <source>trusted</source>
-        <translation type="unfinished"></translation>
+        <translation>vertrauenswürdig</translation>
     </message>
     <message>
         <source>untrusted</source>
-        <translation type="unfinished"></translation>
+        <translation>nicht vertrauenswürdig</translation>
     </message>
     <message>
         <source>Do not trust</source>
-        <translation type="unfinished"></translation>
+        <translation>Nicht vertrauen</translation>
     </message>
     <message>
         <source>not decided</source>
-        <translation type="unfinished"></translation>
+        <translation>noch nicht entschieden</translation>
     </message>
     <message>
         <source>User</source>
@@ -23276,7 +23308,7 @@ Möchten Sie dennoch das Fenster schließen?</translation>
     </message>
     <message>
         <source>Device ID</source>
-        <translation type="unfinished"></translation>
+        <translation>Geräte-ID</translation>
     </message>
     <message>
         <source>Copy fingerprint</source>
@@ -23291,11 +23323,11 @@ Möchten Sie dennoch das Fenster schließen?</translation>
     </message>
     <message>
         <source>Device ID</source>
-        <translation type="unfinished"></translation>
+        <translation>Geräte-ID</translation>
     </message>
     <message>
         <source>Current device</source>
-        <translation type="unfinished"></translation>
+        <translation>Aktuelles Gerät</translation>
     </message>
     <message>
         <source>Fingerprint: </source>
@@ -23303,11 +23335,11 @@ Möchten Sie dennoch das Fenster schließen?</translation>
     </message>
     <message>
         <source>Delete all OMEMO data for current device</source>
-        <translation type="unfinished"></translation>
+        <translation>Alle OMEMO-Daten für das aktuelle Gerät löschen</translation>
     </message>
     <message>
         <source>Other devices</source>
-        <translation type="unfinished"></translation>
+        <translation>Weitere Geräte</translation>
     </message>
     <message>
         <source>Fingerprint</source>
@@ -23321,19 +23353,25 @@ Möchten Sie dennoch das Fenster schließen?</translation>
 4) You will need to verify keys for all devices of your contacts again.
 5) Your contacts will need to verify new device before you start receive messages from them.
 </source>
-        <translation type="unfinished"></translation>
+        <translation>Das Löschen aller OMEMO-Daten für dieses Gerät hat folgende Auswirkungen:
+1) Alle bestehenden OMEMO-Sitzungen gehen verloren.
+2) Sie verlieren den Zugriff auf den für dieses Gerät auf dem Server gespeicherten verschlüsselten Verlauf.
+3) Eine neue Geräte-ID und ein neues Schlüsselpaar werden erzeugt.
+4) Sie müssen die Schlüssel aller Geräte Ihrer Kontakte erneut überprüfen.
+5) Ihre Kontakte müssen das neue Gerät überprüfen, bevor Sie Nachrichten von ihnen empfangen können.
+</translation>
     </message>
     <message>
         <source>Delete current device?</source>
-        <translation type="unfinished"></translation>
+        <translation>Aktuelles Gerät löschen?</translation>
     </message>
     <message>
         <source>After deleting of device from list of available devices it stops receiving offline messages from your contacts until it will become online and your contacts mark it as trusted.</source>
-        <translation type="unfinished"></translation>
+        <translation>Wenn Sie ein Gerät aus der Liste der verfügbaren Geräte entfernen, erhält es keine Offline-Nachrichten Ihrer Kontakte mehr, bis es wieder online ist und Ihre Kontakte es als vertrauenswürdig einstufen.</translation>
     </message>
     <message>
         <source>Delete selected device?</source>
-        <translation type="unfinished"></translation>
+        <translation>Ausgewähltes Gerät löschen?</translation>
     </message>
     <message>
         <source>Copy fingerprint</source>
@@ -23344,42 +23382,42 @@ Möchten Sie dennoch das Fenster schließen?</translation>
     <name>psiomemo::OMEMO</name>
     <message>
         <source>The following message is from an untrusted device:</source>
-        <translation type="unfinished"></translation>
+        <translation>Die folgende Nachricht stammt von einem nicht vertrauenswürdigen Gerät:</translation>
     </message>
     <message>
         <source>[UNTRUSTED]: </source>
-        <translation type="unfinished"></translation>
+        <translation>[NICHT VERTRAUENSWÜRDIG]: </translation>
     </message>
     <message>
         <source>Unable to build any sessions, the message was not sent</source>
-        <translation type="unfinished"></translation>
+        <translation>Es konnte keine Sitzung aufgebaut werden. Die Nachricht wurde nicht gesendet.</translation>
     </message>
     <message>
         <source>%1 does not seem to support OMEMO, disabling for the entire group!</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 scheint OMEMO nicht zu unterstützen. OMEMO wird für die gesamte Gruppe deaktiviert!</translation>
     </message>
     <message>
         <source>You received a message encrypted with OMEMO but your client doesn&apos;t support OMEMO or its support is currently disabled.</source>
-        <translation type="unfinished"></translation>
+        <translation>Sie haben eine mit OMEMO verschlüsselte Nachricht erhalten. Ihr Client unterstützt OMEMO nicht oder die Unterstützung ist derzeit deaktiviert.</translation>
     </message>
 </context>
 <context>
     <name>psiomemo::OMEMOPlugin</name>
     <message>
         <source>Credits: </source>
-        <translation type="unfinished"></translation>
+        <translation>Mitwirkende: </translation>
     </message>
     <message>
         <source>Enable OMEMO encryption</source>
-        <translation type="unfinished"></translation>
+        <translation>OMEMO-Verschlüsselung aktivieren</translation>
     </message>
     <message>
         <source>OMEMO encryption is not available for this group</source>
-        <translation type="unfinished"></translation>
+        <translation>Für diese Gruppe ist keine OMEMO-Verschlüsselung verfügbar</translation>
     </message>
     <message>
         <source>OMEMO encryption is not available for this contact</source>
-        <translation type="unfinished"></translation>
+        <translation>Für diesen Kontakt ist keine OMEMO-Verschlüsselung verfügbar</translation>
     </message>
     <message>
         <source>Fingerprint for account &quot;%1&quot;: %2</source>
@@ -23387,7 +23425,7 @@ Möchten Sie dennoch das Fenster schließen?</translation>
     </message>
     <message>
         <source>Disable OMEMO encryption</source>
-        <translation type="unfinished"></translation>
+        <translation>OMEMO-Verschlüsselung deaktivieren</translation>
     </message>
     <message>
         <source>Show own &amp;fingerprint</source>
@@ -23395,31 +23433,31 @@ Möchten Sie dennoch das Fenster schließen?</translation>
     </message>
     <message>
         <source>OMEMO encryption</source>
-        <translation type="unfinished"></translation>
+        <translation>OMEMO-Verschlüsselung</translation>
     </message>
     <message>
         <source>Manage contact fingerprints</source>
-        <translation type="unfinished"></translation>
+        <translation>Fingerabdrücke des Kontakts verwalten</translation>
     </message>
     <message>
         <source>OMEMO is an end-to-end encryption protocol that leverages the Double Ratchet encryption scheme to provide multi-end to multi-end encryption, allowing messages to be synchronized securely across multiple clients, even if some of them are offline.</source>
-        <translation type="unfinished"></translation>
+        <translation>OMEMO ist ein Protokoll zur Ende-zu-Ende-Verschlüsselung, das mit dem Double-Ratchet-Verfahren mehrere Geräte auf beiden Seiten einbindet. So lassen sich Nachrichten zwischen mehreren Clients sicher synchronisieren, selbst wenn einige davon offline sind.</translation>
     </message>
     <message>
         <source>In comparison with OTR, the OMEMO protocol offers multi-users encrypted chat, safe message synchronization between user&apos;s devices, offline messages queuing, forward secrecy and file transfer.</source>
-        <translation type="unfinished"></translation>
+        <translation>Im Vergleich zu OTR bietet OMEMO verschlüsselte Gruppenchats, sichere Nachrichtensynchronisierung zwischen den Geräten eines Benutzers, eine Warteschlange für Offline-Nachrichten, Forward Secrecy und Dateiübertragung.</translation>
     </message>
     <message>
         <source>OMEMO provides the following guarantees:</source>
-        <translation type="unfinished"></translation>
+        <translation>OMEMO bietet folgende Garantien:</translation>
     </message>
     <message>
         <source>Confidentiality</source>
-        <translation type="unfinished"></translation>
+        <translation>Vertraulichkeit</translation>
     </message>
     <message>
         <source>Nobody else except sender and receiver is able to read the content of a message.</source>
-        <translation type="unfinished"></translation>
+        <translation>Nur Absender und Empfänger können den Inhalt einer Nachricht lesen.</translation>
     </message>
     <message>
         <source>Perfect forward secrecy</source>
@@ -23427,7 +23465,7 @@ Möchten Sie dennoch das Fenster schließen?</translation>
     </message>
     <message>
         <source>Compromised key material does not compromise previous or future message exchanges.</source>
-        <translation type="unfinished"></translation>
+        <translation>Die Offenlegung von Schlüsselmaterial gefährdet weder den früheren noch den künftigen Nachrichtenaustausch.</translation>
     </message>
     <message>
         <source>Authentication</source>
@@ -23435,78 +23473,78 @@ Möchten Sie dennoch das Fenster schließen?</translation>
     </message>
     <message>
         <source>Every peer is able to authenticate the sender or receiver of a message.</source>
-        <translation type="unfinished"></translation>
+        <translation>Jeder Teilnehmer kann die Identität des Absenders oder Empfängers einer Nachricht überprüfen.</translation>
     </message>
     <message>
         <source>Immutability</source>
-        <translation type="unfinished"></translation>
+        <translation>Unveränderlichkeit</translation>
     </message>
     <message>
         <source>Every peer can ensure that a message was not changed by any intermediate node.</source>
-        <translation type="unfinished"></translation>
+        <translation>Jeder Teilnehmer kann überprüfen, dass kein zwischengeschalteter Knoten eine Nachricht verändert hat.</translation>
     </message>
     <message>
         <source>No participant can prove who created a specific message.</source>
-        <translation type="unfinished"></translation>
+        <translation>Kein Teilnehmer kann beweisen, wer eine bestimmte Nachricht verfasst hat.</translation>
     </message>
     <message>
         <source>Asynchronicity</source>
-        <translation type="unfinished"></translation>
+        <translation>Asynchronität</translation>
     </message>
     <message>
         <source>The usability of the protocol does not depend on the online status of any participant.</source>
-        <translation type="unfinished"></translation>
+        <translation>Das Protokoll lässt sich unabhängig vom Online-Status der Teilnehmer verwenden.</translation>
     </message>
     <message>
         <source>OMEMO is not intended to protect against the following use cases:</source>
-        <translation type="unfinished"></translation>
+        <translation>OMEMO ist nicht für den Schutz in folgenden Fällen ausgelegt:</translation>
     </message>
     <message>
         <source>* An attacker has permanent access to your device. (Temporary access is covered by perfect forward secrecy.)</source>
-        <translation type="unfinished"></translation>
+        <translation>* Ein Angreifer hat dauerhaft Zugriff auf Ihr Gerät. (Bei vorübergehendem Zugriff greift Perfect Forward Secrecy.)</translation>
     </message>
     <message>
         <source>* You lost your device and an attacker can read messages on your notification screen.</source>
-        <translation type="unfinished"></translation>
+        <translation>* Sie haben Ihr Gerät verloren und ein Angreifer kann Nachrichten auf dem Benachrichtigungsbildschirm lesen.</translation>
     </message>
     <message>
         <source>* Any kind of denial-of-service attack.</source>
-        <translation type="unfinished"></translation>
+        <translation>* Jede Art von Denial-of-Service-Angriff.</translation>
     </message>
     <message>
         <source>* etc.</source>
-        <translation type="unfinished"></translation>
+        <translation>* usw.</translation>
     </message>
     <message>
         <source>Plausible deniability</source>
-        <translation type="unfinished"></translation>
+        <translation>Glaubhafte Abstreitbarkeit</translation>
     </message>
 </context>
 <context>
     <name>psiomemo::OmemoConfiguration</name>
     <message>
         <source>OMEMO encryption policy</source>
-        <translation type="unfinished"></translation>
+        <translation>Richtlinie für die OMEMO-Verschlüsselung</translation>
     </message>
     <message>
         <source>Always enabled</source>
-        <translation type="unfinished"></translation>
+        <translation>Immer aktiviert</translation>
     </message>
     <message>
         <source>Enabled by default</source>
-        <translation type="unfinished"></translation>
+        <translation>Standardmäßig aktiviert</translation>
     </message>
     <message>
         <source>Disabled by default</source>
-        <translation type="unfinished"></translation>
+        <translation>Standardmäßig deaktiviert</translation>
     </message>
     <message>
         <source>Automatically mark new own devices as trusted</source>
-        <translation type="unfinished"></translation>
+        <translation>Neue eigene Geräte automatisch als vertrauenswürdig einstufen</translation>
     </message>
     <message>
         <source>Automatically mark new interlocutors devices as trusted</source>
-        <translation type="unfinished"></translation>
+        <translation>Neue Geräte von Gesprächspartnern automatisch als vertrauenswürdig einstufen</translation>
     </message>
 </context>
 <context>
@@ -23633,7 +23671,7 @@ Sie sollten %1 ebenfalls authentifizieren, indem Sie Ihre eigene Frage stellen.<
     </message>
     <message>
         <source>Confirm action</source>
-        <translation type="unfinished"></translation>
+        <translation>Aktion bestätigen</translation>
     </message>
 </context>
 <context>
@@ -23652,11 +23690,11 @@ Sie sollten %1 ebenfalls authentifizieren, indem Sie Ihre eigene Frage stellen.<
     </message>
     <message>
         <source>Known Keys</source>
-        <translation type="unfinished"></translation>
+        <translation>Bekannte Schlüssel</translation>
     </message>
     <message>
         <source>Own Keys</source>
-        <translation type="unfinished"></translation>
+        <translation>Eigene Schlüssel</translation>
     </message>
 </context>
 <context>
@@ -23758,11 +23796,11 @@ Sie sollten %1 ebenfalls authentifizieren, indem Sie Ihre eigene Frage stellen.<
     </message>
     <message>
         <source>Trust</source>
-        <translation type="unfinished"></translation>
+        <translation>Vertrauen</translation>
     </message>
     <message>
         <source>Do not trust</source>
-        <translation type="unfinished"></translation>
+        <translation>Nicht vertrauen</translation>
     </message>
     <message>
         <source>Are you sure you want to delete the following key?</source>
@@ -23770,7 +23808,7 @@ Sie sollten %1 ebenfalls authentifizieren, indem Sie Ihre eigene Frage stellen.<
     </message>
     <message>
         <source>Confirm action</source>
-        <translation type="unfinished"></translation>
+        <translation>Aktion bestätigen</translation>
     </message>
 </context>
 <context>
@@ -23821,7 +23859,7 @@ Sie sollten %1 ebenfalls authentifizieren, indem Sie Ihre eigene Frage stellen.<
     </message>
     <message>
         <source>Confirm action</source>
-        <translation type="unfinished"></translation>
+        <translation>Aktion bestätigen</translation>
     </message>
     <message>
         <source>Delete the OTR key for %1?
@@ -23995,59 +24033,59 @@ Fingerabdruck: %2</translation>
     </message>
     <message>
         <source>Confirm action</source>
-        <translation type="unfinished"></translation>
+        <translation>Aktion bestätigen</translation>
     </message>
     <message>
         <source>For further information, see &amp;lt;&lt;a href=&quot;https://otr.cypherpunks.ca/&quot;&gt;https://otr.cypherpunks.ca/&lt;/a&gt;&amp;gt;.</source>
-        <translation type="unfinished"></translation>
+        <translation>Weitere Informationen finden Sie unter &amp;lt;&lt;a href=&quot;https://otr.cypherpunks.ca/&quot;&gt;https://otr.cypherpunks.ca/&lt;/a&gt;&amp;gt;.</translation>
     </message>
     <message>
         <source>Off-the-Record Messaging (OTR) is a cryptographic protocol that provides encryption for instant messaging conversations. In addition to authentication and encryption, OTR provides forward secrecy and malleable encryption.</source>
-        <translation type="unfinished"></translation>
+        <translation>Off-the-Record Messaging (OTR) ist ein kryptografisches Protokoll zur Verschlüsselung von Chats. Neben Authentifizierung und Verschlüsselung bietet OTR auch Forward Secrecy und formbare Verschlüsselung.</translation>
     </message>
     <message>
         <source>OTR features:</source>
-        <translation type="unfinished"></translation>
+        <translation>Funktionen von OTR:</translation>
     </message>
     <message>
         <source>* Fast and easy update of encryption keys.</source>
-        <translation type="unfinished"></translation>
+        <translation>* Schnelle und einfache Erneuerung der Verschlüsselungsschlüssel.</translation>
     </message>
     <message>
         <source>* Simple and convenient authentication of interlocutor without necessity of comparing public key fingerprints through an outside communication channel.</source>
-        <translation type="unfinished"></translation>
+        <translation>* Einfache und bequeme Authentifizierung des Gesprächspartners, ohne die Fingerabdrücke öffentlicher Schlüssel über einen anderen Kommunikationskanal vergleichen zu müssen.</translation>
     </message>
     <message>
         <source>OTR limitations:</source>
-        <translation type="unfinished"></translation>
+        <translation>Einschränkungen von OTR:</translation>
     </message>
     <message>
         <source>* No support of offline messages.</source>
-        <translation type="unfinished"></translation>
+        <translation>* Keine Unterstützung für Offline-Nachrichten.</translation>
     </message>
     <message>
         <source>* No support of carbon copies to other XMPP resources.</source>
-        <translation type="unfinished"></translation>
+        <translation>* Keine Nachrichtenkopien an andere XMPP-Ressourcen.</translation>
     </message>
     <message>
         <source>* No support of multi-user chats.</source>
-        <translation type="unfinished"></translation>
+        <translation>* Keine Unterstützung für Gruppenchats.</translation>
     </message>
     <message>
         <source>* No support of file transfer.</source>
-        <translation type="unfinished"></translation>
+        <translation>* Keine Unterstützung für Dateiübertragungen.</translation>
     </message>
     <message>
         <source>OTR provides the following guarantees:</source>
-        <translation type="unfinished"></translation>
+        <translation>OTR bietet folgende Garantien:</translation>
     </message>
     <message>
         <source>The messages you send do not have digital signatures that are checkable by a third party. Anyone can forge messages after a conversation to make them look like they came from you. However, during a conversation, your correspondent is assured the messages (s)he sees are authentic and unmodified.</source>
-        <translation type="unfinished"></translation>
+        <translation>Ihre Nachrichten haben keine digitalen Signaturen, die Dritte überprüfen können. Nach einem Gespräch kann jeder Nachrichten so fälschen, dass sie von Ihnen zu stammen scheinen. Während des Gesprächs hat Ihr Gegenüber jedoch die Gewissheit, dass die angezeigten Nachrichten echt und unverändert sind.</translation>
     </message>
     <message>
         <source>In comparison with OpenPGP and OMEMO, the OTR protocol does not depend on XMPP specific structures which allows one to use it for protecting conversations via XMPP transports (to Telegram, Skype, VK, QQ and other networks).</source>
-        <translation type="unfinished"></translation>
+        <translation>Im Unterschied zu OpenPGP und OMEMO ist OTR unabhängig von XMPP-spezifischen Strukturen. Es kann daher auch Gespräche über XMPP-Transporte zu Telegram, Skype, VK, QQ und anderen Netzwerken schützen.</translation>
     </message>
 </context>
 <context>
@@ -24483,7 +24521,7 @@ p, li { white-space: pre-wrap; }
     </message>
     <message>
         <source>&lt;a href=&quot;https://psi-im.org/wiki/doku.php?id=en:plugins#yandex_narod_plugin&quot;&gt;wiki (online)&lt;/a&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;a href=&quot;https://psi-im.org/wiki/doku.php?id=en:plugins#yandex_narod_plugin&quot;&gt;wiki (online)&lt;/a&gt;</translation>
     </message>
 </context>
 <context>
@@ -25324,6 +25362,10 @@ Grund: %1</translation>
         <translation>Die OTR-Aushandlung wurde abgebrochen</translation>
     </message>
     <message>
+        <source>Could not encrypt the message with OTR</source>
+        <translation>Nachricht konnte nicht mit OTR verschlüsselt werden</translation>
+    </message>
+    <message>
         <source>OTR is disabled</source>
         <translation>OTR ist deaktiviert</translation>
     </message>
@@ -25379,6 +25421,10 @@ Grund: %1</translation>
         <source>The message sender does not match the OTR session</source>
         <translation>Der Absender passt nicht zur OTR-Sitzung</translation>
     </message>
+    <message>
+        <source>The stanza was not a valid OTR message</source>
+        <translation>Die Stanza war keine gültige OTR-Nachricht</translation>
+    </message>
 </context>
 <context>
     <name>psiotr::OtrEncryptionProvider::Session</name>
@@ -25413,6 +25459,10 @@ Grund: %1</translation>
     <message>
         <source>The message sender does not match the OTR session</source>
         <translation>Der Absender passt nicht zur OTR-Sitzung</translation>
+    </message>
+    <message>
+        <source>The stanza was not a valid OTR message</source>
+        <translation>Die Stanza war keine gültige OTR-Nachricht</translation>
     </message>
 </context>
 <context>

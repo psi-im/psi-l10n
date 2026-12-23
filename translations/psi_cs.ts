@@ -19349,7 +19349,7 @@ Děkujeme za trpělivost.</translation>
     </message>
     <message>
         <source>Downloading…</source>
-        <translation type="unfinished"></translation>
+        <translation>Stahování…</translation>
     </message>
     <message>
         <source>Local image is missing or too large</source>
@@ -19601,7 +19601,8 @@ Zdůvodnění: %1</translation>
     <message>
         <source>This plugin is designed to show reminders of upcoming birthdays.
 The first time you install this plugin, you need to log on to all of your accounts, go to the plugin settings and click &quot;Update Birthdays&quot;.The plugin will then collect the information about the birthdays of all the users in your roster, but when the &apos;Use vCards cache&apos; option isselected, the users&apos; vCards that are cached on your hard disk will be used. </source>
-        <translation type="unfinished"></translation>
+        <translation>Tento doplněk připomíná blížící se narozeniny.
+Po první instalaci se přihlaste ke všem účtům, přejděte do nastavení doplňku a klikněte na „Aktualizovat narozeniny“. Doplněk získá údaje o narozeninách všech uživatelů v seznamu kontaktů. Pokud je zaškrtnuta volba „Použít mezipaměť vizitek“, použije vizitky uložené na disku. </translation>
     </message>
 </context>
 <context>
@@ -19675,19 +19676,19 @@ The first time you install this plugin, you need to log on to all of your accoun
     <name>ScreenShareCapture</name>
     <message>
         <source>Choose what to share</source>
-        <translation type="unfinished"></translation>
+        <translation>Vyberte, co chcete sdílet</translation>
     </message>
     <message>
         <source>Share a display or a single window</source>
-        <translation type="unfinished"></translation>
+        <translation>Sdílejte obrazovku nebo jedno okno</translation>
     </message>
     <message>
         <source>Displays</source>
-        <translation type="unfinished"></translation>
+        <translation>Obrazovky</translation>
     </message>
     <message>
         <source>Windows</source>
-        <translation type="unfinished"></translation>
+        <translation>Okna</translation>
     </message>
     <message>
         <source>Share</source>
@@ -19873,7 +19874,12 @@ The plugin has the following settings:
 * Format -- the file format in which the screenshot will be stored (default: .jpg)
 * File Name -- format of the filename (default: pic-yyyyMMdd-hhmmss, where yyyyMMdd=YYYYMMDD, and hhmmss are current date in the format yearmonthday-hourminutesecond)
 The address of FTP server is specified as ftp://ftp.domain.tld/path1/path2</source>
-        <translation type="unfinished"></translation>
+        <translation>Tento doplněk umožňuje pořizovat snímky obrazovky a ukládat je na disk nebo nahrávat na server FTP či HTTP.
+Nastavení doplňku:
+* Zkratka – klávesová zkratka pro pořízení snímku (výchozí Ctrl+Alt+P)
+* Formát – formát souboru pro uložení snímku (výchozí .jpg)
+* Název souboru – formát názvu souboru (výchozí pic-yyyyMMdd-hhmmss, kde yyyyMMdd označuje aktuální datum ve tvaru rok, měsíc, den a hhmmss čas ve tvaru hodina, minuta, sekunda)
+Adresa serveru FTP se zadává ve tvaru ftp://ftp.domain.tld/path1/path2</translation>
     </message>
     <message>
         <source>
@@ -20158,11 +20164,11 @@ Zdůvodnění: %1</translation>
     </message>
     <message>
         <source>Failed to parse json.</source>
-        <translation type="unfinished"></translation>
+        <translation>JSON se nepodařilo zpracovat.</translation>
     </message>
     <message>
         <source>Failed to parse any valid server JIDs from %1.</source>
-        <translation type="unfinished"></translation>
+        <translation>Z %1 se nepodařilo získat žádné platné JID serveru.</translation>
     </message>
 </context>
 <context>
@@ -20741,7 +20747,15 @@ In most cases, to be sure that the skin is applied correctly, you must perform a
 2. Restart the application
 3. Apply the same skin again
 This allows all settings (icons, toolbar layout) to be picked up correctly. </source>
-        <translation type="unfinished"></translation>
+        <translation>Tento doplněk umožňuje vytvářet, ukládat a používat skiny v Psi.
+Skin je sada vlastních nastavení.
+Chcete-li stáhnout nový skin, vytvořte v adresáři PsiData složku skins a uložte do ní nový skin. Můžete také přímo otevřít soubor se skinem.
+Každý skin musí být v samostatné složce. K souboru se skinem můžete přidat i snímek obrazovky.
+Aby se skin správně použil, je většinou nutné postupovat takto:
+1. Použijte skin.
+2. Restartujte aplikaci.
+3. Znovu použijte stejný skin.
+Tím se správně načtou všechna nastavení (ikony, rozložení nástrojových lišt). </translation>
     </message>
     <message>
         <source>&lt;a href=&quot;https://psi-im.org/wiki/doku.php?id=en:plugins#skins_plugin&quot;&gt;Wiki (Online)&lt;/a&gt;</source>
@@ -20974,7 +20988,25 @@ When a user has passed, the test will send a re-authorization request. It should
 The plugin keeps a log of blocked messages, which you can view through the plugin settings. The &quot;Reset&quot; button deletes the log and resets the counter of blocked messages.
 
 WARNING!!! Before registering a new transport, it is recommended to add its jid to transport exceptions. This is due to the fact that after the transport registration, authorization requests for all contacts will be sent and if the transport was not added to as an exception, the plugin will block all the requests.</source>
-        <translation type="unfinished"></translation>
+        <translation>Tento doplněk blokuje spam a další nevyžádané zprávy od uživatelů Psi. Funguje na principu kontrolní otázky a odpovědi.
+V nastavení doplňku můžete:
+* Zadat kontrolní otázku a odpověď
+* Nastavit pravidla určující, zda se má doplněk pro daný kontakt aktivovat
+* Zadat text zprávy odesílané při správné odpovědi
+* Zapnout upozornění ve vyskakovacích oknech
+* Zapnout ukládání blokovaných zpráv do historie kontaktu
+* Určit počet odeslání otázky
+* Nastavit interval, po kterém se počítadlo odeslaných otázek vynuluje
+* Zapnout blokování soukromých zpráv ve skupinových chatech
+* Vybrat příslušnosti a role účastníků skupinového chatu, na které se blokování zpráv nevztahuje
+* Zapnout úplné blokování soukromých zpráv od účastníků, kteří nemají výjimku na základě role nebo příslušnosti.
+
+Pravidla se kontrolují shora dolů. Je-li odpovídající pravidlo zapnuté, StopSpam se aktivuje, jinak ne. Pro zprávy ze seznamu kontaktů můžete určit, zda se má doplněk aktivovat, když nevyhoví žádné pravidlo. U soukromých zpráv ze stejného skupinového chatu se v takovém případě aktivuje vždy.
+Otázka, odpověď i seznam pravidel jsou společné pro běžné zprávy a soukromé zprávy ve skupinových chatech.
+Po úspěšném ověření musí uživatel znovu odeslat žádost o autorizaci. Upozorněte ho na to ve zprávě, která se odešle po správné odpovědi na kontrolní otázku.
+Doplněk vede záznam blokovaných zpráv, který můžete zobrazit v jeho nastavení. Tlačítkem „Resetovat“ záznam smažete a vynulujete počítadlo blokovaných zpráv.
+
+VAROVÁNÍ! Před registrací nového transportu doporučujeme přidat jeho JID mezi výjimky pro transporty. Po registraci se odešlou žádosti o autorizaci pro všechny kontakty. Pokud transport není mezi výjimkami, doplněk všechny tyto žádosti zablokuje.</translation>
     </message>
 </context>
 <context>
@@ -21034,7 +21066,9 @@ Tento zásuvný modul je navržen tak, aby uchovával poznámky na jabber server
         <source>This plugin is an implementation of XEP-0049: Private XML Storage.
 The plugin is fully compatible with notes saved using Miranda IM.
 The plugin is designed to keep notes on the XMPP server with the ability to access them from anywhere using Psi or Miranda IM.</source>
-        <translation type="unfinished"></translation>
+        <translation>Tento doplněk implementuje XEP-0049: Soukromé úložiště XML.
+Je plně kompatibilní s poznámkami uloženými v Miranda IM.
+Umožňuje ukládat poznámky na server XMPP a přistupovat k nim odkudkoli pomocí Psi nebo Miranda IM.</translation>
     </message>
     <message>
         <source>&lt;a href=&quot;https://psi-im.org/wiki/doku.php?id=en:plugins#storage_notes_plugin&quot;&gt;Wiki (Online)&lt;/a&gt;</source>
@@ -21112,7 +21146,7 @@ The plugin is designed to keep notes on the XMPP server with the ability to acce
     <name>TaskBarNotifier::Private</name>
     <message>
         <source>Quit %1 application</source>
-        <translation type="unfinished"></translation>
+        <translation>Ukončit aplikaci %1</translation>
     </message>
 </context>
 <context>
@@ -21481,7 +21515,7 @@ Následující funguje pouze v okně groupchatu:
     </message>
     <message>
         <source>Did you know that you can register multiple XMPP accounts with Psi? If you like to separate your work from your personal account, you can.  If you are a power user who wants to test the latest XMPP features on an unstable server, you can do that -- without running a second client to connect to your stable server.  Just click Add in the Account Setup screen.</source>
-        <translation type="unfinished"></translation>
+        <translation>Víte, že si v Psi můžete zaregistrovat několik účtů XMPP? Můžete tak například oddělit pracovní účet od osobního. Pokud rádi zkoušíte nejnovější funkce XMPP na nestabilním serveru, nemusíte kvůli připojení ke stabilnímu serveru spouštět druhého klienta. Stačí v nastavení účtů kliknout na Přidat.</translation>
     </message>
     <message>
         <source>Did you know that you can use checkboxes in Account Setup dialog to enable/disable accounts? This may be useful in the case of an account that you use rarely, so it will not clutter your roster.</source>
@@ -21493,7 +21527,7 @@ Následující funguje pouze v okně groupchatu:
     </message>
     <message>
         <source>Did you know that Psi is one of the only XMPP clients that allows you to connect to multiple servers at the same time?  You can be known as &quot;mrcool@jabber.org&quot; to your friends, and &quot;John.J.Smith_the_fourth@mycompany.com&quot; to business associates.</source>
-        <translation type="unfinished"></translation>
+        <translation>Víte, že Psi je jedním z mála klientů XMPP, kteří umožňují připojení k více serverům současně? Přátelé vás tak mohou znát jako „mrcool@jabber.org“ a obchodní partneři jako „John.J.Smith_the_fourth@mycompany.com“.</translation>
     </message>
     <message>
         <source>Have you converted over from Gadu-Gadu or Trillian and you miss the cool emoticons?  Fear not, we have you covered!  Check out &lt;a href=&quot;http://jisp.netflint.net&quot;&gt;http://jisp.netflint.net&lt;/a&gt; for tons of &quot;Iconsets&quot; that can be added to Psi to make it look the way you like!</source>
@@ -21515,7 +21549,9 @@ Následující funguje pouze v okně groupchatu:
         <source>Looking for a transport or chatroom, but your server provides nothing appropriate? Use Psi Menu -&gt; Service Discovery to look on &lt;i&gt;any&lt;/i&gt; XMPP server for nice services by typing its domain in the address field.
 &lt;br&gt;&lt;br&gt;
 Note: Some server may disable transport registration to users from different servers, but that&apos;s not common yet.</source>
-        <translation type="unfinished"></translation>
+        <translation>Hledáte transport nebo chatovací místnost a váš server nic vhodného nenabízí? V nabídce Psi zvolte Vyhledávání služeb a do pole adresy zadejte doménu &lt;i&gt;libovolného&lt;/i&gt; serveru XMPP, jehož služby chcete prozkoumat.
+&lt;br&gt;&lt;br&gt;
+Poznámka: Některé servery mohou uživatelům z jiných serverů zakázat registraci transportů, ale zatím to není běžné.</translation>
     </message>
     <message>
         <source>If you&apos;re chatting in groupchats quite frequently, nick completion is an invaluable feature. The most useful shortcut is &lt;tt&gt;Tab-Tab&lt;/tt&gt;; when used on beginning of new line or after a step it inserts the nickname of the person who last addressed you directly. You can then continue to press &lt;tt&gt;Tab&lt;/tt&gt; and it will loop on the nicks of all the people in the room.&lt;br/&gt;&lt;br/&gt;For a more complicated scenario: &lt;tt&gt;mblsha&lt;/tt&gt;, &lt;tt&gt;Monster&lt;/tt&gt; and &lt;tt&gt;mbl-revolution&lt;/tt&gt; are all sitting in same room. If you write &lt;tt&gt;m&lt;/tt&gt; and press &lt;tt&gt;Tab&lt;/tt&gt; it will not result in any noticeable action. This is because there are multiple nicks that start with &lt;tt&gt;m&lt;/tt&gt;, and you can either continue to &lt;tt&gt;Tab&lt;/tt&gt; to loop through all nicks that start with &lt;tt&gt;m&lt;/tt&gt; or write more letters until there is a unique completion. When you press the &lt;tt&gt;b&lt;/tt&gt; button, and then press &lt;tt&gt;Tab&lt;/tt&gt; it would complete to &lt;tt&gt;mbl&lt;/tt&gt;. The more you use this feature, the more you are likely to come to like it and rely upon it. Try nick completion on someone and you&apos;ll realise how powerful it is.</source>
@@ -21537,16 +21573,21 @@ We hope that you will enjoy using it as we have enjoyed making it!
 &lt;br&gt;&lt;br&gt;If you want to download another language translation, iconset or a new version of Psi, then you need to visit the &lt;a href=&quot;https://psi-im.org&quot;&gt;Psi HomePage&lt;/a&gt;.
 &lt;br&gt;&lt;br&gt;If you think, that you have found a bug or you just want to chat with other Psi users, then visit the &lt;a href=&quot;https://groups.google.com/g/psi-users?pli=1&quot;&gt;Psi Forums&lt;/a&gt;.
 &lt;br&gt;&lt;br&gt;&lt;div align=&quot;right&quot;&gt;&lt;i&gt;the Psi Team&lt;/i&gt;&lt;/div&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>Dobrý den! Děkujeme za stažení Psi!
+Doufáme, že vás používání Psi bude bavit stejně jako nás jeho vývoj!
+&lt;br&gt;&lt;br&gt;Další překlady, sady ikon a nové verze Psi najdete na &lt;a href=&quot;https://psi-im.org&quot;&gt;domovské stránce Psi&lt;/a&gt;.
+&lt;br&gt;&lt;br&gt;Pokud jste narazili na chybu nebo si chcete popovídat s ostatními uživateli, navštivte &lt;a href=&quot;https://groups.google.com/g/psi-users?pli=1&quot;&gt;fórum Psi&lt;/a&gt;.
+&lt;br&gt;&lt;br&gt;&lt;div align=&quot;right&quot;&gt;&lt;i&gt;tým Psi&lt;/i&gt;&lt;/div&gt;</translation>
     </message>
     <message>
         <source>This is the last tip.
 &lt;br&gt;&lt;br&gt;If you want to contribute your own &quot;tip of the day&quot;, please publish it on the &lt;a href=&quot;https://groups.google.com/g/psi-users?pli=1&quot;&gt;Psi Forums&lt;/a&gt; (or mail it to the one of the developers), and we&apos;ll be happy to integrate it for the next release.</source>
-        <translation type="unfinished"></translation>
+        <translation>Toto je poslední tip.
+&lt;br&gt;&lt;br&gt;Chcete-li přispět vlastním tipem dne, zveřejněte ho na &lt;a href=&quot;https://groups.google.com/g/psi-users?pli=1&quot;&gt;fóru Psi&lt;/a&gt; nebo ho pošlete e-mailem některému z vývojářů. Rádi ho zařadíme do příští verze.</translation>
     </message>
     <message>
         <source>Do you chat on third-party IM networks such as Telegram and WhatsApp?  Try enabling the &quot;transport-specific icons&quot; option.  This will allow you to quickly see at a glance which network your buddy is using.  Then you can convince him to switch to XMPP. &lt;icon name=&quot;psi/smile&quot;&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>Chatujete i v jiných sítích, například na Telegramu nebo WhatsAppu? Zapněte volbu „Ikony podle transportu“. Na první pohled pak poznáte, kterou síť váš kontakt používá. A můžete ho přesvědčit, aby přešel na XMPP. &lt;icon name=&quot;psi/smile&quot;&gt;</translation>
     </message>
 </context>
 <context>
@@ -21759,7 +21800,21 @@ To work with Kaffeine player you must have player version (&gt;= 1.0), additiona
 To work with GNOME MPlayer additional configuration is not needed;
 
 To work with Parole player you need to enable MPRIS2 module/plugin.</source>
-        <translation type="unfinished"></translation>
+        <translation>Tento doplněk nastaví vlastní stav při sledování videa ve vybraných přehrávačích. 
+Poznámka: Doplněk je určen pro Linux a Windows. 
+
+V Linuxu komunikuje s přehrávači přes D-Bus a aplikace v režimu celé obrazovky rozpoznává pomocí funkcí X11 (nefunguje ve Waylandu). 
+Ve Windows rozpoznává aplikace v režimu celé obrazovky pomocí funkcí WinAPI. 
+
+V přehrávači Totem zapněte příslušný doplněk (Upravit → Doplňky → D-Bus).
+
+Ve VLC zapněte v pokročilých nastaveních v části Rozhraní → Ovládací rozhraní volbu „Ovládací rozhraní D-Bus“. 
+
+Pro Kaffeine potřebujete verzi 1.0 nebo novější, další nastavení není nutné. 
+
+GNOME MPlayer nevyžaduje další nastavení.
+
+V přehrávači Parole zapněte modul MPRIS2.</translation>
     </message>
 </context>
 <context>
@@ -22018,7 +22073,8 @@ To work with Parole player you need to enable MPRIS2 module/plugin.</source>
     <message>
         <source>This plugin is designed to monitor the status of specific roster contacts, as well as for substitution of standard sounds of incoming messages.
 On the first tab set up a list of contacts for the status of which is monitored. When the status of such contacts changes a popup window will be shown and when the status changes to online a custom sound can be played.On the second tab is configured list of items, the messages are being monitored. Each element can contain a regular expression to check for matches with JID, from which the message arrives, a list of regular expressions to check for matches with the text of an incoming message, the path to sound file which will be played in case of coincidence, as well as the setting, whether the sound is played always, even if the global sounds off. </source>
-        <translation type="unfinished"></translation>
+        <translation>Tento doplněk umožňuje sledovat stav vybraných kontaktů a měnit výchozí zvuky příchozích zpráv.
+Na první kartě nastavíte seznam kontaktů, jejichž stav chcete sledovat. Při změně stavu těchto kontaktů se objeví vyskakovací okno. Při přechodu do stavu online se může přehrát vlastní zvuk. Na druhé kartě nastavíte pravidla pro sledování zpráv. Každé pravidlo může obsahovat regulární výraz pro JID odesílatele, seznam regulárních výrazů pro text příchozí zprávy, cestu ke zvukovému souboru, který se přehraje při shodě, a volbu, zda zvuk přehrávat i při globálně vypnutých zvucích. </translation>
     </message>
 </context>
 <context>
@@ -22231,23 +22287,23 @@ Opravdu zavřít okno?</translation>
     </message>
     <message>
         <source>Answered on another device.</source>
-        <translation type="unfinished"></translation>
+        <translation>Přijato na jiném zařízení.</translation>
     </message>
     <message>
         <source>Declined on another device.</source>
-        <translation type="unfinished"></translation>
+        <translation>Odmítnuto na jiném zařízení.</translation>
     </message>
     <message>
         <source>The whiteboard invitation was declined.</source>
-        <translation type="unfinished"></translation>
+        <translation>Pozvánka ke sdílení tabule byla odmítnuta.</translation>
     </message>
     <message>
         <source>The whiteboard invitation was withdrawn.</source>
-        <translation type="unfinished"></translation>
+        <translation>Pozvánka ke sdílení tabule byla odvolána.</translation>
     </message>
     <message>
         <source>The whiteboard session has ended.</source>
-        <translation type="unfinished"></translation>
+        <translation>Sdílení tabule skončilo.</translation>
     </message>
 </context>
 <context>
@@ -22266,7 +22322,7 @@ Opravdu zavřít okno?</translation>
     </message>
     <message>
         <source>Clear the whiteboard for everyone</source>
-        <translation type="unfinished"></translation>
+        <translation>Vymazat tabuli všem</translation>
     </message>
     <message>
         <source>Clear the whiteboard</source>
@@ -22290,11 +22346,11 @@ Opravdu zavřít okno?</translation>
     </message>
     <message>
         <source>Import SVG</source>
-        <translation type="unfinished"></translation>
+        <translation>Importovat SVG</translation>
     </message>
     <message>
         <source>Add the drawing of an SVG file</source>
-        <translation type="unfinished"></translation>
+        <translation>Přidat kresbu ze souboru SVG</translation>
     </message>
     <message>
         <source>Thin stroke</source>
@@ -22322,23 +22378,23 @@ Opravdu zavřít okno?</translation>
     </message>
     <message>
         <source>Draw lines</source>
-        <translation type="unfinished"></translation>
+        <translation>Kreslit čáry</translation>
     </message>
     <message>
         <source>Draw rectangles</source>
-        <translation type="unfinished"></translation>
+        <translation>Kreslit obdélníky</translation>
     </message>
     <message>
         <source>Draw ellipses</source>
-        <translation type="unfinished"></translation>
+        <translation>Kreslit elipsy</translation>
     </message>
     <message>
         <source>Draw rhombuses</source>
-        <translation type="unfinished"></translation>
+        <translation>Kreslit kosočtverce</translation>
     </message>
     <message>
         <source>Add text</source>
-        <translation type="unfinished"></translation>
+        <translation>Přidat text</translation>
     </message>
     <message>
         <source>Add images</source>
@@ -22350,11 +22406,11 @@ Opravdu zavřít okno?</translation>
     </message>
     <message>
         <source>Controls</source>
-        <translation type="unfinished"></translation>
+        <translation>Ovládání</translation>
     </message>
     <message>
         <source>Mouse and keyboard controls</source>
-        <translation type="unfinished"></translation>
+        <translation>Ovládání myší a klávesnicí</translation>
     </message>
     <message>
         <source>Whiteboard toolbar</source>
@@ -22362,67 +22418,67 @@ Opravdu zavřít okno?</translation>
     </message>
     <message>
         <source>Right-click or Control-click</source>
-        <translation type="unfinished"></translation>
+        <translation>Kliknutí pravým tlačítkem nebo Control + kliknutí</translation>
     </message>
     <message>
         <source>Right-drag (two-finger click and drag on a trackpad)</source>
-        <translation type="unfinished"></translation>
+        <translation>Tažení pravým tlačítkem (na trackpadu kliknutí dvěma prsty a tažení)</translation>
     </message>
     <message>
         <source>Space + drag, or two-finger scroll</source>
-        <translation type="unfinished"></translation>
+        <translation>Mezerník + tažení nebo posun dvěma prsty</translation>
     </message>
     <message>
         <source>%1 + scroll, or pinch</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 + posun nebo gesto dvěma prsty pro změnu měřítka</translation>
     </message>
     <message>
         <source>Ctrl</source>
-        <translation type="unfinished"></translation>
+        <translation>Ctrl</translation>
     </message>
     <message>
         <source>Alt</source>
-        <translation type="unfinished"></translation>
+        <translation>Alt</translation>
     </message>
     <message>
         <source>Shift</source>
-        <translation type="unfinished"></translation>
+        <translation>Shift</translation>
     </message>
     <message>
         <source>Right-click</source>
-        <translation type="unfinished"></translation>
+        <translation>Kliknutí pravým tlačítkem</translation>
     </message>
     <message>
         <source>Right-drag</source>
-        <translation type="unfinished"></translation>
+        <translation>Tažení pravým tlačítkem</translation>
     </message>
     <message>
         <source>Middle-drag or Space + drag; the wheel scrolls</source>
-        <translation type="unfinished"></translation>
+        <translation>Tažení prostředním tlačítkem nebo mezerník + tažení, kolečkem posouváte</translation>
     </message>
     <message>
         <source>%1 + wheel, or pinch on a touchpad</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 + kolečko nebo gesto dvěma prsty na touchpadu</translation>
     </message>
     <message>
         <source>Drawing</source>
-        <translation type="unfinished"></translation>
+        <translation>Kreslení</translation>
     </message>
     <message>
         <source>Draw with the current tool</source>
-        <translation type="unfinished"></translation>
+        <translation>Kreslit aktuálním nástrojem</translation>
     </message>
     <message>
         <source>Left button</source>
-        <translation type="unfinished"></translation>
+        <translation>Levé tlačítko</translation>
     </message>
     <message>
         <source>Straight line</source>
-        <translation type="unfinished"></translation>
+        <translation>Přímka</translation>
     </message>
     <message>
         <source>%1 + drag with the pen</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 + tažení perem</translation>
     </message>
     <message>
         <source>Tools</source>
@@ -22430,63 +22486,63 @@ Opravdu zavřít okno?</translation>
     </message>
     <message>
         <source>V select, P pen, L line, R rectangle, O ellipse, D rhombus, T text, I image, E eraser</source>
-        <translation type="unfinished"></translation>
+        <translation>V výběr, P pero, L čára, R obdélník, O elipsa, D kosočtverec, T text, I obrázek, E guma</translation>
     </message>
     <message>
         <source>Square, circle</source>
-        <translation type="unfinished"></translation>
+        <translation>Čtverec, kruh</translation>
     </message>
     <message>
         <source>%1 + drag with the rectangle or ellipse tool</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 + tažení nástrojem pro obdélník nebo elipsu</translation>
     </message>
     <message>
         <source>Stroke width and text size</source>
-        <translation type="unfinished"></translation>
+        <translation>Tloušťka tahu a velikost textu</translation>
     </message>
     <message>
         <source>Selection</source>
-        <translation type="unfinished"></translation>
+        <translation>Výběr</translation>
     </message>
     <message>
         <source>Select and move</source>
-        <translation type="unfinished"></translation>
+        <translation>Vybrat a přesunout</translation>
     </message>
     <message>
         <source>%1 + drag an item (or the Select tool)</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 + tažení objektu (nebo nástroj Výběr)</translation>
     </message>
     <message>
         <source>Select an area</source>
-        <translation type="unfinished"></translation>
+        <translation>Vybrat oblast</translation>
     </message>
     <message>
         <source>%1 + drag on the empty canvas</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 + tažení na prázdném místě plátna</translation>
     </message>
     <message>
         <source>Add to or remove from the selection</source>
-        <translation type="unfinished"></translation>
+        <translation>Přidat k výběru nebo z výběru odebrat</translation>
     </message>
     <message>
         <source>%1 + %2 + click</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 + %2 + kliknutí</translation>
     </message>
     <message>
         <source>Select all / deselect</source>
-        <translation type="unfinished"></translation>
+        <translation>Vybrat vše / zrušit výběr</translation>
     </message>
     <message>
         <source>%1 / Esc</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 / Esc</translation>
     </message>
     <message>
         <source>Move by 1 or 10 units</source>
-        <translation type="unfinished"></translation>
+        <translation>Posunout o 1 nebo 10 jednotek</translation>
     </message>
     <message>
         <source>Arrow keys / %1 + arrow keys</source>
-        <translation type="unfinished"></translation>
+        <translation>Šipky / %1 + šipky</translation>
     </message>
     <message>
         <source>Scale</source>
@@ -22494,7 +22550,7 @@ Opravdu zavřít okno?</translation>
     </message>
     <message>
         <source>%1 + %2 + drag the selection, or + and −</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 + %2 + tažení výběru nebo + a −</translation>
     </message>
     <message>
         <source>Rotate</source>
@@ -22502,11 +22558,11 @@ Opravdu zavřít okno?</translation>
     </message>
     <message>
         <source>%1, %2 + wheel, or , and . (15°), &lt; and &gt; (1°)</source>
-        <translation type="unfinished"></translation>
+        <translation>%1, %2 + kolečko nebo , a . (15°), &lt; a &gt; (1°)</translation>
     </message>
     <message>
         <source>Duplicate</source>
-        <translation type="unfinished"></translation>
+        <translation>Duplikovat</translation>
     </message>
     <message>
         <source>Delete</source>
@@ -22514,35 +22570,35 @@ Opravdu zavřít okno?</translation>
     </message>
     <message>
         <source>Delete or Backspace</source>
-        <translation type="unfinished"></translation>
+        <translation>Delete nebo Backspace</translation>
     </message>
     <message>
         <source>Group / ungroup</source>
-        <translation type="unfinished"></translation>
+        <translation>Seskupit / zrušit seskupení</translation>
     </message>
     <message>
         <source>%1 / %2</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 / %2</translation>
     </message>
     <message>
         <source>Bring forward / send backward</source>
-        <translation type="unfinished"></translation>
+        <translation>O úroveň výš / o úroveň níž</translation>
     </message>
     <message>
         <source>Page Up / Page Down</source>
-        <translation type="unfinished"></translation>
+        <translation>Page Up / Page Down</translation>
     </message>
     <message>
         <source>Bring to front / send to back</source>
-        <translation type="unfinished"></translation>
+        <translation>Přenést do popředí / přesunout do pozadí</translation>
     </message>
     <message>
         <source>Home / End</source>
-        <translation type="unfinished"></translation>
+        <translation>Home / End</translation>
     </message>
     <message>
         <source>Item menu</source>
-        <translation type="unfinished"></translation>
+        <translation>Nabídka objektu</translation>
     </message>
     <message>
         <source>View</source>
@@ -22550,19 +22606,19 @@ Opravdu zavřít okno?</translation>
     </message>
     <message>
         <source>Zoom</source>
-        <translation type="unfinished"></translation>
+        <translation>Přiblížení</translation>
     </message>
     <message>
         <source>%1, %2 / %3</source>
-        <translation type="unfinished"></translation>
+        <translation>%1, %2 / %3</translation>
     </message>
     <message>
         <source>Fit the canvas</source>
-        <translation type="unfinished"></translation>
+        <translation>Přizpůsobit plátno oknu</translation>
     </message>
     <message>
         <source>Pan a zoomed canvas</source>
-        <translation type="unfinished"></translation>
+        <translation>Posouvat zvětšené plátno</translation>
     </message>
     <message>
         <source>Images</source>
@@ -22570,15 +22626,15 @@ Opravdu zavřít okno?</translation>
     </message>
     <message>
         <source>Insert</source>
-        <translation type="unfinished"></translation>
+        <translation>Vložit</translation>
     </message>
     <message>
         <source>Drop image files on the canvas, paste with %1, or click with the image tool</source>
-        <translation type="unfinished"></translation>
+        <translation>Přetáhněte soubory s obrázky na plátno, vložte je pomocí %1 nebo klikněte nástrojem Obrázek</translation>
     </message>
     <message>
         <source>Whiteboard Controls</source>
-        <translation type="unfinished"></translation>
+        <translation>Ovládání tabule</translation>
     </message>
     <message>
         <source>Set new width:</source>
@@ -22598,7 +22654,7 @@ Opravdu zavřít okno?</translation>
     </message>
     <message>
         <source>Save Whiteboard</source>
-        <translation type="unfinished"></translation>
+        <translation>Uložit tabuli</translation>
     </message>
     <message>
         <source>Scalable Vector Graphics (*.svg)</source>
@@ -22606,7 +22662,7 @@ Opravdu zavřít okno?</translation>
     </message>
     <message>
         <source>The file is not an SVG document.</source>
-        <translation type="unfinished"></translation>
+        <translation>Soubor není dokumentem SVG.</translation>
     </message>
 </context>
 <context>
@@ -22617,11 +22673,11 @@ Opravdu zavřít okno?</translation>
     </message>
     <message>
         <source>Images (*.png *.jpg *.jpeg *.gif *.bmp *.webp)</source>
-        <translation type="unfinished"></translation>
+        <translation>Obrázky (*.png *.jpg *.jpeg *.gif *.bmp *.webp)</translation>
     </message>
     <message>
         <source>Add text</source>
-        <translation type="unfinished"></translation>
+        <translation>Přidat text</translation>
     </message>
     <message>
         <source>Text:</source>
@@ -22680,23 +22736,23 @@ Opravdu zavřít okno?</translation>
     </message>
     <message>
         <source>XMPP Console</source>
-        <translation type="unfinished"></translation>
+        <translation>Konzole XMPP</translation>
     </message>
     <message>
         <source>&lt;message&gt; stanza used to send information to other XMPP entities without requiring a response.</source>
-        <translation type="unfinished"></translation>
+        <translation>Stanza &lt;message&gt; slouží k odesílání informací jiným entitám XMPP bez požadavku na odpověď.</translation>
     </message>
     <message>
         <source>&lt;presence&gt; stanza used for status of other clients and components. It&apos;s a multi-cast so extensions use it to broadcast own things to contacts, such as capabilities, music choice, or location.</source>
-        <translation type="unfinished"></translation>
+        <translation>Stanza &lt;presence&gt; informuje o stavu klientů a komponent. Odesílá se více příjemcům, takže ji rozšíření používají ke sdílení informací s kontakty, například o podporovaných funkcích, poslouchané hudbě nebo poloze.</translation>
     </message>
     <message>
         <source>&lt;iq&gt; (info/query) stanza used for requesting and modifying information.</source>
-        <translation type="unfinished"></translation>
+        <translation>Stanza &lt;iq&gt; (info/query) slouží k vyžádání a změně informací.</translation>
     </message>
     <message>
         <source>&lt;a&gt; (ack) and &lt;r&gt; (request ack) stanzas used to acknowledge successful receipt of a stanza.</source>
-        <translation type="unfinished"></translation>
+        <translation>Stanzy &lt;a&gt; (potvrzení) a &lt;r&gt; (žádost o potvrzení) slouží k potvrzení úspěšného přijetí stanzy.</translation>
     </message>
 </context>
 <context>
@@ -22765,7 +22821,7 @@ Opravdu zavřít okno?</translation>
     <name>XMPP::JT_Message</name>
     <message>
         <source>Unable to serialize message stanza</source>
-        <translation type="unfinished"></translation>
+        <translation>Nelze serializovat stanzu zprávy</translation>
     </message>
 </context>
 <context>
@@ -22783,78 +22839,78 @@ Opravdu zavřít okno?</translation>
     <name>XMPP::LinkLocalService</name>
     <message>
         <source>The serverless name is too long for DNS-SD.</source>
-        <translation type="unfinished"></translation>
+        <translation>Jméno pro komunikaci bez serveru je pro DNS-SD příliš dlouhé.</translation>
     </message>
     <message>
         <source>Cannot publish the serverless address on this network.</source>
-        <translation type="unfinished"></translation>
+        <translation>V této síti nelze zveřejnit adresu pro komunikaci bez serveru.</translation>
     </message>
     <message>
         <source>Cannot announce serverless presence.</source>
-        <translation type="unfinished"></translation>
+        <translation>Nelze oznámit přítomnost bez serveru.</translation>
     </message>
     <message>
         <source>Cannot find the peer&apos;s TCP service.</source>
-        <translation type="unfinished"></translation>
+        <translation>Nelze najít službu TCP protějšku.</translation>
     </message>
     <message>
         <source>Cannot bind to the selected network interface.</source>
-        <translation type="unfinished"></translation>
+        <translation>Nelze se navázat na vybrané síťové rozhraní.</translation>
     </message>
     <message>
         <source>Too many serverless connections.</source>
-        <translation type="unfinished"></translation>
+        <translation>Příliš mnoho spojení bez serveru.</translation>
     </message>
     <message>
         <source>The peer&apos;s TCP connection failed.</source>
-        <translation type="unfinished"></translation>
+        <translation>Spojení TCP s protějškem se nezdařilo.</translation>
     </message>
     <message>
         <source>Serverless peer lookup timed out.</source>
-        <translation type="unfinished"></translation>
+        <translation>Vypršel časový limit pro vyhledání protějšku bez serveru.</translation>
     </message>
     <message>
         <source>Invalid serverless user@machine identity.</source>
-        <translation type="unfinished"></translation>
+        <translation>Neplatná identita uživatel@počítač pro komunikaci bez serveru.</translation>
     </message>
     <message>
         <source>Cannot start serverless messaging on the selected network interface or port.</source>
-        <translation type="unfinished"></translation>
+        <translation>Na vybraném síťovém rozhraní nebo portu nelze spustit zasílání zpráv bez serveru.</translation>
     </message>
     <message>
         <source>Serverless discovery failed.</source>
-        <translation type="unfinished"></translation>
+        <translation>Vyhledávání bez serveru se nezdařilo.</translation>
     </message>
     <message>
         <source>This Iris build does not include JDNS serverless discovery.</source>
-        <translation type="unfinished"></translation>
+        <translation>Toto sestavení Iris neobsahuje podporu vyhledávání bez serveru pomocí JDNS.</translation>
     </message>
     <message>
         <source>This user is no longer visible on the local network.</source>
-        <translation type="unfinished"></translation>
+        <translation>Tento uživatel již není v místní síti viditelný.</translation>
     </message>
     <message>
         <source>Too many pending serverless messages or connections.</source>
-        <translation type="unfinished"></translation>
+        <translation>Příliš mnoho čekajících zpráv nebo spojení bez serveru.</translation>
     </message>
 </context>
 <context>
     <name>XMPP::RemoteNameProvider</name>
     <message>
         <source>The connection to the DNS server was refused</source>
-        <translation type="unfinished"></translation>
+        <translation>Připojení k serveru DNS bylo odmítnuto</translation>
     </message>
     <message>
         <source>The DNS server host was not found</source>
-        <translation type="unfinished"></translation>
+        <translation>Hostitel serveru DNS nebyl nalezen</translation>
     </message>
     <message>
         <source>Could not connect to the proxy</source>
-        <translation type="unfinished"></translation>
+        <translation>K proxy serveru se nepodařilo připojit</translation>
     </message>
     <message>
         <source>The proxy refused the connection to the DNS server</source>
-        <translation type="unfinished"></translation>
+        <translation>Proxy server odmítl připojení k serveru DNS</translation>
     </message>
     <message>
         <source>Proxy authentication failed</source>
@@ -22862,55 +22918,55 @@ Opravdu zavřít okno?</translation>
     </message>
     <message>
         <source>The connection to the DNS server failed</source>
-        <translation type="unfinished"></translation>
+        <translation>Připojení k serveru DNS se nezdařilo</translation>
     </message>
     <message>
         <source>Invalid DNS server address</source>
-        <translation type="unfinished"></translation>
+        <translation>Neplatná adresa serveru DNS</translation>
     </message>
     <message>
         <source>The DNS resolver failed to start</source>
-        <translation type="unfinished"></translation>
+        <translation>Překladač názvů DNS se nepodařilo spustit</translation>
     </message>
     <message>
         <source>Could not start the DNS lookup</source>
-        <translation type="unfinished"></translation>
+        <translation>Vyhledávání DNS se nepodařilo zahájit</translation>
     </message>
     <message>
         <source>DNS server %1 did not answer in time</source>
-        <translation type="unfinished"></translation>
+        <translation>Server DNS %1 neodpověděl včas</translation>
     </message>
     <message>
         <source>Unsupported proxy type for DNS</source>
-        <translation type="unfinished"></translation>
+        <translation>Nepodporovaný typ proxy serveru pro DNS</translation>
     </message>
     <message>
         <source>The connection to DNS server %1 was lost</source>
-        <translation type="unfinished"></translation>
+        <translation>Spojení se serverem DNS %1 bylo přerušeno</translation>
     </message>
     <message>
         <source>TLS is not available for DNS over HTTPS</source>
-        <translation type="unfinished"></translation>
+        <translation>Pro DNS přes HTTPS není k dispozici TLS</translation>
     </message>
     <message>
         <source>The certificate of DNS server %1 is not valid</source>
-        <translation type="unfinished"></translation>
+        <translation>Certifikát serveru DNS %1 není platný</translation>
     </message>
     <message>
         <source>TLS with DNS server %1 failed</source>
-        <translation type="unfinished"></translation>
+        <translation>Spojení TLS se serverem DNS %1 se nezdařilo</translation>
     </message>
     <message>
         <source>Invalid HTTP reply from DNS server %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Neplatná odpověď HTTP od serveru DNS %1</translation>
     </message>
     <message>
         <source>DNS server %1 answered with HTTP status %2</source>
-        <translation type="unfinished"></translation>
+        <translation>Server DNS %1 odpověděl se stavovým kódem HTTP %2</translation>
     </message>
     <message>
         <source>Remote DNS is not available: Iris was built without JDNS</source>
-        <translation type="unfinished"></translation>
+        <translation>Vzdálené DNS není k dispozici: Iris bylo sestaveno bez JDNS</translation>
     </message>
 </context>
 <context>
@@ -22977,7 +23033,7 @@ Opravdu zavřít okno?</translation>
     </message>
     <message>
         <source>The sending entity has provided or communicated an XMPP address (e.g., a value of the &apos;to&apos; attribute) or aspect thereof (e.g., a resource identifier) that does not adhere to the syntax defined in Addressing Scheme.</source>
-        <translation type="unfinished"></translation>
+        <translation>Odesílatel zadal nebo předal adresu XMPP (např. hodnotu atributu „to“) nebo její část (např. identifikátor zdroje), která neodpovídá syntaxi stanovené ve schématu adresování.</translation>
     </message>
     <message>
         <source>Not acceptable</source>
@@ -22985,7 +23041,7 @@ Opravdu zavřít okno?</translation>
     </message>
     <message>
         <source>The recipient or server understands the request but is refusing to process it because it does not meet criteria defined by the recipient or server (e.g., a local policy regarding acceptable words in messages).</source>
-        <translation type="unfinished"></translation>
+        <translation>Příjemce nebo server požadavku rozumí, ale odmítá ho zpracovat, protože nesplňuje stanovená kritéria (např. místní pravidla pro povolená slova ve zprávách).</translation>
     </message>
     <message>
         <source>Not allowed</source>
@@ -23001,7 +23057,7 @@ Opravdu zavřít okno?</translation>
     </message>
     <message>
         <source>The sender must provide proper credentials before being allowed to perform the action, or has provided improper credentials.</source>
-        <translation type="unfinished"></translation>
+        <translation>Odesílatel musí před provedením akce poskytnout platné přihlašovací údaje nebo zadal nesprávné údaje.</translation>
     </message>
     <message>
         <source>Recipient unavailable</source>
@@ -23033,7 +23089,7 @@ Opravdu zavřít okno?</translation>
     </message>
     <message>
         <source>A remote server or service specified as part or all of the JID of the intended recipient does not exist.</source>
-        <translation type="unfinished"></translation>
+        <translation>Vzdálený server nebo služba uvedená v JID zamýšleného příjemce nebo tvořící celé jeho JID neexistuje.</translation>
     </message>
     <message>
         <source>Remote server timeout</source>
@@ -23041,7 +23097,7 @@ Opravdu zavřít okno?</translation>
     </message>
     <message>
         <source>A remote server or service specified as part or all of the JID of the intended recipient (or required to fulfill a request) could not be contacted within a reasonable amount of time.</source>
-        <translation type="unfinished"></translation>
+        <translation>V přiměřené době se nepodařilo spojit se vzdáleným serverem nebo službou uvedenou v JID zamýšleného příjemce, tvořící celé jeho JID nebo potřebnou ke splnění požadavku.</translation>
     </message>
     <message>
         <source>Resource constraint</source>
@@ -23089,7 +23145,7 @@ Opravdu zavřít okno?</translation>
     </message>
     <message>
         <source>The sender has violated some service policy.</source>
-        <translation type="unfinished"></translation>
+        <translation>Odesílatel porušil pravidla služby.</translation>
     </message>
 </context>
 <context>
@@ -23111,7 +23167,7 @@ Opravdu zavřít okno?</translation>
     </message>
     <message>
         <source>XMPP Console</source>
-        <translation type="unfinished"></translation>
+        <translation>Konzole XMPP</translation>
     </message>
 </context>
 <context>
@@ -23146,7 +23202,7 @@ Opravdu zavřít okno?</translation>
     </message>
     <message>
         <source>You have entered malformed XML input.</source>
-        <translation type="unfinished"></translation>
+        <translation>Zadali jste chybně strukturované XML.</translation>
     </message>
 </context>
 <context>
@@ -23261,11 +23317,11 @@ Opravdu zavřít okno?</translation>
     </message>
     <message>
         <source>&lt;a href=&quot;https://psi-im.org/wiki/doku.php?id=en:plugins#battleship_game_plugin&quot;&gt;Wiki (online)&lt;/a&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;a href=&quot;https://psi-im.org/wiki/doku.php?id=en:plugins#battleship_game_plugin&quot;&gt;Wiki (online)&lt;/a&gt;</translation>
     </message>
     <message>
         <source>&lt;a href=&quot;https://psi-im.org/wiki/doku.php?id=en:plugins#gomoku_game_plugin&quot;&gt;Wiki (online)&lt;/a&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;a href=&quot;https://psi-im.org/wiki/doku.php?id=en:plugins#gomoku_game_plugin&quot;&gt;Wiki (online)&lt;/a&gt;</translation>
     </message>
 </context>
 <context>
@@ -23364,7 +23420,13 @@ Opravdu zavřít okno?</translation>
 4) You will need to verify keys for all devices of your contacts again.
 5) Your contacts will need to verify new device before you start receive messages from them.
 </source>
-        <translation type="unfinished"></translation>
+        <translation>Smazání všech dat OMEMO pro toto zařízení bude mít následující důsledky:
+1) Všechny navázané relace OMEMO budou zapomenuty.
+2) Ztratíte přístup k šifrované historii uložené na serveru pro toto zařízení.
+3) Vygeneruje se nové ID zařízení a nový pár klíčů.
+4) Budete muset znovu ověřit klíče všech zařízení svých kontaktů.
+5) Abyste mohli přijímat zprávy od svých kontaktů, musí kontakty nejprve ověřit vaše nové zařízení.
+</translation>
     </message>
     <message>
         <source>Delete current device?</source>
@@ -23372,7 +23434,7 @@ Opravdu zavřít okno?</translation>
     </message>
     <message>
         <source>After deleting of device from list of available devices it stops receiving offline messages from your contacts until it will become online and your contacts mark it as trusted.</source>
-        <translation type="unfinished"></translation>
+        <translation>Po odebrání ze seznamu dostupných zařízení přestane zařízení přijímat offline zprávy od vašich kontaktů, dokud se znovu nepřipojí a vaše kontakty ho neoznačí jako důvěryhodné.</translation>
     </message>
     <message>
         <source>Delete selected device?</source>
@@ -23446,11 +23508,11 @@ Opravdu zavřít okno?</translation>
     </message>
     <message>
         <source>OMEMO is an end-to-end encryption protocol that leverages the Double Ratchet encryption scheme to provide multi-end to multi-end encryption, allowing messages to be synchronized securely across multiple clients, even if some of them are offline.</source>
-        <translation type="unfinished"></translation>
+        <translation>OMEMO je protokol pro koncové šifrování, který pomocí algoritmu Double Ratchet šifruje zprávy mezi více zařízeními na obou stranách. Umožňuje bezpečnou synchronizaci zpráv mezi více klienty, i když jsou někteří offline.</translation>
     </message>
     <message>
         <source>In comparison with OTR, the OMEMO protocol offers multi-users encrypted chat, safe message synchronization between user&apos;s devices, offline messages queuing, forward secrecy and file transfer.</source>
-        <translation type="unfinished"></translation>
+        <translation>Oproti OTR nabízí OMEMO šifrovaný skupinový chat, bezpečnou synchronizaci zpráv mezi zařízeními uživatele, frontu zpráv pro offline příjemce, dopředné utajení a přenos souborů.</translation>
     </message>
     <message>
         <source>OMEMO provides the following guarantees:</source>
@@ -23470,7 +23532,7 @@ Opravdu zavřít okno?</translation>
     </message>
     <message>
         <source>Compromised key material does not compromise previous or future message exchanges.</source>
-        <translation type="unfinished"></translation>
+        <translation>Kompromitace klíčů neohrozí dřívější ani budoucí výměnu zpráv.</translation>
     </message>
     <message>
         <source>Authentication</source>
@@ -23478,7 +23540,7 @@ Opravdu zavřít okno?</translation>
     </message>
     <message>
         <source>Every peer is able to authenticate the sender or receiver of a message.</source>
-        <translation type="unfinished"></translation>
+        <translation>Každý účastník může ověřit totožnost odesílatele nebo příjemce zprávy.</translation>
     </message>
     <message>
         <source>Immutability</source>
@@ -23486,35 +23548,35 @@ Opravdu zavřít okno?</translation>
     </message>
     <message>
         <source>Every peer can ensure that a message was not changed by any intermediate node.</source>
-        <translation type="unfinished"></translation>
+        <translation>Každý účastník si může ověřit, že žádný mezilehlý uzel zprávu nezměnil.</translation>
     </message>
     <message>
         <source>No participant can prove who created a specific message.</source>
-        <translation type="unfinished"></translation>
+        <translation>Žádný účastník nemůže prokázat, kdo vytvořil konkrétní zprávu.</translation>
     </message>
     <message>
         <source>Asynchronicity</source>
-        <translation type="unfinished"></translation>
+        <translation>Asynchronní komunikace</translation>
     </message>
     <message>
         <source>The usability of the protocol does not depend on the online status of any participant.</source>
-        <translation type="unfinished"></translation>
+        <translation>Použití protokolu nezávisí na tom, zda jsou účastníci online.</translation>
     </message>
     <message>
         <source>OMEMO is not intended to protect against the following use cases:</source>
-        <translation type="unfinished"></translation>
+        <translation>OMEMO není určeno k ochraně v následujících případech:</translation>
     </message>
     <message>
         <source>* An attacker has permanent access to your device. (Temporary access is covered by perfect forward secrecy.)</source>
-        <translation type="unfinished"></translation>
+        <translation>* Útočník má trvalý přístup k vašemu zařízení. (Při dočasném přístupu vás chrání dokonalé dopředné utajení.)</translation>
     </message>
     <message>
         <source>* You lost your device and an attacker can read messages on your notification screen.</source>
-        <translation type="unfinished"></translation>
+        <translation>* Ztratili jste zařízení a útočník může číst zprávy v oznámeních na obrazovce.</translation>
     </message>
     <message>
         <source>* Any kind of denial-of-service attack.</source>
-        <translation type="unfinished"></translation>
+        <translation>* Jakýkoli útok typu odepření služby.</translation>
     </message>
     <message>
         <source>* etc.</source>
@@ -23522,7 +23584,7 @@ Opravdu zavřít okno?</translation>
     </message>
     <message>
         <source>Plausible deniability</source>
-        <translation type="unfinished"></translation>
+        <translation>Věrohodná popiratelnost</translation>
     </message>
 </context>
 <context>
@@ -23549,7 +23611,7 @@ Opravdu zavřít okno?</translation>
     </message>
     <message>
         <source>Automatically mark new interlocutors devices as trusted</source>
-        <translation type="unfinished"></translation>
+        <translation>Automaticky označovat nová zařízení protějšků jako důvěryhodná</translation>
     </message>
 </context>
 <context>
@@ -24046,7 +24108,7 @@ Otisk klíče: %2</translation>
     </message>
     <message>
         <source>Off-the-Record Messaging (OTR) is a cryptographic protocol that provides encryption for instant messaging conversations. In addition to authentication and encryption, OTR provides forward secrecy and malleable encryption.</source>
-        <translation type="unfinished"></translation>
+        <translation>Off-the-Record Messaging (OTR) je kryptografický protokol pro šifrování konverzací v chatu. Kromě ověřování totožnosti a šifrování nabízí OTR také dopředné utajení a tvárné šifrování.</translation>
     </message>
     <message>
         <source>OTR features:</source>
@@ -24054,11 +24116,11 @@ Otisk klíče: %2</translation>
     </message>
     <message>
         <source>* Fast and easy update of encryption keys.</source>
-        <translation type="unfinished"></translation>
+        <translation>* Rychlá a snadná obměna šifrovacích klíčů.</translation>
     </message>
     <message>
         <source>* Simple and convenient authentication of interlocutor without necessity of comparing public key fingerprints through an outside communication channel.</source>
-        <translation type="unfinished"></translation>
+        <translation>* Snadné a pohodlné ověření totožnosti protějšku bez nutnosti porovnávat otisky veřejných klíčů jiným komunikačním kanálem.</translation>
     </message>
     <message>
         <source>OTR limitations:</source>
@@ -24086,11 +24148,11 @@ Otisk klíče: %2</translation>
     </message>
     <message>
         <source>The messages you send do not have digital signatures that are checkable by a third party. Anyone can forge messages after a conversation to make them look like they came from you. However, during a conversation, your correspondent is assured the messages (s)he sees are authentic and unmodified.</source>
-        <translation type="unfinished"></translation>
+        <translation>Odeslané zprávy nemají digitální podpis ověřitelný třetí stranou. Po skončení konverzace může kdokoli vytvořit falešné zprávy, které vypadají jako vaše. Během konverzace má ale váš protějšek jistotu, že zprávy, které čte, jsou pravé a nezměněné.</translation>
     </message>
     <message>
         <source>In comparison with OpenPGP and OMEMO, the OTR protocol does not depend on XMPP specific structures which allows one to use it for protecting conversations via XMPP transports (to Telegram, Skype, VK, QQ and other networks).</source>
-        <translation type="unfinished"></translation>
+        <translation>Na rozdíl od OpenPGP a OMEMO nezávisí OTR na strukturách specifických pro XMPP. Lze ho proto použít k zabezpečení konverzací přes transporty XMPP (do sítí Telegram, Skype, VK, QQ a dalších).</translation>
     </message>
 </context>
 <context>
@@ -24530,7 +24592,7 @@ p, li { white-space: pre-wrap; }
     </message>
     <message>
         <source>&lt;a href=&quot;https://psi-im.org/wiki/doku.php?id=en:plugins#yandex_narod_plugin&quot;&gt;wiki (online)&lt;/a&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;a href=&quot;https://psi-im.org/wiki/doku.php?id=en:plugins#yandex_narod_plugin&quot;&gt;wiki (online)&lt;/a&gt;</translation>
     </message>
 </context>
 <context>
@@ -25352,6 +25414,10 @@ Důvod: %1</translation>
         <translation>Vyjednávání OTR bylo zrušeno</translation>
     </message>
     <message>
+        <source>Could not encrypt the message with OTR</source>
+        <translation>Zprávu se nepodařilo zašifrovat pomocí OTR</translation>
+    </message>
+    <message>
         <source>OTR is disabled</source>
         <translation>OTR je vypnuto</translation>
     </message>
@@ -25407,6 +25473,10 @@ Důvod: %1</translation>
         <source>The message sender does not match the OTR session</source>
         <translation>Odesílatel zprávy neodpovídá účastníkovi relace OTR</translation>
     </message>
+    <message>
+        <source>The stanza was not a valid OTR message</source>
+        <translation>Stanza neobsahovala platnou zprávu OTR</translation>
+    </message>
 </context>
 <context>
     <name>psiotr::OtrEncryptionProvider::Session</name>
@@ -25441,6 +25511,10 @@ Důvod: %1</translation>
     <message>
         <source>The message sender does not match the OTR session</source>
         <translation>Odesílatel zprávy neodpovídá účastníkovi relace OTR</translation>
+    </message>
+    <message>
+        <source>The stanza was not a valid OTR message</source>
+        <translation>Stanza neobsahovala platnou zprávu OTR</translation>
     </message>
 </context>
 <context>
