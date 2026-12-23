@@ -1,0 +1,54 @@
+Správu sa nepodarilo odvolať ako moderátor: %1~Zprávu se nepodařilo odvolat jako moderátor: %1~Nachricht konnte nicht als Moderator zurückgezogen werden: %1
+Správu %1 od %2 sa nepodarilo dešifrovať: %3~Zprávu %1 od %2 se nepodařilo dešifrovat: %3~%1-Nachricht von %2 konnte nicht entschlüsselt werden: %3
+Téma miestnosti sa neodoslala, pretože nie je aktívny žiadny prúd XMPP.~Téma místnosti nebylo odesláno, protože není aktivní žádný proud XMPP.~Das Raumthema wurde nicht gesendet, da kein XMPP-Datenstrom aktiv ist.
+Ukladať správy z tejto miestnosti do tohto zariadenia, ak je pre účet zapnuté zaznamenávanie histórie.~Ukládat zprávy z této místnosti do tohoto zařízení, pokud je pro účet zapnuté zaznamenávání historie.~Nachrichten aus diesem Raum auf diesem Gerät speichern, wenn die Verlaufsaufzeichnung für das Konto aktiviert ist.
+Súbory sa nedajú zdieľať, pretože zvolený spôsob šifrovania miestnosti nie je dostupný.~Soubory nelze sdílet, protože zvolený způsob šifrování místnosti není dostupný.~Dateien können nicht geteilt werden, da die gewählte Verschlüsselung im Raum nicht verfügbar ist.
+Počas nahrávania súboru sa zmenilo šifrovanie. Kľúč k súboru sa neodoslal.~Během nahrávání souboru se změnilo šifrování. Klíč k souboru nebyl odeslán.~Während des Uploads hat sich die Verschlüsselung geändert. Der Dateischlüssel wurde nicht gesendet.
+Vybrať spôsob šifrovania~Vybrat způsob šifrování~Verschlüsselungsverfahren auswählen
+Šifrovaný súbor sa nahral, ale miestnosť nie je pripravená na bezpečné doručenie. Kľúč k súboru sa neodoslal.~Šifrovaný soubor byl nahrán, ale místnost není připravena na bezpečné doručení. Klíč k souboru nebyl odeslán.~Die verschlüsselte Datei wurde hochgeladen, aber der Raum ist noch nicht für die sichere Zustellung bereit. Der Dateischlüssel wurde nicht gesendet.
+Zmenilo sa členstvo v miestnosti alebo pravidlá šifrovania~Změnilo se členství v místnosti nebo pravidla šifrování~Die Mitgliedschaft im Raum oder die Verschlüsselungsrichtlinie hat sich geändert
+Nie ste pripojení k miestnosti~Nejste připojeni k místnosti~Keine Verbindung zum Raum
+Šifrovanie: %1 (%2)~Šifrování: %1 (%2)~Verschlüsselung: %1 (%2)
+Šifrovaná správa NEBOLA odoslaná: %1~Šifrovaná zpráva NEBYLA odeslána: %1~Verschlüsselte Nachricht NICHT gesendet: %1
+Zvolený spôsob šifrovania miestnosti sa zmenil~Zvolený způsob šifrování místnosti se změnil~Die für den Raum gewählte Verschlüsselung hat sich geändert
+Nie je známa žiadna adresa JID člena miestnosti~Není známa žádná adresa JID člena místnosti~Keine JIDs von Raummitgliedern bekannt
+Šifrovaná správa NEBOLA odoslaná, pretože sa zmenili pravidlá šifrovania miestnosti~Šifrovaná zpráva NEBYLA odeslána, protože se změnila pravidla šifrování místnosti~Verschlüsselte Nachricht NICHT gesendet: Die Verschlüsselungsrichtlinie des Raums hat sich geändert
+Šifrovaná správa NEBOLA odoslaná, pretože nie je aktívny žiadny prúd XMPP~Šifrovaná zpráva NEBYLA odeslána, protože není aktivní žádný proud XMPP~Verschlüsselte Nachricht NICHT gesendet: Kein aktiver XMPP-Datenstrom
+Šifrovaná správa NEBOLA odoslaná, pretože šifrovacia relácia miestnosti nie je dostupná~Šifrovaná zpráva NEBYLA odeslána, protože šifrovací relace místnosti není dostupná~Verschlüsselte Nachricht NICHT gesendet: Die Verschlüsselungssitzung des Raums ist nicht verfügbar
+Títo neprítomní členovia nemôžu čítať šifrované správy, pretože nezverejnili žiadne zariadenia na šifrovanie: %1~Tito nepřítomní členové nemohou číst šifrované zprávy, protože nezveřejnili žádná zařízení pro šifrování: %1~Folgende abwesende Mitglieder können verschlüsselte Nachrichten nicht lesen, da sie keine Geräte für die Verschlüsselung veröffentlicht haben: %1
+Téma miestnosti~Téma místnosti~Raumthema
+Téma miestnosti nie je chránená koncovým šifrovaním. Napriek tomu ju odoslať?~Téma místnosti není chráněno koncovým šifrováním. Přesto ho odeslat?~Das Raumthema ist nicht Ende-zu-Ende-verschlüsselt. Trotzdem senden?
+Téma miestnosti nie je chránená koncovým šifrovaním.~Téma místnosti není chráněno koncovým šifrováním.~Das Raumthema ist nicht Ende-zu-Ende-verschlüsselt.
+Späť na výsledky~Zpět k výsledkům~Zurück zu den Ergebnissen
+Pokračovať v prehľadávaní~Pokračovat v prohledávání~Suche fortsetzen
+Zrušiť požiadavku~Zrušit požadavek~Anfrage abbrechen
+Miestna história~Místní historie~Lokaler Verlauf
+Archív na serveri~Archiv na serveru~Serverarchiv
+Prehľadať archív na serveri~Prohledat archiv na serveru~Serverarchiv seitenweise durchsuchen
+Ak server ponúka fulltextové vyhľadávanie, archív ho využije. Pri prehľadávaní sa cez MAM načítavajú stránky obmedzenej veľkosti a v čitateľných správach sa hľadá miestne.~Pokud server nabízí fulltextové vyhledávání, archiv ho využije. Při prohledávání se přes MAM načítají stránky omezené velikosti a v čitelných zprávách se hledá místně.~Das Serverarchiv nutzt die Volltextsuche, sofern der Server sie anbietet. Bei der seitenweisen Suche werden über MAM begrenzte Abschnitte abgerufen und die lesbaren Nachrichten lokal durchsucht.
+Požiadavka bola zrušená~Požadavek byl zrušen~Anfrage abgebrochen
+Miestna história sa zmenila. Obnovte ju a zopakujte vyhľadávanie.~Místní historie se změnila. Obnovte ji a zopakujte hledání.~Der lokale Verlauf hat sich geändert. Zum erneuten Suchen aktualisieren.
+Účet je odpojený. Miestna história je stále dostupná.~Účet je odpojen. Místní historie je stále dostupná.~Das Konto ist offline. Der lokale Verlauf ist weiterhin verfügbar.
+Archív na serveri nie je dostupný bez pripojenia alebo pre tento výber.~Archiv na serveru není dostupný bez připojení nebo pro tento výběr.~Das Serverarchiv ist offline oder für diese Auswahl nicht verfügbar.
+Nepodarilo sa zistiť možnosti archívu: %1~Nepodařilo se zjistit možnosti archivu: %1~Funktionen des Archivs konnten nicht ermittelt werden: %1
+Tento archív neoznamuje podporu MAM.~Tento archiv neoznamuje podporu MAM.~Dieses Archiv meldet keine MAM-Unterstützung.
+Nepodarilo sa prejsť na ďalšiu stránku archívu~Nepodařilo se přejít na další stránku archivu~Die nächste Archivseite konnte nicht aufgerufen werden
+Načítava sa archív zo servera…~Načítání archivu ze serveru…~Serverarchiv wird geladen…
+Kontext správy~Kontext zprávy~Nachrichtenkontext
+Načítané výsledky: %1~Načtené výsledky: %1~Geladene Ergebnisse: %1
+Načítané správy: %1~Načtené zprávy: %1~Geladene Nachrichten: %1
+Približne %1.~Přibližně %1.~Um den %1 herum.
+Fulltextové vyhľadávanie na serveri nedokáže prehľadávať obsah šifrovaných správ.~Fulltextové vyhledávání na serveru nedokáže prohledávat obsah šifrovaných zpráv.~Die Volltextsuche auf dem Server kann verschlüsselte Nachrichtentexte nicht durchsuchen.
+Čitateľné správy sa prehľadávajú miestne po jednotlivých stránkach archívu s obmedzenou veľkosťou.~Čitelné zprávy se prohledávají místně po jednotlivých stránkách archivu s omezenou velikostí.~Lesbare Nachrichten werden lokal durchsucht, jeweils eine Archivseite begrenzter Größe.
+Niektoré šifrované správy sa neprehľadali, pretože ich dešifrovaný text nie je dostupný.~Některé šifrované zprávy nebyly prohledány, protože jejich dešifrovaný text není dostupný.~Einige verschlüsselte Nachrichten lagen nicht im Klartext vor und wurden daher nicht durchsucht.
+V tejto dávke nie sú žiadne nové viditeľné správy. Posuňte zobrazenie alebo pokračujte v prehľadávaní.~V této dávce nejsou žádné nové viditelné zprávy. Posuňte zobrazení nebo pokračujte v prohledávání.~In diesem Abschnitt sind keine neuen Nachrichten sichtbar. Scrollen Sie oder setzen Sie die Suche fort.
+Posunutím načítate ďalšie.~Posunutím načtete další.~Zum Laden weiterer Einträge scrollen.
+Koniec vyhľadávania.~Konec hledání.~Ende der Suche.
+Archív na serveri nie je bez pripojenia dostupný~Archiv na serveru není bez připojení dostupný~Das Serverarchiv ist offline nicht verfügbar
+Nepodarilo sa prečítať nešifrovaný text miestnej správy~Nepodařilo se přečíst nešifrovaný text místní zprávy~Der Klartext der lokalen Nachricht konnte nicht gelesen werden
+Nepodarilo sa uložiť výsledky vyhľadávania v archíve~Nepodařilo se uložit výsledky hledání v archivu~Suchergebnisse aus dem Archiv konnten nicht gespeichert werden
+Žena~Žena~Weiblich
+Pohlavie:~Pohlaví:~Geschlecht:
+Muž~Muž~Männlich
+ID~ID~ID
+Kopírovať pôvodný odtlačok~Kopírovat původní otisk klíče~Alten Fingerabdruck kopieren

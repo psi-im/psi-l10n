@@ -1,0 +1,61 @@
+Uchovávať miestnu históriu správ~Uchovávat místní historii zpráv~Nachrichtenverlauf lokal speichern
+Ukladať správy z tejto miestnosti do tohto zariadenia, ak je pre účet zapnuté zaznamenávanie histórie.~Ukládat zprávy z této místnosti do tohoto zařízení, pokud je pro účet zapnuté zaznamenávání historie.~Nachrichten aus diesem Raum auf diesem Gerät speichern, wenn die Verlaufsaufzeichnung für das Konto aktiviert ist.
+Chyba pri prístupe k súkromnému kľúču.|Dôvod: %1~Chyba při přístupu k soukromému klíči.|Důvod: %1~Fehler beim Zugriff auf den privaten Schlüssel.|Grund: %1
+(nepoužiteľné)~(nepoužitelné)~(nicht verwendbar)
+Nesprávna prístupová fráza.~Nesprávná přístupová fráze.~Falsche Passphrase.
+Súbor sa nedá otvoriť alebo prečítať.~Soubor nelze otevřít nebo přečíst.~Die Datei lässt sich nicht öffnen oder lesen.
+Formát sa nedá dekódovať.~Formát nelze dekódovat.~Das Format lässt sich nicht dekodieren.
+Chyba pri importe certifikátu a súkromného kľúča.|Dôvod: %1~Chyba při importu certifikátu a soukromého klíče.|Důvod: %1~Fehler beim Importieren von Zertifikat und privatem Schlüssel.|Grund: %1
+Zobraziť certifikát~Zobrazit certifikát~Zertifikat anzeigen
+Bežný názov (CN)~Obecný název (CN)~Allgemeiner Name (CN)
+E-mailová adresa~E-mailová adresa~E-Mail-Adresse
+E-mailová adresa podľa PKCS#9~E-mailová adresa podle PKCS#9~E-Mail-Adresse nach PKCS#9
+Organizácia (O)~Organizace (O)~Organisation (O)
+Organizačná jednotka (OU)~Organizační jednotka (OU)~Organisationseinheit (OU)
+Obec (L)~Obec (L)~Ort (L)
+Štát alebo kraj (ST)~Stát nebo kraj (ST)~Bundesland oder Region (ST)
+Kód krajiny (C)~Kód země (C)~Ländercode (C)
+Miesto registrácie~Místo registrace~Eintragungsort
+Štát alebo kraj registrácie~Stát nebo kraj registrace~Bundesland der Eintragung
+Krajina registrácie~Země registrace~Land der Eintragung
+Názov domény~Název domény~Domainname
+Adresa IP~IP adresa~IP-Adresse
+Adresa XMPP (JID)~Adresa XMPP (JID)~XMPP-Adresse (JID)
+%1: %2~%1: %2~%1: %2
+Sériové číslo: %1~Sériové číslo: %1~Seriennummer: %1
+Držiteľ~Držitel~Zertifikatsinhaber
+Vydavateľ~Vydavatel~Aussteller
+Platnosť~Platnost~Gültigkeit
+Platný od: %1~Platný od: %1~Gültig ab: %1
+Platný do: %1~Platný do: %1~Gültig bis: %1
+Správa NEBOLA odoslaná: %1~Zpráva NEBYLA odeslána: %1~Nachricht NICHT gesendet: %1
+Účet bol zatvorený~Účet byl uzavřen~Konto geschlossen
+História médií v chate nie je dostupná~Historie médií v chatu není dostupná~Medienverlauf des Chats nicht verfügbar
+Médiá z chatu sa nedajú prečítať~Média z chatu nelze přečíst~Chatmedien können nicht gelesen werden
+Tento mediálny súbor nie je v miestnom indexe histórie chatu~Tento soubor není v místním indexu historie chatu~Dieses Medium ist nicht im lokalen Index des Chatverlaufs enthalten
+Tento súbor už nie je medzi načítanými správami chatu~Tento soubor již není mezi načtenými zprávami chatu~Diese Datei ist nicht mehr in den geladenen Chatnachrichten enthalten
+Zdroj média nie je dostupný~Zdroj média není dostupný~Medienquelle nicht verfügbar
+Obrázok prekračuje požadovaný limit veľkosti~Obrázek překračuje požadovaný limit velikosti~Das Bild überschreitet die angegebene Größenbeschränkung
+Táto správa nebola zašifrovaná pre vaše zariadenie~Tato zpráva nebyla zašifrována pro vaše zařízení~Diese Nachricht wurde nicht für Ihr Gerät verschlüsselt
+Vyžadovať šifrovaný prenos súborov~Vyžadovat šifrovaný přenos souborů~Verschlüsselte Dateiübertragung verlangen
+Vyžadovať šifrovaný zdroj súboru. V šifrovanom chate zostáva nahrávanie cez HTTP šifrované aj pri vypnutej voľbe.~Vyžadovat šifrovaný zdroj souboru. V šifrovaném chatu zůstává nahrávání přes HTTP šifrované i při vypnuté volbě.~Eine verschlüsselte Dateiquelle verlangen. In verschlüsselten Chats bleiben HTTP-Uploads auch bei deaktivierter Option verschlüsselt.
+Súbor nie je dostupný na zdieľanie~Soubor není dostupný ke sdílení~Die Datei kann nicht geteilt werden
+Médium prekračuje požadovaný limit veľkosti~Médium překračuje požadovaný limit velikosti~Das Medium überschreitet die angegebene Größenbeschränkung
+Kopírovať odkaz~Kopírovat odkaz~Link kopieren
+Kopírovať odkaz na video~Kopírovat odkaz na video~Videolink kopieren
+Pred prehrávaním stiahnite celý súbor.~Před přehráním stáhněte celý soubor.~Laden Sie die Datei vor der Wiedergabe vollständig herunter.
+Súbor sa už zverejňuje~Soubor se již zveřejňuje~Die Datei wird bereits veröffentlicht
+Súbor nemá použiteľné metaúdaje o obsahu~Soubor nemá použitelná metadata o obsahu~Die Datei enthält keine verwendbaren Metadaten zum Inhalt
+Nie je dostupný použiteľný zdroj súboru~Žádný použitelný zdroj souboru~Keine verwendbare Dateiquelle
+Nedá sa spustiť sťahovanie súboru~Nelze zahájit stahování souboru~Dateidownload kann nicht gestartet werden
+Účet nie je dostupný~Účet není dostupný~Das Konto ist nicht verfügbar
+Služba nahrávania cez HTTP nie je dostupná~Služba nahrávání přes HTTP není dostupná~HTTP-Upload-Dienst nicht verfügbar
+Zverejňovanie šifrovaných súborov nie je dostupné~Zveřejňování šifrovaných souborů není dostupné~Verschlüsselte Dateien können nicht veröffentlicht werden
+Súbor je príliš veľký na šifrované nahratie cez HTTP~Soubor je příliš velký pro šifrované nahrání přes HTTP~Die Datei ist zu groß für einen verschlüsselten HTTP-Upload
+Súbor sa nedá prečítať na šifrované nahratie~Soubor nelze přečíst pro šifrované nahrání~Die Datei kann für den verschlüsselten Upload nicht gelesen werden
+Nahrávanie cez HTTP sa nedokončilo~Nahrávání přes HTTP se nedokončilo~HTTP-Upload nicht abgeschlossen
+Nahrávanie cez HTTP zlyhalo: %1~Nahrávání přes HTTP selhalo: %1~HTTP-Upload fehlgeschlagen: %1
+Zdieľanie šifrovaných súborov vyžaduje adresu HTTPS na stiahnutie~Sdílení šifrovaných souborů vyžaduje adresu HTTPS pro stažení~Zum Teilen verschlüsselter Dateien ist eine HTTPS-Downloadadresse erforderlich
+Šifrovaná adresa HTTP je neplatná~Šifrovaná adresa HTTP je neplatná~Die verschlüsselte HTTP-Adresse ist ungültig
+Nainštalovať vzhľad~Nainstalovat skin~Skin installieren
+Neplatný náhľad obsahu.~Neplatný náhled obsahu.~Ungültige Inhaltsvorschau.

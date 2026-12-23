@@ -1,0 +1,63 @@
+|Sťahovanie: %1 %~|Stahování: %1 %~|Download: %1 %
+|Sťahovanie...~|Stahování...~|Wird heruntergeladen...
+|Príprava aktualizácie...~|Příprava aktualizace...~|Update wird vorbereitet...
+Nainštalovať aktualizáciu Psi~Nainstalovat aktualizaci Psi~Psi-Update installieren
+Aktualizácia Psi %1~Aktualizace Psi %1~Psi-Update %1
+Aktualizácia Psi %1|%2~Aktualizace Psi %1|%2~Psi-Update %1|%2
+Reštartovať po stiahnutí~Restartovat po stažení~Nach dem Download neu starten
+Reštartovať po dokončení prípravy~Restartovat po dokončení přípravy~Neu starten, sobald das Update bereit ist
+Aktualizovať Psi|Reštartovať a nainštalovať~Aktualizovat Psi|Restartovat a nainstalovat~Psi aktualisieren|Zur Installation neu starten
+Dostupná aktualizácia~Dostupná aktualizace~Update verfügbar
+Dostupná aktualizácia|Zopakovať sťahovanie~Dostupná aktualizace|Opakovat stahování~Update verfügbar|Download erneut versuchen
+Už prebieha kontrola alebo sťahovanie aktualizácie.~Již probíhá kontrola nebo stahování aktualizace.~Es wird bereits nach Updates gesucht oder ein Update heruntergeladen.
+Práve sa inštaluje aktualizácia.~Právě se instaluje aktualizace.~Ein Update wird gerade installiert.
+Nedá sa vytvoriť priečinok na prípravu aktualizácie~Nelze vytvořit složku pro přípravu aktualizace~Ordner zur Vorbereitung des Updates kann nicht erstellt werden
+Nedá sa dokončiť spracovanie overeného archívu ZIP s aktualizáciou: %1~Nelze dokončit zpracování ověřeného archivu ZIP s aktualizací: %1~Verarbeitung des geprüften ZIP-Archivs für das Update kann nicht abgeschlossen werden: %1
+Nedá sa uložiť stav pripravenej aktualizácie~Nelze uložit stav připravené aktualizace~Status des vorbereiteten Updates kann nicht gespeichert werden
+Nedá sa odstrániť neúplne stiahnutý balík~Nelze odstranit neúplně stažený balíček~Unvollständig heruntergeladenes Paket kann nicht entfernt werden
+Nedá sa nahradiť predtým stiahnutý archív ZIP: %1~Nelze nahradit dříve stažený archiv ZIP: %1~Zuvor heruntergeladenes ZIP-Archiv kann nicht ersetzt werden: %1
+Nedá sa zapísať stiahnutý archív ZIP s aktualizáciou: %1~Nelze zapsat stažený archiv ZIP s aktualizací: %1~Heruntergeladenes ZIP-Archiv für das Update kann nicht geschrieben werden: %1
+Nedá sa zapísať stiahnutý aktualizačný balík~Nelze zapsat stažený aktualizační balíček~Heruntergeladenes Update-Paket kann nicht geschrieben werden
+Nepodarilo sa získať metaúdaje aktualizácie z %1 (HTTP %2): %3~Nepodařilo se získat metadata aktualizace z %1 (HTTP %2): %3~Update-Metadaten konnten nicht von %1 abgerufen werden (HTTP %2): %3
+Nepodarilo sa spustiť prepínač verzií~Nepodařilo se spustit přepínač verzí~Programm zum Versionswechsel konnte nicht gestartet werden
+Odtlačok SHA-256 stiahnutého archívu ZIP sa nezhoduje. Očakávaný: %1, prijatý: %2.~Otisk SHA-256 staženého archivu ZIP nesouhlasí. Očekáváno: %1, přijato: %2.~SHA-256-Prüfsumme des heruntergeladenen ZIP-Archivs stimmt nicht überein. Erwartet: %1, erhalten: %2.
+Prázdny manifest aktualizácie~Prázdný manifest aktualizace~Leeres Update-Manifest
+Aktualizácia sa nestiahla celá. Prijatých %1 z %2 bajtov.~Aktualizace se nestáhla celá. Přijato %1 z %2 bajtů.~Update unvollständig heruntergeladen. %1 von %2 Bytes empfangen.
+Neplatný formát JSON v manifeste aktualizácie~Neplatný formát JSON v manifestu aktualizace~Ungültiges JSON im Update-Manifest
+Chýba odkaz na nainštalovanú verziu~Chybí odkaz na nainstalovanou verzi~Verweis auf die installierte Version fehlt
+Nie je nastavená bezpečná adresa URL na aktualizáciu~Není nastavena bezpečná adresa URL pro aktualizaci~Keine sichere Update-URL konfiguriert
+Nie sú dostupné žiadne aktualizácie.|Nainštalovaná verzia: %1|Najnovšia vydaná verzia: %2~Nejsou dostupné žádné aktualizace.|Nainstalovaná verze: %1|Nejnovější vydaná verze: %2~Keine Updates verfügbar.|Installierte Version: %1|Zuletzt veröffentlichte Version: %2
+Pripravený pomocný program na aktualizáciu sa už nenašiel~Připravený pomocný program pro aktualizaci již nebyl nalezen~Das vorbereitete Update-Hilfsprogramm ist nicht mehr vorhanden
+Verejné aktualizácie musia používať dôveryhodný menný priestor vydaní na GitHube~Veřejné aktualizace musí používat důvěryhodný jmenný prostor vydání na GitHubu~Öffentliche Updates müssen den vertrauenswürdigen Namensraum für GitHub-Releases verwenden
+Nepodporovaný alebo nebezpečný manifest aktualizácie~Nepodporovaný nebo nebezpečný manifest aktualizace~Nicht unterstütztes oder unsicheres Update-Manifest
+Sťahovanie aktualizácie zlyhalo (HTTP %1): %2~Stahování aktualizace selhalo (HTTP %1): %2~Update-Download fehlgeschlagen (HTTP %1): %2
+Overenie podpisu manifestu aktualizácie zlyhalo~Ověření podpisu manifestu aktualizace selhalo~Signaturprüfung des Update-Manifests fehlgeschlagen
+Metaúdaje aktualizácie prekračujú limit veľkosti.~Metadata aktualizace překračují limit velikosti.~Die Update-Metadaten überschreiten die Größenbeschränkung.
+Aktualizačný server %1 neodpovedal do %2 sekúnd. Skontrolujte pripojenie, proxy server alebo firewall.~Aktualizační server %1 neodpověděl do %2 sekund. Zkontrolujte připojení, proxy server nebo firewall.~Der Update-Server %1 hat innerhalb von %2 Sekunden nicht geantwortet. Prüfen Sie Ihre Verbindung, Ihren Proxy oder Ihre Firewall.
+Pre túto inštaláciu nie sú aktualizácie dostupné. Spustite Psi cez PsiLauncher.exe z inštalácie so samostatnými priečinkami pre jednotlivé verzie. Verzie z Windows Store a staršie inštalácie sa nedokážu samy aktualizovať.~Pro tuto instalaci nejsou aktualizace dostupné. Spusťte Psi přes PsiLauncher.exe z instalace se samostatnými složkami pro jednotlivé verze. Verze z Windows Store a starší instalace se nedokážou samy aktualizovat.~Für diese Installation sind keine Updates verfügbar. Starten Sie Psi über PsiLauncher.exe aus einer Installation mit separaten Versionsordnern. Versionen aus dem Windows Store und ältere Installationen können sich nicht selbst aktualisieren.
+Súbor v balíku vzhľadu prekračuje uvedenú veľkosť.~Soubor v balíčku skinu překračuje uvedenou velikost.~Eine Datei im Skin-Paket überschreitet die angegebene Größe.
+Vzhľad sa nepodarilo nainštalovať do %1.~Skin se nepodařilo nainstalovat do %1.~Der Skin konnte nicht in %1 installiert werden.
+Nepodarilo sa pripraviť inštaláciu vzhľadu.~Nepodařilo se připravit instalaci skinu.~Die Installation des Skins konnte nicht vorbereitet werden.
+Nepodarilo sa zapísať súbor z balíka vzhľadu: %1~Nepodařilo se zapsat soubor z balíčku skinu: %1~Datei aus dem Skin-Paket konnte nicht geschrieben werden: %1
+Kontrola integrity súboru v balíku vzhľadu zlyhala: %1~Kontrola integrity souboru v balíčku skinu selhala: %1~Integritätsprüfung einer Datei im Skin-Paket fehlgeschlagen: %1
+Cieľový priečinok vzhľadu už existuje: %1~Cílová složka skinu již existuje: %1~Der Zielordner des Skins existiert bereits: %1
+Stiahnutý vzhľad je neplatný.~Stažený skin je neplatný.~Der heruntergeladene Skin ist ungültig.
+Manifest balíka vzhľadu je neplatný.~Manifest balíčku skinu je neplatný.~Das Manifest des Skin-Pakets ist ungültig.
+Neplatný výsledok zisťovania oddeľovača zoznamu kontaktov~Neplatný výsledek zjišťování oddělovače seznamu kontaktů~Ungültiges Ergebnis bei der Abfrage des Kontaktlistentrennzeichens
+Obrázok sa nepodarilo načítať.~Obrázek se nepodařilo načíst.~Bild konnte nicht geladen werden.
+Obrázok sa nepodarilo zakódovať.~Obrázek se nepodařilo zakódovat.~Bild konnte nicht kodiert werden.
+Nepodarilo sa spustiť aktualizáciu vizitky.~Nepodařilo se zahájit aktualizaci vizitky.~Aktualisierung der vCard konnte nicht gestartet werden.
+Server nepotvrdil aktualizáciu.~Server nepotvrdil aktualizaci.~Der Server hat die Aktualisierung nicht bestätigt.
+Avatar~Avatar~Avatar
+Nepodarilo sa aktualizovať avatar pre %1.|%2~Nepodařilo se aktualizovat avatar pro %1.|%2~Avatar für %1 konnte nicht aktualisiert werden.|%2
+Spojenie sa prerušilo pred získaním vizitky.~Spojení bylo přerušeno před získáním vizitky.~Verbindung vor dem Abruf der vCard getrennt.
+Veľkosť vločiek~Velikost vloček~Größe der Schneeflocken
+Intenzita sneženia~Intenzita sněžení~Schneestärke
+Snímky za sekundu~Snímky za sekundu~Bildrate
+Vypnúť sneženie (pravým tlačidlom zobrazíte predvoľby)~Vypnout sněžení (pravým tlačítkem zobrazíte předvolby)~Schnee ausschalten (Rechtsklick für Voreinstellungen)
+Zapnúť sneženie (pravým tlačidlom zobrazíte predvoľby)~Zapnout sněžení (pravým tlačítkem zobrazíte předvolby)~Schnee einschalten (Rechtsklick für Voreinstellungen)
+Vypnuté~Vypnuto~Aus
+Slabé sneženie~Slabé sněžení~Leichter Schneefall
+Silné sneženie~Silné sněžení~Starker Schneefall
+Uložiť obrázok~Uložit obrázek~Bild speichern
+Záložky~Záložky~Lesezeichen

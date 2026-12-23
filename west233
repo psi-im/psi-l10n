@@ -1,0 +1,89 @@
+Zobrazovať náhľady médií v chatoch~Zobrazovat náhledy médií v chatech~Medienvorschau in Chats anzeigen
+Zobrazovať náhľady médií v skupinových chatoch~Zobrazovat náhledy médií ve skupinových chatech~Medienvorschau in Gruppenchats anzeigen
+Neúplné zdieľané súbory~Neúplné sdílené soubory~Unvollständige geteilte Dateien
+Odstrániť po nečinnosti:~Odstranit po nečinnosti:~Bei Inaktivität löschen nach:
+ d~ d~ Tg.
+Odstrániť teraz~Odstranit nyní~Jetzt löschen
+Odstrániť neaktívne neúplné súbory. Práve prehrávané alebo sťahované súbory sa zachovajú.~Odstranit neaktivní neúplné soubory. Právě přehrávané nebo stahované soubory zůstanou zachovány.~Inaktive unvollständige Dateien löschen. Dateien, die gerade wiedergegeben oder heruntergeladen werden, bleiben erhalten.
+Odstraňujú sa neúplné súbory…~Odstraňování neúplných souborů…~Unvollständige Dateien werden gelöscht…
+Uvoľnené miesto: %1. Používané súbory sa zachovali.~Uvolněné místo: %1. Používané soubory byly zachovány.~%1 freigegeben. Verwendete Dateien wurden beibehalten.
+Zobrazovať obrázky a vstavané prehrávače zvuku a videa. Po vypnutí sa médiá zobrazia ako karty súborov a stiahnu sa iba na požiadanie.~Zobrazovat obrázky a vestavěné přehrávače zvuku a videa. Po vypnutí se média zobrazí jako karty souborů a stáhnou se jen na vyžádání.~Bilder und eingebettete Audio- und Videoplayer anzeigen. Bei deaktivierter Option erscheinen Medien als Dateikarten und werden nur auf Wunsch heruntergeladen.
+Obrázky, hlasové správy a ďalšie médiá do tejto veľkosti od ľudí zo zoznamu kontaktov a z vašich ostatných zariadení sa ihneď stiahnu a zobrazia. Väčšie súbory a súbory od iných odosielateľov sa stiahnu iba na požiadanie.~Obrázky, hlasové zprávy a další média do této velikosti od lidí ze seznamu kontaktů a z vašich ostatních zařízení se ihned stáhnou a zobrazí. Větší soubory a soubory od ostatních odesílatelů se stáhnou jen na vyžádání.~Bilder, Sprachnachrichten und andere Medien aus Ihrer Kontaktliste und von Ihren anderen Geräten werden bis zu dieser Größe sofort heruntergeladen und angezeigt. Größere Dateien und Dateien anderer Absender werden nur auf Wunsch heruntergeladen.
+Zobraziť počet znakov v správe. Užitočné pri používaní SMS transportu.~Zobrazit počet znaků ve zprávě. Hodí se při používání SMS transportu.~Zeichenanzahl der Nachricht anzeigen. Das kann bei Verwendung eines SMS-Transports hilfreich sein.
+Ak je táto voľba zapnutá, Psi zobrazí prijaté správy s formátovaním od kontaktu pomocou zastaraného rozšírenia XHTML-IM (XEP-0071).~Je-li tato volba zapnutá, Psi zobrazí přijaté zprávy s formátováním od kontaktu pomocí zastaralého rozšíření XHTML-IM (XEP-0071).~Wenn aktiviert, zeigt Psi eingehende Nachrichten mit der Formatierung an, die der Kontakt über die veraltete Erweiterung XHTML-IM (XEP-0071) übermittelt.
+Ak je táto voľba zapnutá, Psi pridá do odchádzajúcich správ formátovanie pomocou XHTML-IM (XEP-0071). Toto rozšírenie je zastarané a má slabú podporu.~Je-li tato volba zapnutá, Psi přidá do odchozích zpráv formátování pomocí XHTML-IM (XEP-0071). Toto rozšíření je zastaralé a má omezenou podporu.~Wenn aktiviert, fügt Psi ausgehenden Nachrichten die Formatierung über XHTML-IM (XEP-0071) hinzu. Diese Erweiterung ist veraltet und wird kaum unterstützt.
+Zavrieť kartu~Zavřít panel~Tab schließen
+Oddeliť kartu~Oddělit panel~Tab ablösen
+Nerobiť nič~Nedělat nic~Nichts tun
+Skryť kartu~Skrýt panel~Tab ausblenden
+Zverejnené profily:~Zveřejněné profily:~Veröffentlichte Profile:
+Psi overí zoznam zariadení a balíky kľúčov OMEMO 2 tohto účtu. Poškodený balík tohto zariadenia sa zverejní znova. Zariadenia, ktoré nemajú zverejnený balík ani v jednom z oboch profilov, sa odstránia zo zoznamov zariadení a prestanú prijímať nové šifrované správy.~Psi ověří seznam zařízení a balíčky klíčů OMEMO 2 tohoto účtu. Poškozený balíček tohoto zařízení se zveřejní znovu. Zařízení, která nemají zveřejněný balíček ani v jednom z obou profilů, budou odebrána ze seznamů zařízení a přestanou přijímat nové šifrované zprávy.~Psi prüft die Geräteliste und die OMEMO-2-Schlüsselpakete dieses Kontos. Ein beschädigtes Paket dieses Geräts wird erneut veröffentlicht. Geräte, für die in keinem der beiden Profile ein Paket veröffentlicht ist, werden aus den Gerätelisten entfernt und erhalten keine neuen verschlüsselten Nachrichten mehr.
+Spravovať zariadenia a zverejňovanie kľúčov OMEMO~Spravovat zařízení a zveřejňování klíčů OMEMO~OMEMO-Geräte und Schlüsselveröffentlichung verwalten
+Pre tento účet nie sú dostupné žiadne nastavenia šifrovania.~Pro tento účet nejsou dostupná žádná nastavení šifrování.~Für dieses Konto sind keine Verschlüsselungseinstellungen verfügbar.
+Nastavenie modulu PKCS#11~Nastavení modulu PKCS#11~PKCS#11-Modul einrichten
+Povoliť načítanie koreňových certifikačných autorít~Povolit načítání kořenových certifikačních autorit~Laden von Stammzertifizierungsstellen erlauben
+Povoliť chránené overovanie~Povolit chráněné ověřování~Geschützte Authentifizierung erlauben
+Úroveň záznamu:~Úroveň protokolování:~Protokollstufe:
+Zapamätať si PIN~Zapamatovat si PIN~PIN merken
+Do konca relácie~Do konce relace~Bis zum Sitzungsende
+Na určitý čas (v sekundách):~Na určitou dobu (v sekundách):~Für eine bestimmte Zeit (in Sekunden):
+Moduly PKCS#11~Moduly PKCS#11~PKCS#11-Module
+Súbor modulu:~Soubor modulu:~Moduldatei:
+Vyhľadať súbor modulu...~Vyhledat soubor modulu...~Moduldatei suchen...
+Udalosti slotu~Události slotu~Steckplatzereignisse
+Spôsob:~Způsob:~Methode:
+Určiť automaticky~Určit automaticky~Automatisch ermitteln
+Pri udalosti~Při události~Ereignisgesteuert
+Pravidelná kontrola~Pravidelná kontrola~Regelmäßige Abfrage
+Interval kontroly~Interval kontroly~Abfrageintervall
+Bez preferencie, použiť predvolenú hodnotu modulu~Bez preference, použít výchozí hodnotu modulu~Keine Präferenz, internen Standard verwenden
+Vlastný (v sekundách):~Vlastní (v sekundách):~Benutzerdefiniert (in Sekunden):
+Certifikáty uložené ako súkromné objekty~Certifikáty uložené jako soukromé objekty~Als private Objekte gespeicherte Zertifikate
+Režimy súkromného kľúča~Režimy soukromého klíče~Modi für private Schlüssel
+Podpísať~Podepsat~Signieren
+Rozbaliť kľúč~Rozbalit klíč~Schlüssel entpacken
+Dešifrovať~Dešifrovat~Entschlüsseln
+Podpísať s obnovou správy~Podepsat s obnovou zprávy~Mit Nachrichtenwiederherstellung signieren
+Nastavenie modulu~Nastavení modulu~Modulkonfiguration
+Nový modul~Nový modul~Neues Modul
+Nový modul (%1)~Nový modul (%1)~Neues Modul (%1)
+Vybrať modul PKCS#11~Vybrat modul PKCS#11~PKCS#11-Modul auswählen
+Moduly PKCS#11 (*.*)~Moduly PKCS#11 (*.*)~PKCS#11-Module (*.*)
+Správa doplnku sa neodoslala, pretože sa ju nepodarilo zašifrovať.~Zpráva modulu nebyla odeslána, protože ji nebylo možné zašifrovat.~Die Plugin-Nachricht wurde nicht gesendet, da sie nicht verschlüsselt werden konnte.
+heslo~heslo~Passwort
+prístupová fráza~přístupová fráze~Passphrase
+PIN~PIN~PIN
+token „%1“~token „%1“~das Token „%1“
+Zadajte údaj „%1“ pre %2~Zadejte údaj „%1“ pro %2~%1 für %2 eingeben
+Zadajte údaj „%1“ pre %2:~Zadejte údaj „%1“ pro %2:~%1 für %2 eingeben:
+Zadajte údaj „%1“:~Zadejte údaj „%1“:~%1 eingeben:
+Sprístupnite %1 (z %2)~Zpřístupněte %1 (z %2)~Bitte %1 (von %2) bereitstellen
+Vložte token „%1“~Vložte token „%1“~Bitte das Token „%1“ einstecken
+%1 a kliknite na OK.~%1 a klikněte na OK.~%1 und auf OK klicken.
+Výzva~Výzva~Eingabeaufforderung
+Pre odosielateľa %1 z histórie miestnosti nie je overená skutočná adresa JID~Pro odesílatele %1 z historie místnosti není ověřena skutečná adresa JID~Keine bestätigte echte JID für den Absender %1 im Raumverlauf
+Správu z miestnosti sa nepodarilo prečítať z vyrovnávacej pamäte~Zprávu z místnosti se nepodařilo přečíst z mezipaměti~Raumnachricht konnte nicht aus dem Cache gelesen werden
+Nedá sa vytvoriť relácia na dešifrovanie histórie miestnosti~Nelze vytvořit relaci pro dešifrování historie místnosti~Sitzung zum Entschlüsseln des Raumverlaufs kann nicht erstellt werden
+Kľúč k šifrovanému súboru sa neodoslal, pretože sa ho nepodarilo zašifrovať.~Klíč k šifrovanému souboru nebyl odeslán, protože jej nebylo možné zašifrovat.~Der Schlüssel der verschlüsselten Datei wurde nicht gesendet, da er nicht verschlüsselt werden konnte.
+O Psi&Media~O Psi&Media~Über Psi&Media
+Súbory sa nedajú zdieľať, pretože zvolený spôsob šifrovania nie je dostupný.~Soubory nelze sdílet, protože zvolený způsob šifrování není dostupný.~Dateien können nicht geteilt werden, da das gewählte Verschlüsselungsverfahren nicht verfügbar ist.
+Šifrovaný súbor sa nahral, ale bezpečné doručenie nie je dostupné. Kľúč k súboru sa neodoslal.~Šifrovaný soubor byl nahrán, ale bezpečné doručení není dostupné. Klíč k souboru nebyl odeslán.~Die verschlüsselte Datei wurde hochgeladen, aber eine sichere Zustellung ist nicht möglich. Der Dateischlüssel wurde nicht gesendet.
+Počas odosielania súboru sa chat zmenil. Zvyšné správy sa neodoslali.~Během odesílání souboru se chat změnil. Zbývající zprávy nebyly odeslány.~Der Chat hat sich beim Senden der Datei geändert. Die restlichen Nachrichten wurden nicht gesendet.
+Zariadenia a odtlačky…~Zařízení a otisky klíčů…~Geräte und Fingerabdrücke…
+Skontrolovať zariadenia OMEMO — %1~Zkontrolovat zařízení OMEMO — %1~OMEMO-Geräte überprüfen — %1
+Skontrolujte nové kľúče identity a žiadosti o opravu relácie. Kým je zoznam otvorený, pridávajú sa doň novoobjavené zariadenia.~Zkontrolujte nové klíče identity a žádosti o opravu relace. Dokud je seznam otevřený, přidávají se do něj nově zjištěná zařízení.~Prüfen Sie neue Identitätsschlüssel und Anfragen zur Sitzungsreparatur. Solange die Liste geöffnet ist, werden neu erkannte Geräte hinzugefügt.
+„Dôverovať / schváliť vybrané“ overí označené identity a povolí opravu relácie iba v riadkoch označených na opravu. Opravou nemožno obnoviť zmeškanú správu. „Teraz nie“ ponechá nevyriešené identity bez zmeny.~„Důvěřovat / schválit vybrané“ ověří označené identity a povolí opravu relace pouze na řádcích označených k opravě. Opravou nelze obnovit zmeškanou zprávu. „Teď ne“ ponechá nevyřešené identity beze změny.~„Auswahl vertrauen / genehmigen“ bestätigt die ausgewählten Identitäten und erlaubt die Sitzungsreparatur nur für entsprechend markierte Zeilen. Die verpasste Nachricht lässt sich dadurch nicht wiederherstellen. „Jetzt nicht“ lässt ungeklärte Identitäten unverändert.
+Dôverovať / schváliť vybrané~Důvěřovat / schválit vybrané~Auswahl vertrauen / genehmigen
+Overiť identitu~Ověřit identitu~Identität prüfen
+Správu sa nepodarilo dešifrovať. Možno bude potrebné opraviť šifrovaciu reláciu s týmto zariadením (%1)~Zprávu se nepodařilo dešifrovat. Možná bude nutné opravit šifrovací relaci s tímto zařízením (%1)~Eine Nachricht konnte nicht entschlüsselt werden. Möglicherweise muss die Verschlüsselungssitzung mit diesem Gerät repariert werden (%1)
+Zvolený spôsob šifrovania nepodporuje skupinový chat~Zvolený způsob šifrování nepodporuje skupinový chat~Das gewählte Verschlüsselungsverfahren unterstützt keine Gruppenchats
+Kontrolujú sa požiadavky na šifrovanie miestnosti~Kontrola požadavků na šifrování místnosti~Verschlüsselungsanforderungen des Raums werden geprüft
+Tento spôsob šifrovania vyžaduje miestnosť iba pre členov~Tento způsob šifrování vyžaduje místnost pouze pro členy~Dieses Verfahren erfordert einen Raum nur für Mitglieder
+Tento spôsob šifrovania vyžaduje neanonymnú miestnosť~Tento způsob šifrování vyžaduje neanonymní místnost~Dieses Verfahren erfordert einen nicht anonymen Raum
+Server tohto účtu nemôže zverejniť kľúče OMEMO 2 pre skupinový chat~Server tohoto účtu nemůže zveřejnit klíče OMEMO 2 pro skupinový chat~Der Server dieses Kontos kann keine OMEMO-2-Schlüssel für Gruppenchats veröffentlichen
+Profil OMEMO 2 nie je pripravený na skupinový chat~Profil OMEMO 2 není připraven na skupinový chat~Das OMEMO-2-Profil ist nicht für Gruppenchats bereit
+Zvolený spôsob šifrovania nie je dostupný.~Zvolený způsob šifrování není dostupný.~Das gewählte Verschlüsselungsverfahren ist nicht verfügbar.
+Ďalšie možnosti~Další možnosti~Weitere Optionen
+Zdieľať text počas písania (RTT)~Sdílet text během psaní (RTT)~Text während der Eingabe teilen (RTT)
+Zdieľanie textu v reálnom čase je vypnuté. Môžete ho kedykoľvek zapnúť.~Sdílení textu v reálném čase je vypnuté. Můžete ho kdykoli zapnout.~Das Teilen von Text in Echtzeit ist deaktiviert. Sie können es jederzeit aktivieren.
+Zdieľate text v reálnom čase. Kontakt sa sám rozhodne, či bude tiež zdieľať svoj text.~Sdílíte text v reálném čase. Kontakt se sám rozhodne, zda bude také sdílet svůj text.~Sie teilen Text in Echtzeit. Ihr Kontakt entscheidet selbst, ob er seinen Text ebenfalls teilt.

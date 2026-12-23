@@ -1,0 +1,103 @@
+Hlásenie zneužitia~Hlášení zneužití~Missbrauch melden
+Účet: %1~Účet: %1~Konto: %1
+Príkazy ad hoc~Příkazy ad hoc~Ad-hoc-Befehle
+Žiadosti o pozornosť~Žádosti o pozornost~Aufmerksamkeitsanfragen
+Prevod avatarov~Převod avatarů~Avatar-Konvertierung
+Údaje avatara~Data avataru~Avatar-Daten
+Metaúdaje avatara~Metadata avataru~Avatar-Metadaten
+Binárne údaje (BoB)~Binární data (BoB)~Binärdaten (BoB)
+Možnosti klienta~Možnosti klienta~Client-Funktionen
+Zdroj klienta~Zdroj klienta~Client-Ressource
+Blokovanie kontaktov~Blokování kontaktů~Kontakte blockieren
+Kopírovať menné priestory~Kopírovat jmenné prostory~Namensräume kopieren
+Kryptografické odtlačky~Kryptografické otisky~Kryptografische Hashwerte
+Dátové formuláre~Datové formuláře~Datenformulare
+Oneskorené doručenie~Zpožděné doručení~Verzögerte Zustellung
+Potvrdenia o doručení~Potvrzení o doručení~Zustellbestätigungen
+Priame pozvánky do miestností~Přímé pozvánky do místností~Direkte Raumeinladungen
+Značky prečítania~Značky přečtení~Lesemarkierungen
+Synchronizácia stavu prečítania~Synchronizace stavu přečtení~Abgleich des Lesestatus
+Šifrovaný prenos Jingle~Šifrovaný přenos Jingle~Verschlüsselter Jingle-Transport
+Možnosti entity~Možnosti entity~Funktionen der Entität
+Možnosti entity 2~Možnosti entity 2~Funktionen der Entität 2
+Čas entity~Čas entity~Ortszeit der Entität
+Výslovné označenie šifrovania~Výslovné označení šifrování~Explizite Verschlüsselungskennzeichnung
+Vyhľadávanie externých služieb~Vyhledávání externích služeb~Erkennung externer Dienste
+Funkcia~Funkce~Funktion
+Filtrovať podľa názvu, XEP alebo menného priestoru~Filtrovat podle názvu, XEP nebo jmenného prostoru~Nach Name, XEP oder Namensraum filtern
+Správy formátované pomocou XHTML~Zprávy formátované pomocí XHTML~XHTML-formatierte Nachrichten
+Nahrávanie súborov cez HTTP~Nahrávání souborů přes HTTP~HTTP-Dateiupload
+Označenie nečinnosti~Označení nečinnosti~Inaktivitätsanzeige
+Prúdy bajtov v rámci spojenia~Proudy bajtů v rámci spojení~In-Band-Bytestreams
+Registrácia v rámci spojenia~Registrace v rámci spojení~In-Band-Registrierung
+Zabezpečenie Jingle pomocou DTLS~Zabezpečení Jingle pomocí DTLS~DTLS-Sicherheit für Jingle
+Prenos ICE-UDP pre Jingle~Přenos ICE-UDP pro Jingle~ICE-UDP-Transport für Jingle
+Médiá RTP pre Jingle~Média RTP pro Jingle~RTP-Medien für Jingle
+Prenos SOCKS5 pre Jingle~Přenos SOCKS5 pro Jingle~SOCKS5-Transport für Jingle
+Hlasové hovory cez Jingle~Hlasové hovory přes Jingle~Jingle-Sprachanrufe
+Nadviazanie hovoru cez Jingle~Navázání hovoru přes Jingle~Jingle-Rufaufbau
+Prenos súborov cez Jingle~Přenos souborů přes Jingle~Jingle-Dateiübertragung
+Prenos Jingle v rámci spojenia~Přenos Jingle v rámci spojení~In-Band-Transport für Jingle
+Relácie Jingle~Relace Jingle~Jingle-Sitzungen
+Videohovory cez Jingle~Videohovory přes Jingle~Jingle-Videoanrufe
+Posledná aktivita~Poslední aktivita~Letzte Aktivität
+Zoznam zariadení staršej verzie OMEMO~Seznam zařízení starší verze OMEMO~Geräteliste für Legacy OMEMO
+Šifrovanie staršou verziou OpenPGP~Šifrování starší verzí OpenPGP~Verschlüsselung mit Legacy OpenPGP
+Záložky v staršom formáte~Záložky ve starším formátu~Lesezeichen im alten Format
+Archív správ~Archiv zpráv~Nachrichtenarchiv
+Kópie správ medzi zariadeniami~Kopie zpráv mezi zařízeními~Nachrichtenkopien zwischen Geräten
+Opravy správ~Opravy zpráv~Nachrichtenkorrekturen
+Označenie náhradného obsahu správy~Označení náhradního obsahu zprávy~Kennzeichnung von Ersatzinhalten in Nachrichten
+Reakcie na správy~Reakce na zprávy~Nachrichtenreaktionen
+Odkazy v správach~Odkazy ve zprávách~Verweise in Nachrichten
+Odpovede na správy~Odpovědi na zprávy~Antworten auf Nachrichten
+Odvolanie správ~Odvolání zpráv~Zurückziehen von Nachrichten
+Odvolanie správ (staršia verzia)~Odvolání zpráv (starší verze)~Zurückziehen von Nachrichten (ältere Version)
+Formátovanie správ~Formátování zpráv~Nachrichtenformatierung
+Mikroblogovanie~Mikroblogování~Microblogging
+Jingle pre viacerých používateľov~Jingle pro více uživatelů~Jingle für mehrere Teilnehmer
+Skupinový chat~Skupinový chat~Gruppenchat
+Menný priestor~Jmenný prostor~Namensraum
+Neboli oznámené žiadne funkcie.~Nebyly oznámeny žádné funkce.~Keine Funktionen gemeldet.
+Vo vyrovnávacej pamäti nie sú žiadne overené údaje o možnostiach.~V mezipaměti nejsou žádné ověřené údaje o možnostech.~Keine geprüften Funktionsdaten im Cache.
+Zatiaľ neprišla overená odpoveď. Kliknutím na „Obnoviť“ to skúste znova.~Zatím nepřišla ověřená odpověď. Kliknutím na „Obnovit“ to zkuste znovu.~Noch keine verifizierte Antwort. Klicken Sie auf „Aktualisieren“, um es erneut zu versuchen.
+Zoznam zariadení OMEMO~Seznam zařízení OMEMO~OMEMO-Geräteliste
+Prenos Jingle šifrovaný pomocou OMEMO~Přenos Jingle šifrovaný pomocí OMEMO~OMEMO-verschlüsselter Jingle-Transport
+Šifrovanie Off-the-Record (OTR)~Šifrování Off-the-Record (OTR)~Off-the-Record-Verschlüsselung (OTR)
+Otvoriť XEP~Otevřít XEP~XEP öffnen
+OpenPGP pre XMPP~OpenPGP pro XMPP~OpenPGP für XMPP
+Okamžité správy s OpenPGP~Okamžité zprávy s OpenPGP~Sofortnachrichten mit OpenPGP
+Odkazy mimo spojenia~Odkazy mimo spojení~Out-of-Band-Links
+Prenos mimo spojenia~Přenos mimo spojení~Out-of-Band-Übertragung
+Možnosti zverejnenia~Možnosti zveřejnění~Veröffentlichungsoptionen
+Zverejňovanie a odber~Zveřejňování a odběr~Veröffentlichen und Abonnieren
+Text v reálnom čase~Text v reálném čase~Echtzeittext
+Zisťujú sa možnosti...~Zjišťování možností...~Funktionen werden abgefragt...
+Správa množín výsledkov~Správa množin výsledků~Verwaltung von Ergebnismengen
+Výmena zoznamov kontaktov~Výměna seznamů kontaktů~Austausch von Kontaktlisten
+Prúdy bajtov cez SOCKS5~Proudy bajtů přes SOCKS5~SOCKS5-Bytestreams
+Bezpečnostné štítky~Bezpečnostní štítky~Sicherheitskennzeichnungen
+Informácie o službe~Informace o službě~Dienstinformationen
+Položky služby~Položky služby~Diensteinträge
+Verzia softvéru~Verze softwaru~Softwareversion
+Špecifikácia~Specifikace~Spezifikation
+Stále identifikátory stánz XMPP~Stálé identifikátory stanz XMPP~Stabile Stanza-IDs
+Preposielanie stánz XMPP~Přeposílání stanz XMPP~Weiterleitung von Stanzas
+Hlavičky stánz XMPP~Hlavičky stanz XMPP~Stanza-Kopfzeilen
+Bezstavové zdieľanie súborov~Bezstavové sdílení souborů~Zustandslose Dateifreigabe
+Bezstavové zdieľanie médií~Bezstavové sdílení médií~Zustandslose Medienfreigabe
+Správa prúdu~Správa proudu~Datenstromverwaltung
+Hlavička s ID odberu~Hlavička s ID odběru~Kopfzeile mit Abonnement-ID
+Účet už nie je dostupný.~Účet již není dostupný.~Das Konto ist nicht mehr verfügbar.
+Oznámené možnosti sa zmenili. Kliknutím na „Obnoviť“ to skúste znova.~Oznámené možnosti se změnily. Kliknutím na „Obnovit“ to zkuste znovu.~Die gemeldeten Funktionen haben sich geändert. Klicken Sie auf „Aktualisieren“, um es erneut zu versuchen.
+Indikácia písania a stavy chatu~Indikace psaní a stavy chatu~Tippanzeige und Chatstatus
+Neznáma funkcia~Neznámá funkce~Unbekannte Funktion
+Aktivita používateľa~Aktivita uživatele~Benutzeraktivität
+Nálada používateľa~Nálada uživatele~Stimmung des Benutzers
+Prezývka používateľa~Přezdívka uživatele~Spitzname des Benutzers
+Vyhľadávanie používateľov~Vyhledávání uživatelů~Benutzersuche
+Hudba, ktorú používateľ počúva~Hudba, kterou uživatel poslouchá~Aktueller Musiktitel des Benutzers
+Údaje o možnostiach sú overené. Oznámené funkcie nedokazujú súlad s protokolom.~Údaje o možnostech jsou ověřené. Oznámené funkce nedokazují shodu s protokolem.~Funktionsdaten geprüft. Die gemeldeten Funktionen belegen keine Protokollkonformität.
+Profil vCard 4~Profil vCard 4~vCard-4-Profil
+Profil vCard~Profil vCard~vCard-Profil
+Možnosti klienta...~Možnosti klienta...~Client-Funktionen...

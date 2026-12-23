@@ -1,0 +1,77 @@
+Zdieľanie je zapnuté. Čaká sa na pripojenie účtu.~Sdílení je zapnuté. Čeká se na připojení účtu.~Teilen aktiviert. Warten auf die Verbindung des Kontos.
+Zdieľanie je zapnuté. Zvolený spôsob šifrovania musí chrániť obsah rozšírení.~Sdílení je zapnuté. Zvolený způsob šifrování musí chránit obsah rozšíření.~Teilen aktiviert. Das gewählte Verschlüsselungsverfahren muss die Inhalte von Erweiterungen schützen.
+Odosielanie textu v reálnom čase je pozastavené. Skontrolujte šifrovanie a dôveryhodnosť zariadení, potom zdieľanie vypnite a znova zapnite.~Odesílání textu v reálném čase je pozastaveno. Zkontrolujte šifrování a důvěryhodnost zařízení, potom sdílení vypněte a znovu zapněte.~Übertragung von Echtzeittext pausiert. Prüfen Sie Verschlüsselung und Vertrauen und schalten Sie das Teilen aus und wieder ein, um es erneut zu versuchen.
+Zdieľanie je zapnuté. V tomto režime chatu je odosielanie pozastavené.~Sdílení je zapnuté. V tomto režimu chatu je odesílání pozastaveno.~Teilen aktiviert. Das Senden ist in diesem Chatmodus pausiert.
+Zdieľanie je zapnuté. Čaká sa na aktívne zariadenie kontaktu.~Sdílení je zapnuté. Čeká se na aktivní zařízení kontaktu.~Teilen aktiviert. Warten auf das aktive Gerät des Kontakts.
+Zdieľanie je zapnuté. Čaká sa na podporu textu v reálnom čase u kontaktu.~Sdílení je zapnuté. Čeká se na podporu textu v reálném čase u kontaktu.~Teilen aktiviert. Warten auf Unterstützung für Echtzeittext beim Kontakt.
+Ak túto možnosť zapnete, druhý účastník si bude môcť prečítať aj rozpísaný text.~Pokud tuto možnost zapnete, druhý účastník si bude moci přečíst i rozepsaný text.~Wenn Sie diese Option aktivieren, kann Ihr Gegenüber den Text schon während der Eingabe lesen.
+ (čaká sa na obnovenie)~ (čeká se na obnovení)~ (warte auf Aktualisierung)
+Miestny obrázok chýba alebo je príliš veľký~Místní obrázek chybí nebo je příliš velký~Lokales Bild fehlt oder ist zu groß
+Obrázok sa nedá dekódovať~Obrázek nelze dekódovat~Bild kann nicht dekodiert werden
+Nepodporované rozmery obrázka~Nepodporované rozměry obrázku~Nicht unterstützte Bildabmessungen
+Súbor obrázka nie je dostupný~Soubor obrázku není dostupný~Bilddatei nicht verfügbar
+Šifrované médium sa nedá otvoriť~Šifrované médium nelze otevřít~Verschlüsseltes Medium kann nicht geöffnet werden
+Overenie pravosti média zlyhalo~Ověření pravosti média selhalo~Authentizitätsprüfung des Mediums fehlgeschlagen
+Kontrolný súčet média sa nedá overiť~Kontrolní součet média nelze ověřit~Prüfsumme des Mediums kann nicht geprüft werden
+Kontrolný súčet média sa nezhoduje~Kontrolní součet média nesouhlasí~Prüfsumme des Mediums stimmt nicht überein
+Pôvodný odtlačok (Curve25519): %1~Původní otisk klíče (Curve25519): %1~Alter Fingerabdruck (Curve25519): %1
+Možnosti servera nie sú známe~Možnosti serveru nejsou známy~Serverfunktionen unbekannt
+Miestne nedostupné~Místně nedostupné~Lokal nicht verfügbar
+Na tomto serveri nedostupné~Na tomto serveru nedostupné~Auf diesem Server nicht verfügbar
+Čaká sa na zverejnenie~Čeká se na zveřejnění~Warten auf Veröffentlichung
+Zverejňujú sa kľúče…~Zveřejňování klíčů…~Schlüssel werden veröffentlicht…
+Zverejnenie zlyhalo~Zveřejnění selhalo~Veröffentlichung fehlgeschlagen
+Priečinok s exportovaným vzhľadom sa nepodarilo zverejniť.~Složku s exportovaným skinem se nepodařilo zveřejnit.~Der Ordner mit dem exportierten Skin konnte nicht veröffentlicht werden.
+Nepodarilo sa prečítať obrázok vzhľadu: %1~Nepodařilo se přečíst obrázek skinu: %1~Skin-Bild konnte nicht gelesen werden: %1
+Nepodarilo sa určiť cestu k obrázku vzhľadu: %1~Nepodařilo se určit cestu k obrázku skinu: %1~Pfad zum Skin-Bild konnte nicht ermittelt werden: %1
+Nepodarilo sa zapísať %1.~Nepodařilo se zapsat %1.~%1 konnte nicht geschrieben werden.
+Chýbajúci alebo nepodporovaný obrázok vzhľadu: %1~Chybějící nebo nepodporovaný obrázek skinu: %1~Skin-Bild fehlt oder wird nicht unterstützt: %1
+Priečinok na export už existuje: %1~Složka pro export již existuje: %1~Der Exportordner existiert bereits: %1
+Vybraný vzhľad je neplatný.~Vybraný skin je neplatný.~Der ausgewählte Skin ist ungültig.
+Vzhľad obsahuje odkaz na nepodporovanú cestu: %1~Skin obsahuje odkaz na nepodporovanou cestu: %1~Der Skin verweist auf einen nicht unterstützten Pfad: %1
+Balík vzhľadu prekračuje limit veľkosti alebo počtu súborov.~Balíček skinu překračuje limit velikosti nebo počtu souborů.~Das Skin-Paket ist zu groß oder enthält zu viele Dateien.
+Zrušiť opravu správy~Zrušit opravu zprávy~Nachrichtenkorrektur abbrechen
+Upraviť poslednú odoslanú správu~Upravit poslední odeslanou zprávu~Letzte gesendete Nachricht bearbeiten
+Chyba pri podpisovaní.|Dôvod: %1~Chyba při podepisování.|Důvod: %1~Fehler beim Signieren.|Grund: %1
+Autor~Autor~Autor
+Prepísať vybraný vzhľad aktuálnymi nastaveniami~Přepsat vybraný skin aktuálním nastavením~Ausgewählten Skin mit den aktuellen Einstellungen überschreiben
+Obnoviť nastavenia CSS podľa predvoleného vzhľadu~Obnovit nastavení CSS podle výchozího skinu~CSS-Einstellungen auf die Werte des Standard-Skins zurücksetzen
+Obnoviť štýl CSS~Obnovit styl CSS~CSS-Stil zurücksetzen
+Zobraziť informácie o vzhľade~Zobrazit informace o skinu~Skin-Informationen anzeigen
+Použiť vzhľad~Použít skin~Skin anwenden
+Odstrániť vzhľad~Odstranit skin~Skin entfernen
+Naozaj chcete odstrániť vzhľad „%1“? Súbor vzhľadu sa natrvalo odstráni.~Opravdu chcete odstranit skin „%1“? Soubor skinu bude trvale odstraněn.~Möchten Sie den Skin „%1“ wirklich löschen? Die Skin-Datei wird dauerhaft gelöscht.
+Naozaj chcete obnoviť predvolené hodnoty všetkých nastavení CSS?~Opravdu chcete obnovit výchozí hodnoty všech nastavení CSS?~Möchten Sie wirklich alle CSS-Einstellungen auf ihre Standardwerte zurücksetzen?
+Predvolený vzhľad je neplatný!~Výchozí skin je neplatný!~Der Standard-Skin ist ungültig!
+Počet nastavení CSS obnovených na predvolené hodnoty: %1.~Počet nastavení CSS obnovených na výchozí hodnoty: %1.~Auf Standardwerte zurückgesetzte CSS-Einstellungen: %1.
+Chcete použiť vzhľad „%1“?~Chcete použít skin „%1“?~Möchten Sie den Skin „%1“ anwenden?
+Náhľad vzhľadu sa nepodarilo zakódovať.~Náhled skinu se nepodařilo zakódovat.~Die Skin-Vorschau konnte nicht kodiert werden.
+Exportovať vzhľad~Exportovat skin~Skin exportieren
+Exportovať vzhľad do priečinka~Exportovat skin do složky~Skin in Ordner exportieren
+Exportovať vybraný vzhľad a jeho obrázky na ďalšie šírenie~Exportovat vybraný skin a jeho obrázky pro další šíření~Ausgewählten Skin mit Bildern zur Weitergabe exportieren
+Vzhľad bol exportovaný do %1. Na jeho šírenie zverejnite tento priečinok.~Skin byl exportován do %1. Pro jeho šíření zveřejněte tuto složku.~Skin nach %1 exportiert. Veröffentlichen Sie diesen Ordner, um den Skin weiterzugeben.
+Chyba pri overovaní.|Dôvod: %1~Chyba při ověřování.|Důvod: %1~Fehler beim Prüfen.|Grund: %1
+Overenie zlyhalo!|Dôvod: %1~Ověření selhalo!|Důvod: %1~Prüfung fehlgeschlagen!|Grund: %1
+Žiadny profil OMEMO nie je pripravený. Skontrolujte nastavenia OMEMO pre tento účet.~Žádný profil OMEMO není připraven. Zkontrolujte nastavení OMEMO pro tento účet.~Kein OMEMO-Profil ist bereit. Prüfen Sie die OMEMO-Einstellungen des Kontos.
+S príjemcom nemáte spoločný pripravený profil OMEMO.~S příjemcem nemáte společný připravený profil OMEMO.~Sie und der Empfänger haben kein gemeinsames einsatzbereites OMEMO-Profil.
+Pravidlá OTR pre všetky účty~Pravidla OTR pro všechny účty~OTR-Richtlinie für alle Konten
+Relácia OTR sa skončila~Relace OTR skončila~Die OTR-Sitzung wurde beendet
+Dohadovanie OTR bolo zrušené~Vyjednávání OTR bylo zrušeno~Die OTR-Aushandlung wurde abgebrochen
+OTR je vypnuté~OTR je vypnuto~OTR ist deaktiviert
+Účet OTR nie je dostupný~Účet OTR není dostupný~Das OTR-Konto ist nicht verfügbar
+Druhá strana nenadviazala reláciu OTR~Druhá strana nenavázala relaci OTR~Die Gegenstelle hat keine OTR-Sitzung aufgebaut
+Nepodarilo sa spustiť reláciu OTR~Nepodařilo se zahájit relaci OTR~Die OTR-Sitzung konnte nicht gestartet werden
+Overiť totožnosť kontaktu~Ověřit totožnost kontaktu~Kontakt authentifizieren
+Paket RTT sa nepodarilo zašifrovať pomocou OTR~Paket RTT se nepodařilo zašifrovat pomocí OTR~RTT-Paket konnte nicht mit OTR verschlüsselt werden
+Chýba náhradný text pre šifrované telo správy~Chybí náhradní text pro šifrované tělo zprávy~Ersatztext für den verschlüsselten Nachrichtentext fehlt
+OTR môže zašifrovať iba jedno textové telo priamej správy~OTR může zašifrovat pouze jedno textové tělo přímé zprávy~OTR kann nur einen einzelnen Text einer Direktnachricht verschlüsseln
+Na odoslanie celého obsahu cez OTR musí druhá strana podporovať kompatibilné zabezpečené RTT~Pro odeslání celého obsahu přes OTR musí druhá strana podporovat kompatibilní zabezpečené RTT~Für die Übertragung des gesamten Inhalts per OTR muss die Gegenstelle sicheres RTT unterstützen
+OTR vyžaduje priamu správu pre zvolený koncový bod~OTR vyžaduje přímou zprávu pro zvolený koncový bod~OTR erfordert eine Direktnachricht an den gewählten Endpunkt
+OTR vyžaduje príjemcu zvoleného pre túto reláciu~OTR vyžaduje příjemce zvoleného pro tuto relaci~OTR erfordert den für diese Sitzung gewählten Empfänger
+Zobraziť vlastný odtlačok~Zobrazit vlastní otisk klíče~Eigenen Fingerabdruck anzeigen
+Zobraziť ID zabezpečenej relácie~Zobrazit ID zabezpečené relace~ID der sicheren Sitzung anzeigen
+Odosielateľ správy nezodpovedá účastníkovi relácie OTR~Odesílatel zprávy neodpovídá účastníkovi relace OTR~Der Absender passt nicht zur OTR-Sitzung
+Odstrániť kľúč OTR pre %1?||Odtlačok: %2~Odstranit klíč OTR pro %1?||Otisk klíče: %2~OTR-Schlüssel für %1 löschen?||Fingerabdruck: %2
+Nahradiť kľúč OTR pre %1?||Odtlačok: %2~Nahradit klíč OTR pro %1?||Otisk klíče: %2~OTR-Schlüssel für %1 ersetzen?||Fingerabdruck: %2
+%1 (oznámenia)~%1 (oznámení)~%1 (Benachrichtigungen)
+%n oznámená funkcia^%n oznámené funkcie^%n oznámenej funkcie^%n oznámených funkcií~%n oznámená funkce^%n oznámené funkce^%n oznámené funkce^%n oznámených funkcí~%n gemeldete Funktion^%n gemeldete Funktionen

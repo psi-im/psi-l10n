@@ -1,0 +1,118 @@
+Toto zariadenie~Toto zařízení~Dieses Gerät
+Vlastný kľúč~Vlastní klíč~Eigener Schlüssel
+ (neaktívny)~ (neaktivní)~ (inaktiv)
+Sťahovanie cez Jingle zlyhalo: %1~Stahování přes Jingle selhalo: %1~Jingle-Download fehlgeschlagen: %1
+Prehliadač úložných zariadení~Prohlížeč úložných zařízení~Speichergeräte durchsuchen
+Vyberte identitu z niektorého z uvedených úložných zariadení:~Vyberte identitu z některého z uvedených úložných zařízení:~Wählen Sie eine Identität von einem der folgenden Speichergeräte:
+&Zobraziť~&Zobrazit~&Anzeigen
+Hľadajú sa zariadenia...~Hledání zařízení...~Geräte werden gesucht...
+(nedostupné)~(nedostupné)~(nicht verfügbar)
+Neplatná odpoveď na otázku o členstve v miestnosti MUC~Neplatná odpověď na dotaz na členství v místnosti MUC~Ungültige Antwort zur MUC-Zugehörigkeit
+Neočakávaný typ členstva v odpovedi MUC~Neočekávaný typ členství v odpovědi MUC~Unerwartete Zugehörigkeit in der MUC-Antwort
+Zisťovanie členstva v miestnosti nie je dostupné~Zjišťování členství v místnosti není dostupné~Raummitgliedschaft kann nicht ermittelt werden
+Nepodarilo sa získať zoznam členov miestnosti MUC~Nepodařilo se získat seznam členů místnosti MUC~MUC-Mitgliederliste konnte nicht abgerufen werden
+V zázname o členstve v miestnosti MUC chýba skutočná adresa JID~V záznamu o členství v místnosti MUC chybí skutečná adresa JID~In einem Eintrag zur MUC-Zugehörigkeit fehlt die tatsächliche JID
+Rozporné údaje o členstve %1 v miestnosti MUC~Rozporné údaje o členství %1 v místnosti MUC~Widersprüchliche MUC-Zugehörigkeiten für %1
+Získané údaje o členstve v miestnosti MUC už neplatia~Získané údaje o členství v místnosti MUC již neplatí~Die abgerufenen MUC-Mitgliedsdaten sind nicht mehr gültig
+Podpisovanie CMS~Podepisování CMS~CMS-Signaturwerkzeug
+Zväzok kľúčov~Svazek klíčů~Schlüsselbund
+Certifikačné autority~Certifikační autority~Zertifizierungsstellen
+Podpis:~Podpis:~Signatur:
+&Podpísať~&Podepsat~&Signieren
+&Overiť~&Ověřit~&Prüfen
+Načítať identitu zo &súboru...~Načíst identitu ze &souboru...~Identität aus &Datei laden...
+Načítať identitu z úložného &zariadenia...~Načíst identitu z úložného &zařízení...~Identität von Speicher&gerät laden...
+O nástroji na podpisovanie CMS~O nástroji pro podepisování CMS~Über das CMS-Signaturwerkzeug
+Nastaviť moduly &PKCS#11...~Nastavit moduly &PKCS#11...~&PKCS#11-Module einrichten...
+Načítať certifikačnú &autoritu...~Načíst certifikační &autoritu...~&Zertifizierungsstelle laden...
+Otvoriť súbor~Otevřít soubor~Datei öffnen
+Identity X.509 (*.p12 *.pfx)~Identity X.509 (*.p12 *.pfx)~X.509-Identitäten (*.p12 *.pfx)
+Certifikáty X.509 (*.pem *.crt)~Certifikáty X.509 (*.pem *.crt)~X.509-Zertifikate (*.pem *.crt)
+Chyba pri otváraní súboru certifikátu.~Chyba při otevírání souboru certifikátu.~Fehler beim Öffnen der Zertifikatsdatei.
+Používateľ bol pridaný~Uživatel byl přidán~Benutzer hinzugefügt
+Tento podpis vytvoril doteraz neznámy používateľ, ktorý bol preto pridaný do zväzku kľúčov ako „%1“.~Tento podpis vytvořil dosud neznámý uživatel, který byl proto přidán do svazku klíčů jako „%1“.~Die Signatur stammt von einem bisher unbekannten Benutzer. Er wurde deshalb als „%1“ zum Schlüsselbund hinzugefügt.
+Nie je dostupný poskytovateľ podporujúci štandardnú konfiguráciu PKCS#11.~Není dostupný poskytovatel podporující standardní nastavení PKCS#11.~Kein Anbieter für die Standardkonfiguration von PKCS#11 verfügbar.
+Podpisovanie CMS, verzia %1, autor Justin Karneges~Podepisování CMS, verze %1, autor Justin Karneges~CMS-Signaturwerkzeug Version %1 von Justin Karneges
+Jednoduchý nástroj na vytváranie a overovanie digitálnych podpisov.~Jednoduchý nástroj pro vytváření a ověřování digitálních podpisů.~Ein einfaches Werkzeug zum Erstellen und Prüfen digitaler Signaturen.
+Používa sa QCA verzie %1~Používá se QCA verze %1~Verwendet QCA Version %1
+Autor ikon: Jason Kim~Autor ikon: Jason Kim~Symbole von Jason Kim
+Overiť~Ověřit~Prüfen
+Podpis bol úspešne overený.~Podpis byl úspěšně ověřen.~Signatur erfolgreich geprüft.
+Certifikát podpísaný vlastným kľúčom~Certifikát podepsaný vlastním klíčem~Selbstsigniertes Zertifikat
+<qt>Podpis vytvoril neznámy používateľ a certifikát je podpísaný vlastným kľúčom.<br>|<br>|<nobr>Bežný názov: %1</nobr><br>|<nobr>Odtlačok SHA1: %2</nobr><br>|<br>|Dôverovať certifikátu?</qt>~<qt>Podpis vytvořil neznámý uživatel a certifikát je podepsán vlastním klíčem.<br>|<br>|<nobr>Obecný název: %1</nobr><br>|<nobr>Otisk SHA1: %2</nobr><br>|<br>|Důvěřovat certifikátu?</qt>~<qt>Die Signatur stammt von einem unbekannten Benutzer und das Zertifikat ist selbstsigniert.<br>|<br>|<nobr>Allgemeiner Name: %1</nobr><br>|<nobr>SHA1-Fingerabdruck: %2</nobr><br>|<br>|Diesem Zertifikat vertrauen?</qt>
+Podpora CMS nie je dostupná. Nainštalujte vhodný doplnok QCA, napríklad qca-ossl.~Podpora CMS není dostupná. Nainstalujte vhodný modul QCA, například qca-ossl.~CMS wird nicht unterstützt. Installieren Sie ein geeignetes QCA-Plugin wie qca-ossl.
+Skontrolovať aktualizácie~Vyhledat aktualizace~Nach Updates suchen
+Aktualizovať Psi~Aktualizovat Psi~Psi aktualisieren
+Odstrániť vybrané správy z tohto zariadenia. Súbory vo vyrovnávacej pamäti zostanú zachované.~Odstranit vybrané zprávy z tohoto zařízení. Soubory v mezipaměti zůstanou zachovány.~Ausgewählte Nachrichten von diesem Gerät entfernen. Dateien im Cache bleiben erhalten.
+Odvolať~Odvolat~Zurückziehen
+Požiadať o odvolanie vybraných správ, ktoré možno odvolať.~Požádat o odvolání vybraných zpráv, které lze odvolat.~Das Zurückziehen der dafür geeigneten ausgewählten Nachrichten anfordern.
+Píše~Píše~Schreibt
+Čaká sa na obnovenie~Čekání na obnovení~Warten auf Aktualisierung
+Náhľad obrázka~Náhled obrázku~Bildvorschau
+Kopírovať odkaz na súbor~Kopírovat odkaz na soubor~Dateilink kopieren
+Kopírovať vybrané správy~Kopírovat vybrané zprávy~Ausgewählte Nachrichten kopieren
+Odvolať správy~Odvolat zprávy~Nachrichten zurückziehen
+Odvolajú sa iba správy, pri ktorých je to možné. Ostatné vybrané správy zostanú nezmenené.~Odvolají se pouze zprávy, u kterých je to možné. Ostatní vybrané zprávy zůstanou beze změny.~Nur Nachrichten, bei denen dies möglich ist, werden zurückgezogen. Die übrigen ausgewählten Nachrichten bleiben unverändert.
+Zrušiť výber~Zrušit výběr~Auswahl aufheben
+Zobraziť okolité správy~Zobrazit okolní zprávy~Umliegende Nachrichten anzeigen
+Niektoré správy sa nepodarilo načítať z miestnej histórie.~Některé zprávy se nepodařilo načíst z místní historie.~Einige Nachrichten konnten nicht aus dem lokalen Verlauf geladen werden.
+Zvuk a video~Zvuk a video~Audio und Video
+Ostatné súbory~Ostatní soubory~Andere Dateien
+Stiahnuté~Stažené~Heruntergeladen
+Čiastočne stiahnuté~Částečně stažené~Teilweise heruntergeladen
+Vzdialené~Vzdálené~Auf dem Server
+Skúsiť znova načítať túto položku (v prípade potreby aj stiahnuť)~Zkusit znovu načíst tuto položku (v případě potřeby i stáhnout)~Element erneut laden und bei Bedarf herunterladen
+Otočiť v smere hodinových ručičiek~Otočit po směru hodinových ručiček~Im Uhrzeigersinn drehen
+Uložiť ako…~Uložit jako…~Speichern unter…
+Celá obrazovka~Celá obrazovka~Vollbild
+Ukončiť režim celej obrazovky~Ukončit režim celé obrazovky~Vollbild verlassen
+Médiá~Média~Medien
+Načítava sa… %1 %~Načítání… %1 %~Laden… %1 %
+Načítava sa…~Načítání…~Laden…
+Obrázky (%1);;Všetky súbory (*)~Obrázky (%1);;Všechny soubory (*)~Bilder (%1);;Alle Dateien (*)
+Obrázok sa nepodarilo uložiť.~Obrázek se nepodařilo uložit.~Das Bild konnte nicht gespeichert werden.
+Zobraziť v priečinku~Zobrazit ve složce~Im Ordner anzeigen
+Uložiť ako...~Uložit jako...~Speichern unter...
+Názov modulu nesmie byť prázdny.~Název modulu nesmí být prázdný.~Der Modulname darf nicht leer sein.
+Modul s týmto názvom už existuje.~Modul s tímto názvem již existuje.~Ein Modul mit diesem Namen existiert bereits.
+Šifrované médiá sa nedajú uložiť~Šifrovaná média nelze uložit~Verschlüsselte Medien können nicht gespeichert werden
+Médiá s overenou pravosťou sa nedajú uchovať~Média s ověřenou pravostí nelze uchovat~Authentifizierte Medien können nicht aufbewahrt werden
+OpenPGP (OX)~OpenPGP (OX)~OpenPGP (OX)
+Starší variant OpenPGP chráni iba telo správy~Starší varianta OpenPGP chrání pouze tělo zprávy~Das ältere OpenPGP schützt nur den Nachrichtentext
+OpenPGP vyžaduje priamu správu s jediným telom~OpenPGP vyžaduje přímou zprávu s jediným tělem~OpenPGP benötigt eine Direktnachricht mit genau einem Nachrichtentext
+Najprv tomuto kontaktu priraďte kľúč OpenPGP~Nejprve tomuto kontaktu přiřaďte klíč OpenPGP~Weisen Sie diesem Kontakt zuerst einen OpenPGP-Schlüssel zu
+Šifrovanie pomocou OpenPGP zlyhalo~Šifrování pomocí OpenPGP selhalo~OpenPGP-Verschlüsselung fehlgeschlagen
+Táto správa je zašifrovaná pomocou OpenPGP.~Tato zpráva je zašifrována pomocí OpenPGP.~Diese Nachricht ist mit OpenPGP verschlüsselt.
+Neplatná správa OpenPGP~Neplatná zpráva OpenPGP~Ungültige OpenPGP-Nachricht
+Dešifrovanie pomocou OpenPGP zlyhalo~Dešifrování pomocí OpenPGP selhalo~OpenPGP-Entschlüsselung fehlgeschlagen
+Druhá strana nepodporuje ochranu celého obsahu pomocou OpenPGP~Druhá strana nepodporuje ochranu celého obsahu pomocí OpenPGP~Die Gegenstelle unterstützt OpenPGP nicht für den gesamten Inhalt
+Pred zdieľaním šifrovaného obsahu priraďte kľúče OpenPGP~Před sdílením šifrovaného obsahu přiřaďte klíče OpenPGP~Weisen Sie vor dem Teilen verschlüsselter Inhalte OpenPGP-Schlüssel zu
+Podpísanie a zašifrovanie pomocou OpenPGP zlyhalo~Podepsání a zašifrování pomocí OpenPGP selhalo~Signieren und Verschlüsseln mit OpenPGP fehlgeschlagen
+Neplatná podpísaná správa OpenPGP~Neplatná podepsaná zpráva OpenPGP~Ungültige signierte OpenPGP-Nachricht
+Overenie podpisu OpenPGP zlyhalo~Ověření podpisu OpenPGP selhalo~Prüfung der OpenPGP-Signatur fehlgeschlagen
+Neplatné podpísané a šifrované údaje OpenPGP alebo neplatný príjemca~Neplatná podepsaná a šifrovaná data OpenPGP nebo neplatný příjemce~Ungültige signierte und verschlüsselte OpenPGP-Daten oder ungültiger Empfänger
+Podpisový kľúč nezodpovedá priradenému kľúču OpenPGP a identifikátoru používateľa XMPP~Podpisový klíč neodpovídá přiřazenému klíči OpenPGP a identifikátoru uživatele XMPP~Der Signaturschlüssel stimmt nicht mit dem zugewiesenen OpenPGP-Schlüssel und der XMPP-Benutzerkennung überein
+Overené~Ověřeno~Geprüft
+Koreňová certifikačná autorita má nastavené odmietnutie uvedeného účelu~Kořenová certifikační autorita má nastaveno odmítnutí uvedeného účelu~Die Stammzertifizierungsstelle ist für den angegebenen Zweck gesperrt
+Certifikát nie je dôveryhodný na požadovaný účel~Certifikát není důvěryhodný pro požadovaný účel~Dem Zertifikat wird für den erforderlichen Zweck nicht vertraut
+Neplatný podpis~Neplatný podpis~Ungültige Signatur
+Neplatný certifikát certifikačnej autority~Neplatný certifikát certifikační autority~Ungültiges CA-Zertifikat
+Neplatný účel certifikátu~Neplatný účel certifikátu~Ungültiger Zertifikatszweck
+Certifikát je podpísaný vlastným kľúčom~Certifikát je podepsaný vlastním klíčem~Das Zertifikat ist selbstsigniert
+Certifikát bol zrušený~Certifikát byl zneplatněn~Das Zertifikat wurde widerrufen
+Prekročená maximálna dĺžka reťazca certifikátov~Překročena maximální délka řetězce certifikátů~Maximale Länge der Zertifikatskette überschritten
+Platnosť certifikátu vypršala~Platnost certifikátu vypršela~Das Zertifikat ist abgelaufen
+Platnosť certifikátu certifikačnej autority vypršala~Platnost certifikátu certifikační autority vypršela~Das CA-Zertifikat ist abgelaufen
+Všeobecná chyba pri overovaní certifikátu~Obecná chyba při ověřování certifikátu~Allgemeiner Fehler bei der Zertifikatsprüfung
+Neplatná prístupová fráza.~Neplatná přístupová fráze.~Ungültige Passphrase.
+Nesprávny vstupný formát.~Nesprávný vstupní formát.~Ungültiges Eingabeformat.
+Platnosť kľúča podpisovateľa vypršala.~Platnost klíče podepisujícího vypršela.~Der Schlüssel des Unterzeichners ist abgelaufen.
+Kľúč podpisovateľa je neplatný.~Klíč podepisujícího je neplatný.~Der Schlüssel des Unterzeichners ist ungültig.
+Platnosť šifrovacieho kľúča vypršala.~Platnost šifrovacího klíče vypršela.~Der Verschlüsselungsschlüssel ist abgelaufen.
+Šifrovací kľúč nie je dôveryhodný.~Šifrovací klíč není důvěryhodný.~Dem Verschlüsselungsschlüssel wird nicht vertraut.
+Šifrovací kľúč je neplatný.~Šifrovací klíč je neplatný.~Der Verschlüsselungsschlüssel ist ungültig.
+Požadovaná karta sa nenašla.~Požadovaná karta nebyla nalezena.~Die benötigte Karte wurde nicht gefunden.
+Certifikát a súkromný kľúč sa nezhodujú.~Certifikát a soukromý klíč se neshodují.~Zertifikat und privater Schlüssel passen nicht zusammen.
+Všeobecná chyba.~Obecná chyba.~Allgemeiner Fehler.
+Neplatný kľúč: %1~Neplatný klíč: %1~Ungültiger Schlüssel: %1
+Kľúč sa nenašiel~Klíč nebyl nalezen~Schlüssel nicht gefunden
